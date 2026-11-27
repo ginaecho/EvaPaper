@@ -405,7 +405,7 @@ def build_knowledge_wiki(papers: Iterable[DashboardPaper], graph: dict) -> dict:
             "title": "Agent Governance Research Overview",
             "subtitle": f"{len(papers)} papers compiled into a living research wiki",
             "body": (
-                "EvaPaper compiles specification, runtime, behavioral, ecosystem, "
+                "eval-gov-paper compiles specification, runtime, behavioral, ecosystem, "
                 "security, identity, and coordination research into maintained pages. "
                 "Use topic and layer pages to browse the corpus, then follow explicit "
                 "related-paper links to inspect local research trails."
@@ -604,7 +604,7 @@ HTML_TEMPLATE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EvaPaper Research Signal</title>
+  <title>eval-gov-paper Research Signal</title>
   <style>
     :root { --ink:#17201f; --paper:#f3efe4; --panel:#fffdf6; --line:#c9c1b1; --muted:#706c63; --accent:#e4572e; }
     * { box-sizing:border-box; }
@@ -735,7 +735,7 @@ HTML_TEMPLATE = """<!doctype html>
 <body>
 <main>
   <header>
-    <div><div class="kicker">EvaPaper / Research intelligence</div><h1>Agent governance signal.</h1><p class="subtitle">Topic concentration, layer coverage, and the direction of research discovered across scout runs.</p></div>
+    <div><div class="kicker">eval-gov-paper / Research intelligence</div><h1>Agent governance signal.</h1><p class="subtitle">Topic concentration, layer coverage, and the direction of research discovered across scout runs.</p></div>
     <div class="stamp"><span class="eyebrow">Latest evidence</span><strong id="latest-date"></strong><span id="latest-note"></span></div>
   </header>
   <section class="metrics" id="metrics"></section>
@@ -745,7 +745,7 @@ HTML_TEMPLATE = """<!doctype html>
     <article class="panel"><div class="eyebrow">Coverage</div><h2>Governance layers</h2><div class="layers" id="layers"></div><p class="method">Multi-layer papers count in every applicable layer.</p></article>
     <article class="panel"><div class="eyebrow">Last three scout windows</div><h2>Topics gaining attention</h2><div class="signals" id="signals"></div><p class="method">Momentum is based on discovery dates, not publication dates.</p></article>
     <article class="panel wide wiki-panel" id="wiki">
-      <div class="wiki-head"><div><div class="eyebrow">Living knowledge base</div><h2>EvaPaper Wiki</h2></div><input id="wiki-search" type="search" placeholder="Search wiki pages"></div>
+      <div class="wiki-head"><div><div class="eyebrow">Living knowledge base</div><h2>eval-gov-paper Wiki</h2></div><input id="wiki-search" type="search" placeholder="Search wiki pages"></div>
       <div class="wiki-layout"><nav class="wiki-nav" id="wiki-nav"></nav><article class="wiki-page" id="wiki-page"></article></div>
     </article>
     <article class="panel wide graph-panel">
