@@ -274,6 +274,15 @@ def _extract_arxiv_id(paper: dict) -> str:
     return ""
 
 
+def _unique_heading(heading: str, content: str) -> str:
+    base = heading
+    run = 2
+    while heading in content:
+        heading = f"{base} (run {run})"
+        run += 1
+    return heading
+
+
 def integrate_into_scout_log(papers: list[dict]):
     """Append new papers to the scout log markdown."""
     scout_log = DEFAULT_WORKSPACE.scout_log
@@ -332,7 +341,7 @@ def integrate_into_main_report(papers: list[dict]):
     content = report_md.read_text(encoding="utf-8")
 
     # Build the new scout section
-    heading = f"### {date_str} scout addendum: {len(papers)} newly surfaced papers"
+    heading = _unique_heading(f"### {date_str} scout addendum: {len(papers)} newly surfaced papers", content)
     section_lines = [
         "",
         heading,
@@ -404,7 +413,7 @@ def integrate_into_three_questions(papers: list[dict]):
         layer = _infer_layer(paper)
         by_layer[layer].append(paper)
 
-    heading = f"## {date_str} Scout Update"
+    heading = _unique_heading(f"## {date_str} Scout Update", content)
     section_lines = [
         "",
         "---",

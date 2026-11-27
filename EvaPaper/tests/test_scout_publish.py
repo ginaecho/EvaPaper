@@ -16,6 +16,11 @@ from workspace_config import DEFAULT_WORKSPACE
 
 
 class ScoutPublishingTests(unittest.TestCase):
+    def test_same_day_reruns_get_distinct_toc_targets(self):
+        heading = "## November 27, 2026 Scout Update"
+        content = f"{heading}\n\n{heading} (run 2)\n"
+        self.assertEqual(daily_scout._unique_heading(heading, content), f"{heading} (run 3)")
+
     def test_only_real_arxiv_urls_supply_arxiv_ids(self):
         self.assertEqual(daily_scout._extract_arxiv_id({"url": "https://arxiv.org/abs/2605.12345v2"}), "2605.12345")
         for url in ("https://doi.org/10.1145/3711896.3736570", "https://arxiv.org.evil.test/abs/2605.12345"):
