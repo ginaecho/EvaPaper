@@ -2,6 +2,7 @@ import shutil
 import subprocess
 import sys
 import unittest
+from dataclasses import replace
 from datetime import date
 from pathlib import Path
 
@@ -75,6 +76,44 @@ vm.runInNewContext(script+`
 
 
 class DashboardDataTests(unittest.TestCase):
+    def test_analysis_older_than_latest_scout_is_explicitly_stale(self):
+        papers = [DashboardPaper("arxiv:a", "New evidence", None, date(2026, 11, 27), "runtime", (1,))]
+        analysis = {
+            "generated_at": "2026-06-12",
+            "corpus_snapshot": {"latest_scout": "2026-06-13", "graph_nodes": 52},
+            "opportunities": [],
+        }
+
+        data = build_dashboard_data(papers, analysis)
+
+        self.assertEqual(data["analysis_freshness"]["status"], "stale")
+        self.assertEqual(data["analysis_freshness"]["latest_scout"], "2026-11-27")
+        self.assertEqual(data["analysis_freshness"]["analyzed_latest_scout"], "2026-06-13")
+        self.assertIn("OUTDATED ANALYSIS", data["analysis_freshness"]["message"])
+        self.assertIn("daily scouting does not regenerate", data["analysis_freshness"]["message"])
+        self.assertEqual(data["research_opportunities"]["generated_at"], "2026-06-12")
+
+    def test_same_day_corpus_edits_invalidate_analysis_without_relabeling_it(self):
+        papers = [DashboardPaper("arxiv:a", "Evidence", None, date(2026, 11, 27), "runtime", (1,), summary="Original summary")]
+        fingerprint = build_dashboard_data(papers)["analysis_freshness"]["corpus_fingerprint"]
+        analysis = {
+            "generated_at": "2026-11-27",
+            "corpus_snapshot": {"latest_scout": "2026-11-27", "graph_nodes": 1, "corpus_fingerprint": fingerprint},
+            "opportunities": [],
+        }
+
+        current = build_dashboard_data(papers, analysis)
+        changed = build_dashboard_data([replace(papers[0], summary="Corrected evidence")], analysis)
+
+        self.assertEqual(current["analysis_freshness"]["status"], "current")
+        self.assertEqual(changed["analysis_freshness"]["status"], "stale")
+        self.assertEqual(changed["research_opportunities"], analysis)
+
+    def test_missing_analysis_is_not_presented_as_current(self):
+        data = build_dashboard_data([])
+
+        self.assertEqual(data["analysis_freshness"]["status"], "missing")
+
     def test_topic_ratios_sum_to_one(self):
         papers = [
             DashboardPaper("arxiv:a", "A", None, date(2026, 5, 30), "specification", (0,)),

@@ -70,6 +70,20 @@ recorded in `EvaPaper/data/daily_scouts/`; a complete discovery outage or a
 generation failure stops publishing and leaves the existing live site intact.
 Partial provider outages can still publish findings from the available sources.
 
+**Gap analysis is a separate, manual LLM review**, stored in
+`EvaPaper/data/research_opportunities.json`. Daily scouting refreshes the paper
+inventory, graph, and wiki, but does not generate new gap-analysis conclusions.
+The dashboard shows the review date and covered scout date, and marks the review
+**OUTDATED** if the corpus changes. A content fingerprint detects same-day edits
+as well as new papers. Refreshing the analysis requires reviewing the current
+evidence and updating its snapshot; rebuilding HTML must not change its review
+date. Automatic LLM access for this step is not configured.
+For a new review, copy `analysis_freshness.corpus_fingerprint` from the rebuilt
+`EvaPaper/data/governance_dashboard.json` into the review's
+`corpus_snapshot.corpus_fingerprint` **only after reviewing that corpus**, and
+record its scout date and counts. A fingerprint is provenance, not a substitute
+for performing the analysis.
+
 Implementation: `.github/workflows/scout-publish.yml`. Pushes to `master` that
 change the research workspace also rebuild and publish, without running a scout.
 GitHub automatically disables scheduled workflows in public repositories after

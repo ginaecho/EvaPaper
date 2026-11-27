@@ -4,10 +4,11 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from collections import Counter, defaultdict
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from datetime import date, datetime
 from pathlib import Path
 from typing import Iterable
@@ -538,6 +539,33 @@ def build_dashboard_data(papers: Iterable[DashboardPaper], research_opportunitie
     )[:3]
 
     association_graph = build_association_graph(papers)
+    fingerprint = hashlib.sha256(json.dumps(
+        [asdict(paper) for paper in sorted(papers, key=lambda paper: paper.paper_id)],
+        sort_keys=True, default=str, separators=(",", ":"),
+    ).encode("utf-8")).hexdigest()
+    analysis = research_opportunities or {}
+    snapshot = analysis.get("corpus_snapshot", {})
+    latest_scout = latest_date.isoformat()
+    analyzed_at = analysis.get("generated_at")
+    current = (
+        bool(analyzed_at) and analyzed_at[:10] >= latest_scout
+        and snapshot.get("corpus_fingerprint") == fingerprint
+        and snapshot.get("latest_scout") == latest_scout
+        and snapshot.get("graph_nodes") == len(papers)
+    )
+    status = "missing" if not analyzed_at else ("current" if current else "stale")
+    if status == "current":
+        freshness_message = f"Current analysis: reviewed {analyzed_at}; covers {len(papers)} entries through the {latest_scout} scout."
+    elif status == "stale":
+        freshness_message = (
+            f"OUTDATED ANALYSIS: reviewed {analyzed_at} for {snapshot.get('graph_nodes', 'unknown')} entries "
+            f"through {snapshot.get('latest_scout', 'an unrecorded scout')}. "
+            f"The current corpus has {len(papers)} entries through {latest_scout}; "
+            "its content or coverage does not match the reviewed snapshot. A new review is required."
+        )
+    else:
+        freshness_message = "Gap analysis has not been generated."
+    freshness_message += " Gap analysis is manually reviewed; daily scouting does not regenerate it."
     return {
         "generated_from_latest_scout": latest_date.isoformat(),
         "paper_count": len(papers),
@@ -569,6 +597,13 @@ def build_dashboard_data(papers: Iterable[DashboardPaper], research_opportunitie
         ],
         "association_graph": association_graph,
         "knowledge_wiki": build_knowledge_wiki(papers, association_graph),
+        "analysis_freshness": {
+            "status": status,
+            "message": freshness_message,
+            "latest_scout": latest_scout,
+            "analyzed_latest_scout": snapshot.get("latest_scout"),
+            "corpus_fingerprint": fingerprint,
+        },
         "research_opportunities": research_opportunities or {
             "generated_at": None,
             "analysis_model": None,
@@ -670,6 +705,8 @@ HTML_TEMPLATE = """<!doctype html>
     .opportunity-intro { display:grid; grid-template-columns:1fr auto; gap:20px; align-items:end; border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:16px; }
     .opportunity-intro p { max-width:900px; margin:8px 0 0; color:var(--muted); line-height:1.5; }
     .opportunity-meta { text-align:right; color:var(--muted); font-size:11px; }
+    .opportunity-freshness { padding:12px; border-left:4px solid var(--muted); font-size:13px; }
+    .opportunity-freshness[data-status="stale"] { border-color:var(--accent); background:#fff0d4; font-weight:700; }
     .opportunity-list { display:grid; gap:10px; }
     .opportunity { display:grid; grid-template-columns:72px minmax(0,1fr) 260px; gap:18px; padding:18px 0; border-bottom:1px solid #d9d2c4; }
     .opportunity:last-child { border-bottom:0; }
@@ -764,8 +801,9 @@ HTML_TEMPLATE = """<!doctype html>
         <div><div class="eyebrow">LLM gap analysis</div><h2>Underexplored areas & research opportunities</h2><p id="opportunity-summary"></p></div>
         <div class="opportunity-meta" id="opportunity-meta"></div>
       </div>
+      <p class="opportunity-freshness" id="opportunity-freshness" role="status"></p>
       <div class="opportunity-list" id="opportunities"></div>
-      <p class="method">These rankings are reasoned hypotheses over the collected corpus, not proof that no outside literature exists. Each scout update must reassess them using the workspace skill.</p>
+      <p class="method">These rankings are reasoned hypotheses over the collected corpus, not proof that no outside literature exists. Freshness is checked against the reviewed corpus; automatic analysis refresh is not configured.</p>
     </article>
     <article class="panel wide"><div class="eyebrow">Evidence ledger</div><h2>Paper inventory</h2><div class="table-wrap"><table><thead><tr><th>Found</th><th>Paper</th><th>Primary topic</th><th>Layers</th></tr></thead><tbody id="papers"></tbody></table></div><p class="method" id="method"></p></article>
   </section>
@@ -797,9 +835,18 @@ const layerMax=Math.max(1,...data.layer_mix.map(x=>x.count));
 document.getElementById("layers").innerHTML=data.layer_mix.map(x=>`<div class="layer"><div class="layer-bar" style="--h:${Math.max(8,x.count/layerMax*190)}px"><b>${x.count}</b></div><small>Layer ${x.layer}<br><strong>${x.label}</strong></small></div>`).join("");
 document.getElementById("signals").innerHTML=data.trending_topics.map(t=>`<div class="signal" style="--c:${t.color}"><strong>${t.recent_count}</strong><b>${t.label}</b><span>${t.total_count} total</span></div>`).join("");
 const opportunityData=data.research_opportunities;
+function evidenceSource(source){
+  const isLink=source.startsWith("https://")||source.startsWith("http://"),element=document.createElement(isLink?"a":"span");
+  element.textContent=isLink?"Paper source":source;
+  if(isLink){element.href=source;element.target="_blank";element.rel="noopener";}
+  return element.outerHTML;
+}
 document.getElementById("opportunity-summary").textContent=opportunityData.summary;
+const analysisFreshness=document.getElementById("opportunity-freshness");
+analysisFreshness.dataset.status=data.analysis_freshness.status;
+analysisFreshness.textContent=data.analysis_freshness.message;
 document.getElementById("opportunity-meta").innerHTML=opportunityData.generated_at?`Analyzed ${opportunityData.generated_at}<br>${opportunityData.analysis_model||"LLM sub-agent"}`:"Awaiting analysis";
-document.getElementById("opportunities").innerHTML=opportunityData.opportunities.length?opportunityData.opportunities.map(item=>`<section class="opportunity"><div class="opportunity-rank">0${item.rank}</div><div><span class="gap-tag">${item.gap_type.replace("_"," ")}</span><span class="gap-tag">${item.confidence} confidence</span><h3>${item.title}</h3><p>${item.scope}</p><p class="opportunity-reason"><strong>Why this is missing:</strong> ${item.why_missing}</p><p><strong>LLM reasoning:</strong> ${item.llm_reasoning}</p><h4>Evidence used</h4><ul>${item.evidence.map(evidence=>`<li>${evidence.observation} <small>(${evidence.source})</small></li>`).join("")}</ul><p class="opportunity-reason"><strong>Coverage check:</strong> ${item.coverage_check?.interpretation||"Not recorded."}</p><p class="opportunity-reason"><strong>Uncertainty:</strong> ${item.uncertainty}</p></div><aside class="opportunity-side"><div class="eyebrow">Priority</div><div class="opportunity-score">${item.priority_score}/100</div><div class="eyebrow">Research questions</div><ul>${item.research_questions.slice(0,3).map(question=>`<li>${question}</li>`).join("")}</ul></aside></section>`).join(""):`<p>No opportunity analysis is available.</p>`;
+document.getElementById("opportunities").innerHTML=opportunityData.opportunities.length?opportunityData.opportunities.map(item=>`<section class="opportunity"><div class="opportunity-rank">0${item.rank}</div><div><span class="gap-tag">${item.gap_type.replace("_"," ")}</span><span class="gap-tag">${item.confidence} confidence</span><h3>${item.title}</h3><p>${item.scope}</p><p class="opportunity-reason"><strong>Why this is missing:</strong> ${item.why_missing}</p><p><strong>LLM reasoning:</strong> ${item.llm_reasoning}</p><h4>Evidence used</h4><ul>${item.evidence.map(evidence=>`<li>${evidence.observation} <small>(${evidenceSource(evidence.source)})</small></li>`).join("")}</ul><p class="opportunity-reason"><strong>Coverage check:</strong> ${item.coverage_check?.interpretation||"Not recorded."}</p><p class="opportunity-reason"><strong>Uncertainty:</strong> ${item.uncertainty}</p></div><aside class="opportunity-side"><div class="eyebrow">Priority</div><div class="opportunity-score">${item.priority_score}/100</div><div class="eyebrow">Research questions</div><ul>${item.research_questions.slice(0,3).map(question=>`<li>${question}</li>`).join("")}</ul></aside></section>`).join(""):`<p>No opportunity analysis is available.</p>`;
 document.getElementById("papers").innerHTML=[...data.papers].reverse().map(p=>`<tr><td>${p.discovered.slice(5)}</td><td>${p.url?`<a href="${p.url}">${p.title}</a>`:p.title}</td><td><span class="pill" style="color:${topicById[p.topic].color}">${p.topic_label}</span></td><td>${p.layers.length?p.layers.map(x=>`L${x}`).join(" · "):"—"}</td></tr>`).join("");
 document.getElementById("method").textContent=`${data.methodology.ratio} ${data.methodology.layers} ${data.methodology.trend} ${data.methodology.graph}`;
 

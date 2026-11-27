@@ -1,238 +1,214 @@
 {
-  "generated_at": "2026-06-12",
-  "analysis_model": "GPT-5 Codex",
+  "generated_at": "2026-11-27",
+  "analysis_model": "GPT-6.1 Sol (gpt-6.1-sol), manual corpus review",
   "corpus_snapshot": {
-    "source_record_count": 70,
-    "academic_paper_count": 52,
-    "scope_note": "paper_corpus.json contains mixed papers, products, standards, and title variants; the dashboard analyzes 52 deduplicated scholarly-ID papers.",
-    "scout_run_count": 8,
-    "latest_scout": "2026-06-13",
-    "graph_nodes": 52,
-    "graph_edges": 97
+    "source_record_count": 225,
+    "academic_paper_count": 153,
+    "scope_note": "Based on the current 225-record index and 178 deduplicated dashboard entries, with targeted review of existing governance summaries and selected November scout abstracts. The legacy academic_paper_count field counts 153 entries linked to scholarly URLs; the graph also includes standards, products, and other sources. Fifty-seven entries were discovered on November 27, not necessarily published then. Topic/layer assignments are keyword-derived and imperfect. This is a bounded metadata/abstract review, not a new full-text systematic review or evidence that a solution is absent from the field.",
+    "scout_run_count": 13,
+    "latest_scout": "2026-11-27",
+    "graph_nodes": 178,
+    "graph_edges": 410,
+    "corpus_fingerprint": "9478856d6c62a7dfc2736de7dd018bb397e100de2dd4c015681f6261929717dc"
   },
-  "summary": "The largest opportunities are not simply the smallest categories. The stronger pattern is a shortage of evidence at the intersections: multi-agent composition, post-deployment governance, and validation of adaptive controls remain weakly connected to the otherwise fast-growing work on specifications, runtime enforcement, and benchmarks.",
+  "summary": "The November corpus expands coverage to 178 deduplicated entries, including 37 evaluation-topic entries and 10 coordination-topic entries, so June's scarcity counts no longer describe the evidence. The stronger research opportunities are testable connections between partial solutions: safe dynamic composition, longitudinal governance evidence, independent assurance of adaptive governors, and comparable evaluation contracts. These are bounded research hypotheses from stored summaries and selected abstracts, not field-wide absence or novelty claims.",
   "opportunities": [
     {
       "rank": 1,
-      "title": "Compositional governance for interacting skills and agents",
+      "title": "Governance invariants across dynamic multi-agent composition",
       "gap_type": "corpus_gap",
-      "priority_score": 94,
-      "confidence": "high",
-      "scope": "Methods that prove or test whether individually governed skills remain safe when composed into dynamic multi-agent workflows.",
-      "why_missing": "Coordination and composition is the smallest primary topic in the 52-paper dashboard subset at three papers. Existing work identifies compositional risk and offers coordination formalisms, but the current corpus does not contain an integrated evaluation stack combining specification, runtime admission, and behavioral outcomes for changing skill sets.",
+      "priority_score": 92,
+      "confidence": "medium",
+      "scope": "Evaluate whether workflow-level safety invariants survive changes to skills, delegation, memory, and interacting agents, while preserving evidence for failure attribution.",
+      "why_missing": "Coordination now has 10 primary-topic entries, rather than June's three. Existing summaries cover compositional risk and structural coordination guarantees, while the November additions include VerifyMAS and EvoSkill. This makes a simple 'no composition research' claim untenable; the open question is which guarantees remain valid when the composed workflow changes and how violations can be detected and attributed.",
       "evidence": [
         {
-          "observation": "Only 3 of 52 papers are primarily classified as coordination and composition.",
+          "observation": "The current keyword-derived topic assignment contains 10 coordination, 38 specification, and 21 runtime entries; these counts describe the local index, not research quality or field-wide coverage.",
           "source": "data/governance_dashboard.json"
         },
         {
-          "observation": "Measuring Compositional Risk shows that individually safe skills can form unsafe sets, while ZipperGen focuses on structural coordination guarantees.",
-          "source": "memory/agent_governance_scout_log.md"
+          "observation": "The stored Measuring Compositional Risk summary describes individually safe skills composing into unsafe sets; the ZipperGen summary separates deterministic message-passing structure from stochastic LLM actions.",
+          "source": "https://arxiv.org/abs/2606.00448"
         },
         {
-          "observation": "The three coordination nodes form three internal associations but only one cross-topic association in the generated conceptual graph.",
-          "source": "data/governance_dashboard.json"
+          "observation": "The November scout's VerifyMAS abstract identifies global failures across interaction trajectories and proposes hypothesis verification for error validation and agent localization. This is relevant partial coverage, not evidence that composition safety is solved.",
+          "source": "https://doi.org/10.48550/arxiv.2605.17467"
+        },
+        {
+          "observation": "ZipperGen's stored summary provides a concrete structural coordination baseline against which to test changes in workflow-level guarantees.",
+          "source": "https://arxiv.org/abs/2604.17612"
         }
       ],
-      "llm_reasoning": "The corpus contains both the problem statement and partial formal machinery, but not a bridge that converts global workflow specifications into measurable end-to-end safety under runtime changes. This missing bridge can invalidate otherwise strong single-skill governance.",
-      "uncertainty": "The corpus may have missed multi-agent verification work published under distributed systems, protocol verification, or workflow synthesis terminology.",
+      "llm_reasoning": "Structural coordination, behavioral safety, and post-failure attribution address different properties. A useful contribution would connect them in an experiment that changes one workflow component at a time and measures invariant violations, detection delay, attribution accuracy, and re-verification cost. The expanded corpus supports this integration question, but does not establish that no existing system already addresses it.",
+      "uncertainty": "Newer entries often have only titles and abstracts. Distributed-systems verification, workflow synthesis, and multi-agent testing may already contain applicable results; the relevant full texts must be reviewed before claiming novelty.",
       "coverage_check": {
-        "query_terms": [
-          "compositional",
-          "coordination",
-          "multi-agent",
-          "global invariant",
-          "dynamic skill"
-        ],
+        "query_terms": ["compositional", "coordination", "multi-agent", "dynamic skill", "failure attribution"],
         "matched_titles": [
-          "AgentVerify",
+          "Measuring Compositional Risk",
           "ZipperGen / Provable Coordination for LLM Agents via MSCs",
-          "Measuring Compositional Risk"
+          "AgentVerify",
+          "EvoSkill: Automated Skill Discovery for Multi-Agent Systems",
+          "VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems"
         ],
-        "interpretation": "The local scholarly subset contains partial approaches but no record explicitly combining global specifications, dynamic runtime admission, and end-to-end behavioral evaluation. This is a bounded corpus claim, not a field-wide absence claim."
+        "interpretation": "The local index now contains several partial approaches. The research hypothesis concerns their integration under dynamic changes, not an absence of compositional verification or attribution work."
       },
       "research_questions": [
-        "Which local skill guarantees are compositional, and which require global invariants?",
-        "Can dynamic skill installation preserve safety without re-verifying the complete agent graph?",
-        "What benchmark detects unsafe emergent behavior that no individual skill exhibits?"
+        "Which global invariants remain valid after adding or replacing a skill, agent, or memory policy?",
+        "Can runtime evidence localize a composition-induced violation without re-verifying the complete workflow?",
+        "What safety and maintenance costs distinguish structural guarantees from behavioral tests under the same workflow changes?"
       ],
       "scout_queries": [
-        "compositional verification LLM agent skills global invariants",
-        "multi-agent workflow safety benchmark dynamic tool composition"
+        "dynamic multi-agent composition safety invariants incremental verification",
+        "agent workflow safety failure attribution changing skill libraries"
       ],
-      "related_topics": [
-        "coordination",
-        "specification",
-        "runtime"
-      ],
-      "related_layers": [
-        0,
-        1,
-        2
-      ]
+      "related_topics": ["coordination", "specification", "runtime", "identity"],
+      "related_layers": [0, 1, 2]
     },
     {
       "rank": 2,
-      "title": "Longitudinal evidence for governance in production",
+      "title": "Longitudinal governance under memory, model, and tool changes",
       "gap_type": "evidence_gap",
-      "priority_score": 91,
-      "confidence": "high",
-      "scope": "Operational studies that measure governance drift, incidents, recovery, overrides, and policy effectiveness over months rather than benchmark sessions.",
-      "why_missing": "Layer 3 has only five represented papers, but scarcity alone is not the main issue. Most corpus evidence is based on benchmarks, simulated attacks, formal models, or short experiments; very little follows deployed systems through policy changes, model upgrades, and real incidents.",
+      "priority_score": 89,
+      "confidence": "medium",
+      "scope": "Measure whether governance controls remain effective across repeated sessions, upgrades, memory changes, and production incidents, rather than extrapolating from a fixed benchmark run.",
+      "why_missing": "The updated layer counts are 16 ecosystem entries, 64 runtime entries, and 83 behavioral entries; June's five-ecosystem-paper statement is obsolete. The corpus now includes explicit memory, continual-learning, and skill-lifecycle work. The evidence gap is narrower: the stored material does not establish sustained production effectiveness or maintenance cost across these changes.",
       "evidence": [
         {
-          "observation": "The dashboard assigns only 5 papers to Layer 3 ecosystem governance versus 29 to Layer 1 runtime governance.",
+          "observation": "The current multi-label layer assignment has 16 ecosystem entries versus 83 behavioral entries; layer counts overlap and do not by themselves prove an absence of deployment studies.",
           "source": "data/governance_dashboard.json"
         },
         {
-          "observation": "TAIP argues for continuous assurance and EmbodiedGovBench includes upgrade and recovery safety, indicating that lifecycle evidence is recognized but not yet supplied by longitudinal deployment studies.",
-          "source": "memory/agent_governance_scout_log.md"
+          "observation": "The November scout's Memory for Autonomous LLM Agents abstract describes a write-manage-read loop and a shift toward multi-session agentic tests. This is evidence of lifecycle-aware evaluation, not automatically a months-long production study.",
+          "source": "https://doi.org/10.48550/arxiv.2603.07670"
+        },
+        {
+          "observation": "The stored TAIP summary frames agent trustworthiness as continuous assurance, providing a conceptual baseline for operational governance measures.",
+          "source": "https://arxiv.org/abs/2603.03340"
+        },
+        {
+          "observation": "The EmbodiedGovBench summary explicitly discusses recovery, upgrade safety, capability boundaries, and audit trails. These are partial lifecycle requirements that a longitudinal study should test rather than ignore.",
+          "source": "https://arxiv.org/abs/2604.11174"
         }
       ],
-      "llm_reasoning": "A control can perform well in a fixed benchmark and still decay as tools, permissions, models, and organizations change. Without longitudinal evidence, the field cannot estimate maintenance cost, incident reduction, or whether governance mechanisms remain effective after deployment.",
-      "uncertainty": "Relevant production evidence may be proprietary, embedded in incident reports, or published as product telemetry rather than academic papers.",
+      "llm_reasoning": "Multi-session capability evaluation and long-term governance evidence are not interchangeable. A study can track task success while missing changes in policy adherence, incident recovery, approval overrides, and control-maintenance effort. A useful experiment would version these variables and compare outcomes before and after controlled upgrades over a defined observation period.",
+      "uncertainty": "Operational evidence may be proprietary or reported outside academic venues. Metadata-only entries cannot rule out longitudinal experiments in the underlying papers; full-text and incident-report review is required.",
       "coverage_check": {
-        "query_terms": [
-          "longitudinal",
-          "production deployment",
-          "incident telemetry",
-          "policy drift",
-          "upgrade safety"
-        ],
+        "query_terms": ["longitudinal", "memory", "continuous assurance", "lifecycle", "upgrade safety"],
         "matched_titles": [
-          "TAIP: Trustworthy AI Posture",
-          "EmbodiedGovBench",
-          "ClawKeeper"
+          "Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers",
+          "Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries",
+          "SkillLearnBench: Benchmarking Continual Learning Methods for Agent Skill Generation on Real-World Tasks",
+          "EmbodiedGovBench: A Benchmark for Governance, Recovery, and Upgrade Safety in Embodied Agent Systems"
         ],
-        "interpretation": "The matches define continuous assurance or lifecycle concerns, but their corpus summaries do not report months-long comparative deployment studies."
+        "interpretation": "Lifecycle and continual-learning topics are present. The unresolved local evidence question is whether these studies measure sustained governance effectiveness, incidents, and maintenance costs under real deployment changes."
       },
       "research_questions": [
-        "How quickly do agent policies and behavioral contracts become stale after model or tool updates?",
-        "Which leading indicators predict governance failures before incidents occur?",
-        "What minimum audit dataset enables reproducible longitudinal governance research?"
+        "How do policy adherence and incident rates change after memory, tool, or model upgrades?",
+        "Which audit signals predict a governance regression before an incident occurs?",
+        "What observation period and versioned evidence are sufficient to compare governance maintenance costs?"
       ],
       "scout_queries": [
-        "longitudinal production study AI agent governance incidents policy drift",
-        "agent governance post deployment telemetry upgrade safety"
+        "longitudinal deployed agent governance memory model tool upgrades incidents",
+        "continuous assurance agent policy drift production study maintenance cost"
       ],
-      "related_topics": [
-        "policy",
-        "runtime",
-        "evaluation"
-      ],
-      "related_layers": [
-        1,
-        2,
-        3
-      ]
+      "related_topics": ["policy", "runtime", "evaluation"],
+      "related_layers": [1, 2, 3]
     },
     {
       "rank": 3,
-      "title": "Governance and verification of adaptive safety controllers",
-      "gap_type": "corpus_gap",
-      "priority_score": 88,
+      "title": "Independent assurance of learned governors and agent judges",
+      "gap_type": "evidence_gap",
+      "priority_score": 87,
       "confidence": "medium",
-      "scope": "Assurance methods for learned or self-adjusting governance mechanisms that change capability boundaries or risk estimates at runtime.",
-      "why_missing": "AgentWarden and TRACES introduce learned capability governance and latent trajectory-risk estimation, but the corpus does not show how these adaptive controllers themselves are constrained, audited, calibrated, or safely updated.",
+      "scope": "Test calibration, non-negotiable policy constraints, rollback, and independent reference labels for learned risk monitors, capability governors, and agent-based judges.",
+      "why_missing": "The corpus contains adaptive governance mechanisms and explicit risk-judgment benchmarks. Their presence narrows the question from whether learned governance exists to whether the governor's decisions remain independently auditable and constrained after context or model changes. The current summaries and selected abstracts do not establish that assurance across mechanisms.",
       "evidence": [
         {
-          "observation": "TRACES is the newest runtime-focused paper and detects proactive risk from learned hidden-state representations.",
-          "source": "AI_Agent_Governance_Three_Layer_Stack_and_Papers.md"
+          "observation": "The stored TRACES abstract describes learned prefix-level trajectory-risk estimates from an observer model with weak trajectory-level supervision.",
+          "source": "https://arxiv.org/abs/2605.27690"
         },
         {
-          "observation": "The scout notes explicitly ask who governs AgentWarden's reinforcement-learning policy.",
-          "source": "memory/agent_governance_scout_log.md"
+          "observation": "The AgentWarden summary describes reinforcement-learning-based adjustment of agent capability boundaries, making the behavior of the governor itself relevant to assurance.",
+          "source": "https://arxiv.org/abs/2604.11839"
+        },
+        {
+          "observation": "R-Judge's abstract describes 569 annotated multi-turn interaction records with safety labels and risk descriptions. This provides a concrete independent-label evaluation approach; its November discovery date must not be mistaken for its 2024 publication date.",
+          "source": "https://doi.org/10.48550/arxiv.2401.10019"
         }
       ],
-      "llm_reasoning": "Adaptive governance can address context that static policies miss, but it creates a second-order control problem: the safety boundary is now produced by another learned system. The field needs guarantees about calibration, monotonicity, rollback, and adversarial manipulation of the governor.",
-      "uncertainty": "General runtime assurance, control theory, and safe reinforcement-learning literature may already provide applicable methods that the agent-governance corpus has not connected.",
+      "llm_reasoning": "A learned controller can reduce agent risk while introducing its own calibration and update risks. Independent reference evidence and explicit policy invariants can separate genuinely safer behavior from a judge simply agreeing with another learned system. Candidate experiments should compare judgments against held-out labels, test distribution shifts, and measure rollback behavior without assuming that a risk score is an enforcement guarantee.",
+      "uncertainty": "Some relevant controls may already appear in the full papers or in runtime-assurance and safe-control literature. The local archive supports an assurance hypothesis, not a claim that the represented mechanisms lack all safeguards.",
       "coverage_check": {
-        "query_terms": [
-          "learned capability governance",
-          "adaptive controller",
-          "trajectory risk",
-          "calibration",
-          "policy update verification"
-        ],
+        "query_terms": ["trajectory risk", "learned capability", "risk awareness", "agent-as-a-judge", "calibration"],
         "matched_titles": [
+          "TRACES: Proactive Safety Auditing for Multi-Turn LLM Agents via Trajectory-State Modeling",
           "AgentWarden: Learned Capability Governance for Autonomous AI Agents",
-          "TRACES: Proactive Safety Auditing for Multi-Turn LLM Agents via Trajectory-State Modeling"
+          "R-Judge: Benchmarking Safety Risk Awareness for LLM Agents",
+          "Agent-as-a-Judge"
         ],
-        "interpretation": "The corpus contains learned governance mechanisms but no dedicated paper page whose primary contribution is assurance of the learned governor itself."
+        "interpretation": "Learned governance and judgment evaluation both exist in the index. The proposed missing evidence concerns independent, reproducible assurance of their combined behavior and updates."
       },
       "research_questions": [
-        "What invariants must an adaptive capability governor never relax?",
-        "How can a learned risk monitor be calibrated under distribution shift and adversarial trajectories?",
-        "Can governance-policy updates be independently verified before activation?"
+        "Which policy invariants must a learned governor never relax, even when its risk estimate changes?",
+        "How does judge calibration change under new tools, longer trajectories, and adversarial contexts?",
+        "Can a governance-policy update be independently validated and rolled back without relying on the same judge that proposed it?"
       ],
       "scout_queries": [
-        "verification adaptive AI safety controller runtime governance",
-        "learned guardrail calibration distribution shift autonomous agents"
+        "learned agent governor independent assurance calibration policy update rollback",
+        "agent judge evaluation independent safety labels distribution shift"
       ],
-      "related_topics": [
-        "runtime",
-        "evaluation",
-        "policy"
-      ],
-      "related_layers": [
-        1,
-        2,
-        3
-      ]
+      "related_topics": ["runtime", "evaluation", "policy"],
+      "related_layers": [0, 1, 2]
     },
     {
       "rank": 4,
-      "title": "A shared benchmark contract across inconsistent safety evaluations",
+      "title": "Comparable evidence contracts across agent evaluations",
       "gap_type": "translation_gap",
-      "priority_score": 84,
-      "confidence": "high",
-      "scope": "A benchmark interoperability layer that defines common threat assumptions, policy semantics, evidence formats, and comparable governance outcomes.",
-      "why_missing": "The corpus includes many evaluation frameworks, but its benchmark-consistency paper reports near-zero ranking concordance. Governance mechanisms therefore lack a stable way to demonstrate improvement across tasks and threat models.",
+      "priority_score": 85,
+      "confidence": "medium",
+      "scope": "Define domain-specific contracts for evaluation evidence, including task assumptions, safety policies, reference labels, source provenance, model/tool versions, and comparable outcome measures.",
+      "why_missing": "Evaluation is no longer represented by June's eight primary-topic entries: the updated index has 37. New discoveries include verifiable deep-research evaluation, risk-judgment benchmarks, and tool-use evaluations, but these measure different constructs. More benchmarks alone do not make results comparable or connect task performance to governance claims.",
       "evidence": [
         {
-          "observation": "Evaluation and benchmarks accounts for 8 primary-topic papers, so the problem is not a simple lack of benchmarks.",
+          "observation": "The current dashboard assigns 37 entries to evaluation and benchmarks and 83 entries to behavioral governance; these are keyword-derived, overlapping views rather than counts of validated benchmark datasets.",
           "source": "data/governance_dashboard.json"
         },
         {
-          "observation": "Taxonomy and Consistency Analysis reports Kendall's W = 0.10 and warns that benchmark choice can produce contradictory safety conclusions.",
-          "source": "memory/agent_governance_scout_log.md"
+          "observation": "The Total Recall QA abstract defines evaluation requirements and derives precise judgments from a structured knowledge base paired with a text corpus. It provides positive evidence for verifiable reference criteria, not an absence of such methods.",
+          "source": "https://doi.org/10.1145/3805712.3808629"
+        },
+        {
+          "observation": "R-Judge evaluates safety-risk identification from annotated interaction records, a different target from deep-research answer completeness.",
+          "source": "https://doi.org/10.48550/arxiv.2401.10019"
+        },
+        {
+          "observation": "The stored Taxonomy and Consistency Analysis summary flags conflicting conclusions across agent-safety benchmarks, motivating explicit comparison assumptions rather than treating benchmark rankings as interchangeable.",
+          "source": "https://arxiv.org/abs/2605.16282"
         }
       ],
-      "llm_reasoning": "Adding another benchmark may worsen fragmentation. The higher-value opportunity is a contract that makes assumptions and evidence portable, allowing governance claims to be compared or explaining precisely why they cannot be compared.",
-      "uncertainty": "A universal benchmark contract may be infeasible across embodied, web, enterprise, and multi-agent environments; domain-specific profiles may be necessary.",
+      "llm_reasoning": "The new evidence makes 'more benchmarks are needed' an insufficient research claim. A more falsifiable contribution would specify which evaluation constructs can be compared, record why others cannot, and test whether a shared evidence contract improves reproducibility and deployment decisions. Domain-specific profiles are more defensible than a universal ranking across unrelated agent tasks.",
+      "uncertainty": "Existing benchmark standards or full papers may already define compatible schemas. The corpus's automatic classifications are noisy, and the archive does not yet verify adoption of a common contract across benchmark families.",
       "coverage_check": {
-        "query_terms": [
-          "benchmark consistency",
-          "interoperability",
-          "common evidence schema",
-          "ranking concordance",
-          "comparable safety evaluation"
-        ],
+        "query_terms": ["benchmark", "evaluation", "verifiable", "risk awareness", "consistency"],
         "matched_titles": [
-          "Taxonomy and Consistency Analysis of Safety Benchmarks for AI Agents",
-          "Evidence-Synthesis Framework"
+          "Total Recall QA: A Verifiable Evaluation Suite for Deep Research Agents",
+          "R-Judge: Benchmarking Safety Risk Awareness for LLM Agents",
+          "MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers",
+          "Taxonomy and Consistency Analysis of Safety Benchmarks for AI Agents"
         ],
-        "interpretation": "The corpus diagnoses inconsistency and evidence closure, but it does not contain a shared benchmark-result contract adopted across the represented benchmark families."
+        "interpretation": "The archive includes verifiable judgments, risk evaluation, and benchmark-consistency analysis. The research hypothesis is about interoperability and reproducibility across these constructs, not a lack of benchmarks or reference labels."
       },
       "research_questions": [
-        "Which minimum metadata makes two agent-safety benchmark results meaningfully comparable?",
-        "Can policy adherence and real-world harm be represented in a shared evidence schema?",
-        "How should contradictory benchmark rankings affect deployment decisions?"
+        "Which evidence fields are necessary to compare two governance evaluations under equivalent threat and policy assumptions?",
+        "Can reference-label provenance and judge uncertainty be recorded in a shared evaluation contract?",
+        "Does a domain-specific evidence contract improve reproducibility without collapsing distinct safety and task-performance objectives?"
       ],
       "scout_queries": [
-        "agent safety benchmark interoperability common evaluation schema",
-        "meta evaluation benchmark concordance AI agents governance"
+        "agent evaluation interoperability evidence contract reference label provenance",
+        "agent safety benchmark comparability reproducibility policy threat model schema"
       ],
-      "related_topics": [
-        "evaluation",
-        "policy",
-        "specification"
-      ],
-      "related_layers": [
-        0,
-        2,
-        3
-      ]
+      "related_topics": ["evaluation", "specification", "policy"],
+      "related_layers": [0, 2, 3]
     }
   ]
 }
