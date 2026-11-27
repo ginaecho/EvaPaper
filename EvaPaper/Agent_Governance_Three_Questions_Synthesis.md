@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**November 27, 2026** — Scout Update: 29 papers](#november-27-2026-scout-update)
 - [**June 7, 2026** — Static-First Update](#june-7-2026-static-first-update)
 - [Question 1: Do Skills/Agents Markdown Actually Affect Agent Behavior?](#question-1-do-skillsagents-markdown-actually-affect-agent-behavior)
 - [Question 2: Formal Static Typing/Checking Before Runtime?](#question-2-formal-static-typing--checking-before-runtime)
@@ -15,6 +16,53 @@
 - [Conclusion](#conclusion)
 - [The SOP-to-Workflow Reality Gap](#the-sop-to-workflow-reality-gap-what-zippergen-and-all-formal-mps-papers-leave-out)
 - [Appendix B: Full Source Transcript](#appendix-b-full-source-transcript--agentic-workflow-methodology)
+
+
+---
+
+## November 27, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (5 papers)
+
+- **MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers** (2026) — [DOI](https://doi.org/10.48550/arxiv.2508.20453)
+- **Agents of Chaos** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.20021)
+- **Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents** (2026) — [DOI](https://doi.org/10.1145/3807666)
+- **SWE Data Construction, Automatically!** (2026) — [DOI](https://doi.org/10.1145/3797119)
+- **LLMs Corrupt Your Documents When You Delegate** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.15597)
+
+### Layer 1 (Runtime-Level) (3 papers)
+
+- **Agent-as-a-Judge** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.05111)
+- **Kimi K3: Open Frontier Intelligence** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.24653)
+- **Don't Let the Claw Grip Your Hand: A Security Analysis and Defense Framework for OpenClaw** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.10387)
+
+### Layer 2 (Behavioral-Level) (21 papers)
+
+- **A Survey of Large Language Models** (2026) — [DOI](https://doi.org/10.1007/s11704-026-60308-3)
+- **A survey on LLM-as-a-judge** (2026) — [DOI](https://doi.org/10.1016/j.xinn.2025.101253)
+- **DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Reports** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.08536)
+- **A Survey on Evaluation of LLM-based Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1330)
+- **Evaluation and Benchmarking of LLM Agents: A Survey** (2025) — [DOI](https://doi.org/10.1145/3711896.3736570)
+- **DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2511.19399)
+- **Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.00248)
+- **Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges** (2026) — [DOI](https://doi.org/10.1109/access.2026.3675554)
+- **AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.08755)
+- **Code as Agent Harness** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.18747)
+- **A Survey of Agentic AI and Cybersecurity: Challenges, Opportunities and Use-case Prototypes** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.05293)
+- **ATBench: A Diverse and Realistic Agent Trajectory Benchmark for Safety Evaluation and Diagnosis** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.02022)
+- **SkillLearnBench: Benchmarking Continual Learning Methods for Agent Skill Generation on Real-World Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.20087)
+- **Assessing and Advancing Benchmarks for Evaluating Large Language Models in Software Engineering Tasks** (2026) — [DOI](https://doi.org/10.1145/3786771)
+- **From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.138)
+- **Rethinking the Reliability of Multi-agent System: A Perspective from Byzantine Fault Tolerance** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i41.40806)
+- **Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.12673)
+- **Agentic Software Issue Resolution with Large Language Models: A Survey** (2026) — [DOI](https://doi.org/10.1145/3849702)
+- **From System 1 to System 2: A Survey of Reasoning Large Language Models** (2025) — [DOI](https://doi.org/10.1109/tpami.2025.3637037)
+- **Toward Secure LLM Agents: Threat Surfaces, Attacks, Defenses, and Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.10749)
+- **Agent Skill Evaluation and Evolution: Frameworks and Benchmarks** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1427)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## June 7, 2026 Static-First Update
 

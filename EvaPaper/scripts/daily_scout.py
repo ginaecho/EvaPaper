@@ -19,7 +19,9 @@ import argparse
 import json
 import sys
 from datetime import datetime
+from html import escape
 from pathlib import Path
+from urllib.parse import urlparse
 
 # Ensure scripts/ is on the path for sibling imports
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -117,9 +119,6 @@ def run_daily_scout(
 
     # Sort by score descending
     unique_candidates.sort(key=lambda x: x.get("score", 0), reverse=True)
-
-    # Save seen papers
-    save_seen_papers(seen)
 
     report = {
         "date": datetime.now().isoformat(),
@@ -221,6 +220,9 @@ _IRRELEVANT_TERMS = {
 
 def _is_relevant_paper(paper: dict) -> bool:
     """Filter out papers not relevant to AI agent governance/evaluation."""
+    url = urlparse(paper.get("url") or "")
+    if url.scheme not in {"http", "https"} or not url.hostname:
+        return False
     text = f"{paper.get('title', '')} {paper.get('abstract', '')}".lower()
     topics = " ".join(paper.get("topics", [])).lower()
     full_text = f"{text} {topics}"
@@ -264,8 +266,9 @@ def _extract_arxiv_id(paper: dict) -> str:
         val = str(paper.get(field, ""))
         # Only match arXiv IDs in arXiv URLs or explicit arXiv references
         # Valid arXiv IDs: YYMM.NNNNN where YY >= 07 (arXiv started numbering this way in 2007)
-        if "arxiv.org" in val:
-            m = re.search(r"(\d{4}\.\d{4,5})", val)
+        parsed = urlparse(val)
+        if parsed.scheme in {"http", "https"} and parsed.hostname in {"arxiv.org", "www.arxiv.org", "export.arxiv.org"}:
+            m = re.search(r"/(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$", parsed.path)
             if m:
                 return m.group(1)
     return ""
@@ -309,7 +312,10 @@ def integrate_into_scout_log(papers: list[dict]):
     section_lines.append("")
 
     content = scout_log.read_text(encoding="utf-8")
-    content = content.rstrip() + "\n" + "\n".join(section_lines) + "\n"
+    import re
+    first_run = re.search(r"^## ", content, re.MULTILINE)
+    pos = first_run.start() if first_run else len(content)
+    content = content[:pos] + "\n".join(section_lines) + "\n" + content[pos:]
     scout_log.write_text(content, encoding="utf-8")
     print(f"[integrate] Scout log updated with {len(papers)} papers")
 
@@ -319,8 +325,7 @@ def integrate_into_main_report(papers: list[dict]):
     import re as _re
     report_md = DEFAULT_WORKSPACE.report_md
     if not report_md.exists():
-        print("[integrate] WARNING: Main report not found, skipping")
-        return
+        raise FileNotFoundError(report_md)
 
     now = datetime.now()
     date_str = now.strftime("%B %d, %Y")  # e.g. "July 7, 2026"
@@ -387,8 +392,7 @@ def integrate_into_three_questions(papers: list[dict]):
     """Append new papers to Agent_Governance_Three_Questions_Synthesis.md."""
     three_q = DEFAULT_WORKSPACE.root / "Agent_Governance_Three_Questions_Synthesis.md"
     if not three_q.exists():
-        print("[integrate] WARNING: Three Questions Synthesis not found, skipping")
-        return
+        raise FileNotFoundError(three_q)
 
     now = datetime.now()
     date_str = now.strftime("%B %d, %Y")
@@ -416,7 +420,7 @@ def integrate_into_three_questions(papers: list[dict]):
             continue
         section_lines.append(f"### {layer} ({len(layer_papers)} papers)")
         section_lines.append("")
-        for p in layer_papers[:10]:  # Cap per layer
+        for p in layer_papers:
             title = p.get("title", "Unknown")
             arxiv_id = _extract_arxiv_id(p)
             year = p.get("year", "n.d.")
@@ -437,11 +441,13 @@ def integrate_into_three_questions(papers: list[dict]):
     anchor = _re.sub(r"\s+", "-", anchor.strip())
     toc_marker = "#### Table of Contents"
     toc_idx = content.find(toc_marker)
-    if toc_idx > 0:
-        # Find end of TOC (next blank line after entries)
-        toc_end = content.index("\n\n", toc_idx + len(toc_marker))
-        toc_entry = f"\n- [**{date_str}** — Scout Update: {len(papers)} papers](#{anchor})"
-        content = content[:toc_end] + toc_entry + content[toc_end:]
+    if toc_idx < 0:
+        raise ValueError("Three Questions Synthesis is missing its Table of Contents")
+    toc_start = content.index("\n", toc_idx) + 1
+    while content[toc_start:toc_start + 1] == "\n":
+        toc_start += 1
+    toc_entry = f"- [**{date_str}** — Scout Update: {len(papers)} papers](#{anchor})\n"
+    content = content[:toc_start] + toc_entry + content[toc_start:]
 
     section_lines.append(
         "*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. "
@@ -449,7 +455,11 @@ def integrate_into_three_questions(papers: list[dict]):
     )
     section_lines.append("")
 
-    content = content.rstrip() + "\n" + "\n".join(section_lines) + "\n"
+    first_section = _re.search(r"^## ", content, _re.MULTILINE)
+    if not first_section:
+        raise ValueError("Three Questions Synthesis has no section after its Table of Contents")
+    pos = first_section.start()
+    content = content[:pos] + "\n".join(section_lines) + "\n" + content[pos:]
     three_q.write_text(content, encoding="utf-8")
     print(f"[integrate] Three Questions Synthesis MD updated")
 
@@ -459,20 +469,19 @@ def integrate_into_research_html(papers: list[dict]):
     import re
     html_path = DEFAULT_WORKSPACE.root / "ai-agent-governance-research.html"
     if not html_path.exists():
-        print("[integrate] WARNING: Research HTML not found, skipping")
-        return
+        raise FileNotFoundError(html_path)
 
     content = html_path.read_text(encoding="utf-8")
 
     # Build paper card entries to inject into the HTML
     date_str = datetime.now().strftime("%Y-%m-%d")
     new_entries = []
-    for paper in papers[:20]:  # Top 20 into HTML
-        title = paper.get("title", "Unknown").replace('"', '&quot;').replace('<', '&lt;').replace('>', '&gt;')
+    for paper in papers:
+        title = escape(paper.get("title", "Unknown"))
         arxiv_id = _extract_arxiv_id(paper)
-        year = paper.get("year", "n.d.")
+        year = escape(str(paper.get("year", "n.d.")))
         layer = _infer_layer(paper)
-        url = paper.get("url", "")
+        url = escape(paper.get("url", ""), quote=True)
         cites = paper.get("citation_count", 0)
         layer_class = "layer0" if "0" in layer else ("layer1" if "1" in layer else "layer2")
 
@@ -508,60 +517,30 @@ def integrate_into_research_html(papers: list[dict]):
 
     insertion_block = "\n".join(new_entries)
 
-    # Find insertion point: look for marker or known structure
-    marker_patterns = [
-        r'(<!-- END PAPERS -->)',
-        r'(<!-- PAPERS GALLERY -->)',
-        r'(</section>\s*<!-- papers -->)',
-    ]
-
-    inserted = False
-    for pattern in marker_patterns:
-        match = re.search(pattern, content, re.IGNORECASE)
-        if match:
-            # Insert AFTER the marker
-            pos = match.end()
-            content = content[:pos] + "\n" + insertion_block + content[pos:]
-            inserted = True
-            break
-
-    if not inserted:
-        # Fallback: insert before closing </main> or </body>
-        for tag in ("</main>", "</body>"):
-            pos = content.rfind(tag)
-            if pos > 0:
-                content = content[:pos] + f'\n    <!-- Scout {date_str}: {len(new_entries)} papers -->\n' + insertion_block + "\n" + content[pos:]
-                inserted = True
-                break
-
-    if inserted:
-        html_path.write_text(content, encoding="utf-8")
-        print(f"[integrate] Research HTML updated with {len(new_entries)} paper cards")
-    else:
-        print("[integrate] WARNING: Could not find insertion point in research HTML")
+    gallery = re.search(r'<div\b[^>]*class="papers-scroll"[^>]*>', content)
+    if not gallery:
+        raise ValueError("Research HTML is missing its papers-scroll gallery")
+    pos = gallery.end()
+    content = content[:pos] + "\n" + insertion_block + content[pos:]
+    html_path.write_text(content, encoding="utf-8")
+    print(f"[integrate] Research HTML updated with {len(new_entries)} paper cards")
 
 
 def regenerate_dashboard():
     """Regenerate governance-dashboard.html from the updated report and scout log."""
-    try:
-        from governance_dashboard import write_dashboard
-        data = write_dashboard(DEFAULT_WORKSPACE.report_md, DEFAULT_WORKSPACE.scout_log)
-        print(
-            f"[integrate] Dashboard regenerated: {data['paper_count']} papers, "
-            f"{data['scout_run_count']} scout runs"
-        )
-    except Exception as e:
-        print(f"[integrate] WARNING: Dashboard regeneration failed: {e}")
+    from governance_dashboard import write_dashboard
+    data = write_dashboard(DEFAULT_WORKSPACE.report_md, DEFAULT_WORKSPACE.scout_log)
+    print(
+        f"[integrate] Dashboard regenerated: {data['paper_count']} papers, "
+        f"{data['scout_run_count']} scout runs"
+    )
 
 
 def rebuild_corpus_index():
     """Rebuild the paper corpus index so question_map picks up new papers."""
-    try:
-        from paper_corpus import build_index
-        records = build_index()
-        print(f"[integrate] Corpus index rebuilt: {len(records)} papers indexed")
-    except Exception as e:
-        print(f"[integrate] WARNING: Corpus rebuild failed: {e}")
+    from paper_corpus import build_index
+    records = build_index()
+    print(f"[integrate] Corpus index rebuilt: {len(records)} papers indexed")
 
 
 def integrate_all(papers: list[dict]):
@@ -599,6 +578,14 @@ def integrate_all(papers: list[dict]):
         print("[integrate] No relevant papers passed the filter. Skipping integration.")
         return
 
+    for path in (
+        DEFAULT_WORKSPACE.report_md,
+        DEFAULT_WORKSPACE.root / "Agent_Governance_Three_Questions_Synthesis.md",
+        DEFAULT_WORKSPACE.root / "ai-agent-governance-research.html",
+    ):
+        if not path.is_file():
+            raise FileNotFoundError(path)
+
     integrate_into_scout_log(relevant)
     integrate_into_main_report(relevant)
     integrate_into_three_questions(relevant)
@@ -633,9 +620,16 @@ def main():
 
     save_report(report)
 
+    if report["errors"] and not (report["total_seeds"] or report["top_papers"]):
+        raise RuntimeError("All discovery providers failed; see the daily scout report")
+
     # If new papers found, integrate into ALL deliverables (MDs + HTMLs + dashboard)
     if report["top_papers"]:
         integrate_all(report["top_papers"])
+
+    seen = load_seen_papers()
+    seen.update(p.get("openalex_id") or p.get("url") or p["title"] for p in report["top_papers"])
+    save_seen_papers(seen)
 
     # Optional: Deep research pass (Scout-inspired multi-agent pattern)
     if args.deep and report["top_papers"]:

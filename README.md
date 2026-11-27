@@ -2,6 +2,8 @@
 
 **AI Agent Governance Research Archive**
 
+**Live dashboard:** https://lemon-sea-0de281603.4.azurestaticapps.net
+
 > "Even if the world forgets, I'll remember for you." — EvaPaper
 
 ---
@@ -43,7 +45,41 @@ The core framework distilled from 8+ research papers and industry implementation
 
 ## Weekly Scout
 
-A cron job runs every **Sunday at 03:17 AM (Asia/Shanghai)** to search for new papers, products, and frameworks. Findings are committed to this repo.
+GitHub Actions runs the paper scout **daily at 08:00 UTC**, archives the findings,
+and publishes the existing dashboard to Azure Static Web Apps. GitHub may delay
+scheduled runs. The workflow can also be started manually from **Actions > Scout
+and publish**; turn off **Search for new papers before publishing** to redeploy
+the archived findings without making discovery requests.
+
+The dashboard is the site's default page, with its current layout and filters
+unchanged. The research presentation remains available at
+`/ai-agent-governance-research.html`. Only the two HTML deliverables and the two
+Markdown reports are published; repository instructions, prompt logs, and other
+workspace files are excluded.
+
+Hosting uses the **Free** Static Web Apps plan in **West Europe**, in the existing
+`rg-tzuc06` resource group. The workflow needs the GitHub Actions secret
+`AZURE_STATIC_WEB_APPS_API_TOKEN`. Optional `OPENALEX_API_KEY` and
+`SEMANTIC_SCHOLAR_API_KEY` secrets improve provider access. Provider errors are
+recorded in `EvaPaper/data/daily_scouts/`; a complete discovery outage or a
+generation failure stops publishing and leaves the existing live site intact.
+Partial provider outages can still publish findings from the available sources.
+
+Implementation: `.github/workflows/scout-publish.yml`. Pushes to `master` that
+change the research workspace also rebuild and publish, without running a scout.
+GitHub automatically disables scheduled workflows in public repositories after
+60 days without repository activity; if disabled, re-enable the workflow in Actions.
+
+Local checks (from the repository root, no third-party packages required):
+
+```powershell
+python -m unittest discover -s EvaPaper\tests
+python EvaPaper\scripts\daily_scout.py
+python EvaPaper\scripts\build_site.py
+```
+
+The site builder writes to an empty `site` directory and refuses to overwrite a
+nonempty directory. Deploy only that directory, never the repository root.
 
 ## Scripts
 - `generate_governance_docs.py` — DOCX/PPTX generation script
