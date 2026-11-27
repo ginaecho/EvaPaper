@@ -1,25 +1,450 @@
 {
-  "date": "2026-11-27T06:46:05.649910",
+  "date": "2026-11-27T18:00:00.764948",
   "topics_searched": 9,
   "total_seeds": 45,
-  "total_candidates_raw": 955,
-  "total_candidates_unique": 951,
+  "total_candidates_raw": 881,
+  "total_candidates_unique": 877,
   "errors": [],
   "top_papers": [
     {
-      "paper_id": "W4391047179",
-      "title": "R-Judge: Benchmarking Safety Risk Awareness for LLM Agents",
-      "year": 2024,
-      "url": "https://doi.org/10.48550/arxiv.2401.10019",
-      "abstract": "Large language models (LLMs) have exhibited great potential in autonomously completing tasks across real-world applications. Despite this, these LLM agents introduce unexpected safety risks when operating in interactive environments. Instead of centering on the harmlessness of LLM-generated content in most prior studies, this work addresses the imperative need for benchmarking the behavioral safety of LLM agents within diverse environments. We introduce R-Judge, a benchmark crafted to evaluate the proficiency of LLMs in judging and identifying safety risks given agent interaction records. R-Judge comprises 569 records of multi-turn agent interaction, encompassing 27 key risk scenarios among 5 application categories and 10 risk types. It is of high-quality curation with annotated safety labels and risk descriptions. Evaluation of 11 LLMs on R-Judge shows considerable room for enhancing the risk awareness of LLMs: The best-performing model, GPT-4o, achieves 74.42% while no other models significantly exceed the random. Moreover, we reveal that risk awareness in open agent scenarios is a multi-dimensional capability involving knowledge and reasoning, thus challenging for LLMs. With further experiments, we find that fine-tuning on safety judgment significantly improve model performance while straightforward prompting mechanisms fail. R-Judge is publicly available at https://github.com/Lordog/R-Judge.",
-      "citation_count": 196,
+      "paper_id": "W4415111330",
+      "title": "The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3786583.3786882",
+      "abstract": "As large language models (LLMs) become increasingly capable and widely adopted, benchmarks play a central role in assessing their practical utility. For example, SWE-Bench Verified has emerged as a critical benchmark for evaluating LLMs’ software engineering abilities, particularly their aptitude for resolving real-world GitHub issues. Recent LLMs show impressive performance on SWE-Bench Verified, leading to optimism about their capacity for complex coding tasks. However, current evaluation protocols may overstate these models’ true capabilities. It is crucial to distinguish LLMs’ generalizable problem-solving ability from memorized patterns and other learned artifacts. In this work, we introduce two new diagnostic tasks: file path identification from issue descriptions alone and ground truth function reproduction with only the current file context and issue description to probe models’ underlying knowledge. We present empirical evidence that performance gains on SWE-Bench Verified may be partially driven by memorization rather than genuine problem-solving. We show that state-of-the-art (SoTA) models achieve up to 76% accuracy in identifying buggy file paths using only issue descriptions, without access to repository structure. This performance is merely up to 53% on tasks from repositories not included in SWE-Bench, pointing to possible data contamination or memorization. Similar patterns are also observed for the function reproduction task, where the verbatim similarity is much higher on SWE-Bench Verified than on other similar coding benchmarks (up to 35% consecutive 5-gram overlap ratio on SWE-Bench Verified and Full, but only up to 18% for tasks in other benchmarks). These findings raise concerns about the validity of existing results and underscore the need for more robust, contamination-resistant benchmarks to reliably evaluate LLMs’ coding abilities.",
+      "citation_count": 90,
       "source": "openalex",
       "seed_distance": 1,
       "matched_edges": [
-        "references:W4415972402",
+        "related:W7167406813",
+        "related:W7165839036"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Topic Modeling",
+        "Software Testing and Debugging Techniques"
+      ],
+      "score": 8.159
+    },
+    {
+      "paper_id": "W7143403429",
+      "title": "BeSafe-Bench: Unveiling Behavioral Safety Risks of Situated Agents in Functional Environments",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.25747",
+      "abstract": "The rapid evolution of Large Multimodal Models (LMMs) has enabled agents to perform complex digital and physical tasks, yet their deployment as autonomous decision-makers introduces substantial unintentional behavioral safety risks. However, the absence of a comprehensive safety benchmark remains a major bottleneck, as existing evaluations rely on low-fidelity environments, simulated APIs, or narrowly scoped tasks. To address this gap, we present BeSafe-Bench (BSB), a benchmark for exposing behavioral safety risks of situated agents in functional environments, covering four representative domains: Web, Mobile, Embodied VLM, and Embodied VLA. Using functional environments, we construct a diverse instruction space by augmenting tasks with nine categories of safety-critical risks, and adopt a hybrid evaluation framework that combines rule-based checks with LLM-as-a-judge reasoning to assess real environmental impacts. Evaluating 13 popular agents reveals a concerning trend: even the best-performing agent completes fewer than 40% of tasks while fully adhering to safety constraints, and strong task performance frequently coincides with severe safety violations. These findings underscore the urgent need for improved safety alignment before deploying agentic systems in real-world settings.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
         "related:W4415972402",
-        "references:W7125768537",
-        "references:W7161719727",
+        "related:W7161719727",
+        "related:W7123572894"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Adversarial Robustness in Machine Learning",
+        "Safety Systems Engineering in Autonomy"
+      ],
+      "score": 8.002
+    },
+    {
+      "paper_id": "W7131435728",
+      "title": "SoK: Agentic Skills -- Beyond Tool Use in LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.20867",
+      "abstract": "Agentic systems increasingly rely on reusable procedural capabilities, \\textit{a.k.a., agentic skills}, to execute long-horizon workflows reliably. These capabilities are callable modules that package procedural knowledge with explicit applicability conditions, execution policies, termination criteria, and reusable interfaces. Unlike one-off plans or atomic tool calls, skills operate (and often do well) across tasks. This paper maps the skill layer across the full lifecycle (discovery, practice, distillation, storage, composition, evaluation, and update) and introduces two complementary taxonomies. The first is a system-level set of \\textbf{seven design patterns} capturing how skills are packaged and executed in practice, from metadata-driven progressive disclosure and executable code skills to self-evolving libraries and marketplace distribution. The second is an orthogonal \\textbf{representation $\\times$ scope} taxonomy describing what skills \\emph{are} (natural language, code, policy, hybrid) and what environments they operate over (web, OS, software engineering, robotics). We analyze the security and governance implications of skill-based agents, covering supply-chain risks, prompt injection via skill payloads, and trust-tiered execution, grounded by a case study of the ClawHavoc campaign in which nearly 1{,}200 malicious skills infiltrated a major agent marketplace, exfiltrating API keys, cryptocurrency wallets, and browser credentials at scale. We further survey deterministic evaluation approaches, anchored by recent benchmark evidence that curated skills can substantially improve agent success rates while self-generated skills may degrade them. We conclude with open challenges toward robust, verifiable, and certifiable skills for real-world autonomous agents.",
+      "citation_count": 177,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415289348"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications"
+      ],
+      "score": 7.25
+    },
+    {
+      "paper_id": "W7166828574",
+      "title": "DR-Arena: an Automated Evaluation Framework for Deep Research Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1249",
+      "abstract": "As Large Language Models (LLMs) increasingly operate as Deep Research (DR) Agents capable of autonomous investigation and information synthesis, reliable evaluation of their task performance has become a critical bottleneck. Current benchmarks predominantly rely on static datasets, which suffer from several limitations: limited task generality, temporal misalignment, and data contamination. To address these, we introduce DR-Arena, a fully automated evaluation framework that pushes DR agents to their capability limits through dynamic investigation. DR-Arena constructs real-time Information Trees from fresh web trends to ensure the evaluation rubric is synchronized with the live world state, and employs an automated Examiner to generate structured tasks testing two orthogonal capabilities: Deep reasoning and Wide coverage. DR-Arena further adopts Adaptive Evolvement Loop, a state-machine controller that dynamically escalates task complexity based on real-time performance, demanding deeper deduction or wider aggregation until a decisive capability boundary emerges. Experiments with six advanced DR agents demonstrate that DR-Arena achieves a Spearman correlation of 0.94 with the LMSYS Search Arena leaderboard. This represents state-of-the-art alignment with human preferences without any manual efforts, validating DR-Arena as a reliable alternative for costly human adjudication.",
+      "citation_count": 10,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415069437",
+        "related:W4416189150"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 7.241
+    },
+    {
+      "paper_id": "W4415257516",
+      "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2510.11977",
+      "abstract": "AI agents have been developed for complex real-world tasks from coding to customer service. But AI agent evaluations suffer from many challenges that undermine our understanding of how well agents really work. We introduce the Holistic Agent Leaderboard (HAL) to address these challenges. We make three main contributions. First, we provide a standardized evaluation harness that orchestrates parallel evaluations across hundreds of VMs, reducing evaluation time from weeks to hours while eliminating common implementation bugs. Second, we conduct three-dimensional analysis spanning models, scaffolds, and benchmarks. We validate the harness by conducting 21,730 agent rollouts across 9 models and 9 benchmarks in coding, web navigation, science, and customer service with a total cost of about $40,000. Our analysis reveals surprising insights, such as higher reasoning effort reducing accuracy in the majority of runs. Third, we use LLM-aided log inspection to uncover previously unreported behaviors, such as searching for the benchmark on HuggingFace instead of solving a task, or misusing credit cards in flight booking tasks. We share all agent logs, comprising 2.5B tokens of language model calls, to incentivize further research into agent behavior. By standardizing how the field evaluates agents and addressing common pitfalls in agent evaluation, we hope to shift the focus from agents that ace benchmarks to agents that work reliably in the real world.",
+      "citation_count": 173,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415183952"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "AI-based Problem Solving and Planning",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 7.241
+    },
+    {
+      "paper_id": "W7133311975",
+      "title": "AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.01145",
+      "abstract": "In practical LLM applications, users repeatedly express stable preferences and requirements, such as reducing hallucinations, following institutional writing conventions, or avoiding overly technical wording, yet such interaction experience is seldom consolidated into reusable knowledge. Consequently, LLM agents often fail to accumulate personalized capabilities across sessions. We present AutoSkill, an experience-driven lifelong learning framework that enables LLM agents to automatically derive, maintain, and reuse skills from dialogue and interaction traces. AutoSkill abstracts skills from user experience, supports their continual self-evolution, and dynamically injects relevant skills into future requests without retraining the underlying model. Designed as a model-agnostic plugin layer, it is compatible with existing LLMs and introduces a standardized skill representation for sharing and transfer across agents, users, and tasks. In this way, AutoSkill turns ephemeral interaction experience into explicit, reusable, and composable capabilities. This paper describes the motivation, architecture, skill lifecycle, and implementation of AutoSkill, and positions it with respect to prior work on memory, retrieval, personalization, and agentic systems. AutoSkill highlights a practical and scalable path toward lifelong personalized agents and personal digital surrogates.",
+      "citation_count": 172,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415971869"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Domain Adaptation and Few-Shot Learning",
+        "Intelligent Tutoring Systems and Adaptive Learning"
+      ],
+      "score": 7.238
+    },
+    {
+      "paper_id": "W4405627542",
+      "title": "Agent-SafetyBench: Evaluating the Safety of LLM Agents",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2412.14470",
+      "abstract": "As large language models (LLMs) are increasingly deployed as agents, their integration into interactive environments and tool use introduce new safety challenges beyond those associated with the models themselves. However, the absence of comprehensive benchmarks for evaluating agent safety presents a significant barrier to effective assessment and further improvement. In this paper, we introduce Agent-SafetyBench, a comprehensive benchmark designed to evaluate the safety of LLM agents. Agent-SafetyBench encompasses 349 interaction environments and 2,000 test cases, evaluating 8 categories of safety risks and covering 10 common failure modes frequently encountered in unsafe interactions. Our evaluation of 16 popular LLM agents reveals a concerning result: none of the agents achieves a safety score above 60%. This highlights significant safety challenges in LLM agents and underscores the considerable need for improvement. Through failure mode and helpfulness analysis, we summarize two fundamental safety defects in current LLM agents: lack of robustness and lack of risk awareness. Furthermore, our findings suggest that reliance on defense prompts alone may be insufficient to address these safety issues, emphasizing the need for more advanced and robust strategies. To drive progress in this area, Agent-SafetyBench has been released at https://github.com/thu-coai/Agent-SafetyBench/ to facilitate further research in agent safety evaluation and improvement.",
+      "citation_count": 433,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415972402",
+        "related:W7161719727",
+        "related:W7123572894"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Safety Systems Engineering in Autonomy"
+      ],
+      "score": 7.237
+    },
+    {
+      "paper_id": "W7166825402",
+      "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.981",
+      "abstract": "Large language model (LLM) agents face fundamental limitations in long-horizon reasoning due to finite context windows, making effective memory management critical. Existing methods typically handle long-term memory (LTM) and short-term memory (STM) as separate components, relying on heuristics or auxiliary controllers, which limits adaptability and end-to-end optimization. In this paper, we propose Agentic Memory (AgeMem), a unified framework that integrates LTM and STM management directly into the agent’s policy. AgeMem exposes memory operations as tool-based actions, enabling the LLM agent to autonomously decide what and when to store, retrieve, update, summarize, or discard information. To train such unified behaviors, we propose a three-stage progressive reinforcement learning strategy and design a step-wise GRPO to address sparse and discontinuous rewards induced by memory operations. Experiments on five long-horizon benchmarks demonstrate that AgeMem consistently outperforms strong memory-augmented baselines across multiple LLM backbones, achieving improved task performance, higher-quality long-term memory, and more efficient context usage.",
+      "citation_count": 160,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415971869"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Reinforcement Learning in Robotics",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 7.207
+    },
+    {
+      "paper_id": "W7127083419",
+      "title": "From Large AI Models to Agentic AI: A Tutorial on Future Intelligent Communications",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/jsac.2026.3660010",
+      "abstract": "With the advent of 6G communications, intelligent communication systems face multiple challenges, including constrained perception and response capabilities, limited scalability, and low adaptability in dynamic environments. To address these challenges, this tutorial provides a systematic and comprehensive introduction to the principles, design, and applications of Large Artificial Intelligence Models (LAMs) and Agentic AI technologies in intelligent communication systems, aiming to offer researchers an integrated overview of cutting-edge methodologies and practical insights. First, the tutorial outlines the background of 6G communications and reviews the technological evolution from LAMs to Agentic AI. It then systematically examines the key components required for constructing LAMs, classifies various types of LAMs, and analyzes their applicability in communication. A LAM-centric design paradigm tailored for communication systems is subsequently proposed, encompassing dataset construction, internal learning, and external learning approaches. Building upon this foundation, the tutorial develops an LAM-based Agentic AI system for intelligent communications, elaborating on its core components—including agents, world models, planners, knowledge bases, tools, and memory modules— as well as their interaction mechanisms. Finally, it provides an in-depth review of representative applications of LAMs and Agentic AI in communication scenarios, and summarizes the current research challenges and future directions, with the goal of fostering the development of efficient, secure, and sustainable next-generation intelligent communication systems.",
+      "citation_count": 156,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415289348"
+      ],
+      "topics": [
+        "Reconfigurable Intelligent Surfaces and NOMA",
+        "Advanced Data and IoT Technologies",
+        "Artificial Intelligence Applications"
+      ],
+      "score": 7.196
+    },
+    {
+      "paper_id": "W4414757142",
+      "title": "An AI system to help scientists write expert-level empirical software",
+      "year": 2026,
+      "url": "https://doi.org/10.1038/s41586-026-10658-6",
+      "abstract": "The cycle of scientific discovery is frequently bottlenecked by the slow, manual creation of software to support computational experiments1. To address this, we present Empirical Research Assistance (ERA), an artificial intelligence (AI) system that creates expert-level scientific software whose goal is to maximize a quality metric. The system uses a large language model (LLM) and tree search2 to systematically improve the quality metric and intelligently navigate the large space of possible solutions. ERA achieves expert-level results when it explores and integrates complex research ideas from external sources. The effectiveness of tree search is demonstrated across a diverse range of tasks. In bioinformatics, ERA discovered 40 new methods for single-cell data analysis that outperformed the top human-developed methods on a public leaderboard. In epidemiology, ERA generated 14 models that outperformed the Centers for Disease Control and Prevention (CDC) ensemble and all other individual models for forecasting COVID-19 hospitalizations. ERA also produced expert-level software for geospatial analysis, neural activity prediction in zebrafish and numerical solution of integrals, as well as a new rule-based construction for time-series forecasting. By devising and implementing new solutions to diverse tasks, ERA represents a notable step towards accelerating scientific progress.",
+      "citation_count": 151,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415069437"
+      ],
+      "topics": [
+        "Scientific Computing and Data Management",
+        "Artificial Intelligence Applications",
+        "Software Engineering Research"
+      ],
+      "score": 7.182
+    },
+    {
+      "paper_id": "W4407310674",
+      "title": "Transforming Science with Large Language Models: A Survey on AI-assisted Scientific Discovery, Experimentation, Content Generation, and Evaluation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3845596",
+      "abstract": "With the advent of large multimodal language models, science is now at a threshold of an AI-based technological transformation. An emerging ecosystem of models and tools aims to support researchers throughout the scientific lifecycle, including (1) searching for relevant literature, (2) generating research ideas and conducting experiments, (3) producing text-based content, (4) creating multimodal artifacts such as figures and diagrams, and (5) evaluating scientific work, as in peer review. In this survey, we provide a curated overview of literature representative of the core techniques, evaluation practices, and emerging trends in AI-assisted scientific discovery. Across the five tasks outlined above, we discuss datasets, methods, results, evaluation strategies, limitations, and ethical concerns, including risks to research integrity through the misuse of generative models. We aim for this survey to serve both as an accessible, structured orientation for newcomers to the field, as well as a catalyst for new AI-based initiatives and their integration into future “AI4Science” systems.",
+      "citation_count": 142,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4407806895"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 7.155
+    },
+    {
+      "paper_id": "W7154939277",
+      "title": "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.15579",
+      "abstract": "There is increasing interest in integrating AI agents that invoke tools into domain-specific commercial software, where unintended tool calls can cause serious security and safety incidents. This has drawn growing research attention, and many agent security and safety benchmarks have emerged. They implicitly shape how the community approaches security and safety. Yet existing work exhibits a blind spot: it emphasizes training-based methods and neural guardrails, which reduce the likelihood of insecure or unsafe actions but cannot guarantee their prevention. It generally overlooks opportunities for deductive, symbolic guardrails grounded in standard software engineering practices, which can provide guarantees for some security and safety requirements. Our study has three parts: (1) a systematic review of 80 agent security and safety benchmarks finding that that 85\\% of benchmarks do not state verifiable requirements (61\\% provide none, and 24\\% give only high-level goals); (2) an applicability analysis of which security and safety requirements symbolic guardrails can and cannot enforce on $τ^2$-Bench, CAR-bench, and MedAgentBench, finding that 74\\% of requirements are symbolically enforceable and 95\\% of these need only simple, low-cost checks; and (3) an empirical evaluation of symbolic guardrails on the same three benchmarks, finding that symbolic guardrails improve security and safety without sacrificing utility, and often improve it. Our work draws attention to the potential for symbolic guardrails for AI agents, suggesting them as an overlooked but practical path toward deploying domain-specific AI agents in risk-averse commercial software. We release all codes and artifacts at https://github.com/hyn0027/agent-symbolic-guardrails.",
+      "citation_count": 8,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7125768537",
+        "cites_seed:W7123572894"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Safety Systems Engineering in Autonomy",
+        "Security and Verification in Computing"
+      ],
+      "score": 7.154
+    },
+    {
+      "paper_id": "W4392822190",
+      "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2403.07974",
+      "abstract": "Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contamination-free evaluation of LLMs for code, which continuously collects new problems over time from contests across three competition platforms, namely LeetCode, AtCoder, and CodeForces. Notably, our benchmark also focuses on a broader range of code related capabilities, such as self-repair, code execution, and test output prediction, beyond just code generation. Currently, LiveCodeBench hosts four hundred high-quality coding problems that were published between May 2023 and May 2024. We have evaluated 18 base LLMs and 34 instruction-tuned LLMs on LiveCodeBench. We present empirical findings on contamination, holistic performance comparisons, potential overfitting in existing benchmarks as well as individual model comparisons. We will release all prompts and model completions for further community analysis, along with a general toolkit for adding new scenarios and model",
+      "citation_count": 2820,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4415069437"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Topic Modeling",
+        "Teaching and Learning Programming"
+      ],
+      "score": 7.15
+    },
+    {
+      "paper_id": "W7117140353",
+      "title": "MemEvolve: Meta-Evolution of Agent Memory Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2512.18746",
+      "abstract": "Self-evolving memory systems are unprecedentedly reshaping the evolutionary paradigm of large language model (LLM)-based agents. Prior work has predominantly relied on manually engineered memory architectures to store trajectories, distill experience, and synthesize reusable tools, enabling agents to evolve on the fly within environment interactions. However, this paradigm is fundamentally constrained by the staticity of the memory system itself: while memory facilitates agent-level evolving, the underlying memory architecture cannot be meta-adapted to diverse task contexts. To address this gap, we propose MemEvolve, a meta-evolutionary framework that jointly evolves agents' experiential knowledge and their memory architecture, allowing agent systems not only to accumulate experience but also to progressively refine how they learn from it. To ground MemEvolve in prior research and foster openness in future self-evolving systems, we introduce EvolveLab, a unified self-evolving memory codebase that distills twelve representative memory systems into a modular design space (encode, store, retrieve, manage), providing both a standardized implementation substrate and a fair experimental arena. Extensive evaluations on four challenging agentic benchmarks demonstrate that MemEvolve achieves (I) substantial performance gains, improving frameworks such as SmolAgent and Flash-Searcher by up to $17.06\\%$; and (II) strong cross-task and cross-LLM generalization, designing memory architectures that transfer effectively across diverse benchmarks and backbone models.",
+      "citation_count": 138,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415069437"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Evolutionary Algorithms and Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 7.143
+    },
+    {
+      "paper_id": "W7127635914",
+      "title": "Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.03100",
+      "abstract": "Large Language Models (LLMs) are increasingly deployed as agents that operate in real-world environments, introducing safety risks beyond linguistic harm through tool use, external transactions, and multi-step decision making. Existing agent safety evaluations construct risk-oriented tasks that lack a hierarchically organized taxonomy of attack surfaces, rely on predefined harm categories rather than deployment-grounded safety rubrics, and evaluate agent behavior in isolation rather than during realistic, long-horizon task execution. To address these limitations, we propose Risky-Bench, a deployment-grounded framework for systematic agent safety evaluation in life-assist settings. Risky-Bench derives context-aware safety rubrics from domain-agnostic safety principles and systematically probes safety risks across hierarchically organized attack surfaces through realistic task execution under varying threat assumptions. Applied to life-assist scenarios covering food delivery, in-store assistance, and online travel booking, Risky-Bench evaluates seven state-of-the-art agents across 750 tasks, revealing attack success rates ranging from 25% to 60% and exposing systematic failure patterns including threat-model-specific vulnerabilities, attack-surface-dependent risk concentration, and model-dependent effects of explicit reasoning. Our code and data are available at https://github.com/SophieZheng998/Risky-Bench.",
+      "citation_count": 7,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415972402",
+        "related:W7123572894"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Safety Systems Engineering in Autonomy"
+      ],
+      "score": 7.103
+    },
+    {
+      "paper_id": "W4414430079",
+      "title": "WideSearch: Benchmarking Agentic Broad Info-Seeking",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2508.07999",
+      "abstract": "From professional research to everyday planning, many tasks are bottlenecked by wide-scale information seeking, which is more repetitive than cognitively complex. With the rapid development of Large Language Models (LLMs), automated search agents powered by LLMs offer a promising solution to liberate humans from this tedious work. However, the capability of these agents to perform such \"wide-context\" collection reliably and completely remains largely unevaluated due to a lack of suitable benchmarks. To bridge this gap, we introduce WideSearch, a new benchmark engineered to evaluate agent reliability on these large-scale collection tasks. The benchmark features 200 manually curated questions (100 in English, 100 in Chinese) from over 15 diverse domains, grounded in real user queries. Each task requires agents to collect large-scale atomic information, which could be verified one by one objectively, and arrange it into a well-organized output. A rigorous five-stage quality control pipeline ensures the difficulty, completeness, and verifiability of the dataset. We benchmark over 10 state-of-the-art agentic search systems, including single-agent, multi-agent frameworks, and end-to-end commercial systems. Most systems achieve overall success rates near 0\\%, with the best performer reaching just 5\\%. However, given sufficient time, cross-validation by multiple human testers can achieve a near 100\\% success rate. These results demonstrate that present search agents have critical deficiencies in large-scale information seeking, underscoring urgent areas for future research and development in agentic search. Our dataset, evaluation pipeline, and benchmark results have been publicly released at https://widesearch-seed.github.io/",
+      "citation_count": 124,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415069437"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis",
+        "Topic Modeling"
+      ],
+      "score": 7.097
+    },
+    {
+      "paper_id": "W7130567193",
+      "title": "MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.16313",
+      "abstract": "Existing evaluations of agents with memory typically assess memorization and action in isolation. One class of benchmarks evaluates memorization by testing recall of past conversations or text but fails to capture how memory is used to guide future decisions. Another class focuses on agents acting in single-session tasks without the need for long-term memory. However, in realistic settings, memorization and action are tightly coupled: agents acquire memory while interacting with the environment, and subsequently rely on that memory to solve future tasks. To capture this setting, we introduce MemoryArena, a unified evaluation gym for benchmarking agent memory in multi-session Memory-Agent-Environment loops. The benchmark consists of human-crafted agentic tasks with explicitly interdependent subtasks, where agents must learn from earlier actions and feedback by distilling experiences into memory, and subsequently use that memory to guide later actions to solve the overall task. MemoryArena supports evaluation across web navigation, preference-constrained planning, progressive information search, and sequential formal reasoning, and reveals that agents with near-saturated performance on existing long-context memory benchmarks like LoCoMo perform poorly in our agentic setting, exposing a gap in current evaluations for agents with memory. MemoryArena is now released at https://memoryarena.github.io/.",
+      "citation_count": 123,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416176141"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Information Retrieval and Search Behavior",
+        "Reinforcement Learning in Robotics"
+      ],
+      "score": 7.093
+    },
+    {
+      "paper_id": "W4417183323",
+      "title": "AI4Research: a survey of artificial intelligence for scientific research",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s11432-025-5000-y",
+      "abstract": "Recent advancements in artificial intelligence (AI), particularly in large language models (LLMs) such as OpenAI-o1 and DeepSeek-R1, have demonstrated remarkable capabilities in complex domains such as logical reasoning and experimental coding. Motivated by these advancements, numerous studies have explored the application of AI in the innovation process, particularly in the context of scientific research. These AI technologies primarily aim to develop systems that can autonomously conduct research processes across a wide range of scientific disciplines. Despite these significant strides, a comprehensive survey on AI for research (AI4Research) remains absent, which hampers our understanding and impedes further development in this field. To address this gap, we present a comprehensive survey and offer a unified perspective on AI4Research. Specifically, the main contributions of our work are as follows. (1) Systematic taxonomy: We first introduce a systematic taxonomy to classify five mainstream tasks in AI4Research. (2) New frontiers: Then, we identify key research gaps and highlight promising future directions, focusing on the rigor and scalability of automated experiments, as well as the societal impact. (3) Abundant applications and resources: Finally, we compile a wealth of resources, including relevant multidisciplinary applications, data corpora, and tools. We hope our work will provide the research community with quick access to these resources and stimulate innovative breakthroughs in AI4Research. All data and resources are publicly available at https://github.com/LightChen233/Awesome-AI4Research.",
+      "citation_count": 122,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415069437"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Machine Learning in Materials Science",
+        "Research, Science, and Academia"
+      ],
+      "score": 7.09
+    },
+    {
+      "paper_id": "W7166886473",
+      "title": "ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.1850",
+      "abstract": "While LLM-based agents can interact with environments via invoking external tools, their expanded capabilities also amplify security risks. Monitoring step-level tool invocation behaviors in real time and proactively intervening before unsafe execution is critical for agent deployment, yet remains underexplored. In this work, we first construct TS-Bench , a novel benchmark for step-level tool invocation safety detection in LLM agents. We then develop a guardrail model, TS-Guard , using multi-task reinforcement learning. The model proactively detects unsafe tool invocation actions before execution by reasoning over the interaction history. It assesses request harmfulness and action–attack correlations, producing interpretable and generalizable safety judgments and feedback. Furthermore, We introduce TS-Flow , a guardrail-feedback-driven reasoning framework for LLM agents, which reduces harmful tool invocations of ReAct-style agents by 65% on average and improves benign task completion by approximately 10% under prompt injection attacks.",
+      "citation_count": 119,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7214724516"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "score": 7.079
+    },
+    {
+      "paper_id": "W4304195432",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2210.03629",
+      "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io",
+      "citation_count": 14571,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4407780297",
+        "references:W7117959349"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 7.064
+    },
+    {
+      "paper_id": "W4416189150",
+      "title": "ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2511.07685",
+      "abstract": "Deep Research (DR) is an emerging agent application that leverages large language models (LLMs) to address open-ended queries. It requires the integration of several capabilities, including multi-step reasoning, cross-document synthesis, and the generation of evidence-backed, long-form answers. Evaluating DR remains challenging because responses are lengthy and diverse, admit many valid solutions, and often depend on dynamic information sources. We introduce ResearchRubrics, a standardized benchmark for DR built with over 2,800+ hours of human labor that pairs realistic, domain-diverse prompts with 2,500+ expert-written, fine-grained rubrics to assess factual grounding, reasoning soundness, and clarity. We also propose a new complexity framework for categorizing DR tasks along three axes: conceptual breadth, logical nesting, and exploration. In addition, we develop human and model-based evaluation protocols that measure rubric adherence for DR agents. We evaluate several state-of-the-art DR systems and find that even leading agents like Gemini's DR and OpenAI's DR achieve under 68% average compliance with our rubrics, primarily due to missed implicit context and inadequate reasoning about retrieved information. Our results highlight the need for robust, scalable assessment of deep research capabilities, to which end we release ResearchRubrics(including all prompts, rubrics, and evaluation code) to facilitate progress toward well-justified research assistants.",
+      "citation_count": 114,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415183952"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 7.061
+    },
+    {
+      "paper_id": "W4378505261",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2305.16291",
+      "abstract": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification for program improvement. Voyager interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning. The skills developed by Voyager are temporally extended, interpretable, and compositional, which compounds the agent's abilities rapidly and alleviates catastrophic forgetting. Empirically, Voyager shows strong in-context lifelong learning capability and exhibits exceptional proficiency in playing Minecraft. It obtains 3.3x more unique items, travels 2.3x longer distances, and unlocks key tech tree milestones up to 15.3x faster than prior SOTA. Voyager is able to utilize the learned skill library in a new Minecraft world to solve novel tasks from scratch, while other techniques struggle to generalize. We open-source our full codebase and prompts at https://voyager.minedojo.org/.",
+      "citation_count": 4317,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7207616678",
+        "references:W7161749691"
+      ],
+      "topics": [
+        "Reinforcement Learning in Robotics",
+        "Artificial Intelligence in Games",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 7.035
+    },
+    {
+      "paper_id": "W4414891524",
+      "title": "AgentAuditor: Human-level Safety and Security Evaluation for LLM Agents",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-1440",
+      "abstract": "Despite the rapid advancement of LLM-based agents, the reliable evaluation of their safety and security remains a significant challenge. Existing rule-based or LLM-based evaluators often miss dangers in agents' step-by-step actions, overlook subtle meanings, fail to see how small issues compound, and get confused by unclear safety or security rules. To overcome this evaluation crisis, we introduce AgentAuditor, a universal, training-free, memory-augmented reasoning framework that empowers LLM evaluators to emulate human expert evaluators. AgentAuditor constructs an experiential memory by having an LLM adaptively extract structured semantic features (e.g., scenario, risk, behavior) and generate associated chain-of-thought reasoning traces for past interactions. A multi-stage, context-aware retrieval-augmented generation process then dynamically retrieves the most relevant reasoning experiences to guide the LLM evaluator's assessment of new cases. Moreover, we developed ASSEBench, the first benchmark designed to check how well LLM-based evaluators can spot both safety risks and security threats. ASSEBench comprises 2293 meticulously annotated interaction records, covering 15 risk types across 29 application scenarios. A key feature of ASSEBench is its nuanced approach to ambiguous risk situations, employing \"Strict\" and \"Lenient\" judgment standards. Experiments demonstrate that AgentAuditor not only consistently improves the evaluation performance of LLMs across all benchmarks but also sets a new state-of-the-art in LLM-as-a-judge for agent safety and security, achieving human-level accuracy. Our work is openly accessible at https://github.com/Astarojth/AgentAuditor.",
+      "citation_count": 135,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415972402",
         "related:W7161719727"
       ],
       "topics": [
@@ -27,56 +452,72 @@
         "Ethics and Social Impacts of AI",
         "Topic Modeling"
       ],
-      "score": 9.294
+      "score": 7.034
     },
     {
-      "paper_id": "W7168405860",
-      "title": "Total Recall QA: A Verifiable Evaluation Suite for Deep Research Agents",
+      "paper_id": "W4414903096",
+      "title": "Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study",
       "year": 2026,
-      "url": "https://doi.org/10.1145/3805712.3808629",
-      "abstract": "Deep research agents have emerged as LLM-based systems designed to perform multi-step information seeking and reasoning over large, open-domain sources to answer complex questions by synthesizing information from multiple information sources. Given the complexity of the task and despite various recent efforts, evaluation of deep research agents remains fundamentally challenging. This paper identifies a list of requirements and optional properties for evaluating deep research agents. We observe that existing benchmarks do not satisfy all identified requirements. Inspired by prior research on TREC Total Recall Tracks, we introduce the task of Total Recall Question Answering and develop a framework for deep research agents evaluation that satisfies the identified criteria. Our framework constructs single-answer, total recall queries with precise evaluation and relevance judgments derived from a structured knowledge base paired with a text corpus, enabling large-scale data construction. Using this framework, we build TRQA, a deep research benchmark constructed from Wikidata-Wikipedia as a real-world source and a synthetically generated e-commerce knowledge base and corpus to mitigate the effects of data contamination. We benchmark the collection with representative retriever and deep research models and establish baseline retrieval and end-to-end results for future comparative evaluation.",
-      "citation_count": 7,
+      "url": "https://doi.org/10.1145/3744916.3764576",
+      "abstract": "Automated issue solving aims to resolve real-world issues in software repositories. The most popular benchmarks for automated issue solving are SWE-bench and its human-filtered subset SWE-bench Verified, which are widely used to evaluate foundation models and software engineering agents. These benchmarks leverage testing to validate generated patches. However, because testing is rarely exhaustive, a patch may pass the tests but nevertheless fail to match the developers’ expectations. Unfortunately, it is currently unclear to what extent evaluations performed with SWE-bench suffer from such plausible but incorrect patches. This paper presents an in-depth empirical study of the correctness of plausible patches generated by three state-of-the-art issue-solving tools (CodeStory, LearnByInteract, and OpenHands) evaluated on SWE-bench Verified. We extensively test and inspect generated patches, and compare them against human-written ground truth patches. The core of our methodology is a novel technique for differential patch testing, called PatchDiff, which automatically exposes behavioral discrepancies between two patches. Our findings reveal critical weaknesses in SWE-bench’s patch validation mechanism, which causes 7.8% of all patches to count as “correct” while failing the developer-written test suite. Moreover, our novel automated technique reveals that even more (29.6%) plausible patches induce different behavior than the ground truth patches. These behavioral differences are often due to similar, but divergent implementations (46.8%) and due to generated patches that adapt more behavior than the ground truth patches (27.3%). Our manual inspection shows that 28.6% of behaviorally divergent patches are certainly incorrect. Combined, the different weaknesses lead to an inflation of reported resolution rates by 6.4 absolute percent points. Our findings are a call to arms for more robust and reliable evaluation of issue-solving tools. We envision our automated differential patch testing technique to be useful for this purpose.",
+      "citation_count": 107,
       "source": "openalex",
       "seed_distance": 1,
       "matched_edges": [
-        "related:W4416189150",
-        "related:W4416176141",
-        "related:W7127882076"
+        "related:W7167406813"
       ],
       "topics": [
-        "Information Retrieval and Search Behavior",
-        "Topic Modeling",
-        "Multimodal Machine Learning Applications"
+        "Software Engineering Research",
+        "Software Testing and Debugging Techniques",
+        "Software Engineering Techniques and Practices"
       ],
-      "score": 8.303
+      "score": 7.033
     },
     {
-      "paper_id": "W7134857392",
-      "title": "Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers",
+      "paper_id": "W7125263063",
+      "title": "A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents",
       "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2603.07670",
-      "abstract": "Large language model (LLM) agents increasingly operate in settings where a single context window is far too small to capture what has happened, what was learned, and what should not be repeated. Memory -- the ability to persist, organize, and selectively recall information across interactions -- is what turns a stateless text generator into a genuinely adaptive agent. This survey offers a structured account of how memory is designed, implemented, and evaluated in modern LLM-based agents, covering work from 2022 through early 2026. We formalize agent memory as a \\emph{write--manage--read} loop tightly coupled with perception and action, then introduce a three-dimensional taxonomy spanning temporal scope, representational substrate, and control policy. Five mechanism families are examined in depth: context-resident compression, retrieval-augmented stores, reflective self-improvement, hierarchical virtual context, and policy-learned management. On the evaluation side, we trace the shift from static recall benchmarks to multi-session agentic tests that interleave memory with decision-making, analyzing four recent benchmarks that expose stubborn gaps in current systems. We also survey applications where memory is the differentiating factor -- personal assistants, coding agents, open-world games, scientific reasoning, and multi-agent teamwork -- and address the engineering realities of write-path filtering, contradiction handling, latency budgets, and privacy governance. The paper closes with open challenges: continual consolidation, causally grounded retrieval, trustworthy reflection, learned forgetting, and multimodal embodied memory.",
-      "citation_count": 124,
+      "url": "https://doi.org/10.48550/arxiv.2601.12538",
+      "abstract": "Reasoning is a fundamental cognitive process underlying inference, problem-solving, and decision-making. While large language models (LLMs) demonstrate strong reasoning capabilities in closed-world settings, they struggle in open-ended and dynamic environments. Agentic reasoning marks a paradigm shift by reframing LLMs as autonomous agents that plan, act, and learn through continual interaction. In this survey, we organize agentic reasoning along three complementary dimensions. First, we characterize environmental dynamics through three layers: foundational agentic reasoning, which establishes core single-agent capabilities including planning, tool use, and search in stable environments; self-evolving agentic reasoning, which studies how agents refine these capabilities through feedback, memory, and adaptation; and collective multi-agent reasoning, which extends intelligence to collaborative settings involving coordination, knowledge sharing, and shared goals. Across these layers, we distinguish in-context reasoning, which scales test-time interaction through structured orchestration, from post-training reasoning, which optimizes behaviors via reinforcement learning and supervised fine-tuning. We further review representative agentic reasoning frameworks across real-world applications and benchmarks, including science, robotics, healthcare, autonomous research, and mathematics. This survey synthesizes agentic reasoning methods into a unified roadmap bridging thought and action, and outlines open challenges and future directions, including personalization, long-horizon interaction, world modeling, scalable multi-agent training, and governance for real-world deployment.",
+      "citation_count": 106,
       "source": "openalex",
       "seed_distance": 1,
       "matched_edges": [
-        "related:W4415971869",
-        "cites_seed:W4415971869"
+        "cites_seed:W4415183952"
       ],
       "topics": [
         "AI-based Problem Solving and Planning",
         "Topic Modeling",
         "Natural Language Processing Techniques"
       ],
-      "score": 8.297
+      "score": 7.029
     },
     {
-      "paper_id": "W4406840771",
-      "title": "A benchmark of expert-level academic questions to assess AI capabilities",
+      "paper_id": "W7108944190",
+      "title": "Measuring Agents in Production",
       "year": 2026,
-      "url": "https://doi.org/10.1038/s41586-025-09962-4",
-      "abstract": "Benchmarks are important tools for tracking the rapid advancements in large language model (LLM) capabilities. However, benchmarks are not keeping pace in difficulty: LLMs now achieve more than 90% accuracy on popular benchmarks such as Measuring Massive Multitask Language Understanding1, limiting informed measurement of state-of-the-art LLM capabilities. Here, in response, we introduce Humanity's Last Exam (HLE), a multi-modal benchmark at the frontier of human knowledge, designed to be an expert-level closed-ended academic benchmark with broad subject coverage. HLE consists of 2,500 questions across dozens of subjects, including mathematics, humanities and the natural sciences. HLE is developed globally by subject-matter experts and consists of multiple-choice and short-answer questions suitable for automated grading. Each question has a known solution that is unambiguous and easily verifiable but cannot be quickly answered by internet retrieval. State-of-the-art LLMs demonstrate low accuracy and calibration on HLE, highlighting a marked gap between current LLM capabilities and the expert human frontier on closed-ended academic questions. To inform research and policymaking upon a clear understanding of model capabilities, we publicly release HLE at https://lastexam.ai .",
-      "citation_count": 1165,
+      "url": "https://doi.org/10.48550/arxiv.2512.04123",
+      "abstract": "LLM-based agents already operate in production across many industries, yet we lack an understanding of what technical methods make deployments successful. We present the first systematic study of Measuring Agents in Production, MAP, using first-hand data from agent developers. We conducted 20 case studies via in-depth interviews and surveyed 86 deployed systems practitioners across 26 domains. We investigate why organizations build agents, how they build them, how they evaluate them, and their top development challenges. Our study finds that production agents are built using simple, controllable approaches: 68% execute at most 10 steps before human intervention, 70% rely on prompting off-the-shelf models instead of weight tuning, and 74% depend primarily on human evaluation. Reliability (consistent correct behavior over time) remains the top development challenge, which practitioners currently address through systems-level design. MAP documents the current state of production agents, providing the research community with visibility into deployment realities and underexplored research avenues.",
+      "citation_count": 103,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415289348"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Software Engineering Techniques and Practices",
+        "Software Engineering Research"
+      ],
+      "score": 7.017
+    },
+    {
+      "paper_id": "W4415062263",
+      "title": "ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.644",
+      "abstract": "Large language models (LLMs) have shown potential in assisting scientific research, yet their ability to discover high-quality research hypotheses remains unexamined due to the lack of a dedicated benchmark. To address this gap, we introduce the first large-scale benchmark for evaluating LLMs on a sufficient set of scientific discovery sub-tasks—inspiration retrieval, hypothesis composition, and hypothesis ranking—where sufficient means that perfectly solving these sub-tasks perfectly solves the overall discovery task. We develop an automated LLM-based framework that extracts critical components—research questions, background surveys, inspirations, and hypotheses—from papers across 12 disciplines, with expert validation confirming its accuracy. To prevent data contamination, we focus exclusively on publications from 2024 onward, ensuring minimal overlap with LLM pretraining data; our automated framework further enables automatic extraction of even more recent papers as LLM pretraining cutoffs advance, supporting scalable and contamination-free automatic renewal of this discovery benchmark. Our evaluation shows that, across disciplines, LLMs excel at inspiration retrieval—an out-of-distribution task—suggesting their ability to surface novel knowledge associations.",
+      "citation_count": 96,
       "source": "openalex",
       "seed_distance": 1,
       "matched_edges": [
@@ -85,518 +526,66 @@
       "topics": [
         "Topic Modeling",
         "Multimodal Machine Learning Applications",
-        "Natural Language Processing Techniques"
+        "Information Retrieval and Search Behavior"
       ],
-      "score": 8.067
+      "score": 6.987
     },
     {
-      "paper_id": "W7154751841",
-      "title": "DR3-Eval: Towards Realistic and Reproducible Deep Research Evaluation",
+      "paper_id": "W7134947125",
+      "title": "An Empirical Study on the Code Refactoring Capability of Large Language Models",
       "year": 2026,
-      "url": "https://doi.org/10.18653/2026.emnlp-main.1691",
-      "abstract": "Qianqian Xie, He Zhu, Xueming Han, Qingheng Xiong, Tiantian Xia, Fanyu Meng, Jiakai Wang, Zhiqi Bai, Chengkang Jiang, Zhaohui Wang, Yubin Guo, Yuqing Wen, Jiayang Mao, Zijie Zhang, Shihao Li, Yanghai Wang, Yuxiang Ren, Junlan Feng, Jiaheng Liu. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. 2026.",
-      "citation_count": 2,
+      "url": "https://doi.org/10.1145/3801158",
+      "abstract": "Large Language Models (LLMs) aim to generate and understand human-like text by leveraging deep learning and natural language processing techniques. In software development, LLMs can enhance the coding experience through coding automation, reducing development time and improving code quality. Code refactoring is a technique used to enhance the internal quality of the code base without altering its external functionalities. Leveraging LLMs for code refactoring can help developers improve code quality with minimal effort. This article presents an empirical study evaluating the quality of refactored code produced by StarCoder2, GPT-4o Mini, GPT-4o, LLaMA 3, and DeepSeek-v3. Specifically, we (1) evaluate whether the code refactored by the LLMs can improve code quality, (2) understand the differences between the types of refactoring applied by the different LLMs and compare their effectiveness, and (3) evaluate whether the quality of the refactored code generated by the LLM can be improved through one-shot prompting and chain-of-thought prompting. We analyze the refactoring capabilities of LLMs on 30 open source Java projects. We evaluate StarCoder2, LLaMA 3, GPT-4o Mini, GPT-4o, and DeepSeek-v3 on their ability to improve static code quality metrics, pass unit tests, and reduce code smells. Our findings reveal that production-grade models such as GPT-4o and DeepSeek-v3 achieve pass@5 unit test success rates above 90% on multi-file refactorings. LLaMA 3 achieves the highest overall code smell reduction with a median reduction of 15.1%, while DeepSeek-v3 and GPT-4o achieve the greatest improvements in cohesion, coupling, and complexity. StarCoder2 demonstrates strengths in modularity improvements and systematic refactorings. Developers outperform LLMs in complex, context-sensitive refactorings such as attribute encapsulation. We also show that prompt engineering significantly affects LLM performance: chain-of-thought prompting improves StarCoder2’s test pass rate by 1.7% and increases code smell reduction compared to zero-shot prompting. One-shot prompting also expands the variety of refactorings LLMs can perform. These results suggest that LLMs are effective for many refactoring tasks, especially when guided with tailored prompts, but benefit from integration with human expertise for architectural or semantically complex changes. By providing insights into the capabilities and best practices for integrating LLMs into the software development process, our study aims to enhance the effectiveness and efficiency of code refactoring in real-world applications.",
+      "citation_count": 96,
       "source": "openalex",
       "seed_distance": 1,
       "matched_edges": [
-        "related:W4415069437",
-        "related:W4416189150",
-        "related:W7125252167"
+        "related:W7127640710"
       ],
       "topics": [
-        "scientometrics and bibliometrics research",
-        "Topic Modeling",
-        "Scientific Computing and Data Management"
+        "Software Engineering Research",
+        "Software Engineering Techniques and Practices",
+        "Topic Modeling"
       ],
-      "score": 7.877
+      "score": 6.987
     },
     {
-      "paper_id": "W7125193990",
-      "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+      "paper_id": "W7127367462",
+      "title": "MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers",
       "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2601.11868",
-      "abstract": "AI agents may soon become capable of autonomously completing valuable, long-horizon tasks in diverse domains. Current benchmarks either do not measure real-world tasks, or are not sufficiently difficult to meaningfully measure frontier models. To this end, we present Terminal-Bench 2.0: a carefully curated hard benchmark composed of 89 tasks in computer terminal environments inspired by problems from real workflows. Each task features a unique environment, human-written solution, and comprehensive tests for verification. We show that frontier models and agents score less than 65\\% on the benchmark and conduct an error analysis to identify areas for model and agent improvement. We publish the dataset and evaluation harness to assist developers and researchers in future work at https://www.tbench.ai/ .",
-      "citation_count": 732,
+      "url": "https://doi.org/10.48550/arxiv.2602.00933",
+      "abstract": "The Model Context Protocol (MCP) is emerging as a standard interface through which large language model (LLM) agents discover and invoke external tools. However, existing MCP evaluations fall short along three key axes: realistic multi-step workflows with cross-server orchestration, breadth across authentic MCP servers rather than mocks, and structured, reproducible claim-level scoring disentangled from agent verbosity or style. We introduce MCP-Atlas, a benchmark for measuring tool-use competency against production MCP servers. MCP-Atlas contains 1,000 natural-language tasks written and verified by human experts spanning 36 real MCP servers and 220 tools. Prompts do not specify servers, tools, or parameters, requiring agents to identify relevant tools among semantically plausible distractors and to compose multi-step, cross-server workflows. Each task is scored with a claim-level rubric, where final answers are scored against atomic factual claims grounded in tool outputs. This answer-centric scoring permits valid alternative tool-call trajectories to receive credit. We pair this with an 11-category diagnostic taxonomy that disentangles tool-call failures from cognitive failures in task understanding, synthesis, parsing, and stopping. Evaluating 20 frontier models from six providers under matched task-level conditions, we find pass rates up to 82.2% at a 0.75 claim coverage threshold and a clear three-tier performance structure. Automated diagnostics show that 63.3% of diagnosed failures are cognitive rather than tool-call related. Notably, several high-performing models fail after successful tool execution due to premature stopping or incorrect synthesis. We release the task schema, containerized harness, claim evaluator, and a 500-task public split, while reserving a 500-task private split to preserve leaderboard integrity. The code is at https://github.com/scaleapi/mcp-atlas.",
+      "citation_count": 92,
       "source": "openalex",
       "seed_distance": 1,
       "matched_edges": [
-        "cites_seed:W4407806895"
-      ],
-      "topics": [
-        "AI-based Problem Solving and Planning",
-        "Artificial Intelligence Applications",
-        "Natural Language Processing Techniques"
-      ],
-      "score": 7.865
-    },
-    {
-      "paper_id": "W4414971614",
-      "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2510.04618",
-      "abstract": "Large language model (LLM) applications such as agents and domain-specific reasoning increasingly rely on context adaptation: modifying inputs with instructions, strategies, or evidence, rather than weight updates. Prior approaches improve usability but often suffer from brevity bias, which drops domain insights for concise summaries, and from context collapse, where iterative rewriting erodes details over time. We introduce ACE (Agentic Context Engineering), a framework that treats contexts as evolving playbooks that accumulate, refine, and organize strategies through a modular process of generation, reflection, and curation. ACE prevents collapse with structured, incremental updates that preserve detailed knowledge and scale with long-context models. Across agent and domain-specific benchmarks, ACE optimizes contexts both offline (e.g., system prompts) and online (e.g., agent memory), consistently outperforming strong baselines: +10.6% on agents and +8.6% on finance, while significantly reducing adaptation latency and rollout cost. Notably, ACE could adapt effectively without labeled supervision and instead by leveraging natural execution feedback. On the AppWorld leaderboard, ACE matches the top-ranked production-level agent on the overall average and surpasses it on the harder test-challenge split, despite using a smaller open-source model. These results show that comprehensive, evolving contexts enable scalable, efficient, and self-improving LLM systems with low overhead.",
-      "citation_count": 671,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "references:W7161749691"
+        "related:W7117959349"
       ],
       "topics": [
         "Topic Modeling",
         "Natural Language Processing Techniques",
-        "AI-based Problem Solving and Planning"
-      ],
-      "score": 7.827
-    },
-    {
-      "paper_id": "W4415252687",
-      "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2509.16941",
-      "abstract": "We introduce SWE-Bench Pro, a substantially more challenging benchmark that builds upon the best practices of SWE-BENCH [25], but is explicitly designed to capture realistic, complex, enterprise-level problems beyond the scope of SWE-BENCH. SWE-BENCH PRO contains 1,865 problems sourced from a diverse set of 41 actively maintained repositories spanning business applications, B2B services, and developer tools. The benchmark is partitioned into a public set with open access to problems sourced from 11 repositories, a held-out set of 12 repositories and a commercial set of 18 proprietary repositories where we have formal partnership agreements with early-stage startups. Problems in the held-out and the commercial set are not publicly accessible, but we release results on the commercial set. Our benchmark features long-horizon tasks that may require hours to days for a professional software engineer to complete, often involving patches across multiple files and substantial code modifications. All tasks are human-verified and augmented with sufficient context to ensure resolvability. To better understand these limitations, we cluster the failure modes observed in the collected agent trajectories for a clearer characterization of the error patterns exhibited by current models. Overall, SWE-BENCH PRO provides a contamination-resistant testbed that more faithfully captures the complexity and diversity of real-world software development, advancing the pursuit of truly autonomous software engineering agents at a professional level.",
-      "citation_count": 566,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "references:W7161749691"
-      ],
-      "topics": [
-        "Software Engineering Research",
-        "Software Engineering Techniques and Practices",
-        "Software Testing and Debugging Techniques"
-      ],
-      "score": 7.754
-    },
-    {
-      "paper_id": "W7161251755",
-      "title": "ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2605.14153",
-      "abstract": "Exploitation is not a binary event. It is a ladder of acquiring progressive capabilities, from executing a single buggy line of code to taking full control of the target. However, existing LLM security benchmarks treat a crash as exploitation success. That single binary outcome collapses the hard parts of exploitation: the transition from triggering a bug to constructing reusable primitives and control. We present ExploitBench, a capability-graded benchmark that decomposes exploitation into 16 measurable flags, from coverage and crash through sandbox primitives, arbitrary read/write, control-flow hijack, and arbitrary code execution. Each capability is verified by a deterministic oracle that uses a per-run randomized challenge-response for primitives, differential execution against ground-truth binaries to measure progress, and a signal-handler proof for code execution. We instantiate ExploitBench on 41 V8 bugs because V8 is both widely deployed and exploitation-hardened. We report three arms: as the primary measurement of model-environment capability, as a secondary arm that adds adaptive coaching to test whether targeted feedback shifts outcomes, and as an ablation that swaps in the model's native CLI to check whether vendor-side optimizations increase exploitation capabilities. Our results show a sharp capability split between publicly deployed frontier models and the private frontier. Across the 8 publicly deployed models tested, reaching the vulnerable code and triggering a crash is routine, but arbitrary code execution is not. The private model shows arbitrary code execution on approximately half. Overall, results suggest that exploit construction against hardened targets is an emerging frontier capability.",
-      "citation_count": 34,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7161056873",
-        "cites_seed:W7161056873"
-      ],
-      "topics": [
-        "Security and Verification in Computing",
-        "Adversarial Robustness in Machine Learning",
-        "Software Testing and Debugging Techniques"
-      ],
-      "score": 7.744
-    },
-    {
-      "paper_id": "W4415337833",
-      "title": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2509.25140",
-      "abstract": "With the growing adoption of large language model agents in persistent real-world roles, they naturally encounter continuous streams of tasks. A key limitation, however, is their failure to learn from the accumulated interaction history, forcing them to discard valuable insights and repeat past errors. We propose ReasoningBank, a novel memory framework that distills generalizable reasoning strategies from an agent's self-judged successful and failed experiences. At test time, an agent retrieves relevant memories from ReasoningBank to inform its interaction and then integrates new learnings back, enabling it to become more capable over time. Building on this powerful experience learner, we further introduce memory-aware test-time scaling (MaTTS), which accelerates and diversifies this learning process by scaling up the agent's interaction experience. By allocating more compute to each task, the agent generates abundant, diverse experiences that provide rich contrastive signals for synthesizing higher-quality memory. The better memory in turn guides more effective scaling, establishing a powerful synergy between memory and test-time scaling. Across web browsing and software engineering benchmarks, ReasoningBank consistently outperforms existing memory mechanisms that store raw trajectories or only successful task routines, improving both effectiveness and efficiency; MaTTS further amplifies these gains. These findings establish memory-driven experience scaling as a new scaling dimension, enabling agents to self-evolve with emergent behaviors naturally arise. Our code can be found at https://github.com/google-research/reasoning-bank.",
-      "citation_count": 547,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "cites_seed:W4415971869"
-      ],
-      "topics": [
-        "AI-based Problem Solving and Planning",
-        "Domain Adaptation and Few-Shot Learning",
-        "Artificial Intelligence Applications"
-      ],
-      "score": 7.739
-    },
-    {
-      "paper_id": "W7164477688",
-      "title": "SkillCAT: Contrastive, Assessment-Augmented and Topology-AwareSkill Self-Evolution for LLM Agents",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2606.13317",
-      "abstract": "Skill self-evolution methods for LLM agents aim to turn execution trajectories into reusable skill documents. However, current pipelines typically derive skill patches from a single trajectory per task, merge them indiscriminately, and load the entire skill corpus during inference. These choices lead to unreliable evidence extraction, the accumulation of low-quality or even harmful skill edits, and inefficient use of context due to irrelevant or conflicting skill content. We propose SkillCAT, a framework that decomposes this process into three stages. (1) Contrastive Causal Extraction (CCE) samples multiple trajectories per task and contrasts same-task success/failure pairs to find the evidence that explains outcome differences. (2) Assessment-Augmented Evolution (AAE) replays each candidate patch on source-task clones, retains only those that do not damage task outcomes, and then merges the retained patches hierarchically. (3) Topology-Aware Task Execution (TTE) compiles the evolved skills into routable sub-skill topologies, so that inference loads only task-relevant capability nodes. We evaluate SkillCAT on widely-used agent benchmarks, including SpreadsheetBench, WikiTableQuestions, and DocVQA, and further assess cross-model and out-of-distribution generalization. Across these settings, SkillCAT improves the average score over the initial skill by up to 49.69%, demonstrating reliable and effective skill evolution.",
-      "citation_count": 22,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7161749691",
-        "related:W7164396653"
-      ],
-      "topics": [
-        "AI-based Problem Solving and Planning",
-        "Evolutionary Algorithms and Applications",
-        "Topic Modeling"
-      ],
-      "score": 7.562
-    },
-    {
-      "paper_id": "W7160966599",
-      "title": "Rethinking Agentic Search with Piika: Is Lexical Retrieval Sufficient?",
-      "year": 2026,
-      "url": "https://doi.org/10.18653/2026.realm-1.104",
-      "abstract": "Does a lexical retriever suffice as large language models (LLMs) become more capable within an agentic search loop? We revisit this question by pairing BM25 with increasingly capable LLMs and introduce Piika, a search agent equipped with three tools for retrieving, browsing, and reading documents. On the BrowseComp-Plus benchmark, under the same GPT-5 + BM25 setup, Piika improves the accuracy from 58.3% to 74.6% while reducing cost from $400 to $95. Despite relying only on lexical retrieval, it also outperforms the previously reported GPT-5 + dense-retriever setup, which achieves 73.0% accuracy at $361. Piika further scales with stronger LLMs, reaching 83.1% answer accuracy and 94.7% surfaced-evidence recall with GPT-5.5. Across model families, our results show that simple lexical retrieval, coupled with capable LLMs, a lightweight harness, and an effective tool interface, can remain highly competitive with more complex retrieval systems. Source code and evaluation artifacts are available at https://piika.ai.",
-      "citation_count": 21,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7127882076",
-        "cites_seed:W7127882076"
-      ],
-      "topics": [
-        "Information Retrieval and Search Behavior",
-        "Topic Modeling",
-        "Natural Language Processing Techniques"
-      ],
-      "score": 7.542
-    },
-    {
-      "paper_id": "W7133976416",
-      "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
-      "year": 2026,
-      "url": "https://doi.org/10.1145/3796507",
-      "abstract": "The recent advance in Large Language Models (LLMs) has shaped a new paradigm of AI agents, i.e., LLM-based agents. Compared to standalone LLMs, LLM-based agents substantially extend the versatility and expertise of LLMs by enhancing LLMs with the capabilities of perceiving and utilizing external resources and tools. To date, LLM-based agents have been applied and shown remarkable effectiveness in Software Engineering (SE). The synergy between multiple agents and human interaction brings further promise in tackling complex real-world SE problems. In this work, we present a comprehensive and systematic survey on LLM-based agents for SE. We collect 124 papers and categorize them from two perspectives, i.e., the SE and agent perspectives. In addition, we discuss open challenges and future directions in this critical domain. The repository of this survey is at https://github.com/FudanSELab/Agent4SE-Paper-List.",
-      "citation_count": 334,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W4411449940"
-      ],
-      "topics": [
-        "Software Engineering Research",
-        "Software Engineering Techniques and Practices",
-        "Advanced Software Engineering Methodologies"
-      ],
-      "score": 7.525
-    },
-    {
-      "paper_id": "W7202186081",
-      "title": "SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2608.09802",
-      "abstract": "As AI coding agents take on increasingly complex, long-horizon software engineering tasks, existing benchmarks are rapidly saturating and their evaluation quality has come under serious scrutiny: a recent audit found that nearly 60% of unsolved SWE-bench Verified instances contain flawed tests -- either overly narrow tests that reject correct solutions or overly broad tests that check unstated requirements -- and that frontier models can verbatim reproduce gold patches from training data. Code refactoring, which requires coordinated, behavior-preserving changes across many files, offers a substantially harder and more realistic test of agent capability, yet remains underserved by current benchmarks. We introduce SWE-Bench ProMax, an expert-curated, multilingual code refactoring benchmark of 170 instances drawn from real commits across seven programming languages (Python, Java, TypeScript, Go, C, C++, and Rust). Every instance undergoes rigorous, multi-stage curation that directly addresses the quality problems identified in prior benchmarks: issue descriptions are rewritten from scratch to provide precise, unambiguous specifications, and test suites are manually reviewed to remove overly narrow and overly broad tests. Tasks with insufficient complexity or limited cross-file scope are filtered out, yielding a benchmark of challenging, large-scale refactoring tasks that average 11.5 modified files and 261.6 lines of code per instance, substantially exceeding the scale of existing benchmarks. Experiments with frontier models under two agent scaffolds show that the best model achieves only 41.2% resolve rate, confirming that SWE-Bench ProMax presents a meaningful and unsaturated challenge for current AI coding agents. Our benchmark is available at https://huggingface.co/datasets/swe-bench-promax/SWE-Bench-ProMax.",
-      "citation_count": 20,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7127640710",
-        "cites_seed:W7127640710"
-      ],
-      "topics": [
-        "Software Engineering Research",
-        "Software Engineering Techniques and Practices",
-        "Software Testing and Debugging Techniques"
-      ],
-      "score": 7.522
-    },
-    {
-      "paper_id": "W4416711932",
-      "title": "The Landscape of Agentic Reinforcement Learning for LLMs: A Survey",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2509.02547",
-      "abstract": "The emergence of agentic reinforcement learning (Agentic RL) marks a paradigm shift from conventional reinforcement learning applied to large language models (LLM RL), reframing LLMs from passive sequence generators into autonomous, decision-making agents embedded in complex, dynamic worlds. This survey formalizes this conceptual shift by contrasting the degenerate single-step Markov Decision Processes (MDPs) of LLM-RL with the temporally extended, partially observable Markov decision processes (POMDPs) that define Agentic RL. Building on this foundation, we propose a comprehensive twofold taxonomy: one organized around core agentic capabilities, including planning, tool use, memory, reasoning, self-improvement, and perception, and the other around their applications across diverse task domains. Central to our thesis is that reinforcement learning serves as the critical mechanism for transforming these capabilities from static, heuristic modules into adaptive, robust agentic behavior. To support and accelerate future research, we consolidate the landscape of open-source environments, benchmarks, and frameworks into a practical compendium. By synthesizing over five hundred recent works, this survey charts the contours of this rapidly evolving field and highlights the opportunities and challenges that will shape the development of scalable, general-purpose AI agents.",
-      "citation_count": 318,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "cites_seed:W4415971869"
-      ],
-      "topics": [
-        "Reinforcement Learning in Robotics",
-        "AI-based Problem Solving and Planning",
-        "Natural Language Processing Techniques"
-      ],
-      "score": 7.504
-    },
-    {
-      "paper_id": "W7168424163",
-      "title": "Revisiting Text Ranking in Deep Research",
-      "year": 2026,
-      "url": "https://doi.org/10.1145/3805712.3808557",
-      "abstract": "Deep research has emerged as an important task that aims to address hard queries that need extensive open-web exploration. To tackle it, most prior work equips large language model (LLM)-based agents with opaque web search APIs, enabling agents to iteratively issue search queries, retrieve external evidence, and reason over it. Despite search's essential role in deep research, black-box web search APIs leave the behaviour of established text ranking methods in deep research largely unclear. To fill this gap, we reproduce key findings and best practices for text ranking methods in deep research. We examine their effectiveness from three perspectives: (i) retrieval units (documents vs. passages), (ii) pipeline configurations (different retrievers, re-rankers, and re-ranking depths), and (iii) query characteristics (the mismatch between agent-issued queries and the training queries of text rankers). We perform experiments on BrowseComp-Plus, a deep research dataset with a fixed corpus, evaluating 2 open-source agents, 5 retrievers, and 3 re-rankers. We find that agent-issued queries typically follow web-search-style syntax (e.g., quoted exact matches), favouring lexical, learned sparse, and multi-vector retrievers; passage-level units are more efficient under limited context windows, and avoid the difficulties of document length normalisation in lexical retrieval; re-ranking is highly effective. We further propose a query-to-question (Q2Q) method that translates agent-issued queries into natural-language questions, significantly reducing the query mismatch.",
-      "citation_count": 18,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W4416176141",
-        "cites_seed:W7127882076"
-      ],
-      "topics": [
-        "Information Retrieval and Search Behavior",
-        "Topic Modeling",
-        "Recommender Systems and Techniques"
-      ],
-      "score": 7.479
-    },
-    {
-      "paper_id": "W4416057654",
-      "title": "LightMem: Lightweight and Efficient Memory-Augmented Generation",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2510.18866",
-      "abstract": "Despite their remarkable capabilities, Large Language Models (LLMs) struggle to effectively leverage historical interaction information in dynamic and complex environments. Memory systems enable LLMs to move beyond stateless interactions by introducing persistent information storage, retrieval, and utilization mechanisms. However, existing memory systems often introduce substantial time and computational overhead. To this end, we introduce a new memory system called LightMem, which strikes a balance between the performance and efficiency of memory systems. Inspired by the Atkinson-Shiffrin model of human memory, LightMem organizes memory into three complementary stages. First, cognition-inspired sensory memory rapidly filters irrelevant information through lightweight compression and groups information according to their topics. Next, topic-aware short-term memory consolidates these topic-based groups, organizing and summarizing content for more structured access. Finally, long-term memory with sleep-time update employs an offline procedure that decouples consolidation from online inference. On LongMemEval and LoCoMo, using GPT and Qwen backbones, LightMem consistently surpasses strong baselines, improving QA accuracy by up to 7.7% / 29.3%, reducing total token usage by up to 38x / 20.9x and API calls by up to 30x / 55.5x, while purely online test-time costs are even lower, achieving up to 106x / 117x token reduction and 159x / 310x fewer API calls. The code is available at https://github.com/zjunlp/LightMem.",
-      "citation_count": 281,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "cites_seed:W4415971869"
-      ],
-      "topics": [
-        "Topic Modeling",
-        "Natural Language Processing Techniques",
-        "Speech and dialogue systems"
-      ],
-      "score": 7.45
-    },
-    {
-      "paper_id": "W7213595079",
-      "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2609.19969",
-      "abstract": "The widespread adoption of long-horizon agents has made model workloads increasingly input-heavy. Although prior work has substantially reduced the cost of long-context computation, prefill remains computationally expensive, and large KV caches continue to strain HBM and SSD capacity and data-transfer bandwidth. Together, these compute, storage, and bandwidth demands constitute the primary bottleneck to further lowering deployment costs. To address this challenge, we introduce DeepSeek-V4.1-Flash, a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters and support for contexts of up to one million tokens. With its Causal Encoder-Decoder (CED) architecture, the model activates 16B parameters per token during decode but only 8B parameters during prefill, substantially improving cost efficiency for agentic workloads. To push the limits of KV cache compression, DeepSeek-V4.1-Flash combines cross-layer KV cache reuse in Compressed Sparse Attention 2 (CSA2) with FP4 KV caching. These designs reduce its global KV cache footprint (always in HBM) to 890 bytes per token, roughly 1/4 of the corresponding footprint of DeepSeek-V4-Flash. Further, through a dedicated deployment optimization known as SWA Bounded Replay, DeepSeek-V4.1-Flash reduces its persistent KV cache footprint (always on SSD or in host memory) to roughly 1/8 of that of DeepSeek-V4-Flash. Despite its much smaller KV cache footprint, the model delivers substantially better performance than the baseline. In addition, we streamline the DeepSeek-V4 architecture and introduce several efficient architectural extensions. We pretrain DeepSeek-V4.1-Flash on a multimodal corpus comprising 45T tokens and conduct comprehensive post-training, yielding strong performance across diverse text-based and multimodal agentic scenarios. Model checkpoints are available at https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash.",
-      "citation_count": 279,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "cites_seed:W7161056873"
-      ],
-      "topics": [
-        "Advanced Neural Network Applications",
-        "Topic Modeling",
-        "Natural Language Processing Techniques"
-      ],
-      "score": 7.447
-    },
-    {
-      "paper_id": "W4416553697",
-      "title": "A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems",
-      "year": 2025,
-      "url": "https://doi.org/10.48550/arxiv.2508.07407",
-      "abstract": "Recent advances in large language models have sparked growing interest in AI agents capable of solving complex, real-world tasks. However, most existing agent systems rely on manually crafted configurations that remain static after deployment, limiting their ability to adapt to dynamic and evolving environments. To this end, recent research has explored agent evolution techniques that aim to automatically enhance agent systems based on interaction data and environmental feedback. This emerging direction lays the foundation for self-evolving AI agents, which bridge the static capabilities of foundation models with the continuous adaptability required by lifelong agentic systems. In this survey, we provide a comprehensive review of existing techniques for self-evolving agentic systems. Specifically, we first introduce a unified conceptual framework that abstracts the feedback loop underlying the design of self-evolving agentic systems. The framework highlights four key components: System Inputs, Agent System, Environment, and Optimisers, serving as a foundation for understanding and comparing different strategies. Based on this framework, we systematically review a wide range of self-evolving techniques that target different components of the agent system. We also investigate domain-specific evolution strategies developed for specialised fields such as biomedicine, programming, and finance, where optimisation objectives are tightly coupled with domain constraints. In addition, we provide a dedicated discussion on the evaluation, safety, and ethical considerations for self-evolving agentic systems, which are critical to ensuring their effectiveness and reliability. This survey aims to provide researchers and practitioners with a systematic understanding of self-evolving AI agents, laying the foundation for the development of more adaptive, autonomous, and lifelong agentic systems.",
-      "citation_count": 318,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "cites_seed:W4407780297",
-        "cites_seed:W4415289348"
-      ],
-      "topics": [
-        "Evolutionary Algorithms and Applications",
-        "AI-based Problem Solving and Planning",
-        "Artificial Intelligence Applications"
-      ],
-      "score": 7.404
-    },
-    {
-      "paper_id": "W7162752847",
-      "title": "AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2605.29801",
-      "abstract": "Modern open-world agents such as OpenClaw exhibit powerful cross-environment execution capabilities yet introduce broad new safety risk sources. Meanwhile, advanced frontier AI models drastically lower attack barriers, rendering current agent alignment frameworks inadequate for real-world deployment. To tackle these emerging threats, we propose a lightweight and scalable agent safety alignment framework. Specifically, we update the agent safety taxonomy to accommodate emergent risks from Codex and OpenClaw execution scenarios. We further build a taxonomy-guided data engine with influence-function purification to train lightweight AgentDoG 1.5 variants (0.8B, 2B, 4B, and 8B parameters) using only around 1k samples, achieving comparable performance with leading closed-source models (e.g., GPT-5.4). Based on AgentDoG 1.5, we construct a highly efficient agentic safety SFT and RL training environment, which reduces deployment overhead in Docker-level environments by two orders of magnitude. Finally, we deploy AgentDoG 1.5 as a training-free online guardrail for real-time safety moderation. Extensive experimental results indicate that AgentDoG 1.5 achieves state-of-the-art performance in diverse and complex interactive agentic scenarios. All models and datasets are openly released.",
-      "citation_count": 14,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7125768537",
-        "cites_seed:W7125768537"
-      ],
-      "topics": [
-        "Adversarial Robustness in Machine Learning",
-        "Ethics and Social Impacts of AI",
-        "Hate Speech and Cyberbullying Detection"
-      ],
-      "score": 7.376
-    },
-    {
-      "paper_id": "W4399695705",
-      "title": "GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning",
-      "year": 2025,
-      "url": "https://doi.org/10.48550/arxiv.2406.09187",
-      "abstract": "The rapid advancement of large language model (LLM) agents has raised new concerns regarding their safety and security. In this paper, we propose GuardAgent, the first guardrail agent to protect target agents by dynamically checking whether their actions satisfy given safety guard requests. Specifically, GuardAgent first analyzes the safety guard requests to generate a task plan, and then maps this plan into guardrail code for execution. By performing the code execution, GuardAgent can deterministically follow the safety guard request and safeguard target agents. In both steps, an LLM is utilized as the reasoning component, supplemented by in-context demonstrations retrieved from a memory module storing experiences from previous tasks. In addition, we propose two novel benchmarks: EICU-AC benchmark to assess the access control for healthcare agents and Mind2Web-SC benchmark to evaluate the safety policies for web agents. We show that GuardAgent effectively moderates the violation actions for different types of agents on these two benchmarks with over 98% and 83% guardrail accuracies, respectively. Project page: https://guardagent.github.io/",
-      "citation_count": 285,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "references:W7125768537",
-        "related:W7125768537"
-      ],
-      "topics": [
-        "Adversarial Robustness in Machine Learning",
-        "Access Control and Trust",
-        "Ethics and Social Impacts of AI"
-      ],
-      "score": 7.356
-    },
-    {
-      "paper_id": "W7161680277",
-      "title": "VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2605.17467",
-      "abstract": "Large language model-driven multi-agent systems (LLM-MAS) excel at complex tasks, yet unreliable agents remain a key bottleneck to system-level reliability. Automatic failure attribution is therefore critical, but existing approaches, such as direct prediction of agent-error pairs and agent-first failure attribution, rely on local logs of agents and miss global failures that only manifest over full interaction trajectories, such as cross-step inconsistencies and inter-agent coordination errors. Moreover, directly predicting failures induces a large combinatorial search space, hindering fine-grained attribution. To address these challenges, we propose VerifyMAS, a hypothesis verification framework for agent failure attribution. Instead of directly predicting faulty agents and error types, VerifyMAS formulates and verifies failure hypotheses against full trajectories. This verification-based approach decomposes attribution into trajectory-level error validation and fine-grained agent localization, providing an error-first attribution approach that captures global failure patterns while substantially reducing the search space. We further introduce a hypothesis-based data construction strategy grounded in a structured error taxonomy and fine-tune a specialized LLM verifier model for trajectory-level failure verification and agent attribution. Experiments on Aegis-Bench and Who&When show that VerifyMAS consistently improves diverse backbone models, including open-source Qwen and API-based GPT models, outperforming prior methods without sacrificing inference efficiency for long multi-agent trajectories. Code and data are available at https://github.com/mala-lab/VerifyMAS.",
-      "citation_count": 13,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7131436133",
-        "cites_seed:W7131436133"
-      ],
-      "topics": [
-        "Software System Performance and Reliability",
-        "Software Testing and Debugging Techniques",
-        "Multi-Agent Systems and Negotiation"
-      ],
-      "score": 7.346
-    },
-    {
-      "paper_id": "W7147119765",
-      "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2603.28407",
-      "abstract": "Recent progress in deep research systems has been impressive, but evaluation still lags behind real user needs. Existing benchmarks predominantly assess final reports using fixed rubrics, failing to evaluate the underlying research process. Most also offer limited multimodal coverage, rely on synthetic tasks that do not reflect real-world query complexity, and cannot be refreshed as knowledge evolves. To address these gaps, we introduce MiroEval, a benchmark and evaluation framework for deep research systems. The benchmark comprises 100 tasks (70 text-only, 30 multimodal), all grounded in real user needs and constructed via a dual-path pipeline that supports periodic updates, enabling a live and evolving setting. The proposed evaluation suite assesses deep research systems along three complementary dimensions: adaptive synthesis quality evaluation with task-specific rubrics, agentic factuality verification via active retrieval and reasoning over both web sources and multimodal attachments, and process-centric evaluation audits how the system searches, reasons, and refines throughout its investigation. Evaluation across 13 systems yields three principal findings: the three evaluation dimensions capture complementary aspects of system capability, with each revealing distinct strengths and weaknesses across systems; process quality serves as a reliable predictor of overall outcome while revealing weaknesses invisible to output-level metrics; and multimodal tasks pose substantially greater challenges, with most systems declining by 3 to 10 points. The MiroThinker series achieves the most balanced performance, with MiroThinker-H1 ranking the highest overall in both settings. Human verification and robustness results confirm the reliability of the benchmark and evaluation framework. MiroEval provides a holistic diagnostic tool for the next generation of deep research agents.",
-      "citation_count": 13,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7125252167",
-        "cites_seed:W7125252167"
-      ],
-      "topics": [
-        "Information Retrieval and Search Behavior",
-        "Multimodal Machine Learning Applications",
-        "Topic Modeling"
-      ],
-      "score": 7.346
-    },
-    {
-      "paper_id": "W7133528385",
-      "title": "EvoSkill: Automated Skill Discovery for Multi-Agent Systems",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2603.02766",
-      "abstract": "Coding agents are increasingly used as general-purpose problem solvers, but their flexibility does not by itself confer the domain expertise needed for specialized tasks. Recent work addresses this through \\textit{agent skills}: reusable workflows, and code, that augment agents with domain-specific capabilities. Most skills today are hand-crafted, and existing evolutionary approaches optimize low-level artifacts (e.g. prompts \\& code) that are tightly coupled to specific models and tasks. We introduce \\textbf{EvoSkill}, a self-evolving framework that automatically discovers and refines agent skills through iterative failure analysis. EvoSkill analyzes execution failures, proposes new skills or edits to existing ones, and materializes them into structured, reusable skill folders. A Pareto frontier of agent programs governs selection, retaining only skills that improve held-out validation performance while the underlying model remains frozen. We evaluate EvoSkill on two benchmarks: OfficeQA, a grounded reasoning benchmark over U.S.\\ Treasury data, where it improves exact-match accuracy by \\textbf{7.3\\%} (60.6\\% $\\to$ 67.9\\%); and SealQA, a search-augmented QA benchmark with noisy retrieval, where it yields a \\textbf{12.1\\%} gain (26.6\\% $\\to$ 38.7\\%). We also investigate the zero-shot transfer capabilties of skills evolved on one task to the other; in particular: skills evolved from SealQA transfers zero-shot to BrowseComp, improving accuracy by \\textbf{5.3\\%} without modification demonstrating that skill-level optimization produces transferable capabilities beyond the training task.",
-      "citation_count": 207,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7164396653"
-      ],
-      "topics": [
-        "Evolutionary Algorithms and Applications",
-        "AI-based Problem Solving and Planning",
         "Information Retrieval and Search Behavior"
       ],
-      "score": 7.318
+      "score": 6.968
     },
     {
-      "paper_id": "W7168265643",
-      "title": "Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2607.10113",
-      "abstract": "Large language model agents increasingly store reusable procedures outside the model. These reusable procedures are often called \\emph{skills}: they may be code functions, natural-language instructions, SKILL.md packages, workflow graphs, or learned adapters that a future agent can retrieve and invoke. This taxonomy-driven survey asks how such skill libraries change over time. Across a $124$-paper $2023$--$2026$ audit set, we synthesize dynamic skill systems as \\emph{lifecycle-managed, verified, evolving artifact stores}: agents collect evidence from interaction, propose skill updates, verify and admit candidates, organize them for retrieval and composition, repair or prune stale entries, and govern sharing through provenance and rollback. We organize the literature around three survey tools. First, a $\\text{six}$-sense taxonomy distinguishes the structurally different artifacts called ``skills'' in current papers. Second, an $\\text{eight}$-stage lifecycle architecture identifies the recurring design decisions behind evidence acquisition, proposal, verification/admission, storage, retrieval/composition, maintenance, distillation/portability, and governance. Third, a lightweight skill-record schema and $\\text{ten}$-operator vocabulary provide common terms for comparing library updates without elevating them into a separate method contribution. Using this structure, we synthesize evidence-graded patterns with explicit caveats: admission and repair are repeatedly important, verifier quality materially affects skill-aware RL, flat retrieval can degrade as libraries grow, and current benchmarks still under-report library trajectories, usage--utility gaps, and safety surfaces. We close with concrete reporting standards and open problems for evaluating dynamic skills as changing libraries rather than static prompt or tool collections.",
-      "citation_count": 12,
+      "paper_id": "W4399836817",
+      "title": "$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2406.12045",
+      "abstract": "Existing benchmarks do not test language agents on their interaction with human users or ability to follow domain-specific rules, both of which are vital for deploying them in real world applications. We propose $τ$-bench, a benchmark emulating dynamic conversations between a user (simulated by language models) and a language agent provided with domain-specific API tools and policy guidelines. We employ an efficient and faithful evaluation process that compares the database state at the end of a conversation with the annotated goal state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even state-of-the-art function calling agents (like gpt-4o) succeed on <50% of the tasks, and are quite inconsistent (pass^8 <25% in retail). Our findings point to the need for methods that can improve the ability of agents to act consistently and follow rules reliably.",
+      "citation_count": 1835,
       "source": "openalex",
       "seed_distance": 1,
       "matched_edges": [
-        "related:W7161749691",
-        "cites_seed:W7161749691"
+        "references:W7123572894"
       ],
       "topics": [
+        "Speech and dialogue systems",
         "AI-based Problem Solving and Planning",
-        "Software Engineering Research",
-        "Topic Modeling"
-      ],
-      "score": 7.314
-    },
-    {
-      "paper_id": "W4415257590",
-      "title": "Scaling Long-Horizon LLM Agent via Context-Folding",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2510.11967",
-      "abstract": "Large language model (LLM) agents are fundamentally constrained by context length on long-horizon tasks. We introduce Context-Folding, a framework that empowers agents to actively manage their working context. An agent can procedurally branch into a sub-trajectory to handle a subtask and then fold it upon completion, collapsing the intermediate steps while retaining a concise summary of the outcome. To make this behavior learnable, we develop an end-to-end reinforcement learning framework FoldGRPO with specific process rewards to encourage effective task decomposition and context management. On complex long-horizon tasks (Deep Research and SWE), our folding agent matches or outperforms the ReAct baselines while using an active context 10$\\times$ smaller and significantly outperforms models that rely on summarization-based context management.",
-      "citation_count": 202,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "cites_seed:W4416176141"
-      ],
-      "topics": [
-        "AI-based Problem Solving and Planning",
-        "Topic Modeling",
         "Natural Language Processing Techniques"
       ],
-      "score": 7.307
-    },
-    {
-      "paper_id": "W7131428749",
-      "title": "International AI Safety Report 2026",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2602.21012",
-      "abstract": "The International AI Safety Report 2026 synthesises the current scientific evidence on the capabilities, emerging risks, and safety of general-purpose AI systems. The report series was mandated by the nations attending the AI Safety Summit in Bletchley, UK. 29 nations, the UN, the OECD, and the EU each nominated a representative to the report's Expert Advisory Panel. Over 100 AI experts contributed, representing diverse perspectives and disciplines. Led by the Report's Chair, these independent experts collectively had full discretion over the report's content.",
-      "citation_count": 200,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "cites_seed:W4415971869"
-      ],
-      "topics": [
-        "Ethics and Social Impacts of AI",
-        "Safety Systems Engineering in Autonomy",
-        "Artificial Intelligence Applications"
-      ],
-      "score": 7.303
-    },
-    {
-      "paper_id": "W4415314082",
-      "title": "CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2506.02548",
-      "abstract": "AI agents have significant potential to reshape cybersecurity, making a thorough assessment of their capabilities critical. However, existing evaluations fall short, because they are based on small-scale benchmarks and only measure static outcomes, failing to capture the full, dynamic range of real-world security challenges. To address these limitations, we introduce CyberGym, a large-scale benchmark featuring 1,507 real-world vulnerabilities across 188 software projects. Adjustable to different vulnerability analysis settings, CyberGym primarily tasks agents with generating a proof-of-concept test that reproduces a vulnerability, given only its text description and the corresponding codebase. Our extensive evaluation highlights that CyberGym effectively differentiates agents' and models' cybersecurity capabilities. Even the top-performing combinations only achieve a ~20% success rate, demonstrating the overall difficulty of CyberGym. Beyond static benchmarking, we show that CyberGym leads to the discovery of 34 zero-day vulnerabilities and 18 historically incomplete patches. These results underscore that CyberGym is not only a robust benchmark for measuring AI's progress in cybersecurity but also a platform for creating direct, real-world security impact.",
-      "citation_count": 194,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7161056873"
-      ],
-      "topics": [
-        "Web Application Security Vulnerabilities",
-        "Adversarial Robustness in Machine Learning",
-        "Software Testing and Debugging Techniques"
-      ],
-      "score": 7.29
-    },
-    {
-      "paper_id": "W7154381004",
-      "title": "FinTrace: Holistic Trajectory-Level Evaluation of LLM Tool Calling for Long-Horizon Financial Tasks",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2604.10015",
-      "abstract": "Recent studies demonstrate that tool-calling capability enables large language models (LLMs) to interact with external environments for long-horizon financial tasks. While existing benchmarks have begun evaluating financial tool calling, they focus on limited scenarios and rely on call-level metrics that fail to capture trajectory-level reasoning quality. To address this gap, we introduce FinTrace, a benchmark comprising 800 expert-annotated trajectories spanning 34 real-world financial task categories across multiple difficulty levels. FinTrace employs a rubric-based evaluation protocol with nine metrics organized along four axes -- action correctness, execution efficiency, process quality, and output quality -- enabling fine-grained assessment of LLM tool-calling behavior. Our evaluation of 13 LLMs reveals that while frontier models achieve strong tool selection, all models struggle with information utilization and final answer quality, exposing a critical gap between invoking the right tools and reasoning effectively over their outputs. To move beyond diagnosis, we construct FinTrace-Training, the first trajectory-level preference dataset for financial tool-calling, containing 8,196 curated trajectories with tool-augmented contexts and preference pairs. We fine-tune Qwen-3-8B/32B using supervised fine-tuning followed by direct preference optimization (DPO) and show that training on FinTrace-Training consistently improves intermediate reasoning metrics, with DPO more effectively suppressing failure modes. However, end-to-end answer quality remains a bottleneck, indicating that trajectory-level improvements do not yet fully propagate to final output quality.",
-      "citation_count": 11,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W7134811482",
-        "cites_seed:W7134811482"
-      ],
-      "topics": [
-        "Topic Modeling",
-        "AI-based Problem Solving and Planning",
-        "Information Retrieval and Search Behavior"
-      ],
-      "score": 7.279
-    },
-    {
-      "paper_id": "W7202371559",
-      "title": "FrontierFinance: A Challenging Benchmark for Measuring Frontier Intelligence of Finance Agents",
-      "year": 2026,
-      "url": "https://doi.org/10.48550/arxiv.2608.11683",
-      "abstract": "AI agents are increasingly deployed for professional investment research, yet no benchmark captures the complexity of the full investor workflow. Existing benchmarks mainly target financial data extraction, a narrow slice that current models have largely saturated, while reference-based metrics and generic LLM-as-a-judge scoring fall short on the open-ended, long-form answers that real analyst queries demand. We introduce FrontierFinance, a fully open benchmark of 220 expert-crafted queries and 11,543 source-attributed rubrics spanning six crucial use cases across the full investor workflow. FrontierFinance is both broader and harder than existing public finance benchmarks. Evaluating frontier models and agent systems under a common harness restricted to publicly available data, we find that the tool harness, not the model alone, strongly shapes quality and efficiency; that Samaya's in-house system leads at 56.0%, ahead of the strongest frontier model (Claude Fable 5, 49.2%) at roughly 2.2x lower cost; and that the best open-weight model (Kimi K3, 46.4%) nearly matches the best proprietary model at 4.5x lower cost. Screening & Discovery and Sector, Industry & Macro remain the hardest use cases across all systems, where even the best systems reach only 33% and 39%. We make the dataset and grading code publicly available.",
-      "citation_count": 11,
-      "source": "openalex",
-      "seed_distance": 1,
-      "matched_edges": [
-        "related:W4416232959",
-        "cites_seed:W4416232959"
-      ],
-      "topics": [
-        "Stock Market Forecasting Methods",
-        "Topic Modeling",
-        "Artificial Intelligence Applications"
-      ],
-      "score": 7.279
+      "score": 6.964
     }
   ]
 }

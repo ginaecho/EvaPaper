@@ -5,6 +5,40 @@
 
 
 
+
+## 2026-11-27 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 1127)
+1. **The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason** — 2026. Score=8.16, Citations=90. URL: https://doi.org/10.1145/3786583.3786882 — **Layer 2 (Behavioral-Level)**
+2. **BeSafe-Bench: Unveiling Behavioral Safety Risks of Situated Agents in Functional Environments** — 2026. Score=8.00, Citations=3. URL: https://doi.org/10.48550/arxiv.2603.25747 — **Layer 2 (Behavioral-Level)**
+3. **SoK: Agentic Skills -- Beyond Tool Use in LLM Agents** — 2026. Score=7.25, Citations=177. URL: https://doi.org/10.48550/arxiv.2602.20867 — **Layer 2 (Behavioral-Level)**
+4. **DR-Arena: an Automated Evaluation Framework for Deep Research Agents** — 2026. Score=7.24, Citations=10. URL: https://doi.org/10.18653/v1/2026.acl-long.1249 — **Layer 2 (Behavioral-Level)**
+5. **Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation** — 2026. Score=7.24, Citations=173. URL: https://doi.org/10.48550/arxiv.2510.11977 — **Layer 2 (Behavioral-Level)**
+6. **AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution** — 2026. Score=7.24, Citations=172. URL: https://doi.org/10.48550/arxiv.2603.01145 — **Layer 0 (Spec-Level)**
+7. **Agent-SafetyBench: Evaluating the Safety of LLM Agents** — 2024. Score=7.24, Citations=433. URL: https://doi.org/10.48550/arxiv.2412.14470 — **Layer 2 (Behavioral-Level)**
+8. **Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents** — 2026. Score=7.21, Citations=160. URL: https://doi.org/10.18653/v1/2026.acl-long.981 — **Layer 2 (Behavioral-Level)**
+9. **From Large AI Models to Agentic AI: A Tutorial on Future Intelligent Communications** — 2026. Score=7.20, Citations=156. URL: https://doi.org/10.1109/jsac.2026.3660010 — **Layer 1 (Runtime-Level)**
+10. **Transforming Science with Large Language Models: A Survey on AI-assisted Scientific Discovery, Experimentation, Content Generation, and Evaluation** — 2026. Score=7.16, Citations=142. URL: https://doi.org/10.1145/3845596 — **Layer 2 (Behavioral-Level)**
+11. **Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents** — 2026. Score=7.15, Citations=8. URL: https://doi.org/10.48550/arxiv.2604.15579 — **Layer 2 (Behavioral-Level)**
+12. **LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code** — 2025. Score=7.15, Citations=2820. URL: https://doi.org/10.48550/arxiv.2403.07974 — **Layer 2 (Behavioral-Level)**
+13. **MemEvolve: Meta-Evolution of Agent Memory Systems** — 2026. Score=7.14, Citations=138. URL: https://doi.org/10.48550/arxiv.2512.18746 — **Layer 2 (Behavioral-Level)**
+14. **Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments** — 2026. Score=7.10, Citations=7. URL: https://doi.org/10.48550/arxiv.2602.03100 — **Layer 2 (Behavioral-Level)**
+15. **WideSearch: Benchmarking Agentic Broad Info-Seeking** — 2026. Score=7.10, Citations=124. URL: https://doi.org/10.48550/arxiv.2508.07999 — **Layer 2 (Behavioral-Level)**
+16. **MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks** — 2026. Score=7.09, Citations=123. URL: https://doi.org/10.48550/arxiv.2602.16313 — **Layer 2 (Behavioral-Level)**
+17. **ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback** — 2026. Score=7.08, Citations=119. URL: https://doi.org/10.18653/v1/2026.findings-acl.1850 — **Layer 2 (Behavioral-Level)**
+18. **ReAct: Synergizing Reasoning and Acting in Language Models** — 2023. Score=7.06, Citations=14571. URL: https://doi.org/10.48550/arxiv.2210.03629 — **Layer 2 (Behavioral-Level)**
+19. **ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents** — 2026. Score=7.06, Citations=114. URL: https://doi.org/10.48550/arxiv.2511.07685 — **Layer 2 (Behavioral-Level)**
+20. **Voyager: An Open-Ended Embodied Agent with Large Language Models** — 2024. Score=7.04, Citations=4317. URL: https://doi.org/10.48550/arxiv.2305.16291 — **Layer 2 (Behavioral-Level)**
+21. **AgentAuditor: Human-level Safety and Security Evaluation for LLM Agents** — 2025. Score=7.03, Citations=135. URL: https://doi.org/10.52202/085713-1440 — **Layer 2 (Behavioral-Level)**
+22. **Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study** — 2026. Score=7.03, Citations=107. URL: https://doi.org/10.1145/3744916.3764576 — **Layer 2 (Behavioral-Level)**
+23. **A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents** — 2026. Score=7.03, Citations=106. URL: https://doi.org/10.48550/arxiv.2601.12538 — **Layer 2 (Behavioral-Level)**
+24. **Measuring Agents in Production** — 2026. Score=7.02, Citations=103. URL: https://doi.org/10.48550/arxiv.2512.04123 — **Layer 2 (Behavioral-Level)**
+25. **ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition** — 2026. Score=6.99, Citations=96. URL: https://doi.org/10.18653/v1/2026.findings-acl.644 — **Layer 2 (Behavioral-Level)**
+26. **An Empirical Study on the Code Refactoring Capability of Large Language Models** — 2026. Score=6.99, Citations=96. URL: https://doi.org/10.1145/3801158 — **Layer 0 (Spec-Level)**
+27. **MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers** — 2026. Score=6.97, Citations=92. URL: https://doi.org/10.48550/arxiv.2602.00933 — **Layer 1 (Runtime-Level)**
+28. **$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains** — 2025. Score=6.96, Citations=1835. URL: https://doi.org/10.48550/arxiv.2406.12045 — **Layer 2 (Behavioral-Level)**
+
 ## 2026-11-27 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 
