@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**November 27, 2026** — Scout Update: 28 papers](#november-27-2026-scout-update-run-2)
 - [**November 27, 2026** — Scout Update: 29 papers](#november-27-2026-scout-update)
 - [**June 7, 2026** — Static-First Update](#june-7-2026-static-first-update)
 - [Question 1: Do Skills/Agents Markdown Actually Affect Agent Behavior?](#question-1-do-skillsagents-markdown-actually-affect-agent-behavior)
@@ -19,6 +20,52 @@
 
 
 ---
+
+
+---
+
+## November 27, 2026 Scout Update (run 2)
+
+New papers discovered: **28** across governance layers.
+
+### Layer 0 (Spec-Level) (7 papers)
+
+- **Large Language Model-Based Agents for Software Engineering: A Survey** (2026) — [DOI](https://doi.org/10.1145/3796507)
+- **Revisiting Text Ranking in Deep Research** (2026) — [DOI](https://doi.org/10.1145/3805712.3808557)
+- **LightMem: Lightweight and Efficient Memory-Augmented Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.18866)
+- **DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.19969)
+- **VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.17467)
+- **EvoSkill: Automated Skill Discovery for Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.02766)
+- **Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.10113)
+
+### Layer 1 (Runtime-Level) (4 papers)
+
+- **ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.14153)
+- **SkillCAT: Contrastive, Assessment-Augmented and Topology-AwareSkill Self-Evolution for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.13317)
+- **AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.29801)
+- **FrontierFinance: A Challenging Benchmark for Measuring Frontier Intelligence of Finance Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.11683)
+
+### Layer 2 (Behavioral-Level) (17 papers)
+
+- **R-Judge: Benchmarking Safety Risk Awareness for LLM Agents** (2024) — [DOI](https://doi.org/10.48550/arxiv.2401.10019)
+- **Total Recall QA: A Verifiable Evaluation Suite for Deep Research Agents** (2026) — [DOI](https://doi.org/10.1145/3805712.3808629)
+- **Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.07670)
+- **A benchmark of expert-level academic questions to assess AI capabilities** (2026) — [DOI](https://doi.org/10.1038/s41586-025-09962-4)
+- **Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.11868)
+- **Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.04618)
+- **SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.16941)
+- **ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.25140)
+- **Rethinking Agentic Search with Piika: Is Lexical Retrieval Sufficient?** (2026) — [DOI](https://doi.org/10.18653/2026.realm-1.104)
+- **SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.09802)
+- **The Landscape of Agentic Reinforcement Learning for LLMs: A Survey** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.02547)
+- **A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.07407)
+- **GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning** (2025) — [DOI](https://doi.org/10.48550/arxiv.2406.09187)
+- **MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.28407)
+- **Scaling Long-Horizon LLM Agent via Context-Folding** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.11967)
+- **CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.02548)
+- **FinTrace: Holistic Trajectory-Level Evaluation of LLM Tool Calling for Long-Horizon Financial Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.10015)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## November 27, 2026 Scout Update
 
