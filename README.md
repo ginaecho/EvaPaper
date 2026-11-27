@@ -10,7 +10,7 @@
 
 ## What This Is
 
-A living research archive on **AI Agent Governance**, **Skill Markdown Validation**, and **Agent Behavior Evaluation**. Born from a single conversation and kept alive by a weekly scout.
+A living research archive on **AI Agent Governance**, **Skill Markdown Validation**, and **Agent Behavior Evaluation**. Born from a single conversation and kept alive by a daily scout that runs on GitHub Actions.
 
 ## Three-Layer Governance Stack
 
@@ -25,8 +25,12 @@ The core framework distilled from 8+ research papers and industry implementation
 ## Contents
 
 ### 📄 Reports
-- `AI_Agent_Governance_Three_Layer_Stack_and_Papers.docx` — Full report with all paper summaries
-- `AI_Agent_Governance_Three_Layer_Stack_and_Papers.pptx` — 22-slide deck with dark navy theme
+All paths below are inside the `EvaPaper/` folder.
+
+- `AI_Agent_Governance_Three_Layer_Stack_and_Papers.md` — Full report with all paper summaries
+- `Agent_Governance_Three_Questions_Synthesis.md` — Synthesis organised around three governance questions
+- `governance-dashboard.html` — The live dashboard (site default page)
+- `ai-agent-governance-research.html` — Research presentation
 
 ### 📚 Papers Summarized
 | Paper | arXiv | Focus |
@@ -41,9 +45,10 @@ The core framework distilled from 8+ research papers and industry implementation
 | **Agent Evaluation Guide** | 2026 | Quality-focused evaluation frameworks |
 
 ### 🤖 Scout Log
-- `logs/agent_governance_scout_log.md` — Weekly search tracking, new findings go here
+- `memory/agent_governance_scout_log.md` — Daily search tracking, new findings go here
+- `data/daily_scouts/` — Raw JSON and Markdown output of each scout run
 
-## Weekly Scout
+## Daily Scout
 
 GitHub Actions runs the paper scout **daily at 08:00 UTC**, archives the findings,
 and publishes the existing dashboard to Azure Static Web Apps. GitHub may delay
@@ -81,9 +86,49 @@ python EvaPaper\scripts\build_site.py
 The site builder writes to an empty `site` directory and refuses to overwrite a
 nonempty directory. Deploy only that directory, never the repository root.
 
+### How the scout finds papers
+
+No LLM is involved. The scout is plain Python (standard library only) that calls
+public scholarly metadata APIs and ranks the results with fixed rules:
+
+1. **Seeds** — for each of 9 fixed topic queries (`DEFAULT_TOPICS` in
+   `scripts/daily_scout.py`), the top 5 [OpenAlex](https://openalex.org) search
+   hits from last year onward.
+2. **Expansion** — up to 10 each of every seed's references, related works and
+   citing papers from OpenAlex, plus up to 10
+   [Semantic Scholar](https://www.semanticscholar.org) recommendations per seed
+   when `SEMANTIC_SCHOLAR_API_KEY` is set.
+3. **Fallback** — the arXiv API and a Semantic Scholar keyword search are used
+   only when OpenAlex returns no seeds for a topic. arXiv preprints otherwise
+   arrive through OpenAlex's own index.
+4. **Ranking** — a heuristic score (`compute_score` in `scripts/paper_graph.py`):
+   log of the citation count, plus a bonus per link to a seed, plus a recency
+   bonus. The top 30 papers not already in `data/seen_papers.json` are kept.
+5. **Filtering and integration** — papers with at least two relevance keywords
+   and no excluded-domain keyword are written into the reports and dashboard.
+
+The scout reads titles, abstracts, citation counts and links only. It does not
+use web search engines or journal subscriptions and never reads full text.
+OpenAlex has required a (free) API key since February 2026, so treat
+`OPENALEX_API_KEY` as required in practice.
+
+### Runtime
+
+The scheduled pipeline runs entirely on GitHub Actions and Azure Static Web
+Apps. It does not use OpenClaw. The repository started as an OpenClaw agent
+workspace, and files from that period remain (`AGENTS.md`, `SOUL.md`,
+`IDENTITY.md`, `HEARTBEAT.md`, `TOOLS.md`, `USER.md`, `.openclaw/`,
+`EvaPaper/skills/`, `EvaPaper/memory_consolidation/`); the pipeline does not
+read them.
+
 ## Scripts
-- `generate_governance_docs.py` — DOCX/PPTX generation script
-- `generate_beautiful_pptx.py` — PPTX design template
+
+Paths in this and the following sections are relative to `EvaPaper/`.
+
+- `scripts/daily_scout.py` — the scheduled scout: discovery, ranking, filtering and integration into the reports
+- `scripts/governance_dashboard.py` — regenerates the dashboard data and HTML
+- `scripts/build_site.py` — assembles the `site` directory that is deployed
+- `scripts/deep_research_pass.py` — optional rule-based enrichment of top papers (`daily_scout.py --deep`); not run by the workflow and not LLM-backed
 - `scripts/workspace_config.py` — repo-relative shared paths and workspace config
 - `scripts/paper_graph.py` — graph-backed paper discovery using OpenAlex, with optional Semantic Scholar recommendations
 - `scripts/scout.py --discover "..."` — generic scout entrypoint with configurable paths
@@ -253,5 +298,5 @@ Default behavior:
 
 ---
 
-*Last updated: 2026-05-31*  
-*Maintained by: EvaPaper (OpenClaw agent)*
+*Last updated: 2026-11-27*  
+*Maintained by: ginaecho. Scouting and publishing are automated with GitHub Actions.*
