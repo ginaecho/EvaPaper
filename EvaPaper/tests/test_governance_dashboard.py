@@ -29,7 +29,7 @@ const script=html.slice(start,html.indexOf("</script>",start));
 const elements=new Map();
 const document={getElementById(id){
   if(!elements.has(id))elements.set(id,{
-    innerHTML:"",value:"45%",style:{},events:{},
+    innerHTML:"",value:"15%",style:{},events:{},
     classList:{add(){},remove(){}},
     addEventListener(name,handler){this.events[name]=handler;},
     getBoundingClientRect(){return {left:25,top:50,width:900,height:460};},
@@ -41,11 +41,12 @@ vm.runInNewContext(script+`
   const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,a+" != "+b);
   const click=id=>document.getElementById(id).events.click();
   const original=view.scale;
+  close(original,.15);assert.equal(graphZoom.value,"15%");
   click("graph-zoom-in");assert.ok(view.scale>original);
   assert.equal(graphZoom.value,Math.round(view.scale*100)+"%");
   click("graph-zoom-out");close(view.scale,original);
   for(let i=0;i<100;i++)click("graph-zoom-out");
-  close(view.scale,.15);assert.equal(graphZoom.value,"15%");
+  close(view.scale,.05);assert.equal(graphZoom.value,"5%");
   for(let i=0;i<100;i++)click("graph-zoom-in");
   close(view.scale,3.5);assert.equal(graphZoom.value,"350%");
   view={x:120,y:-60,scale:.75};

@@ -151,7 +151,7 @@
     <article class="panel wide graph-panel">
       <div class="graph-head">
         <div><div class="eyebrow">Knowledge graph</div><h2>Paper associations</h2></div>
-        <div class="graph-controls"><input id="graph-search" type="search" placeholder="Find a paper"><select id="graph-topic"><option value="all">All topics</option></select><button id="graph-zoom-out" type="button" aria-label="Zoom out" title="Zoom out">−</button><output id="graph-zoom" aria-label="Graph zoom" aria-live="polite">45%</output><button id="graph-zoom-in" type="button" aria-label="Zoom in" title="Zoom in">+</button><button id="graph-reset" type="button">Reset view</button></div>
+        <div class="graph-controls"><input id="graph-search" type="search" placeholder="Find a paper"><select id="graph-topic"><option value="all">All topics</option></select><button id="graph-zoom-out" type="button" aria-label="Zoom out" title="Zoom out">−</button><output id="graph-zoom" aria-label="Graph zoom" aria-live="polite">15%</output><button id="graph-zoom-in" type="button" aria-label="Zoom in" title="Zoom in">+</button><button id="graph-reset" type="button">Reset view</button></div>
       </div>
       <div class="graph-layout">
         <div class="graph-stage"><canvas id="paper-graph" aria-label="Interactive graph of paper associations"></canvas><div class="graph-hint">Use − / + or scroll to zoom · drag to pan · click for evidence</div></div>
@@ -235,7 +235,7 @@ const nodes=graph.nodes.map((node,i)=>{
 });
 const nodeById=Object.fromEntries(nodes.map((node,i)=>[node.id,{node,index:i}]));
 const edges=graph.edges.map(edge=>({...edge,a:nodeById[edge.source].node,b:nodeById[edge.target].node}));
-const initialGraphScale=.45;
+const initialGraphScale=.15;
 const graphZoom=document.getElementById("graph-zoom");
 let view={x:0,y:0,scale:initialGraphScale}, selected=null, hovered=null, drag=null, frame=0, query="", topic="all";
 const visible=node=>topic==="all"||node.topic===topic;
@@ -256,7 +256,7 @@ function zoomGraph(factor,clientX,clientY){
   const rect=canvas.getBoundingClientRect();
   clientX??=rect.left+rect.width/2;clientY??=rect.top+rect.height/2;
   const before=world(clientX,clientY);
-  view.scale=Math.max(.15,Math.min(3.5,view.scale*factor));
+  view.scale=Math.max(.05,Math.min(3.5,view.scale*factor));
   const after=world(clientX,clientY);
   view.x+=(after.x-before.x)*view.scale;view.y+=(after.y-before.y)*view.scale;
   graphZoom.value=`${Math.round(view.scale*100)}%`;drawGraph();
