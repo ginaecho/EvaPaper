@@ -1,3 +1,5 @@
+import shutil
+import subprocess
 import sys
 import unittest
 from datetime import date
@@ -8,11 +10,67 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from governance_dashboard import (
     DashboardPaper,
+    HTML_TEMPLATE,
     _paper_id,
     build_association_graph,
     build_dashboard_data,
     build_knowledge_wiki,
 )
+
+
+class GraphControlTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("node"), "Node.js is needed to exercise dashboard JavaScript")
+    def test_zoom_buttons_wheel_limits_and_reset(self):
+        result = subprocess.run(
+            ["node", "-e", r"""
+const assert=require("node:assert/strict"),vm=require("node:vm"),fs=require("node:fs");
+const html=fs.readFileSync(0,"utf8"),start=html.indexOf("const graph=data.association_graph");
+const script=html.slice(start,html.indexOf("</script>",start));
+const elements=new Map();
+const document={getElementById(id){
+  if(!elements.has(id))elements.set(id,{
+    innerHTML:"",value:"45%",style:{},events:{},
+    classList:{add(){},remove(){}},
+    addEventListener(name,handler){this.events[name]=handler;},
+    getBoundingClientRect(){return {left:25,top:50,width:900,height:460};},
+    getContext(){return new Proxy({},{get:()=>()=>{}});}
+  });
+  return elements.get(id);
+}};
+vm.runInNewContext(script+`
+  const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,a+" != "+b);
+  const click=id=>document.getElementById(id).events.click();
+  const original=view.scale;
+  click("graph-zoom-in");assert.ok(view.scale>original);
+  assert.equal(graphZoom.value,Math.round(view.scale*100)+"%");
+  click("graph-zoom-out");close(view.scale,original);
+  for(let i=0;i<100;i++)click("graph-zoom-out");
+  close(view.scale,.15);assert.equal(graphZoom.value,"15%");
+  for(let i=0;i<100;i++)click("graph-zoom-in");
+  close(view.scale,3.5);assert.equal(graphZoom.value,"350%");
+  view={x:120,y:-60,scale:.75};
+  const center=world(475,280);
+  click("graph-zoom-in");
+  close(world(475,280).x,center.x);close(world(475,280).y,center.y);
+  const pointer=world(175,225);
+  let prevented=false;
+  canvas.events.wheel({clientX:175,clientY:225,deltaY:-1,preventDefault(){prevented=true;}});
+  assert.ok(prevented);
+  close(world(175,225).x,pointer.x);close(world(175,225).y,pointer.y);
+  click("graph-reset");
+  close(view.scale,original);close(view.x,0);close(view.y,0);
+  assert.equal(graphZoom.value,Math.round(original*100)+"%");
+`,{
+  assert,document,data:{association_graph:{nodes:[],edges:[],node_count:0,edge_count:0,method:"test"},topic_mix:[]},
+  window:{devicePixelRatio:1,addEventListener(){}},requestAnimationFrame(){}
+});
+"""],
+            input=HTML_TEMPLATE,
+            encoding="utf-8",
+            capture_output=True,
+            timeout=10,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
 
 
 class DashboardDataTests(unittest.TestCase):

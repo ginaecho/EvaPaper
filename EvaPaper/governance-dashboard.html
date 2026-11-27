@@ -49,10 +49,11 @@
     .graph-controls { display:flex; flex-wrap:wrap; gap:8px; }
     .graph-controls input,.graph-controls select,.graph-controls button { border:1px solid #66716e; background:#202b29; color:#f3efe4; padding:9px 11px; font:inherit; }
     .graph-controls input { width:min(280px,44vw); }
-    .graph-controls button { cursor:pointer; font-weight:800; }
-    .graph-layout { display:grid; grid-template-columns:minmax(0,1fr) 280px; min-height:650px; }
+    .graph-controls button { cursor:pointer; font-weight:800; min-width:44px; min-height:44px; }
+    .graph-controls output { align-self:center; min-width:4ch; text-align:center; font-variant-numeric:tabular-nums; }
+    .graph-layout { display:grid; grid-template-columns:minmax(0,1fr) 280px; min-height:460px; }
     .graph-stage { position:relative; min-width:0; overflow:hidden; background:radial-gradient(circle at 50% 45%,#263330 0,#17201f 62%,#111817 100%); }
-    #paper-graph { display:block; width:100%; height:650px; cursor:grab; touch-action:none; }
+    #paper-graph { display:block; width:100%; height:460px; cursor:grab; touch-action:none; }
     #paper-graph.dragging { cursor:grabbing; }
     .graph-hint { position:absolute; left:14px; bottom:12px; color:#9da8a5; font-size:11px; pointer-events:none; }
     .graph-detail { padding:20px; border-left:1px solid #44504e; background:#1c2725; }
@@ -118,7 +119,7 @@
       .graph-head { align-items:start; flex-direction:column; }
       .graph-layout { grid-template-columns:1fr; }
       .graph-detail { border-left:0; border-top:1px solid #44504e; }
-      #paper-graph { height:520px; }
+      #paper-graph { height:360px; }
       .opportunity-intro,.opportunity { grid-template-columns:1fr; }
       .opportunity-meta { text-align:left; }
       .opportunity-side { border-left:0; border-top:1px solid var(--line); padding:12px 0 0; }
@@ -150,10 +151,10 @@
     <article class="panel wide graph-panel">
       <div class="graph-head">
         <div><div class="eyebrow">Knowledge graph</div><h2>Paper associations</h2></div>
-        <div class="graph-controls"><input id="graph-search" type="search" placeholder="Find a paper"><select id="graph-topic"><option value="all">All topics</option></select><button id="graph-reset" type="button">Reset view</button></div>
+        <div class="graph-controls"><input id="graph-search" type="search" placeholder="Find a paper"><select id="graph-topic"><option value="all">All topics</option></select><button id="graph-zoom-out" type="button" aria-label="Zoom out" title="Zoom out">−</button><output id="graph-zoom" aria-label="Graph zoom" aria-live="polite">45%</output><button id="graph-zoom-in" type="button" aria-label="Zoom in" title="Zoom in">+</button><button id="graph-reset" type="button">Reset view</button></div>
       </div>
       <div class="graph-layout">
-        <div class="graph-stage"><canvas id="paper-graph" aria-label="Interactive graph of paper associations"></canvas><div class="graph-hint">Drag nodes · drag background to pan · scroll to zoom · click for evidence</div></div>
+        <div class="graph-stage"><canvas id="paper-graph" aria-label="Interactive graph of paper associations"></canvas><div class="graph-hint">Use − / + or scroll to zoom · drag to pan · click for evidence</div></div>
         <aside class="graph-detail" id="graph-detail"></aside>
       </div>
     </article>
@@ -234,7 +235,8 @@ const nodes=graph.nodes.map((node,i)=>{
 });
 const nodeById=Object.fromEntries(nodes.map((node,i)=>[node.id,{node,index:i}]));
 const edges=graph.edges.map(edge=>({...edge,a:nodeById[edge.source].node,b:nodeById[edge.target].node}));
-const initialGraphScale=.62;
+const initialGraphScale=.45;
+const graphZoom=document.getElementById("graph-zoom");
 let view={x:0,y:0,scale:initialGraphScale}, selected=null, hovered=null, drag=null, frame=0, query="", topic="all";
 const visible=node=>topic==="all"||node.topic===topic;
 function resizeGraph(){
@@ -249,6 +251,15 @@ function screen(node){
 function world(clientX,clientY){
   const rect=canvas.getBoundingClientRect();
   return {x:(clientX-rect.left-rect.width/2-view.x)/view.scale,y:(clientY-rect.top-rect.height/2-view.y)/view.scale};
+}
+function zoomGraph(factor,clientX,clientY){
+  const rect=canvas.getBoundingClientRect();
+  clientX??=rect.left+rect.width/2;clientY??=rect.top+rect.height/2;
+  const before=world(clientX,clientY);
+  view.scale=Math.max(.15,Math.min(3.5,view.scale*factor));
+  const after=world(clientX,clientY);
+  view.x+=(after.x-before.x)*view.scale;view.y+=(after.y-before.y)*view.scale;
+  graphZoom.value=`${Math.round(view.scale*100)}%`;drawGraph();
 }
 function hitNode(clientX,clientY){
   const point=world(clientX,clientY);
@@ -305,10 +316,12 @@ function showDetail(node){
 canvas.addEventListener("pointerdown",event=>{canvas.setPointerCapture(event.pointerId);const node=hitNode(event.clientX,event.clientY);drag=node?{node}:{pan:true,startX:event.clientX,startY:event.clientY,viewX:view.x,viewY:view.y};canvas.classList.add("dragging");});
 canvas.addEventListener("pointermove",event=>{if(drag?.node){const p=world(event.clientX,event.clientY);drag.node.x=p.x;drag.node.y=p.y;drag.node.vx=drag.node.vy=0;frame=Math.min(frame,360);}else if(drag?.pan){view.x=drag.viewX+event.clientX-drag.startX;view.y=drag.viewY+event.clientY-drag.startY;}else{hovered=hitNode(event.clientX,event.clientY);canvas.style.cursor=hovered?"pointer":"grab";}});
 canvas.addEventListener("pointerup",event=>{const node=drag?.node;drag=null;canvas.classList.remove("dragging");if(node){selected=node;showDetail(node);}});
-canvas.addEventListener("wheel",event=>{event.preventDefault();const before=world(event.clientX,event.clientY),factor=event.deltaY<0?1.12:.89;view.scale=Math.max(.45,Math.min(3.5,view.scale*factor));const after=world(event.clientX,event.clientY);view.x+=(after.x-before.x)*view.scale;view.y+=(after.y-before.y)*view.scale;},{passive:false});
+canvas.addEventListener("wheel",event=>{event.preventDefault();zoomGraph(event.deltaY<0?1.12:1/1.12,event.clientX,event.clientY);},{passive:false});
+document.getElementById("graph-zoom-in").addEventListener("click",()=>zoomGraph(1.2));
+document.getElementById("graph-zoom-out").addEventListener("click",()=>zoomGraph(1/1.2));
 graphSearch.addEventListener("input",event=>{query=event.target.value.trim().toLowerCase();const match=nodes.find(node=>query&&node.title.toLowerCase().includes(query));if(match){selected=match;showDetail(match);view.x=-match.x*view.scale;view.y=-match.y*view.scale;}});
 graphTopic.addEventListener("change",event=>{topic=event.target.value;selected=null;showDetail(null);});
-document.getElementById("graph-reset").addEventListener("click",()=>{view={x:0,y:0,scale:initialGraphScale};selected=null;query="";topic="all";graphSearch.value="";graphTopic.value="all";showDetail(null);});
+document.getElementById("graph-reset").addEventListener("click",()=>{view={x:0,y:0,scale:initialGraphScale};graphZoom.value=`${Math.round(view.scale*100)}%`;selected=null;query="";topic="all";graphSearch.value="";graphTopic.value="all";showDetail(null);drawGraph();});
 window.addEventListener("resize",resizeGraph);showDetail(null);resizeGraph();simulate();
 </script>
 </body>
