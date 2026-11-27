@@ -604,7 +604,7 @@ HTML_TEMPLATE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>eval-gov-paper Research Signal</title>
+  <title>EVAL-GOV-PAPER RESEARCH SIGNAL</title>
   <style>
     :root { --ink:#17201f; --paper:#f3efe4; --panel:#fffdf6; --line:#c9c1b1; --muted:#706c63; --accent:#e4572e; }
     * { box-sizing:border-box; }
