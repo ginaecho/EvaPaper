@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**November 28, 2026** — Scout Update: 28 papers](#november-28-2026-scout-update)
 - [**November 27, 2026** — Scout Update: 28 papers](#november-27-2026-scout-update-run-3)
 - [**November 27, 2026** — Scout Update: 28 papers](#november-27-2026-scout-update-run-2)
 - [**November 27, 2026** — Scout Update: 29 papers](#november-27-2026-scout-update)
@@ -27,6 +28,52 @@
 
 
 ---
+
+
+---
+
+## November 28, 2026 Scout Update
+
+New papers discovered: **28** across governance layers.
+
+### Layer 0 (Spec-Level) (10 papers)
+
+- **SkillCoach: Self-Evolving Rubrics for Evaluating and Enhancing Agentic Skill-Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.01874)
+- **A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications** (2026) — [DOI](https://doi.org/10.2139/ssrn.6656500)
+- **Governed Agentic Process Automation: A Floor-Safety Guarantee for Compliance-Critical LLM Routing** (2026) — [DOI](https://doi.org/10.3390/a19080627)
+- **Unsupervised Skill Discovery for Agentic Data Analysis** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.06416)
+- **FLEX: Continuous Agent Evolution via Forward Learning from Experience** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.06449)
+- **A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems** (2026) — [DOI](https://doi.org/10.2139/ssrn.6746498)
+- **ExpeL: LLM Agents Are Experiential Learners** (2024) — [DOI](https://doi.org/10.1609/aaai.v38i17.29936)
+- **Contractual Skills: A GovernSpec Design Framework for Enterprise AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.22634)
+- **Cascading automata to improve efficiency of large language models agents with GraphRAG for error analysis** (2026) — [DOI](https://doi.org/10.11591/ijra.v15i1.pp149-161)
+- **Digital Leadership and Agentic AI in Higher Education** (2026) — [DOI](https://doi.org/10.4018/979-8-3373-6650-0.ch016)
+
+### Layer 1 (Runtime-Level) (11 papers)
+
+- **SkillGen: Verified Inference-Time Agent Skill Synthesis** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.10999)
+- **SkillGuard: A Permission-Centric Framework for Agent Skill Security** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.03024)
+- **SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.01311)
+- **PolicyAgent: A Multi-Agent Generative AI Framework for Automated Reasoning Checks and Policy-Constrained Compliance in Financial Services** (2026) — [DOI](https://doi.org/10.1109/ecai69016.2026.11613679)
+- **Governed AI-Assisted Engineering: Graduated Human Oversight for Agentic Code Generation in Regulated Domains** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.22484)
+- **A Survey of Agent Skills: Toward Procedural Infrastructure for LLM Agents** (2026) — [DOI](https://doi.org/10.20944/preprints202605.1276.v1)
+- **OpenSkillEval: Automatically Auditing the Open Skill Ecosystem for LLM Agents** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1554)
+- **The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.07436)
+- **SkillWiki: A Living Knowledge Infrastructure for Agent Skills** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.16523)
+- **SkillGym: Training Skill-Use Agents with Automatic Verifiable Environment Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.37539)
+- **Identity-aware Governance for Autonomous AI Agents: A Framework for Enterprise Authorization, Delegation, and Audit** (2026) — [DOI](https://doi.org/10.2139/ssrn.6439998)
+
+### Layer 2 (Behavioral-Level) (7 papers)
+
+- **Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.02636)
+- **Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.22529)
+- **Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.12851)
+- **Training-Free Group Relative Policy Optimization** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.08191)
+- **SKILL-KD: Contrastive Skill Distillation for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.28048)
+- **OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments** (2024) — [DOI](https://doi.org/10.52202/079017-1650)
+- **Towards a Risk Assessment of Malicious Skill Files in Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.05223)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## November 27, 2026 Scout Update (run 3)
 

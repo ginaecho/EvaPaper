@@ -6,6 +6,40 @@
 
 
 
+
+## 2026-11-28 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 1128)
+1. **SkillGen: Verified Inference-Time Agent Skill Synthesis** — 2026. Score=6.72, Citations=52. URL: https://doi.org/10.48550/arxiv.2605.10999 — **Layer 1 (Runtime-Level)**
+2. **SkillGuard: A Permission-Centric Framework for Agent Skill Security** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.48550/arxiv.2606.03024 — **Layer 1 (Runtime-Level)**
+3. **SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.48550/arxiv.2606.01311 — **Layer 1 (Runtime-Level)**
+4. **Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds** — 2026. Score=6.23, Citations=16. URL: https://doi.org/10.48550/arxiv.2608.02636 — **Layer 2 (Behavioral-Level)**
+5. **PolicyAgent: A Multi-Agent Generative AI Framework for Automated Reasoning Checks and Policy-Constrained Compliance in Financial Services** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.1109/ecai69016.2026.11613679 — **Layer 1 (Runtime-Level)**
+6. **Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.48550/arxiv.2607.22529 — **Layer 2 (Behavioral-Level)**
+7. **SkillCoach: Self-Evolving Rubrics for Evaluating and Enhancing Agentic Skill-Use** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.48550/arxiv.2607.01874 — **Layer 0 (Spec-Level)**
+8. **Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.48550/arxiv.2608.12851 — **Layer 2 (Behavioral-Level)**
+9. **A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.2139/ssrn.6656500 — **Layer 0 (Spec-Level)**
+10. **Governed AI-Assisted Engineering: Graduated Human Oversight for Agentic Code Generation in Regulated Domains** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2606.22484 — **Layer 1 (Runtime-Level)**
+11. **A Survey of Agent Skills: Toward Procedural Infrastructure for LLM Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.20944/preprints202605.1276.v1 — **Layer 1 (Runtime-Level)**
+12. **Governed Agentic Process Automation: A Floor-Safety Guarantee for Compliance-Critical LLM Routing** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.3390/a19080627 — **Layer 0 (Spec-Level)**
+13. **Training-Free Group Relative Policy Optimization** — 2025. Score=5.72, Citations=105. URL: https://doi.org/10.48550/arxiv.2510.08191 — **Layer 2 (Behavioral-Level)**
+14. **OpenSkillEval: Automatically Auditing the Open Skill Ecosystem for LLM Agents** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.18653/2026.findings-emnlp.1554 — **Layer 1 (Runtime-Level)**
+15. **SKILL-KD: Contrastive Skill Distillation for LLM Agents** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2607.28048 — **Layer 2 (Behavioral-Level)**
+16. **The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2607.07436 — **Layer 1 (Runtime-Level)**
+17. **Unsupervised Skill Discovery for Agentic Data Analysis** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2606.06416 — **Layer 0 (Spec-Level)**
+18. **SkillWiki: A Living Knowledge Infrastructure for Agent Skills** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2606.16523 — **Layer 1 (Runtime-Level)**
+19. **FLEX: Continuous Agent Evolution via Forward Learning from Experience** — 2025. Score=5.54, Citations=69. URL: https://doi.org/10.48550/arxiv.2511.06449 — **Layer 0 (Spec-Level)**
+20. **OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments** — 2024. Score=5.51, Citations=2053. URL: https://doi.org/10.52202/079017-1650 — **Layer 2 (Behavioral-Level)**
+21. **A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.2139/ssrn.6746498 — **Layer 0 (Spec-Level)**
+22. **SkillGym: Training Skill-Use Agents with Automatic Verifiable Environment Generation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.37539 — **Layer 1 (Runtime-Level)**
+23. **ExpeL: LLM Agents Are Experiential Learners** — 2024. Score=5.40, Citations=1578. URL: https://doi.org/10.1609/aaai.v38i17.29936 — **Layer 0 (Spec-Level)**
+24. **Identity-aware Governance for Autonomous AI Agents: A Framework for Enterprise Authorization, Delegation, and Audit** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.2139/ssrn.6439998 — **Layer 1 (Runtime-Level)**
+25. **Contractual Skills: A GovernSpec Design Framework for Enterprise AI Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2605.22634 — **Layer 0 (Spec-Level)**
+26. **Towards a Risk Assessment of Malicious Skill Files in Coding Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2608.05223 — **Layer 2 (Behavioral-Level)**
+27. **Cascading automata to improve efficiency of large language models agents with GraphRAG for error analysis** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.11591/ijra.v15i1.pp149-161 — **Layer 0 (Spec-Level)**
+28. **Digital Leadership and Agentic AI in Higher Education** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.4018/979-8-3373-6650-0.ch016 — **Layer 0 (Spec-Level)**
+
 ## 2026-11-27 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

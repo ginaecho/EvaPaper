@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**November 28, 2026** — 28 newly surfaced papers](#november-28-2026-scout-addendum-28-newly-surfaced-papers)
 - [**November 27, 2026** — 28 newly surfaced papers](#november-27-2026-scout-addendum-28-newly-surfaced-papers-run-2)
 - [**November 27, 2026** — 28 newly surfaced papers](#november-27-2026-scout-addendum-28-newly-surfaced-papers)
 - [**November 27, 2026** — 29 newly surfaced papers](#november-27-2026-scout-addendum-29-newly-surfaced-papers)
@@ -22,6 +23,92 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### November 28, 2026 scout addendum: 28 newly surfaced papers
+
+1. **SkillGen: Verified Inference-Time Agent Skill Synthesis** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.10999)
+   - 52 citations | Layer 1 (Runtime-Level)
+
+2. **SkillGuard: A Permission-Centric Framework for Agent Skill Security** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.03024)
+   - 23 citations | Layer 1 (Runtime-Level)
+
+3. **SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.01311)
+   - 17 citations | Layer 1 (Runtime-Level)
+
+4. **Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.02636)
+   - 16 citations | Layer 2 (Behavioral-Level)
+
+5. **PolicyAgent: A Multi-Agent Generative AI Framework for Automated Reasoning Checks and Policy-Constrained Compliance in Financial Services** (2026) — [DOI](https://doi.org/10.1109/ecai69016.2026.11613679)
+   - 14 citations | Layer 1 (Runtime-Level)
+
+6. **Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.22529)
+   - 14 citations | Layer 2 (Behavioral-Level)
+
+7. **SkillCoach: Self-Evolving Rubrics for Evaluating and Enhancing Agentic Skill-Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.01874)
+   - 10 citations | Layer 0 (Spec-Level)
+
+8. **Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.12851)
+   - 10 citations | Layer 2 (Behavioral-Level)
+
+9. **A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications** (2026) — [DOI](https://doi.org/10.2139/ssrn.6656500)
+   - 6 citations | Layer 0 (Spec-Level)
+
+10. **Governed AI-Assisted Engineering: Graduated Human Oversight for Agentic Code Generation in Regulated Domains** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.22484)
+   - 5 citations | Layer 1 (Runtime-Level)
+
+11. **A Survey of Agent Skills: Toward Procedural Infrastructure for LLM Agents** (2026) — [DOI](https://doi.org/10.20944/preprints202605.1276.v1)
+   - 5 citations | Layer 1 (Runtime-Level)
+
+12. **Governed Agentic Process Automation: A Floor-Safety Guarantee for Compliance-Critical LLM Routing** (2026) — [DOI](https://doi.org/10.3390/a19080627)
+   - 5 citations | Layer 0 (Spec-Level)
+
+13. **Training-Free Group Relative Policy Optimization** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.08191)
+   - 105 citations | Layer 2 (Behavioral-Level)
+
+14. **OpenSkillEval: Automatically Auditing the Open Skill Ecosystem for LLM Agents** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1554)
+   - 4 citations | Layer 1 (Runtime-Level)
+
+15. **SKILL-KD: Contrastive Skill Distillation for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.28048)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+16. **The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.07436)
+   - 4 citations | Layer 1 (Runtime-Level)
+
+17. **Unsupervised Skill Discovery for Agentic Data Analysis** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.06416)
+   - 4 citations | Layer 0 (Spec-Level)
+
+18. **SkillWiki: A Living Knowledge Infrastructure for Agent Skills** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.16523)
+   - 3 citations | Layer 1 (Runtime-Level)
+
+19. **FLEX: Continuous Agent Evolution via Forward Learning from Experience** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.06449)
+   - 69 citations | Layer 0 (Spec-Level)
+
+20. **OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments** (2024) — [DOI](https://doi.org/10.52202/079017-1650)
+   - 2053 citations | Layer 2 (Behavioral-Level)
+
+21. **A Survey on Agent Skills for LLMs: A Lifecycle Perspective from Construction to Ecosystems** (2026) — [DOI](https://doi.org/10.2139/ssrn.6746498)
+   - 2 citations | Layer 0 (Spec-Level)
+
+22. **SkillGym: Training Skill-Use Agents with Automatic Verifiable Environment Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.37539)
+   - 2 citations | Layer 1 (Runtime-Level)
+
+23. **ExpeL: LLM Agents Are Experiential Learners** (2024) — [DOI](https://doi.org/10.1609/aaai.v38i17.29936)
+   - 1578 citations | Layer 0 (Spec-Level)
+
+24. **Identity-aware Governance for Autonomous AI Agents: A Framework for Enterprise Authorization, Delegation, and Audit** (2026) — [DOI](https://doi.org/10.2139/ssrn.6439998)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+25. **Contractual Skills: A GovernSpec Design Framework for Enterprise AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.22634)
+   - 1 citations | Layer 0 (Spec-Level)
+
+26. **Towards a Risk Assessment of Malicious Skill Files in Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.05223)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+27. **Cascading automata to improve efficiency of large language models agents with GraphRAG for error analysis** (2026) — [DOI](https://doi.org/10.11591/ijra.v15i1.pp149-161)
+   - 1 citations | Layer 0 (Spec-Level)
+
+28. **Digital Leadership and Agentic AI in Higher Education** (2026) — [DOI](https://doi.org/10.4018/979-8-3373-6650-0.ch016)
+   - 1 citations | Layer 0 (Spec-Level)
 
 ### November 27, 2026 scout addendum: 28 newly surfaced papers (run 2)
 
