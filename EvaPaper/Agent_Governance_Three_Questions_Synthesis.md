@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**November 28, 2026** — Scout Update: 30 papers](#november-28-2026-scout-update-run-2)
 - [**November 28, 2026** — Scout Update: 28 papers](#november-28-2026-scout-update)
 - [**November 27, 2026** — Scout Update: 28 papers](#november-27-2026-scout-update-run-3)
 - [**November 27, 2026** — Scout Update: 28 papers](#november-27-2026-scout-update-run-2)
@@ -31,6 +32,54 @@
 
 
 ---
+
+
+---
+
+## November 28, 2026 Scout Update (run 2)
+
+New papers discovered: **30** across governance layers.
+
+### Layer 0 (Spec-Level) (2 papers)
+
+- **Large language model agent evaluation and benchmarking: a systematic survey, meta-taxonomy, and critical research roadmap** (2026) — [DOI](https://doi.org/10.1007/s10462-026-11678-4)
+- **DeepAnalyze: Agentic Large Language Models for Autonomous Data Science** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.16872)
+
+### Layer 1 (Runtime-Level) (3 papers)
+
+- **From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.04990)
+- **Large Language Models for Constructing and Optimizing Machine Learning Workflows: A Survey** (2026) — [DOI](https://doi.org/10.1145/3773084)
+- **Vision-DeepResearch: Incentivizing DeepResearch Capability in Multimodal Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.22060)
+
+### Layer 2 (Behavioral-Level) (25 papers)
+
+- **Towards a Science of AI Agent Reliability** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.16666)
+- **A Survey on the Optimization of Large Language Model-based Agents** (2026) — [DOI](https://doi.org/10.1145/3789261)
+- **SWE-Perf: Can Language Models Optimize Code Performance on Real-World Repositories?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.12415)
+- **The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems** (2026) — [DOI](https://doi.org/10.1145/3805689.3806728)
+- **Deep FinResearch Bench: Evaluating AI's Ability to Conduct Professional Financial Investment Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.21006)
+- **LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?** (2026) — [DOI](https://doi.org/10.1145/3770855.3817478)
+- **Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.956)
+- **A Survey of Vibe Coding with Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.12399)
+- **AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.22769)
+- **AgentBench: Evaluating LLMs as Agents** (2024) — [DOI](https://doi.org/10.48550/arxiv.2308.03688)
+- **MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.24002)
+- **ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs** (2024) — [DOI](https://doi.org/10.48550/arxiv.2307.16789)
+- **Can LLM Agents Simulate Multi-Turn Human Behavior? Evidence from Real Online Customer Behavior Data** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.2034)
+- **SWE-Bench+: Enhanced Coding Benchmark for LLMs** (2024) — [DOI](https://doi.org/10.48550/arxiv.2410.06992)
+- **MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.15994)
+- **VPI-Bench: Visual Prompt Injection Attacks for Computer-Use Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.02456)
+- **OfficeQA Pro: An Enterprise Benchmark for End-to-End Grounded Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.08655)
+- **TRAJECT-Bench:A Trajectory-Aware Benchmark for Evaluating Agentic Tool Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.04550)
+- **DeepResearchGym: A Free, Transparent, and Reproducible Evaluation Sandbox for Deep Research** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.19253)
+- **ForesightSafety-SAGE: A Fully Automated Scenario Generation and Safety Evaluation Framework for LLM Agents** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.277)
+- **Counsel: A Meta-Evaluation Dataset for Agentic Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.21627)
+- **KramaBench: A Benchmark for AI Systems on Data-to-Insight Pipelines over Data Lakes** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.06541)
+- **Spectrum-Based Failure Attribution for Multi-agent Systems** (2026) — [DOI](https://doi.org/10.1145/3797113)
+- **MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.04405)
+- **Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.13602)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## November 28, 2026 Scout Update
 
