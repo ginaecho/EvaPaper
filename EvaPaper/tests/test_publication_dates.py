@@ -109,6 +109,11 @@ class DashboardTests(unittest.TestCase):
         self.assertEqual(sum(row["papers"] for row in rows.values()), len(papers))
         self.assertIn('id="matrix"', HTML_TEMPLATE)
 
+    def test_summary_panels_link_to_the_inventory(self):
+        for marker in ('class="layer" data-layer=', 'class="trend-hit" data-topic=', 'class="signal" data-topic='):
+            self.assertIn(marker, HTML_TEMPLATE)
+        self.assertIn('["legend","trend","signals"].forEach', HTML_TEMPLATE)
+
     def test_inventory_has_filters_ranking_and_a_single_heading(self):
         self.assertNotIn("Evidence ledger", HTML_TEMPLATE)
         for control in ("inv-topic", "inv-layer", "inv-found", "inv-published", "inv-sort"):

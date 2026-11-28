@@ -32,10 +32,19 @@
     svg { width:100%; height:auto; overflow:visible; }
     .axis { stroke:#bcb4a4; stroke-width:1; }
     .chart-label { fill:#706c63; font-size:11px; }
-    .trend-line { fill:none; stroke-width:3; vector-effect:non-scaling-stroke; }
+    .legend button { border:0; background:none; padding:0; color:inherit; font:inherit; cursor:pointer; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+    .legend button::before { content:""; display:inline-block; width:9px; height:9px; margin-right:6px; background:var(--c); }
+    .trend-line { fill:none; stroke-width:3; vector-effect:non-scaling-stroke; pointer-events:none; }
+    .trend-hit { fill:none; stroke:transparent; stroke-width:16; vector-effect:non-scaling-stroke; pointer-events:stroke; cursor:pointer; }
+    .trend-hit:hover + .trend-line { stroke-width:6; }
     .run-dot { stroke:var(--panel); stroke-width:2; }
     .layers { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; align-items:end; min-height:250px; }
     .layer { display:flex; flex-direction:column; justify-content:flex-end; min-width:0; }
+    button.layer { border:0; background:none; padding:0; color:inherit; font:inherit; text-align:left; cursor:pointer; }
+    button.layer:hover .layer-bar,button.layer:focus-visible .layer-bar { background:var(--accent); }
+    button.layer strong { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+    button.signal { align-self:start; border-width:5px 0 0; border-style:solid; border-color:var(--c); background:none; color:inherit; font:inherit; text-align:left; cursor:pointer; }
+    button.signal b { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
     .layer-bar { height:var(--h); min-height:8px; background:var(--ink); position:relative; }
     .layer-bar b { position:absolute; top:-28px; font:700 20px Georgia,serif; }
     .layer small { margin-top:8px; color:var(--muted); }
@@ -169,9 +178,9 @@
   <section class="metrics" id="metrics"></section>
   <section class="grid">
     <article class="panel"><div class="eyebrow">Distribution</div><h2>What the corpus studies</h2><div id="topic-mix"></div><p class="topic-hint">Select a topic to list its papers in the paper inventory.</p></article>
-    <article class="panel"><div class="eyebrow">Momentum</div><h2>Cumulative topic growth</h2><div class="legend" id="legend"></div><svg id="trend" viewBox="0 0 820 330" role="img" aria-label="Cumulative paper topics over scout runs"></svg></article>
-    <article class="panel"><div class="eyebrow">Coverage</div><h2>Governance layers</h2><div class="layers" id="layers"></div><p class="method">Multi-layer papers count in every applicable layer.</p></article>
-    <article class="panel"><div class="eyebrow">Last three scout windows</div><h2>Topics gaining attention</h2><div class="signals" id="signals"></div><p class="method">Momentum is based on discovery dates, not publication dates.</p></article>
+    <article class="panel"><div class="eyebrow">Momentum</div><h2>Cumulative topic growth</h2><div class="legend" id="legend"></div><svg id="trend" viewBox="0 0 820 330" role="img" aria-label="Cumulative paper topics over scout runs"></svg><p class="method">Select a topic in the legend, or its line, to list its papers in the paper inventory.</p></article>
+    <article class="panel"><div class="eyebrow">Coverage</div><h2>Governance layers</h2><div class="layers" id="layers"></div><p class="method">Multi-layer papers count in every applicable layer. Select a layer to list its papers in the paper inventory.</p></article>
+    <article class="panel"><div class="eyebrow">Last three scout windows</div><h2>Topics gaining attention</h2><div class="signals" id="signals"></div><p class="method">Momentum is based on discovery dates, not publication dates. Select a topic to list its papers.</p></article>
     <article class="panel wide" id="matrix-panel"><div class="eyebrow">Cross-section</div><h2>Topics by governance layer</h2>
       <div class="table-wrap"><table class="matrix"><thead><tr><th>Topic</th><th>L0<small>Spec</small></th><th>L1<small>Runtime</small></th><th>L2<small>Behavior</small></th><th>L3<small>Ecosystem</small></th><th>No layer</th><th>Papers</th></tr></thead><tbody id="matrix"></tbody><tfoot id="matrix-total"></tfoot></table></div>
       <p class="method">Each cell counts the papers of that topic tagged with that layer; shading and the percentage show the share of the topic's papers. A paper tagged with several layers is counted in each, so a row can sum to more than its paper count. Select a cell to list those papers in the paper inventory.</p>
@@ -227,17 +236,17 @@ document.getElementById("metrics").innerHTML=[
   ["Largest topic",leaders[0]?.label||"—"]
 ].map(([label,value])=>`<div class="metric"><span class="eyebrow">${label}</span><b>${value}</b></div>`).join("");
 document.getElementById("topic-mix").innerHTML=data.topic_mix.map(t=>`<button type="button" class="topic-row" data-topic="${t.id}" aria-label="Show ${t.count} ${t.label} papers in the paper inventory"><span>${t.label}</span><span class="bar"><i style="--w:${pct(t.ratio)};--c:${t.color}"></i></span><span class="ratio">${pct(t.ratio)}</span></button>`).join("");
-document.getElementById("legend").innerHTML=data.topic_mix.map(t=>`<span style="--c:${t.color}">${t.label}</span>`).join("");
+document.getElementById("legend").innerHTML=data.topic_mix.map(t=>`<button type="button" data-topic="${t.id}" style="--c:${t.color}" aria-label="Show ${t.count} ${t.label} papers in the paper inventory">${t.label}</button>`).join("");
 const svg=document.getElementById("trend"), W=820,H=330,pad={l:42,r:16,t:12,b:40}, runs=data.runs, max=Math.max(1,...runs.flatMap(r=>Object.values(r.cumulative_topics)));
 const x=i=>pad.l+(runs.length===1?0:i*(W-pad.l-pad.r)/(runs.length-1)), y=v=>H-pad.b-v*(H-pad.t-pad.b)/max;
 let chart=`<line class="axis" x1="${pad.l}" y1="${H-pad.b}" x2="${W-pad.r}" y2="${H-pad.b}"/>`;
 for(let i=0;i<=4;i++){const v=Math.round(max*i/4);chart+=`<line class="axis" opacity=".35" x1="${pad.l}" y1="${y(v)}" x2="${W-pad.r}" y2="${y(v)}"/><text class="chart-label" x="4" y="${y(v)+4}">${v}</text>`;}
 runs.forEach((r,i)=>{if(i===0||i===runs.length-1||i%2===0)chart+=`<text class="chart-label" text-anchor="middle" x="${x(i)}" y="${H-12}">${r.date.slice(5)}</text>`;});
-data.topic_mix.forEach(t=>{const pts=runs.map((r,i)=>`${x(i)},${y(r.cumulative_topics[t.id])}`).join(" ");chart+=`<polyline class="trend-line" stroke="${t.color}" points="${pts}"/>`;});
+data.topic_mix.forEach(t=>{const pts=runs.map((r,i)=>`${x(i)},${y(r.cumulative_topics[t.id])}`).join(" ");chart+=`<polyline class="trend-hit" data-topic="${t.id}" points="${pts}"><title>${t.label}: ${t.count} papers. Select to list them.</title></polyline><polyline class="trend-line" stroke="${t.color}" points="${pts}"/>`;});
 svg.innerHTML=chart;
 const layerMax=Math.max(1,...data.layer_mix.map(x=>x.count));
-document.getElementById("layers").innerHTML=data.layer_mix.map(x=>`<div class="layer"><div class="layer-bar" style="--h:${Math.max(8,x.count/layerMax*190)}px"><b>${x.count}</b></div><small>Layer ${x.layer}<br><strong>${x.label}</strong></small></div>`).join("");
-document.getElementById("signals").innerHTML=data.trending_topics.map(t=>`<div class="signal" style="--c:${t.color}"><strong>${t.recent_count}</strong><b>${t.label}</b><span>${t.total_count} total</span></div>`).join("");
+document.getElementById("layers").innerHTML=data.layer_mix.map(x=>`<button type="button" class="layer" data-layer="${x.layer}" aria-label="Show ${x.count} Layer ${x.layer} ${x.label} papers in the paper inventory"><div class="layer-bar" style="--h:${Math.max(8,x.count/layerMax*190)}px"><b>${x.count}</b></div><small>Layer ${x.layer}<br><strong>${x.label}</strong></small></button>`).join("");
+document.getElementById("signals").innerHTML=data.trending_topics.map(t=>`<button type="button" class="signal" data-topic="${t.id}" style="--c:${t.color}"><strong>${t.recent_count}</strong><b>${t.label}</b><span>${t.total_count} total</span></button>`).join("");
 const opportunityData=data.research_opportunities;
 function evidenceSource(source){
   const isLink=source.startsWith("https://")||source.startsWith("http://"),element=document.createElement(isLink?"a":"span");
@@ -299,6 +308,8 @@ const layerNames=data.layer_mix.map(x=>`Layer ${x.layer} ${x.label}`);
 document.getElementById("matrix").innerHTML=data.topic_layer_matrix.map(row=>`<tr><td><button type="button" class="matrix-topic" data-topic="${row.topic}" data-layer="all"><i style="--c:${row.color}"></i>${row.label}</button></td>${row.layers.map((count,layer)=>matrixCell(row,count,String(layer),layerNames[layer])).join("")}${matrixCell(row,row.no_layer,"none","no layer")}<td>${row.papers}</td></tr>`).join("");
 document.getElementById("matrix-total").innerHTML=`<tr><td>All topics</td>${[0,1,2,3].map(layer=>`<td>${data.topic_layer_matrix.reduce((sum,row)=>sum+row.layers[layer],0)}</td>`).join("")}<td>${data.topic_layer_matrix.reduce((sum,row)=>sum+row.no_layer,0)}</td><td>${data.paper_count}</td></tr>`;
 document.getElementById("matrix").addEventListener("click",event=>{const cell=event.target.closest("[data-topic]");if(cell)showCell(cell.dataset.topic,cell.dataset.layer);});
+["legend","trend","signals"].forEach(id=>document.getElementById(id).addEventListener("click",event=>{const target=event.target.closest("[data-topic]");if(target)showCell(target.dataset.topic,"all");}));
+document.getElementById("layers").addEventListener("click",event=>{const target=event.target.closest("[data-layer]");if(target)showCell("all",target.dataset.layer);});
 document.getElementById("method").textContent=`${data.methodology.ratio} ${data.methodology.layers} ${data.methodology.trend} ${data.methodology.matrix} ${data.methodology.published} ${data.methodology.graph}`;
 
 const wiki=data.knowledge_wiki,wikiNav=document.getElementById("wiki-nav"),wikiPage=document.getElementById("wiki-page"),wikiSearch=document.getElementById("wiki-search");

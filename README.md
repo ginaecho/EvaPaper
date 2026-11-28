@@ -103,7 +103,8 @@ neither (standards, products, repositories) show a dash. The paper inventory on
 the dashboard can be filtered and ranked by topic, layer, found date and
 published date, and selecting a topic in the distribution panel lists its papers. The "Topics by
 governance layer" matrix counts papers per topic and layer; selecting a cell
-lists those papers in the inventory.
+lists those papers in the inventory. The governance layer bars, the growth
+chart legend and lines, and the trending topics link to the inventory the same way.
 
 No person reviews the analysis before it is published, and the model reads no
 full text; the dashboard states both. To refresh by hand, from `EvaPaper/`:
