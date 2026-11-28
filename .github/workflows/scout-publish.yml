@@ -54,6 +54,9 @@ jobs:
             echo "::warning::CLAUDE_CODE_OAUTH_TOKEN is not set, so the gap analysis was not refreshed."
             exit 0
           fi
+          # A token pasted from a wrapped terminal line can carry line breaks.
+          CLAUDE_CODE_OAUTH_TOKEN="$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')"
+          export CLAUDE_CODE_OAUTH_TOKEN
           curl -fsSL https://claude.ai/install.sh | bash
           export PATH="$HOME/.local/bin:$PATH"
           python scripts/gap_analysis.py
