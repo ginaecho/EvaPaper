@@ -74,9 +74,23 @@ TOPICS = {
             "alignment", "owasp", "nist", "continuous assurance",
         ),
     },
+    "unclassified": {
+        "label": "Unclassified",
+        "color": "#b8b2a4",
+        "keywords": (),
+    },
+    "out_of_scope": {
+        "label": "Out of scope",
+        "color": "#8c8577",
+        "keywords": (),
+    },
 }
 
-TOPIC_PRECEDENCE = (
+UNCLASSIFIED = "unclassified"
+OUT_OF_SCOPE = "out_of_scope"
+# Shown only when at least one paper falls in them.
+FALLBACK_TOPICS = (UNCLASSIFIED, OUT_OF_SCOPE)
+RESEARCH_TOPICS = (
     "specification",
     "supply_chain",
     "identity",
@@ -85,6 +99,7 @@ TOPIC_PRECEDENCE = (
     "runtime",
     "policy",
 )
+TOPIC_PRECEDENCE = (*RESEARCH_TOPICS, *FALLBACK_TOPICS)
 
 TOPIC_OVERRIDES = {
     "BeSafe-Bench (BSB)": "evaluation",
@@ -227,7 +242,20 @@ def classify_topic(record: PaperRecord) -> str:
         topic: sum(text.count(keyword) for keyword in config["keywords"])
         for topic, config in TOPICS.items()
     }
-    return max(TOPIC_PRECEDENCE, key=lambda topic: (scores[topic], -TOPIC_PRECEDENCE.index(topic)))
+    if not any(scores.values()):
+        return UNCLASSIFIED
+    return max(RESEARCH_TOPICS, key=lambda topic: (scores[topic], -RESEARCH_TOPICS.index(topic)))
+
+
+def load_classifications(path: Path) -> dict[str, dict]:
+    """Per-paper topic and layer assignments written by ``classify_papers.py``."""
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8")).get("papers", {})
+
+
+def visible_topics(counts: Counter[str]) -> tuple[str, ...]:
+    return tuple(topic for topic in TOPIC_PRECEDENCE if topic in RESEARCH_TOPICS or counts[topic])
 
 
 def parse_layers(record: PaperRecord) -> tuple[int, ...]:
@@ -251,7 +279,12 @@ def extract_terms(record: PaperRecord, limit: int = 24) -> tuple[str, ...]:
     return tuple(ranked[:limit])
 
 
-def collect_papers(report_path: Path, log_path: Path) -> list[DashboardPaper]:
+def collect_papers(
+    report_path: Path,
+    log_path: Path,
+    classifications_path: Path = DEFAULT_WORKSPACE.paper_classifications,
+) -> list[DashboardPaper]:
+    classifications = load_classifications(classifications_path)
     title_dates, id_dates = _extract_discovery_dates(log_path, report_path)
     report_records = parse_report(report_path)
     log_records = parse_scout_log(log_path, starting_ordinal=len(report_records) + 100)
@@ -268,14 +301,19 @@ def collect_papers(report_path: Path, log_path: Path) -> list[DashboardPaper]:
     papers = []
     for identifier, record in records.items():
         normalized_title = _normalize_title(record.title)
+        assigned = classifications.get(identifier)
+        if record.title in TOPIC_OVERRIDES or not assigned:
+            topic, layers = classify_topic(record), parse_layers(record)
+        else:
+            topic, layers = assigned["topic"], tuple(assigned["layers"])
         papers.append(
             DashboardPaper(
                 paper_id=identifier,
                 title=record.title,
                 url=record.url,
                 discovered=id_dates.get(identifier, title_dates.get(normalized_title, fallback)),
-                topic=classify_topic(record),
-                layers=parse_layers(record),
+                topic=topic,
+                layers=layers,
                 terms=extract_terms(record),
                 summary=record.fields.get("abstract", ""),
                 relevance=record.fields.get("relevance", ""),
@@ -298,7 +336,7 @@ def _topic_payload(counter: Counter[str], total: int) -> list[dict]:
             "count": counter[topic],
             "ratio": counter[topic] / total if total else 0,
         }
-        for topic in TOPIC_PRECEDENCE
+        for topic in visible_topics(counter)
     ]
 
 
@@ -393,6 +431,7 @@ def build_association_graph(papers: Iterable[DashboardPaper], neighbors: int = 3
 
 def build_knowledge_wiki(papers: Iterable[DashboardPaper], graph: dict) -> dict:
     papers = list(papers)
+    shown_topics = visible_topics(Counter(paper.topic for paper in papers))
     edges_by_id: dict[str, list[dict]] = defaultdict(list)
     node_by_id = {node["id"]: node for node in graph["nodes"]}
     for edge in graph["edges"]:
@@ -411,13 +450,13 @@ def build_knowledge_wiki(papers: Iterable[DashboardPaper], graph: dict) -> dict:
                 "Use topic and layer pages to browse the corpus, then follow explicit "
                 "related-paper links to inspect local research trails."
             ),
-            "links": [f"topic:{topic}" for topic in TOPIC_PRECEDENCE]
+            "links": [f"topic:{topic}" for topic in shown_topics]
             + [f"layer:{layer}" for layer in range(4)],
             "provenance": "Generated from the report, scout log, and dashboard taxonomy.",
         }
     ]
 
-    for topic in TOPIC_PRECEDENCE:
+    for topic in shown_topics:
         members = [paper for paper in papers if paper.topic == topic]
         pages.append(
             {
@@ -502,8 +541,10 @@ def build_dashboard_data(
     papers: Iterable[DashboardPaper],
     research_opportunities: dict | None = None,
     publication_dates: dict[str, dict] | None = None,
+    classifications: dict[str, dict] | None = None,
 ) -> dict:
     publication_dates = publication_dates or {}
+    classifications = classifications or {}
     papers = list(papers)
     topic_counts = Counter(paper.topic for paper in papers)
     layer_counts = Counter(layer for paper in papers for layer in paper.layers)
@@ -519,7 +560,7 @@ def build_dashboard_data(
         run_counts = Counter(paper.topic for paper in run_papers)
         cumulative += len(run_papers)
         current_counts = previous_counts + run_counts
-        leader = max(TOPIC_PRECEDENCE, key=lambda topic: (run_counts[topic], -TOPIC_PRECEDENCE.index(topic)))
+        leader = max(RESEARCH_TOPICS, key=lambda topic: (run_counts[topic], -RESEARCH_TOPICS.index(topic)))
         runs.append(
             {
                 "date": run_date.isoformat(),
@@ -538,7 +579,7 @@ def build_dashboard_data(
         paper.topic for paper in papers if paper.discovered.isoformat() >= recent_cutoff
     )
     trending = sorted(
-        TOPIC_PRECEDENCE,
+        RESEARCH_TOPICS,
         key=lambda topic: (recent_counts[topic], topic_counts[topic]),
         reverse=True,
     )[:3]
@@ -601,7 +642,7 @@ def build_dashboard_data(
                 ],
                 "no_layer": sum(1 for paper in papers if paper.topic == topic and not paper.layers),
             }
-            for topic in TOPIC_PRECEDENCE
+            for topic in visible_topics(topic_counts)
         ],
         "runs": runs,
         "trending_topics": [
@@ -640,11 +681,24 @@ def build_dashboard_data(
                 "layers": list(paper.layers),
                 "published": publication_dates.get(paper.paper_id, {}).get("date"),
                 "published_source": publication_dates.get(paper.paper_id, {}).get("source"),
+                "classified_by": (
+                    "manual" if paper.title in TOPIC_OVERRIDES
+                    else "llm" if paper.paper_id in classifications else "keywords"
+                ),
+                "rationale": (
+                    "" if paper.title in TOPIC_OVERRIDES
+                    else classifications.get(paper.paper_id, {}).get("rationale", "")
+                ),
             }
             for paper in papers
         ],
         "methodology": {
-            "ratio": "Each paper receives one primary topic so topic ratios sum to 100%.",
+            "ratio": (
+                "Each paper receives one primary topic so topic ratios sum to 100%. Topics and layers are "
+                "assigned per paper by an LLM classifier from the title and abstract; a paper it has not "
+                "yet seen falls back to keyword matching and is Unclassified when nothing matches. Papers "
+                "the classifier judged outside agent governance and evaluation are listed as Out of scope."
+            ),
             "layers": "Layer counts are multi-label and may exceed the total paper count.",
             "trend": "Trend lines use discovery dates from scout runs, not publication dates.",
             "matrix": (
@@ -883,7 +937,7 @@ HTML_TEMPLATE = """<!doctype html>
         <button id="inv-reset" type="button">Reset</button>
         <span class="inventory-count" id="inv-count" aria-live="polite"></span>
       </div>
-      <div class="table-wrap"><table><thead><tr><th data-sort="discovered"><button type="button">Found</button></th><th data-sort="published"><button type="button">Published</button></th><th>Paper</th><th data-sort="topic"><button type="button">Primary topic</button></th><th data-sort="layers"><button type="button">Layers</button></th></tr></thead><tbody id="papers"></tbody></table></div><p class="method" id="method"></p></article>
+      <div class="table-wrap"><table><thead><tr><th data-sort="discovered"><button type="button">Found</button></th><th data-sort="published"><button type="button">Published</button></th><th>Paper</th><th data-sort="topic"><button type="button">Primary topic</button></th><th data-sort="layers"><button type="button">Layers</button></th></tr></thead><tbody id="papers"></tbody></table></div><p class="method">Hover over a topic tag to see why the paper was assigned to it.</p><p class="method" id="method"></p></article>
   </section>
 </main>
 <script id="dashboard-data" type="application/json">__DATA__</script>
@@ -931,6 +985,8 @@ inv.found.innerHTML+=[...new Set(data.papers.map(p=>p.discovered))].sort().rever
 inv.published.innerHTML+=[...new Set(data.papers.filter(p=>p.published).map(p=>p.published.slice(0,4)))].sort().reverse().map(y=>`<option value="${y}">${y}</option>`).join("")+(data.papers.some(p=>!p.published)?`<option value="unknown">Unknown</option>`:"");
 const layerKey=p=>p.layers.length?Math.min(...p.layers)*10+p.layers.length:null;
 const sortValue={discovered:p=>p.discovered,published:p=>p.published,topic:p=>p.topic_label,layers:layerKey};
+const esc=text=>String(text).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const whyTopic=p=>p.classified_by==="llm"?`Assigned by the classifier: ${p.rationale}`:p.classified_by==="manual"?"Topic set by hand.":"Assigned by keyword matching; not yet reviewed by the classifier.";
 function inventoryRows(){
   const [field,direction]=inv.sort.value.split(":"),sign=direction==="asc"?1:-1,value=sortValue[field];
   return data.papers.filter(p=>
@@ -947,7 +1003,7 @@ function inventoryRows(){
 }
 function renderInventory(){
   const rows=inventoryRows(),[field,direction]=inv.sort.value.split(":");
-  document.getElementById("papers").innerHTML=rows.map(p=>`<tr><td class="date">${p.discovered}</td><td class="date">${p.published||"—"}</td><td>${p.url?`<a href="${p.url}">${p.title}</a>`:p.title}</td><td><button type="button" class="pill" data-topic="${p.topic}" style="color:${topicById[p.topic].color}">${p.topic_label}</button></td><td>${p.layers.length?p.layers.map(x=>`L${x}`).join(" · "):"—"}</td></tr>`).join("")||`<tr><td colspan="5">No papers match these filters.</td></tr>`;
+  document.getElementById("papers").innerHTML=rows.map(p=>`<tr><td class="date">${p.discovered}</td><td class="date">${p.published||"—"}</td><td>${p.url?`<a href="${p.url}">${p.title}</a>`:p.title}</td><td><button type="button" class="pill" data-topic="${p.topic}" style="color:${topicById[p.topic].color}" title="${esc(whyTopic(p))}">${p.topic_label}</button></td><td>${p.layers.length?p.layers.map(x=>`L${x}`).join(" · "):"—"}</td></tr>`).join("")||`<tr><td colspan="5">No papers match these filters.</td></tr>`;
   document.getElementById("inv-count").textContent=`Showing ${rows.length} of ${data.papers.length} papers`;
   document.querySelectorAll("#inventory th[data-sort]").forEach(th=>{if(th.dataset.sort===field)th.setAttribute("aria-sort",direction==="asc"?"ascending":"descending");else th.removeAttribute("aria-sort");});
 }
@@ -1123,7 +1179,10 @@ def write_dashboard(
     publication_dates = {}
     if publication_dates_path.exists():
         publication_dates = json.loads(publication_dates_path.read_text(encoding="utf-8")).get("dates", {})
-    data = build_dashboard_data(collect_papers(report_path, log_path), opportunities, publication_dates)
+    data = build_dashboard_data(
+        collect_papers(report_path, log_path), opportunities, publication_dates,
+        load_classifications(DEFAULT_WORKSPACE.paper_classifications),
+    )
     data_path.parent.mkdir(parents=True, exist_ok=True)
     data_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
     html_path.write_text(render_dashboard(data), encoding="utf-8")

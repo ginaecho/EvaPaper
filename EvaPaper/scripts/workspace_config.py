@@ -26,6 +26,8 @@ class WorkspaceConfig:
     dashboard_html: Path = ROOT / "governance-dashboard.html"
     research_opportunities: Path = DATA_DIR / "research_opportunities.json"
     publication_dates: Path = DATA_DIR / "publication_dates.json"
+    paper_abstracts: Path = DATA_DIR / "paper_abstracts.json"
+    paper_classifications: Path = DATA_DIR / "paper_classifications.json"
     team_dir: Path = DATA_DIR / "agent_team"
     run_costs: Path = DATA_DIR / "run_costs.json"
 

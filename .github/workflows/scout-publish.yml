@@ -41,9 +41,14 @@ jobs:
           SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/daily_scout.py --from-year "$(($(date -u +%Y) - 1))"
-      - name: Refresh gap analysis with Claude
+      - name: Fetch paper dates and abstracts
+        working-directory: EvaPaper
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/paper_metadata.py
+      - name: Classify papers and refresh gap analysis with Claude
         # Runs on a Claude subscription through the Claude Code CLI. A failure
-        # here keeps the previous analysis (shown as outdated) and still publishes.
+        # here keeps the previous classifications and analysis and still publishes.
         if: github.event_name != 'push'
         continue-on-error: true
         working-directory: EvaPaper
@@ -51,7 +56,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
-            echo "::warning::CLAUDE_CODE_OAUTH_TOKEN is not set, so the gap analysis was not refreshed."
+            echo "::warning::CLAUDE_CODE_OAUTH_TOKEN is not set, so papers were not classified and the gap analysis was not refreshed."
             exit 0
           fi
           # A token pasted from a wrapped terminal line can carry line breaks.
@@ -59,14 +64,14 @@ jobs:
           export CLAUDE_CODE_OAUTH_TOKEN
           curl -fsSL https://claude.ai/install.sh | bash
           export PATH="$HOME/.local/bin:$PATH"
-          python scripts/gap_analysis.py
+          status=0
+          python scripts/classify_papers.py || status=1
+          python scripts/gap_analysis.py || status=1
+          exit "$status"
       - name: Rebuild corpus and dashboard
         working-directory: EvaPaper
-        env:
-          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
           python scripts/paper_corpus.py
-          python scripts/publication_dates.py
           python scripts/governance_dashboard.py
           python scripts/build_site.py
       - name: Archive updated findings
@@ -76,6 +81,7 @@ jobs:
           git add EvaPaper/data/daily_scouts EvaPaper/data/seen_papers.json \
             EvaPaper/data/paper_corpus.json EvaPaper/data/governance_dashboard.json \
             EvaPaper/data/research_opportunities.json EvaPaper/data/publication_dates.json \
+            EvaPaper/data/paper_abstracts.json EvaPaper/data/paper_classifications.json \
             EvaPaper/memory/agent_governance_scout_log.md \
             EvaPaper/AI_Agent_Governance_Three_Layer_Stack_and_Papers.md \
             EvaPaper/Agent_Governance_Three_Questions_Synthesis.md \

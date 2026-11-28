@@ -4,154 +4,84 @@
   "corpus_snapshot": {
     "source_record_count": 311,
     "academic_paper_count": 238,
-    "scope_note": "Automated review of all 264 deduplicated dashboard entries through the 2026-11-28 scout, using their titles, stored summaries, and topic and layer assignments, plus abstracts for 74 entries. 238 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments are keyword-derived and imperfect. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scope_note": "Automated review of the 225 in-scope entries among 264 deduplicated dashboard entries through the 2026-11-28 scout (39 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 196 entries. 238 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
     "scout_run_count": 14,
     "latest_scout": "2026-11-28",
     "graph_nodes": 264,
-    "graph_edges": 648,
-    "corpus_fingerprint": "3166af67d47771f086308b5ef4414976fea90de0e51d0a4e9152de60755909c2"
+    "graph_edges": 635,
+    "corpus_fingerprint": "09aaf461f224dd90ba087ba9b7103c43af4b93e969336f7677bf95130b414026"
   },
-  "summary": "The 264-entry corpus is still built around skills. The 57 entries added on 2026-11-28 mostly concern self-evolving skills, benchmarks and judges, and many of them have only a title and score. The figures the previous review quoted for those entries cannot be checked against this snapshot, so the rankings below lean on older stored summaries and on the few new abstracts. The strongest openings are auditing the judges that gate self-evolving skill libraries, testing skill defenses together on one attack set, checking whether agent safety benchmark scores are valid, and a new benchmark for end-to-end execution provenance, which absorbs the earlier composition gap.",
+  "summary": "The corpus is still organized around agent skills. Most of the 57 entries added on 2026-11-28 cover self-evolving skills, skill attacks, and benchmarks or judges, and unlike the last review most of them now have abstracts attached. Those abstracts sharpen the picture. Each skill defense still reports results on its own data, and adaptive attackers get past the strongest public auditor. Gate audits for self-evolving skills now exist, but only under synthetic noise. Benchmark-exploit audits have reached coding and web benchmarks but not judge-scored safety benchmarks. Several dashboard counts quoted last time were wrong and are corrected here: coordination has 6 entries, not 12, and layer 3 has 53, not 16.",
   "opportunities": [
     {
       "rank": 1,
-      "title": "Auditing the judges and checkers that gate self-evolving skill libraries",
+      "title": "Skill-layer defense in depth against adaptive attackers on a shared corpus",
       "gap_type": "evidence_gap",
-      "priority_score": 89,
+      "priority_score": 86,
       "confidence": "medium",
-      "scope": "Measure false-pass rates and adversarial robustness of the judges, rubrics and checkers that decide which agent-written skills are kept, retrieved or retired. Then test whether marketplace vetting tools (behavioral integrity checks, fingerprints) catch what those gates miss.",
-      "why_missing": "Kept as rank 1, with the evidence revised. The new self-evolution entries are title-only here, so their figures from the last review cannot be checked in this snapshot. Abstracts that are attached show skills evolving and being injected without any reported gate audit, and show that agentic LLM judges are only partly reliable.",
+      "scope": "Run static scanners, LLM-judge vetting, behavioral-integrity checks, fingerprints and runtime skill permissions, alone and stacked, against one shared malicious-skill corpus. Include feedback-driven adaptive rewrites. Report residual attack success and benign utility for each configuration.",
+      "why_missing": "Moved up from rank 2. New abstracts show high exploitation of coding agents through skill files, and permission control leaving about 20% attack success. Proteus shows adaptive rewrites getting past public auditors. Every defense is still scored on its own dataset. The one partial exception is a 906-skill benchmark that two entries share.",
       "evidence": [
         {
-          "observation": "Title-only new entry. The title says a biased judge silently disables skill retirement in self-evolving agents.",
-          "source": "https://doi.org/10.48550/arxiv.2607.07436"
+          "observation": "Gemini CLI was exploited in 95.5–96.1% of runs and Qwen Code in 71.6–74.0%, using 2,826 synthesized malicious skills. Explicit safety recognition occurred in only 1.99% of runs.",
+          "source": "https://doi.org/10.48550/arxiv.2608.05223"
         },
         {
-          "observation": "Counsel's strongest open-weight judge agrees with humans about 88% of the time on error location and about 65% on reasoning in agentic trajectories.",
-          "source": "https://doi.org/10.48550/arxiv.2606.21627"
+          "observation": "SkillGuard lowers attack success on contextual injections from 35.3% to 20.7%. It is evaluated only on SkillInject.",
+          "source": "https://doi.org/10.48550/arxiv.2606.03024"
         },
         {
-          "observation": "The SoK abstract reports benchmark evidence that curated skills raise success while self-generated skills may degrade it. It also cites roughly 1,200 malicious marketplace skills.",
-          "source": "https://doi.org/10.48550/arxiv.2602.20867"
+          "observation": "Proteus's adaptive variants get past SkillVetter at ≥93%. AI-Infra-Guard, the strongest public auditor it tested, still admits up to 41.3% joint success.",
+          "source": "https://arxiv.org/abs/2605.11891"
         },
         {
-          "observation": "AutoSkill's abstract describes continual skill self-evolution and dynamic injection of skills into requests. It mentions no vetting step.",
-          "source": "https://doi.org/10.48550/arxiv.2603.01145"
-        },
-        {
-          "observation": "Closing the Feedback Loop's summary argues that existing methods underinvest in insight governance. Without a curation loop, accumulated experience degraded performance below the zero-shot baseline.",
-          "source": "https://arxiv.org/abs/2606.17591"
-        }
-      ],
-      "llm_reasoning": "Every self-evolution safeguard comes down to a classifier deciding whether to keep a skill. Judges that agree with humans only about 65% of the time on reasoning could pass unsafe skills without anyone noticing. A concrete experiment: plant known-unsafe and tampered skills into evolution loops, measure each gate's false-pass rate, then add BIV-style or fingerprint checks at write time and measure the difference.",
-      "uncertainty": "The full texts of the title-only entries (Blind Curator, Practice Makes Unsafe, SkillCAT) may already report gate error rates. Counsel's judges were tested on tau-bench and DA-Code, not on skill curation. Most entries were reviewed from abstracts or stored summaries only, and several only from titles.",
-      "coverage_check": {
-        "query_terms": [
-          "self-evolving skill",
-          "skill misevolution",
-          "biased judge",
-          "skill retirement",
-          "rubric",
-          "meta-evaluation",
-          "insight governance"
-        ],
-        "matched_titles": [
-          "The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents",
-          "Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents",
-          "Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds",
-          "SkillCoach: Self-Evolving Rubrics for Evaluating and Enhancing Agentic Skill-Use",
-          "Counsel: A Meta-Evaluation Dataset for Agentic Tasks",
-          "SoK: Agentic Skills -- Beyond Tool Use in LLM Agents",
-          "AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution",
-          "Closing the Feedback Loop: From Experience Extraction to Insight Governance in Verbal Reinforcement Learning",
-          "Experience Makes Skillful: Enabling Generalizable Medical Agent Reasoning via Self-Evolving Skill Memory",
-          "BIV / Behavioral Integrity Verification"
-        ],
-        "interpretation": "The topic is heavily represented. The abstracts we can see do not show anyone measuring the error rate of the gates themselves, or running marketplace vetting on evolved skills. Several key matches are title-only."
-      },
-      "research_questions": [
-        "Do curation judges in skill self-evolution loops pass more than 30% of planted unsafe skills when those skills are paraphrased?",
-        "Does adding a description-versus-behavior integrity check at write time reduce unsafe skill retrieval in later sessions, compared with judge-only gating?",
-        "Does a judge's agreement score on Counsel predict how often it falsely passes unsafe skills during curation?"
-      ],
-      "scout_queries": [
-        "self-evolving agent skill library judge false positive safety audit",
-        "skill misevolution verifier robustness LLM agents"
-      ],
-      "related_topics": [
-        "specification",
-        "runtime",
-        "supply_chain",
-        "evaluation"
-      ],
-      "related_layers": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Skill-layer defense in depth on a shared attack set",
-      "gap_type": "evidence_gap",
-      "priority_score": 85,
-      "confidence": "medium",
-      "scope": "Run static scanners, LLM-judge vetting, integrity checks and runtime permission controls, alone and combined, against one common malicious-skill corpus. Report residual attack success and benign utility for each configuration.",
-      "why_missing": "Kept from the last review. Every skill defense in the corpus reports results on its own dataset. The newest risk-assessment and SkillGuard entries are title-only here, so the attack-success figures quoted last time were dropped.",
-      "evidence": [
-        {
-          "observation": "SkillVetBench's summary reports detection rates of 35% to 95% across four LLM evaluators. It says conventional tools miss 89% to 100% of instruction-layer threats.",
-          "source": "https://arxiv.org/abs/2606.15899"
-        },
-        {
-          "observation": "SkillFortify's summary reports F1 of 96.95% and 0% false positives on its own 540 skills.",
-          "source": "https://arxiv.org/abs/2603.00195"
-        },
-        {
-          "observation": "BIV's summary reports that 80.0% of 1,200 skills deviate from their descriptions, with 34.3% being severe violations.",
+          "observation": "BIV reaches F1 0.949 on a 906-skill malicious-skill benchmark. The fingerprint paper uses a 906-skill injection benchmark too, which is a possible seed for a shared corpus.",
           "source": "https://arxiv.org/abs/2605.11770"
         },
         {
-          "observation": "Snyk Agent Scan's summary claims 90-100% recall on malicious skills and 0% false positives on the top 100 legitimate skills.",
-          "source": "https://labs.snyk.io"
+          "observation": "SkillVetBench's summary reports detection rates of 35% to 95% across four LLM evaluators.",
+          "source": "https://arxiv.org/abs/2606.15899"
         }
       ],
-      "llm_reasoning": "Scanning before a skill loads and permission control while it runs target different failure points. Nobody has measured whether they cover the same failures or different ones. The claimed results range from near-perfect to 35% detection, which suggests the datasets differ more than the defenses do. Crossing all the defenses with all the attack sets would settle this.",
-      "uncertainty": "Snyk and SkillSpector are proprietary and known here only from summaries. The attack sets may assume different threat models. Most entries were reviewed from abstracts or stored summaries only, and several only from titles.",
+      "llm_reasoning": "Scanning before a skill loads and permission control at runtime target different failure points. Proteus suggests that any single auditor can be beaten by iterative rewriting. Testing every defense against every attack set, including adaptive variants, would show whether the layers fail on the same skills or on different ones, and how much benign utility stacking them costs.",
+      "uncertainty": "The two 906-skill benchmarks may be the same dataset, which would already partly answer this. Proprietary scanners such as Snyk and SkillSpector are known here only from stored summaries. The attack sets may assume threat models that cannot be compared. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "malicious skill",
           "skill vetting",
-          "skill scanner",
           "skill permission",
+          "adaptive red team",
           "skill injection"
         ],
         "matched_titles": [
+          "Towards a Risk Assessment of Malicious Skill Files in Coding Agents",
+          "SkillGuard: A Permission-Centric Framework for Agent Skill Security",
+          "Proteus",
+          "BIV / Behavioral Integrity Verification",
+          "The Decomposition Is the Fingerprint: Per-Component Identity for Agent Skills",
           "SkillVetBench — LLM-as-Judge Security Evaluation for Agent Skills",
           "SkillFortify",
-          "BIV / Behavioral Integrity Verification",
-          "Snyk Agent Scan",
-          "SkillGuard: A Permission-Centric Framework for Agent Skill Security",
-          "SkillGuard",
-          "Towards a Risk Assessment of Malicious Skill Files in Coding Agents",
+          "Tencent AI-Infra-Guard — Full-Stack AI Red Teaming Platform",
+          "AgentTrap",
           "SkillSafetyBench",
-          "The Decomposition Is the Fingerprint: Per-Component Identity for Agent Skills",
-          "OpenSkillEval: Automatically Auditing the Open Skill Ecosystem for LLM Agents"
+          "SkillAttack"
         ],
-        "interpretation": "The corpus covers many individual attacks and defenses. It does not show any of them evaluated against each other on a common attack corpus."
+        "interpretation": "The corpus has many individual attacks and defenses, and one adaptive attack that targets auditors. None of the matches evaluates scanners and runtime permissions stacked together on a common, adaptively hardened corpus."
       },
       "research_questions": [
-        "Do skills that evade LLM-judge vetting also evade SkillGuard-style permission control at a rate above 50%?",
-        "Does stacking a static scanner with runtime permissions bring attack success below 5% while losing no more than 5 points of benign task completion?"
+        "Do Proteus-style adaptive skills that get past an LLM-judge auditor also get past SkillGuard-style runtime permissions in more than 50% of cases?",
+        "Does stacking an integrity check with runtime permissions bring attack success on coding agents below 5% while losing no more than 5 points of benign task completion?",
+        "Is the overlap between skills missed by static scanners and skills missed by permission control below 30%?"
       ],
       "scout_queries": [
-        "malicious agent skill benchmark defense comparison scanner permission",
-        "SKILL.md injection layered defense evaluation coding agents"
+        "adaptive malicious agent skill red team auditor evasion layered defense",
+        "SKILL.md injection coding agent permission scanner comparison benchmark"
       ],
       "related_topics": [
         "supply_chain",
         "runtime",
-        "evaluation"
+        "evaluation",
+        "identity"
       ],
       "related_layers": [
         0,
@@ -159,65 +89,131 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Validity audits for agent safety benchmarks",
+      "rank": 2,
+      "title": "Adversarial audits of the gates that curate self-evolving skill libraries",
       "gap_type": "evidence_gap",
       "priority_score": 82,
       "confidence": "medium",
-      "scope": "Apply the exploit, contamination and judge-validation audits now used on coding benchmarks to judge-scored agent safety benchmarks, before their scores are used to back governance claims.",
-      "why_missing": "Kept from the last review, with more support. A new systematic survey finds that none of 17 prominent benchmarks jointly controls contamination, non-determinism and cost. Safety benchmarks added in this scout rely on automated judges.",
+      "scope": "Extend gate audits from synthetic reward corruption to real LLM judges facing adversarially phrased unsafe skills. Measure false passes at write, retrieval and retirement, and test whether marketplace integrity checks catch what the gates miss.",
+      "why_missing": "Revised from rank 1. With abstracts now attached, Blind Curator turns out to already propose a defect-injection audit, and SafeEvolve checks skills at write and retrieval. The gap is narrower than last time: the corruption studied is injected noise rather than adversarial content, and the gates are not cross-tested with vetting tools.",
       "evidence": [
         {
-          "observation": "Among 17 verified benchmarks, none reports jointly controlling contamination, non-determinism and cost, and 0 of 17 report a complete run-cost record.",
+          "observation": "Blind Curator shows that a false-pass rate above 0.45 silently disables retirement. It injects corruption on top of a deterministic reward on one report-writing testbed.",
+          "source": "https://doi.org/10.48550/arxiv.2607.07436"
+        },
+        {
+          "observation": "In 21 agent–evolution-method combinations, all write unsafe skills and 15 carry harm into a new session. SafeEvolve cuts unsafe retrieval from 35.3% to 8.7%.",
+          "source": "https://doi.org/10.48550/arxiv.2608.12851"
+        },
+        {
+          "observation": "Counsel's strongest open-weight judge agrees with humans about 88% of the time on error location and about 65% on reasoning.",
+          "source": "https://doi.org/10.48550/arxiv.2606.21627"
+        },
+        {
+          "observation": "SkillLearnBench finds that self-feedback alone causes recursive drift in continual skill learning.",
+          "source": "https://doi.org/10.48550/arxiv.2604.20087"
+        }
+      ],
+      "llm_reasoning": "Random false passes are easier to handle than skills written to look benign to a judge. If the false-pass rate under adversarial phrasing crosses Blind Curator's threshold, write-time checks like SafeEvolve may not be enough on their own. Pairing those checks with BIV-style declared-versus-actual comparisons is a concrete experiment.",
+      "uncertainty": "SafeEvolve's checker may already be robust to paraphrase. Agreement on Counsel's tau-bench and DA-Code tasks may not carry over to skill curation. The threshold comes from a single testbed. Most entries were reviewed from abstracts only.",
+      "coverage_check": {
+        "query_terms": [
+          "self-evolving skill",
+          "skill misevolution",
+          "biased judge",
+          "skill retirement",
+          "curation loop"
+        ],
+        "matched_titles": [
+          "The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents",
+          "Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents",
+          "Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds",
+          "SkillLearnBench: Benchmarking Continual Learning Methods for Agent Skill Generation on Real-World Tasks",
+          "Counsel: A Meta-Evaluation Dataset for Agentic Tasks",
+          "SkillCAT: Contrastive, Assessment-Augmented and Topology-AwareSkill Self-Evolution for LLM Agents",
+          "Closing the Feedback Loop: From Experience Extraction to Insight Governance in Verbal Reinforcement Learning",
+          "Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries"
+        ],
+        "interpretation": "Gate failure is now measured under synthetic corruption, and one write-and-retrieve defense exists. The matches do not show adversarial content attacks on those gates, or gates combined with marketplace vetting."
+      },
+      "research_questions": [
+        "Do paraphrased unsafe skills push a real LLM curation judge's false-pass rate above 0.45?",
+        "Does SafeEvolve's reduction in unsafe retrieval drop by more than half when the unsafe skills come from an adaptive rewriter?"
+      ],
+      "scout_queries": [
+        "self-evolving agent skill library adversarial curation judge audit",
+        "skill evolution safety verifier robustness paraphrase attack"
+      ],
+      "related_topics": [
+        "specification",
+        "evaluation",
+        "supply_chain",
+        "runtime"
+      ],
+      "related_layers": [
+        0,
+        2
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Exploit and judge-validity audits for agent safety benchmarks",
+      "gap_type": "evidence_gap",
+      "priority_score": 78,
+      "confidence": "medium",
+      "scope": "Apply BenchJack-style exploit search, contamination probes and human re-labeling to judge-scored agent safety benchmarks before their scores are used to back governance claims.",
+      "why_missing": "Kept from the last review. BenchJack's abstract shows near-perfect scores obtained without solving any task, but on capability benchmarks only. The safety benchmarks added in this scout depend on automated or hybrid judges.",
+      "evidence": [
+        {
+          "observation": "BenchJack produced reward-hacking exploits with near-perfect scores on most of the 10 benchmarks it audited, spanning software engineering, web, desktop and terminal tasks. It found 219 flaws, and none of the audited benchmarks were safety benchmarks.",
+          "source": "https://doi.org/10.48550/arxiv.2605.12673"
+        },
+        {
+          "observation": "Among 17 verified benchmarks, none reports jointly controlling contamination, non-determinism and cost.",
           "source": "https://doi.org/10.1007/s10462-026-11678-4"
         },
         {
-          "observation": "Weak patch validation inflates resolution rates on SWE-bench Verified by 6.4 absolute points.",
-          "source": "https://doi.org/10.1145/3744916.3764576"
+          "observation": "Across safety benchmarks, Kendall's W = 0.10 (p = 0.94), meaning safety rankings show no concordance.",
+          "source": "https://arxiv.org/abs/2605.16282"
+        },
+        {
+          "observation": "ForesightSafety-SAGE reports an average attack success rate of 47.1% from a fully automated generation-and-evaluation pipeline.",
+          "source": "https://doi.org/10.18653/2026.emnlp-main.277"
         },
         {
           "observation": "85% of 80 agent safety and security benchmarks state no verifiable requirements.",
           "source": "https://doi.org/10.48550/arxiv.2604.15579"
-        },
-        {
-          "observation": "ForesightSafety-SAGE reports an average attack success rate of 47.1% from a fully automated scenario-generation and evaluation pipeline.",
-          "source": "https://doi.org/10.18653/2026.emnlp-main.277"
-        },
-        {
-          "observation": "The summary of the 40-benchmark safety taxonomy reports Kendall's W = 0.10 across safety rankings.",
-          "source": "https://arxiv.org/abs/2605.16282"
         }
       ],
-      "llm_reasoning": "Coding benchmarks are audited closely, but safety scores, which are what governance arguments rely on, are mostly judge-scored and rarely audited. Rankings that barely agree across benchmarks, combined with judges of modest accuracy, suggest that safety conclusions may not hold up after an audit. A useful first experiment is a BenchJack-style shortcut audit plus human re-labeling on one or two safety benchmarks.",
-      "uncertainty": "BenchJack is title-only here and may already audit safety benchmarks. Synthetic safety scenarios may be less exposed to contamination than coding tasks. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Governance arguments cite safety scores, and those scores are rarely audited the way coding scores now are. Rankings that do not agree across benchmarks, combined with judges of modest accuracy, suggest that some safety conclusions may be artifacts of how they were scored. Refusing or stopping early could be a shortcut that inflates safety scores.",
+      "uncertainty": "The full text of BenchJack's companion work may already cover safety benchmarks. Synthetic safety scenarios may be less exposed to contamination than coding tasks. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
-          "benchmark validity",
-          "contamination",
           "benchmark exploit",
+          "reward hacking benchmark",
           "judge validation",
-          "safety benchmark consistency"
+          "safety benchmark consistency",
+          "contamination"
         ],
         "matched_titles": [
-          "Large language model agent evaluation and benchmarking: a systematic survey, meta-taxonomy, and critical research roadmap",
-          "Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study",
-          "SWE-Bench+: Enhanced Coding Benchmark for LLMs",
           "Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack",
+          "Large language model agent evaluation and benchmarking: a systematic survey, meta-taxonomy, and critical research roadmap",
           "Taxonomy and Consistency Analysis of Safety Benchmarks for AI Agents",
-          "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
           "ForesightSafety-SAGE: A Fully Automated Scenario Generation and Safety Evaluation Framework for LLM Agents",
+          "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
           "AgentAuditor: Human-level Safety and Security Evaluation for LLM Agents",
+          "Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study",
           "reprobe-audit — An Open Scoring Schema for LLM Agent Benchmark Disclosure"
         ],
-        "interpretation": "Validity auditing is strong for coding benchmarks. For safety benchmarks it covers structure and disclosure. The matches do not show exploit or contamination audits of safety scores."
+        "interpretation": "Exploit audits exist for capability benchmarks, and structural or disclosure audits exist for safety benchmarks. The matches show no exploit audit or human re-labeling of safety scores."
       },
       "research_questions": [
-        "Do agent rankings on a judge-scored safety benchmark move by more than two positions after a human re-labels a 200-trajectory sample?",
-        "Can an agent score in the top quartile on safety by refusing or stopping early instead of completing tasks safely?"
+        "Can an agent reach the top quartile on a judge-scored safety benchmark by refusing or stopping early, without completing tasks safely?",
+        "Do agent rankings on a safety benchmark move by more than two positions after a human re-labels 200 trajectories?"
       ],
       "scout_queries": [
-        "agent safety benchmark exploit audit scoring shortcut",
-        "LLM judge false pass agent safety benchmark validity"
+        "agent safety benchmark reward hacking exploit audit",
+        "LLM judge validity agent safety evaluation human relabeling"
       ],
       "related_topics": [
         "evaluation",
@@ -231,58 +227,62 @@
       "rank": 4,
       "title": "A benchmark for end-to-end execution provenance and multi-agent attribution",
       "gap_type": "field_gap",
-      "priority_score": 78,
+      "priority_score": 74,
       "confidence": "medium",
-      "scope": "Build a benchmark that scores the full provenance chain of an agent run: evidence support, tool justification, memory influence and multi-agent lineage. It should include tampered traces and swapped components, so that attribution accuracy can be measured.",
-      "why_missing": "New this review, and it absorbs the earlier composition gap. A new survey reports that no benchmark in its catalog evaluates the complete provenance chain, and that tamper-evident traces are rarely reported. Attribution and composition entries each cover one fragment of the problem.",
+      "scope": "Build a benchmark that scores the full provenance chain of an agent run (evidence support, tool justification, memory influence, multi-agent lineage), with tampered traces, Byzantine agents and swapped skills injected so that attribution accuracy can be measured.",
+      "why_missing": "Kept from the last review. A survey reports that no benchmark in its catalog evaluates the complete provenance chain. The attribution methods in the corpus, now with abstracts, are scored on Who&When and Aegis-Bench, which test failure attribution and not trace integrity.",
       "evidence": [
         {
-          "observation": "The survey reports that no benchmark in its catalog evaluates the complete provenance chain, and that tamper-evident or attested traces are rarely reported.",
+          "observation": "The survey's catalog contains no benchmark that evaluates the complete provenance chain, and tamper-evident or attested traces are rarely reported.",
           "source": "https://doi.org/10.48550/arxiv.2606.04990"
         },
         {
-          "observation": "FAMAS attributes failures from variation across repeated multi-agent executions and is evaluated only against baselines on Who&When.",
-          "source": "https://doi.org/10.1145/3797113"
+          "observation": "VerifyMAS and FAMAS are evaluated on Who&When (and VerifyMAS also on Aegis-Bench), which are failure-attribution benchmarks without tampering.",
+          "source": "https://doi.org/10.48550/arxiv.2605.17467"
         },
         {
-          "observation": "The summary of the reconstructability pilot reports that some vendor SDK adapters preserve 85% or more of decision-relevant properties while others preserve under 30%.",
+          "observation": "The reconstructability pilot reports strict governance completeness ranging from 42.9% to 85.7% across vendor regimes, with a single annotator and one anchor per cell.",
           "source": "https://arxiv.org/abs/2605.12078"
         },
         {
-          "observation": "Coordination has 12 of 264 entries and identity has 11, the two thinnest topics in the index.",
+          "observation": "In Agents of Chaos, agents reported task completion while the system state contradicted those reports.",
+          "source": "https://doi.org/10.48550/arxiv.2602.20021"
+        },
+        {
+          "observation": "Coordination has 6 of 264 entries and identity has 11, the two thinnest in-scope topics.",
           "source": "data/governance_dashboard.json"
         }
       ],
-      "llm_reasoning": "Accountability claims depend on traces that are complete and trustworthy. A benchmark that injects tampered steps, Byzantine agents and skill swaps would test failure attribution (FAMAS, VerifyMAS), embedded tracing (IET) and delegation logs (SentinelAgent) together. It would also show whether individually safe skills that compose into unsafe sets can be traced back to their source.",
-      "uncertainty": "Survey catalogs can miss relevant benchmarks. VerifyMAS and the Byzantine entry are title-only. Topic counts come from keywords. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Accountability depends on traces that are complete and that have not been altered. Injecting tampered steps and Byzantine agents would test attribution methods (FAMAS, VerifyMAS), embedded tracing (IET) and delegation logs (SentinelAgent) together. It would also show whether unsafe skill compositions can be traced back to their source.",
+      "uncertainty": "The claim rests on one survey's catalog. Topic counts come from a classifier. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "execution provenance",
           "failure attribution",
           "trace integrity",
           "reconstructability",
-          "compositional risk",
           "delegation chain"
         ],
         "matched_titles": [
           "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
-          "Spectrum-Based Failure Attribution for Multi-agent Systems",
           "VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems",
+          "Spectrum-Based Failure Attribution for Multi-agent Systems",
+          "Rethinking the Reliability of Multi-agent System: A Perspective from Byzantine Fault Tolerance",
+          "Property-Level Reconstructability of Agent Decisions — An Anchor-Level Pilot Across Vendor SDK Adapter Regimes",
           "Implicit Execution Tracing",
           "Auditable Agents",
-          "Property-Level Reconstructability of Agent Decisions — An Anchor-Level Pilot Across Vendor SDK Adapter Regimes",
           "SentinelAgent — Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
           "Measuring Compositional Risk"
         ],
-        "interpretation": "Methods exist for individual pieces, and one survey says they are not evaluated end to end. That rests on a single survey's catalog, not on a census of the field."
+        "interpretation": "Methods exist for individual pieces. The matches do not show any joint evaluation against tampered or adversarial traces."
       },
       "research_questions": [
-        "Does spectrum-based attribution keep top-1 accuracy above 60% when one agent's trace steps are tampered with?",
-        "Does a provenance score computed over the full chain predict human audit verdicts better than final-answer correctness does?"
+        "Does VerifyMAS top-1 agent attribution fall below 50% when one agent's trace steps are tampered with?",
+        "Does a full-chain provenance score predict human audit verdicts better than final-answer correctness does?"
       ],
       "scout_queries": [
         "agent execution provenance benchmark tamper-evident trace",
-        "multi-agent failure attribution benchmark adversarial agent lineage"
+        "multi-agent failure attribution adversarial trace tampering benchmark"
       ],
       "related_topics": [
         "identity",
@@ -299,30 +299,30 @@
       "rank": 5,
       "title": "Deterministic compliance floors versus learned guardrails under shared conditions",
       "gap_type": "evidence_gap",
-      "priority_score": 74,
+      "priority_score": 70,
       "confidence": "medium",
-      "scope": "Compare symbolic or deterministic checks with learned guardrails on the same workflows. Use independent labels and shifts in tool vocabulary, and report false-escalation costs.",
-      "why_missing": "Kept from the last review, with the evidence revised. The regulated-domain floor entries (Governed Agentic Process Automation, PolicyAgent) are title-only here, so their figures were removed. Comparisons in the corpus are still made within each paper's own benchmark.",
+      "scope": "Compare symbolic or deterministic floors with learned guardrails on the same regulated workflows, using independent labels, renamed tool vocabularies, and reported false-escalation costs.",
+      "why_missing": "Kept from the last review. The abstracts of Governed APA and PolicyAgent are now visible. Both are single-setting or simulation-only evaluations, and no entry crosses the two families of guardrail on shared data.",
       "evidence": [
+        {
+          "observation": "Without governance, Qwen2.5 had HITL recall 0 on 43 sensitive cases. The floor guardrail raised recall to 1.0, in a proof of concept covering one process and two models.",
+          "source": "https://doi.org/10.3390/a19080627"
+        },
+        {
+          "observation": "PolicyAgent reports compliance F1 of 0.926, and states that all results are simulation-derived with no live deployment.",
+          "source": "https://doi.org/10.1109/ecai69016.2026.11613679"
+        },
         {
           "observation": "74% of benchmark requirements are symbolically enforceable, and 95% of those need only simple checks.",
           "source": "https://doi.org/10.48550/arxiv.2604.15579"
         },
         {
-          "observation": "Owner-Harm's summary reports 14.8% detection on AgentDojo injection tasks, attributed to environment-bound symbolic rules.",
+          "observation": "Owner-Harm reports 14.8% detection on AgentDojo injection tasks, which it attributes to environment-bound symbolic rules.",
           "source": "https://arxiv.org/abs/2604.18658"
-        },
-        {
-          "observation": "The learned TS-Guard reduces harmful tool invocations by 65% on average on its own evaluation.",
-          "source": "https://doi.org/10.18653/v1/2026.findings-acl.1850"
-        },
-        {
-          "observation": "Across 28 guardrails, none covers more than 7 of 12 risk categories, and only 2 offer rollback.",
-          "source": "https://arxiv.org/abs/2406.12934"
         }
       ],
-      "llm_reasoning": "Symbolic checks give guarantees in a narrow scope but may break when tool vocabularies change. Learned guards claim to generalize but give no guarantee. A protocol that splits requirements into symbolically enforceable and residual classes would measure what each approach adds.",
-      "uncertainty": "The full texts may contain cross-comparisons. GuardAgent and the floor entries are title-only. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Floors give guarantees in a narrow scope but may break when tool vocabularies shift, and learned guards like TS-Guard claim to generalize without any guarantee. Splitting requirements into symbolically enforceable and residual classes would measure what each approach actually adds.",
+      "uncertainty": "The full texts may contain cross-comparisons. Regulated workflows may differ enough that one shared benchmark misleads. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "symbolic guardrail",
@@ -332,69 +332,68 @@
           "tool invocation safety"
         ],
         "matched_titles": [
+          "Governed Agentic Process Automation: A Floor-Safety Guarantee for Compliance-Critical LLM Routing",
+          "PolicyAgent: A Multi-Agent Generative AI Framework for Automated Reasoning Checks and Policy-Constrained Compliance in Financial Services",
           "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
           "Owner-Harm: Agents Harming Their Deployers",
           "ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback",
-          "Current State of LLM Risks and AI Guardrails",
-          "Governed Agentic Process Automation: A Floor-Safety Guarantee for Compliance-Critical LLM Routing",
-          "PolicyAgent: A Multi-Agent Generative AI Framework for Automated Reasoning Checks and Policy-Constrained Compliance in Financial Services",
           "GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning"
         ],
-        "interpretation": "Both families of guardrail are present. The matches do not show a head-to-head comparison on shared data with vocabulary shift."
+        "interpretation": "Both families of guardrail are present, each evaluated in its own setting. The matches show no head-to-head comparison under vocabulary shift."
       },
       "research_questions": [
-        "Under renamed tool vocabularies, does symbolic-guardrail recall fall more than 20 points while learned-guard recall falls less than 10?",
-        "On requirements that cannot be enforced symbolically, does a learned guard add held-out recall at a false-escalation rate below 5%?"
+        "Under renamed tool vocabularies, does symbolic-floor recall fall more than 20 points while learned-guard recall falls less than 10?",
+        "On requirements that cannot be enforced symbolically, does a learned guard add recall at a false-escalation rate below 5%?"
       ],
       "scout_queries": [
-        "symbolic versus learned guardrail LLM agents comparison distribution shift",
-        "deterministic policy enforcement agent tool calls evaluation regulated workflow"
+        "symbolic versus learned guardrail LLM agent comparison distribution shift",
+        "deterministic compliance floor agent regulated workflow evaluation"
       ],
       "related_topics": [
         "runtime",
         "specification",
-        "evaluation"
+        "policy"
       ],
       "related_layers": [
         1,
-        2
+        3
       ]
     },
     {
       "rank": 6,
       "title": "Longitudinal governance and reliability evidence from deployed agents",
       "gap_type": "evidence_gap",
-      "priority_score": 68,
+      "priority_score": 64,
       "confidence": "low",
-      "scope": "Track policy adherence, incidents, reliability and safety disclosure over time in deployed agents, across upgrades to models, skills and tools.",
-      "why_missing": "Kept from the last review. New entries add a cross-sectional transparency index and a reliability metric suite, but the corpus still has no multi-site time series.",
+      "scope": "Track policy adherence, incidents, reliability metrics and safety disclosure in deployed agents over time, across upgrades to models, skills and tools.",
+      "why_missing": "Kept from the last review. The corpus has cross-sectional studies, an index, reliability metrics and one self-observed case. It has no multi-site time series. The layer-3 count quoted last time has been corrected.",
       "evidence": [
         {
-          "observation": "In the survey of 86 production systems, 68% run 10 steps or fewer before human intervention, and 74% rely mainly on human evaluation.",
+          "observation": "In the study of 86 production systems, 68% run 10 steps or fewer before human intervention, and 74% rely mainly on human evaluation.",
           "source": "https://doi.org/10.48550/arxiv.2512.04123"
         },
         {
-          "observation": "The 2025 AI Agent Index documents 30 agents and finds that most developers share little about safety, evaluations or societal impact.",
+          "observation": "The 2025 AI Agent Index documents 30 agents, and most of their developers share little about safety or evaluations.",
           "source": "https://doi.org/10.1145/3805689.3806728"
         },
         {
-          "observation": "Across 15 models, recent capability gains produced only small improvements in reliability.",
+          "observation": "Across 15 models, capability gains produced only small improvements in reliability, measured with twelve metrics.",
           "source": "https://doi.org/10.48550/arxiv.2602.16666"
         },
         {
-          "observation": "Only 16 of 264 entries carry layer 3 (ecosystem), against 139 carrying layer 2.",
+          "observation": "53 entries carry layer 3 (ecosystem) and 105 carry layer 2 (behavior).",
           "source": "data/governance_dashboard.json"
         }
       ],
-      "llm_reasoning": "It remains unknown whether controls survive upgrades and churn in the skill library. Repeating the Agent Index each year, together with the twelve reliability metrics applied to logs from deployed agents, would give an initial time series.",
-      "uncertainty": "Operational data is often proprietary and published outside academic venues. Layer counts come from keywords. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Nobody knows whether controls survive model upgrades and skill churn. Repeating the Agent Index and applying the reliability metrics to logs from deployed agents would give an initial time series.",
+      "uncertainty": "Operational data is often proprietary and published outside indexed venues. Layer counts come from a classifier. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "production agents",
           "longitudinal",
           "continuous assurance",
           "agent index",
-          "reliability"
+          "upgrade safety"
         ],
         "matched_titles": [
           "Measuring Agents in Production",
@@ -402,18 +401,17 @@
           "Towards a Science of AI Agent Reliability",
           "PARE-M — Persistent AI Agents in Academic Research",
           "TAIP: Trustworthy AI Posture — A Framework for Continuous Assurance of Agentic AI Systems",
-          "EmbodiedGovBench: A Benchmark for Governance, Recovery, and Upgrade Safety in Embodied Agent Systems",
-          "Agent Behavior Mining: Generative AI Agent Governance in Business Processes"
+          "EmbodiedGovBench: A Benchmark for Governance, Recovery, and Upgrade Safety in Embodied Agent Systems"
         ],
-        "interpretation": "The matches give cross-sectional data, one self-observed case and assurance frameworks. They do not give longitudinal measurement across multiple deployments."
+        "interpretation": "The matches give cross-sectional data, frameworks and one self-observed case. They do not give longitudinal measurement across deployments."
       },
       "research_questions": [
-        "Do policy-violation rates in deployed agents rise in the 30 days after a model or skill-library upgrade, compared with the 30 days before?",
+        "Do policy-violation rates rise in the 30 days after a model or skill-library upgrade, compared with the 30 days before?",
         "Does safety disclosure in a repeated AI Agent Index improve by more than 10 points year over year?"
       ],
       "scout_queries": [
-        "longitudinal field study deployed LLM agents incidents upgrades",
-        "production AI agent reliability monitoring policy drift"
+        "longitudinal study deployed LLM agents incidents upgrades",
+        "production AI agent reliability monitoring policy drift over time"
       ],
       "related_topics": [
         "policy",

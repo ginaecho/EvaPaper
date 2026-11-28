@@ -246,12 +246,22 @@ _BEHAVIORAL_TERMS = {"behavior", "benchmark", "evaluation", "feedback", "mining"
                      "reinforcement", "trustworthiness", "red team", "safety"}
 
 
+UNASSIGNED_LAYER = "Layer unassigned"
+
+
 def _infer_layer(paper: dict) -> str:
-    """Classify a paper into governance layer 0/1/2."""
+    """Provisional keyword guess at a paper's governance layer.
+
+    The dashboard replaces this with the Claude classification once
+    ``classify_papers.py`` has seen the paper. A paper matching no layer keyword
+    is left unassigned instead of defaulting to Layer 0.
+    """
     text = f"{paper.get('title', '')} {paper.get('abstract', '')}".lower()
     s = sum(t in text for t in _STATIC_TERMS)
     r = sum(t in text for t in _RUNTIME_TERMS)
     b = sum(t in text for t in _BEHAVIORAL_TERMS)
+    if not (s or r or b):
+        return UNASSIGNED_LAYER
     if s >= max(r, b):
         return "Layer 0 (Spec-Level)"
     if r >= b:
@@ -408,7 +418,10 @@ def integrate_into_three_questions(papers: list[dict]):
     content = three_q.read_text(encoding="utf-8")
 
     # Group papers by layer
-    by_layer = {"Layer 0 (Spec-Level)": [], "Layer 1 (Runtime-Level)": [], "Layer 2 (Behavioral-Level)": []}
+    by_layer = {
+        "Layer 0 (Spec-Level)": [], "Layer 1 (Runtime-Level)": [], "Layer 2 (Behavioral-Level)": [],
+        UNASSIGNED_LAYER: [],
+    }
     for paper in papers:
         layer = _infer_layer(paper)
         by_layer[layer].append(paper)
@@ -492,7 +505,7 @@ def integrate_into_research_html(papers: list[dict]):
         layer = _infer_layer(paper)
         url = escape(paper.get("url", ""), quote=True)
         cites = paper.get("citation_count", 0)
-        layer_class = "layer0" if "0" in layer else ("layer1" if "1" in layer else "layer2")
+        layer_class = {"0": "layer0", "1": "layer1", "2": "layer2"}.get(layer[6:7], "layer-unassigned")
 
         # Determine best link: arXiv > DOI > other URL
         if arxiv_id:

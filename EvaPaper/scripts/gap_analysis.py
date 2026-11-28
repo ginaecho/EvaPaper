@@ -21,7 +21,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -30,15 +29,14 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
 sys.path.insert(0, str(SCRIPT_DIR.parent / "skills" / "analyze-research-gaps" / "scripts"))
 
-from governance_dashboard import build_dashboard_data, collect_papers  # noqa: E402
+from claude_cli import MODEL, run_claude  # noqa: E402
+from governance_dashboard import OUT_OF_SCOPE, build_dashboard_data, collect_papers  # noqa: E402
 from validate_opportunities import CONFIDENCE, GAP_TYPES, TOPICS, validate  # noqa: E402
 from workspace_config import DEFAULT_WORKSPACE  # noqa: E402
 
-MODEL = "claude-opus-5-5"
 MODEL_LABEL = f"Claude Opus 5.5 ({MODEL}), automated corpus review"
 DASHBOARD_SOURCE = "data/governance_dashboard.json"
 SCHOLARLY_HOSTS = ("arxiv.org", "doi.org")
-TIMEOUT_SECONDS = 1800
 
 SYSTEM_PROMPT = """\
 You are a careful research analyst reviewing a curated corpus on AI agent \
@@ -89,7 +87,8 @@ entries change the picture, and drop it if the corpus now covers it. Entries \
 discovered on or after {latest_scout_hint} are the newest and deserve the \
 closest look.
 
-Topic and layer assignments are keyword-derived and imperfect; treat counts as \
+Topic and layer assignments come from an automated classifier and can be wrong; \
+entries it judged out of scope are omitted from <corpus>. Treat counts as \
 descriptions of this index, not of the field. Keep each prose field concise.
 """
 
@@ -152,18 +151,12 @@ def _output_schema() -> dict:
     }
 
 
-def load_abstracts(scout_dir: Path) -> dict[str, str]:
-    """Abstracts saved by the scout runs, keyed by entry url."""
-    abstracts: dict[str, str] = {}
-    for report in sorted(scout_dir.glob("scout_*.json")):
-        try:
-            top_papers = json.loads(report.read_text(encoding="utf-8")).get("top_papers", [])
-        except (OSError, json.JSONDecodeError):
-            continue
-        for paper in top_papers:
-            if paper.get("url") and paper.get("abstract"):
-                abstracts[paper["url"]] = " ".join(paper["abstract"].split())
-    return abstracts
+def load_abstracts(path: Path) -> dict[str, str]:
+    """Abstracts fetched by ``paper_metadata.py``, keyed by paper id."""
+    if not path.exists():
+        return {}
+    stored = json.loads(path.read_text(encoding="utf-8")).get("abstracts", {})
+    return {paper_id: entry["text"] for paper_id, entry in stored.items() if entry.get("text")}
 
 
 def corpus_payload(papers: list, data: dict, abstracts: dict[str, str] | None = None) -> dict:
@@ -187,10 +180,12 @@ def corpus_payload(papers: list, data: dict, abstracts: dict[str, str] | None = 
                 "layers": list(paper.layers),
                 "summary": paper.summary,
                 "relevance": paper.relevance,
-                **({"abstract": abstracts[paper.url]} if paper.url in abstracts else {}),
+                **({"abstract": abstracts[paper.paper_id]} if paper.paper_id in abstracts else {}),
             }
             for paper in sorted(papers, key=lambda paper: (paper.discovered, paper.title), reverse=True)
+            if paper.topic != OUT_OF_SCOPE
         ],
+        "out_of_scope_entries_omitted": sum(1 for paper in papers if paper.topic == OUT_OF_SCOPE),
     }
 
 
@@ -213,41 +208,7 @@ def build_prompt(corpus: dict, previous: dict | None, feedback: str | None = Non
 
 def call_claude(prompt: str, model: str = MODEL) -> dict:
     """Run one headless Claude Code request and return its structured output."""
-    command = [
-        "claude", "-p",
-        "--model", model,
-        "--output-format", "json",
-        "--json-schema", json.dumps(_output_schema()),
-        "--system-prompt", SYSTEM_PROMPT,
-        "--tools", "",
-        "--strict-mcp-config",
-        "--no-session-persistence",
-        "--permission-prompts", "none",
-    ]
-    try:
-        completed = subprocess.run(
-            command, input=prompt, capture_output=True, text=True, timeout=TIMEOUT_SECONDS,
-        )
-    except FileNotFoundError as exc:
-        raise RuntimeError("the `claude` CLI is not installed or not on PATH") from exc
-    except subprocess.TimeoutExpired as exc:
-        raise RuntimeError(f"claude did not finish within {TIMEOUT_SECONDS} seconds") from exc
-    try:
-        envelope = json.loads(completed.stdout)
-    except json.JSONDecodeError as exc:
-        detail = (completed.stderr or completed.stdout).strip()[-600:]
-        raise RuntimeError(f"claude exited {completed.returncode} without a JSON result: {detail}") from exc
-    if envelope.get("is_error") or completed.returncode != 0:
-        raise RuntimeError(
-            f"claude reported a failure ({envelope.get('subtype')}): {str(envelope.get('result'))[:600]}"
-        )
-    output = envelope.get("structured_output")
-    if not isinstance(output, dict):
-        raise RuntimeError(f"claude returned no structured output: {str(envelope.get('result'))[:600]}")
-    served = sorted(envelope.get("modelUsage") or {})
-    if served:
-        print(f"[gap-analysis] models used: {', '.join(served)}; cost reported: ${envelope.get('total_cost_usd')}")
-    return output
+    return run_claude(prompt, _output_schema(), SYSTEM_PROMPT, model=model, label="gap-analysis")
 
 
 def check_grounding(output: dict, papers: list) -> None:
@@ -277,6 +238,7 @@ def assemble(
     """Combine the model's analysis with provenance computed from the corpus."""
     freshness = data["analysis_freshness"]
     scholarly = sum(1 for paper in papers if paper.url and any(host in paper.url for host in SCHOLARLY_HOSTS))
+    in_scope = sum(1 for paper in papers if paper.topic != OUT_OF_SCOPE)
     return {
         "generated_at": today,
         "analysis_model": MODEL_LABEL,
@@ -284,11 +246,12 @@ def assemble(
             "source_record_count": source_record_count,
             "academic_paper_count": scholarly,
             "scope_note": (
-                f"Automated review of all {len(papers)} deduplicated dashboard entries through the "
-                f"{freshness['latest_scout']} scout, using their titles, stored summaries, and topic and "
+                f"Automated review of the {in_scope} in-scope entries among {len(papers)} deduplicated "
+                f"dashboard entries through the {freshness['latest_scout']} scout ({len(papers) - in_scope} that "
+                "the classifier judged out of scope were left out), using their titles, stored summaries, and topic and "
                 f"layer assignments, plus abstracts for {abstract_count} entries. {scholarly} entries link to arXiv or a DOI; the rest are standards, "
-                "products, and other sources. Topic and layer assignments are keyword-derived and "
-                "imperfect. No full text was read and no person reviewed this analysis before "
+                "products, and other sources. Topic and layer assignments come from an automated classifier and can be "
+                "wrong. No full text was read and no person reviewed this analysis before "
                 "publication, so it describes this corpus, not the absence of work in the field."
             ),
             "scout_run_count": data["scout_run_count"],
@@ -319,7 +282,7 @@ def refresh(
     if freshness["status"] == "current" and not force:
         return "current"
 
-    abstracts = load_abstracts(workspace.root / "data" / "daily_scouts")
+    abstracts = load_abstracts(workspace.paper_abstracts)
     corpus = corpus_payload(papers, data, abstracts)
     abstract_count = sum(1 for entry in corpus["entries"] if "abstract" in entry)
     if dry_run:

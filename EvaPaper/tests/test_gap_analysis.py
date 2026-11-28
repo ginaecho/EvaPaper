@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
+import claude_cli
 import gap_analysis
 from governance_dashboard import DashboardPaper, build_dashboard_data
 from workspace_config import DEFAULT_WORKSPACE
@@ -95,15 +96,24 @@ class GapAnalysisTests(unittest.TestCase):
 
     def test_prompt_carries_every_entry_and_saved_abstracts(self):
         paper = self.papers[0]
-        scout = self.workspace.root / "data" / "daily_scouts" / "scout_2026-01-01.json"
-        scout.write_text(json.dumps({"top_papers": [{"url": paper.url, "abstract": "An  abstract\nhere."}]}), encoding="utf-8")
+        store = self.workspace.root / "abstracts.json"
+        store.write_text(json.dumps({"abstracts": {
+            paper.paper_id: {"text": "An abstract here.", "source": "arxiv"},
+            self.papers[1].paper_id: {"text": "", "source": "openalex"},
+        }}), encoding="utf-8")
         data = build_dashboard_data(self.papers, None)
-        corpus = gap_analysis.corpus_payload(self.papers, data, gap_analysis.load_abstracts(scout.parent))
+        corpus = gap_analysis.corpus_payload(self.papers, data, gap_analysis.load_abstracts(store))
         self.assertEqual(len(corpus["entries"]), len(self.papers))
         self.assertEqual([e["abstract"] for e in corpus["entries"] if "abstract" in e], ["An abstract here."])
         prompt = gap_analysis.build_prompt(corpus, None)
         for item in self.papers:
             self.assertIn(item.title, prompt)
+
+    def test_out_of_scope_papers_are_left_out_of_the_corpus_sent_to_claude(self):
+        papers = [*self.papers, replace(self.papers[0], paper_id="x:off", title="KV Cache Compression", topic="out_of_scope", layers=())]
+        corpus = gap_analysis.corpus_payload(papers, build_dashboard_data(papers, None))
+        self.assertEqual(corpus["out_of_scope_entries_omitted"], 1)
+        self.assertNotIn("KV Cache Compression", [entry["title"] for entry in corpus["entries"]])
 
     def test_cli_failures_raise_with_the_reported_reason(self):
         class Done:
@@ -111,10 +121,10 @@ class GapAnalysisTests(unittest.TestCase):
             stdout = json.dumps({"is_error": True, "subtype": "error", "result": "You've hit your weekly limit"})
             stderr = ""
 
-        with patch.object(gap_analysis.subprocess, "run", return_value=Done()):
+        with patch.object(claude_cli.subprocess, "run", return_value=Done()):
             with self.assertRaisesRegex(RuntimeError, "weekly limit"):
                 gap_analysis.call_claude("prompt")
-        with patch.object(gap_analysis.subprocess, "run", side_effect=FileNotFoundError()):
+        with patch.object(claude_cli.subprocess, "run", side_effect=FileNotFoundError()):
             with self.assertRaisesRegex(RuntimeError, "not installed"):
                 gap_analysis.call_claude("prompt")
 
