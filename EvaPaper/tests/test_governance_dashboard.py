@@ -90,7 +90,7 @@ class DashboardDataTests(unittest.TestCase):
         self.assertEqual(data["analysis_freshness"]["latest_scout"], "2026-11-27")
         self.assertEqual(data["analysis_freshness"]["analyzed_latest_scout"], "2026-06-13")
         self.assertIn("OUTDATED ANALYSIS", data["analysis_freshness"]["message"])
-        self.assertIn("daily scouting does not regenerate", data["analysis_freshness"]["message"])
+        self.assertIn("regenerates the analysis with an LLM", data["analysis_freshness"]["message"])
         self.assertEqual(data["research_opportunities"]["generated_at"], "2026-06-12")
 
     def test_same_day_corpus_edits_invalidate_analysis_without_relabeling_it(self):

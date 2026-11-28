@@ -565,7 +565,7 @@ def build_dashboard_data(papers: Iterable[DashboardPaper], research_opportunitie
         )
     else:
         freshness_message = "Gap analysis has not been generated."
-    freshness_message += " Gap analysis is manually reviewed; daily scouting does not regenerate it."
+    freshness_message += " The scheduled workflow regenerates the analysis with an LLM when the corpus changes; no person reviews it."
     return {
         "generated_from_latest_scout": latest_date.isoformat(),
         "paper_count": len(papers),

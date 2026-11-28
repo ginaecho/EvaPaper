@@ -41,6 +41,22 @@ jobs:
           SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/daily_scout.py --from-year "$(($(date -u +%Y) - 1))"
+      - name: Refresh gap analysis with Claude
+        # Runs on a Claude subscription through the Claude Code CLI. A failure
+        # here keeps the previous analysis (shown as outdated) and still publishes.
+        if: github.event_name != 'push'
+        continue-on-error: true
+        working-directory: EvaPaper
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::warning::CLAUDE_CODE_OAUTH_TOKEN is not set, so the gap analysis was not refreshed."
+            exit 0
+          fi
+          curl -fsSL https://claude.ai/install.sh | bash
+          export PATH="$HOME/.local/bin:$PATH"
+          python scripts/gap_analysis.py
       - name: Rebuild corpus and dashboard
         working-directory: EvaPaper
         run: |
@@ -53,6 +69,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add EvaPaper/data/daily_scouts EvaPaper/data/seen_papers.json \
             EvaPaper/data/paper_corpus.json EvaPaper/data/governance_dashboard.json \
+            EvaPaper/data/research_opportunities.json \
             EvaPaper/memory/agent_governance_scout_log.md \
             EvaPaper/AI_Agent_Governance_Three_Layer_Stack_and_Papers.md \
             EvaPaper/Agent_Governance_Three_Questions_Synthesis.md \
