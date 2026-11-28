@@ -498,7 +498,12 @@ def build_knowledge_wiki(papers: Iterable[DashboardPaper], graph: dict) -> dict:
     }
 
 
-def build_dashboard_data(papers: Iterable[DashboardPaper], research_opportunities: dict | None = None) -> dict:
+def build_dashboard_data(
+    papers: Iterable[DashboardPaper],
+    research_opportunities: dict | None = None,
+    publication_dates: dict[str, dict] | None = None,
+) -> dict:
+    publication_dates = publication_dates or {}
     papers = list(papers)
     topic_counts = Counter(paper.topic for paper in papers)
     layer_counts = Counter(layer for paper in papers for layer in paper.layers)
@@ -619,6 +624,8 @@ def build_dashboard_data(papers: Iterable[DashboardPaper], research_opportunitie
                 "topic": paper.topic,
                 "topic_label": TOPICS[paper.topic]["label"],
                 "layers": list(paper.layers),
+                "published": publication_dates.get(paper.paper_id, {}).get("date"),
+                "published_source": publication_dates.get(paper.paper_id, {}).get("source"),
             }
             for paper in papers
         ],
@@ -626,6 +633,10 @@ def build_dashboard_data(papers: Iterable[DashboardPaper], research_opportunitie
             "ratio": "Each paper receives one primary topic so topic ratios sum to 100%.",
             "layers": "Layer counts are multi-label and may exceed the total paper count.",
             "trend": "Trend lines use discovery dates from scout runs, not publication dates.",
+            "published": (
+                "Published dates are the first arXiv submission date for preprints and the "
+                "OpenAlex publication date for other DOIs; entries with neither show a dash."
+            ),
             "graph": (
                 "Graph edges are labeled corpus associations derived from shared topics, "
                 "layers, and technical terms; they do not imply direct citation."
@@ -746,6 +757,19 @@ HTML_TEMPLATE = """<!doctype html>
     th { position:sticky; top:0; background:var(--panel); text-transform:uppercase; letter-spacing:.08em; font-size:10px; }
     td a { color:var(--ink); font-weight:700; text-decoration-thickness:1px; text-underline-offset:3px; }
     .pill { display:inline-block; padding:3px 7px; border:1px solid currentColor; font-size:10px; font-weight:800; text-transform:uppercase; }
+    button.pill { background:none; font-family:inherit; cursor:pointer; }
+    button.topic-row { width:100%; border:0; background:none; padding:4px 0; margin:5px 0; color:inherit; font:inherit; text-align:left; cursor:pointer; }
+    button.topic-row:hover span:first-child,button.topic-row:focus-visible span:first-child { text-decoration:underline; text-underline-offset:3px; }
+    .topic-hint { margin:14px 0 0; color:var(--muted); font-size:11px; }
+    .inventory-controls { display:flex; flex-wrap:wrap; gap:10px 14px; align-items:end; margin:0 0 14px; }
+    .inventory-controls label { display:grid; gap:4px; font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; }
+    .inventory-controls select,.inventory-controls button { border:1px solid var(--ink); background:var(--panel); color:var(--ink); padding:7px 9px; font:inherit; font-size:13px; text-transform:none; letter-spacing:0; font-weight:400; }
+    .inventory-controls button { cursor:pointer; font-weight:800; }
+    .inventory-count { margin-left:auto; color:var(--muted); font-size:12px; font-variant-numeric:tabular-nums; }
+    th button { border:0; background:none; padding:0; color:inherit; font:inherit; text-transform:inherit; letter-spacing:inherit; font-weight:800; cursor:pointer; }
+    th[aria-sort="ascending"] button::after { content:" \\2191"; }
+    th[aria-sort="descending"] button::after { content:" \\2193"; }
+    td.date { white-space:nowrap; font-variant-numeric:tabular-nums; }
     .method { color:var(--muted); font-size:12px; margin-top:18px; }
     @media(max-width:850px) {
       header,.grid { grid-template-columns:1fr; }
@@ -778,7 +802,7 @@ HTML_TEMPLATE = """<!doctype html>
   </header>
   <section class="metrics" id="metrics"></section>
   <section class="grid">
-    <article class="panel"><div class="eyebrow">Distribution</div><h2>What the corpus studies</h2><div id="topic-mix"></div></article>
+    <article class="panel"><div class="eyebrow">Distribution</div><h2>What the corpus studies</h2><div id="topic-mix"></div><p class="topic-hint">Select a topic to list its papers in the paper inventory.</p></article>
     <article class="panel"><div class="eyebrow">Momentum</div><h2>Cumulative topic growth</h2><div class="legend" id="legend"></div><svg id="trend" viewBox="0 0 820 330" role="img" aria-label="Cumulative paper topics over scout runs"></svg></article>
     <article class="panel"><div class="eyebrow">Coverage</div><h2>Governance layers</h2><div class="layers" id="layers"></div><p class="method">Multi-layer papers count in every applicable layer.</p></article>
     <article class="panel"><div class="eyebrow">Last three scout windows</div><h2>Topics gaining attention</h2><div class="signals" id="signals"></div><p class="method">Momentum is based on discovery dates, not publication dates.</p></article>
@@ -803,9 +827,19 @@ HTML_TEMPLATE = """<!doctype html>
       </div>
       <p class="opportunity-freshness" id="opportunity-freshness" role="status"></p>
       <div class="opportunity-list" id="opportunities"></div>
-      <p class="method">These rankings are reasoned hypotheses over the collected corpus, not proof that no outside literature exists. Freshness is checked against the reviewed corpus; automatic analysis refresh is not configured.</p>
+      <p class="method">These rankings are reasoned hypotheses over the collected corpus, not proof that no outside literature exists. Freshness is checked against the reviewed corpus; the scheduled workflow regenerates the analysis when the corpus changes.</p>
     </article>
-    <article class="panel wide"><div class="eyebrow">Evidence ledger</div><h2>Paper inventory</h2><div class="table-wrap"><table><thead><tr><th>Found</th><th>Paper</th><th>Primary topic</th><th>Layers</th></tr></thead><tbody id="papers"></tbody></table></div><p class="method" id="method"></p></article>
+    <article class="panel wide" id="inventory"><h2>Paper inventory</h2>
+      <div class="inventory-controls">
+        <label>Topic<select id="inv-topic"><option value="all">All topics</option></select></label>
+        <label>Layer<select id="inv-layer"><option value="all">All layers</option><option value="0">L0 Spec</option><option value="1">L1 Runtime</option><option value="2">L2 Behavior</option><option value="3">L3 Ecosystem</option><option value="none">No layer</option></select></label>
+        <label>Found<select id="inv-found"><option value="all">Any date</option></select></label>
+        <label>Published<select id="inv-published"><option value="all">Any year</option></select></label>
+        <label>Rank by<select id="inv-sort"><option value="discovered:desc">Found, newest first</option><option value="discovered:asc">Found, oldest first</option><option value="published:desc">Published, newest first</option><option value="published:asc">Published, oldest first</option><option value="topic:asc">Topic, A to Z</option><option value="layers:asc">Layer, lowest first</option><option value="layers:desc">Layer, highest first</option></select></label>
+        <button id="inv-reset" type="button">Reset</button>
+        <span class="inventory-count" id="inv-count" aria-live="polite"></span>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th data-sort="discovered"><button type="button">Found</button></th><th data-sort="published"><button type="button">Published</button></th><th>Paper</th><th data-sort="topic"><button type="button">Primary topic</button></th><th data-sort="layers"><button type="button">Layers</button></th></tr></thead><tbody id="papers"></tbody></table></div><p class="method" id="method"></p></article>
   </section>
 </main>
 <script id="dashboard-data" type="application/json">__DATA__</script>
@@ -822,7 +856,7 @@ document.getElementById("metrics").innerHTML=[
   ["Scout runs",data.scout_run_count],
   ["Largest topic",leaders[0]?.label||"—"]
 ].map(([label,value])=>`<div class="metric"><span class="eyebrow">${label}</span><b>${value}</b></div>`).join("");
-document.getElementById("topic-mix").innerHTML=data.topic_mix.map(t=>`<div class="topic-row"><span>${t.label}</span><span class="bar"><i style="--w:${pct(t.ratio)};--c:${t.color}"></i></span><span class="ratio">${pct(t.ratio)}</span></div>`).join("");
+document.getElementById("topic-mix").innerHTML=data.topic_mix.map(t=>`<button type="button" class="topic-row" data-topic="${t.id}" aria-label="Show ${t.count} ${t.label} papers in the paper inventory"><span>${t.label}</span><span class="bar"><i style="--w:${pct(t.ratio)};--c:${t.color}"></i></span><span class="ratio">${pct(t.ratio)}</span></button>`).join("");
 document.getElementById("legend").innerHTML=data.topic_mix.map(t=>`<span style="--c:${t.color}">${t.label}</span>`).join("");
 const svg=document.getElementById("trend"), W=820,H=330,pad={l:42,r:16,t:12,b:40}, runs=data.runs, max=Math.max(1,...runs.flatMap(r=>Object.values(r.cumulative_topics)));
 const x=i=>pad.l+(runs.length===1?0:i*(W-pad.l-pad.r)/(runs.length-1)), y=v=>H-pad.b-v*(H-pad.t-pad.b)/max;
@@ -847,8 +881,45 @@ analysisFreshness.dataset.status=data.analysis_freshness.status;
 analysisFreshness.textContent=data.analysis_freshness.message;
 document.getElementById("opportunity-meta").innerHTML=opportunityData.generated_at?`Analyzed ${opportunityData.generated_at}<br>${opportunityData.analysis_model||"LLM sub-agent"}`:"Awaiting analysis";
 document.getElementById("opportunities").innerHTML=opportunityData.opportunities.length?opportunityData.opportunities.map(item=>`<section class="opportunity"><div class="opportunity-rank">0${item.rank}</div><div><span class="gap-tag">${item.gap_type.replace("_"," ")}</span><span class="gap-tag">${item.confidence} confidence</span><h3>${item.title}</h3><p>${item.scope}</p><p class="opportunity-reason"><strong>Why this is missing:</strong> ${item.why_missing}</p><p><strong>LLM reasoning:</strong> ${item.llm_reasoning}</p><h4>Evidence used</h4><ul>${item.evidence.map(evidence=>`<li>${evidence.observation} <small>(${evidenceSource(evidence.source)})</small></li>`).join("")}</ul><p class="opportunity-reason"><strong>Coverage check:</strong> ${item.coverage_check?.interpretation||"Not recorded."}</p><p class="opportunity-reason"><strong>Uncertainty:</strong> ${item.uncertainty}</p></div><aside class="opportunity-side"><div class="eyebrow">Priority</div><div class="opportunity-score">${item.priority_score}/100</div><div class="eyebrow">Research questions</div><ul>${item.research_questions.slice(0,3).map(question=>`<li>${question}</li>`).join("")}</ul></aside></section>`).join(""):`<p>No opportunity analysis is available.</p>`;
-document.getElementById("papers").innerHTML=[...data.papers].reverse().map(p=>`<tr><td>${p.discovered.slice(5)}</td><td>${p.url?`<a href="${p.url}">${p.title}</a>`:p.title}</td><td><span class="pill" style="color:${topicById[p.topic].color}">${p.topic_label}</span></td><td>${p.layers.length?p.layers.map(x=>`L${x}`).join(" · "):"—"}</td></tr>`).join("");
-document.getElementById("method").textContent=`${data.methodology.ratio} ${data.methodology.layers} ${data.methodology.trend} ${data.methodology.graph}`;
+const inv={topic:document.getElementById("inv-topic"),layer:document.getElementById("inv-layer"),found:document.getElementById("inv-found"),published:document.getElementById("inv-published"),sort:document.getElementById("inv-sort")};
+inv.topic.innerHTML+=data.topic_mix.map(t=>`<option value="${t.id}">${t.label} (${t.count})</option>`).join("");
+inv.found.innerHTML+=[...new Set(data.papers.map(p=>p.discovered))].sort().reverse().map(d=>`<option value="${d}">${d}</option>`).join("");
+inv.published.innerHTML+=[...new Set(data.papers.filter(p=>p.published).map(p=>p.published.slice(0,4)))].sort().reverse().map(y=>`<option value="${y}">${y}</option>`).join("")+(data.papers.some(p=>!p.published)?`<option value="unknown">Unknown</option>`:"");
+const layerKey=p=>p.layers.length?Math.min(...p.layers)*10+p.layers.length:null;
+const sortValue={discovered:p=>p.discovered,published:p=>p.published,topic:p=>p.topic_label,layers:layerKey};
+function inventoryRows(){
+  const [field,direction]=inv.sort.value.split(":"),sign=direction==="asc"?1:-1,value=sortValue[field];
+  return data.papers.filter(p=>
+    (inv.topic.value==="all"||p.topic===inv.topic.value)&&
+    (inv.layer.value==="all"||(inv.layer.value==="none"?!p.layers.length:p.layers.includes(Number(inv.layer.value))))&&
+    (inv.found.value==="all"||p.discovered===inv.found.value)&&
+    (inv.published.value==="all"||(inv.published.value==="unknown"?!p.published:(p.published||"").startsWith(inv.published.value)))
+  ).sort((a,b)=>{
+    const x=value(a),y=value(b);
+    if(x==null||y==null){if(x!=null||y!=null)return x==null?1:-1;}
+    else if(x!==y)return (x<y?-1:1)*sign;
+    return b.discovered.localeCompare(a.discovered)||a.title.localeCompare(b.title);
+  });
+}
+function renderInventory(){
+  const rows=inventoryRows(),[field,direction]=inv.sort.value.split(":");
+  document.getElementById("papers").innerHTML=rows.map(p=>`<tr><td class="date">${p.discovered}</td><td class="date">${p.published||"—"}</td><td>${p.url?`<a href="${p.url}">${p.title}</a>`:p.title}</td><td><button type="button" class="pill" data-topic="${p.topic}" style="color:${topicById[p.topic].color}">${p.topic_label}</button></td><td>${p.layers.length?p.layers.map(x=>`L${x}`).join(" · "):"—"}</td></tr>`).join("")||`<tr><td colspan="5">No papers match these filters.</td></tr>`;
+  document.getElementById("inv-count").textContent=`Showing ${rows.length} of ${data.papers.length} papers`;
+  document.querySelectorAll("#inventory th[data-sort]").forEach(th=>{if(th.dataset.sort===field)th.setAttribute("aria-sort",direction==="asc"?"ascending":"descending");else th.removeAttribute("aria-sort");});
+}
+function showTopic(topic){inv.topic.value=topic;renderInventory();document.getElementById("inventory").scrollIntoView({behavior:"smooth",block:"start"});}
+Object.values(inv).forEach(control=>control.addEventListener("change",renderInventory));
+document.getElementById("inv-reset").addEventListener("click",()=>{inv.topic.value=inv.layer.value=inv.found.value=inv.published.value="all";inv.sort.value="discovered:desc";renderInventory();});
+document.querySelectorAll("#inventory th[data-sort] button").forEach(button=>button.addEventListener("click",()=>{
+  const field=button.parentElement.dataset.sort,[current,direction]=inv.sort.value.split(":"),flipped=`${field}:${direction==="asc"?"desc":"asc"}`;
+  const first=field==="topic"||field==="layers"?`${field}:asc`:`${field}:desc`;
+  inv.sort.value=current===field&&[...inv.sort.options].some(o=>o.value===flipped)?flipped:first;
+  renderInventory();
+}));
+document.getElementById("topic-mix").addEventListener("click",event=>{const row=event.target.closest("[data-topic]");if(row)showTopic(row.dataset.topic);});
+document.getElementById("papers").addEventListener("click",event=>{const pill=event.target.closest("[data-topic]");if(pill)showTopic(pill.dataset.topic);});
+renderInventory();
+document.getElementById("method").textContent=`${data.methodology.ratio} ${data.methodology.layers} ${data.methodology.trend} ${data.methodology.published} ${data.methodology.graph}`;
 
 const wiki=data.knowledge_wiki,wikiNav=document.getElementById("wiki-nav"),wikiPage=document.getElementById("wiki-page"),wikiSearch=document.getElementById("wiki-search");
 const wikiById=Object.fromEntries(wiki.pages.map(page=>[page.id,page]));
@@ -988,11 +1059,15 @@ def write_dashboard(
     data_path: Path = DEFAULT_WORKSPACE.dashboard_data,
     html_path: Path = DEFAULT_WORKSPACE.dashboard_html,
     opportunities_path: Path = DEFAULT_WORKSPACE.research_opportunities,
+    publication_dates_path: Path = DEFAULT_WORKSPACE.publication_dates,
 ) -> dict:
     opportunities = None
     if opportunities_path.exists():
         opportunities = json.loads(opportunities_path.read_text(encoding="utf-8"))
-    data = build_dashboard_data(collect_papers(report_path, log_path), opportunities)
+    publication_dates = {}
+    if publication_dates_path.exists():
+        publication_dates = json.loads(publication_dates_path.read_text(encoding="utf-8")).get("dates", {})
+    data = build_dashboard_data(collect_papers(report_path, log_path), opportunities, publication_dates)
     data_path.parent.mkdir(parents=True, exist_ok=True)
     data_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
     html_path.write_text(render_dashboard(data), encoding="utf-8")
@@ -1006,8 +1081,9 @@ def main() -> int:
     parser.add_argument("--data", type=Path, default=DEFAULT_WORKSPACE.dashboard_data)
     parser.add_argument("--html", type=Path, default=DEFAULT_WORKSPACE.dashboard_html)
     parser.add_argument("--opportunities", type=Path, default=DEFAULT_WORKSPACE.research_opportunities)
+    parser.add_argument("--publication-dates", type=Path, default=DEFAULT_WORKSPACE.publication_dates)
     args = parser.parse_args()
-    data = write_dashboard(args.report, args.scout_log, args.data, args.html, args.opportunities)
+    data = write_dashboard(args.report, args.scout_log, args.data, args.html, args.opportunities, args.publication_dates)
     print(
         f"Dashboard updated: {data['paper_count']} papers across "
         f"{data['scout_run_count']} scout runs -> {args.html}"

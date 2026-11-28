@@ -95,6 +95,14 @@ to Claude Opus 5.5 (`claude-opus-5-5`) through the Claude Code CLI and writes
   analysis is kept, the dashboard shows it as **OUTDATED**, and the rest of the
   site still publishes. The step shows as failed in the Actions run.
 
+**Publication dates** are fetched by `EvaPaper/scripts/publication_dates.py`
+before each dashboard build and cached in `EvaPaper/data/publication_dates.json`,
+so each paper is looked up once. arXiv preprints use the first submission date
+from the arXiv API; other DOIs use the OpenAlex publication date. Entries with
+neither (standards, products, repositories) show a dash. The paper inventory on
+the dashboard can be filtered and ranked by topic, layer, found date and
+published date, and selecting a topic in the distribution panel lists its papers.
+
 No person reviews the analysis before it is published, and the model reads no
 full text; the dashboard states both. To refresh by hand, from `EvaPaper/`:
 
