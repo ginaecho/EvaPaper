@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**November 28, 2026** — 30 newly surfaced papers](#november-28-2026-scout-addendum-30-newly-surfaced-papers)
 - [**November 28, 2026** — 28 newly surfaced papers](#november-28-2026-scout-addendum-28-newly-surfaced-papers)
 - [**November 27, 2026** — 28 newly surfaced papers](#november-27-2026-scout-addendum-28-newly-surfaced-papers-run-2)
 - [**November 27, 2026** — 28 newly surfaced papers](#november-27-2026-scout-addendum-28-newly-surfaced-papers)
@@ -23,6 +24,98 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### November 28, 2026 scout addendum: 30 newly surfaced papers
+
+1. **Towards a Science of AI Agent Reliability** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.16666)
+   - 136 citations | Layer 2 (Behavioral-Level)
+
+2. **A Survey on the Optimization of Large Language Model-based Agents** (2026) — [DOI](https://doi.org/10.1145/3789261)
+   - 110 citations | Layer 2 (Behavioral-Level)
+
+3. **From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.04990)
+   - 84 citations | Layer 1 (Runtime-Level)
+
+4. **SWE-Perf: Can Language Models Optimize Code Performance on Real-World Repositories?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.12415)
+   - 82 citations | Layer 2 (Behavioral-Level)
+
+5. **The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems** (2026) — [DOI](https://doi.org/10.1145/3805689.3806728)
+   - 80 citations | Layer 2 (Behavioral-Level)
+
+6. **Large language model agent evaluation and benchmarking: a systematic survey, meta-taxonomy, and critical research roadmap** (2026) — [DOI](https://doi.org/10.1007/s10462-026-11678-4)
+   - 4 citations | Layer 0 (Spec-Level)
+
+7. **Deep FinResearch Bench: Evaluating AI's Ability to Conduct Professional Financial Investment Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.21006)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+8. **LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?** (2026) — [DOI](https://doi.org/10.1145/3770855.3817478)
+   - 78 citations | Layer 2 (Behavioral-Level)
+
+9. **Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.956)
+   - 78 citations | Layer 2 (Behavioral-Level)
+
+10. **A Survey of Vibe Coding with Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.12399)
+   - 98 citations | Layer 2 (Behavioral-Level)
+
+11. **AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.22769)
+   - 77 citations | Layer 2 (Behavioral-Level)
+
+12. **AgentBench: Evaluating LLMs as Agents** (2024) — [DOI](https://doi.org/10.48550/arxiv.2308.03688)
+   - 3084 citations | Layer 2 (Behavioral-Level)
+
+13. **DeepAnalyze: Agentic Large Language Models for Autonomous Data Science** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.16872)
+   - 76 citations | Layer 0 (Spec-Level)
+
+14. **MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.24002)
+   - 75 citations | Layer 2 (Behavioral-Level)
+
+15. **ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs** (2024) — [DOI](https://doi.org/10.48550/arxiv.2307.16789)
+   - 2821 citations | Layer 2 (Behavioral-Level)
+
+16. **Can LLM Agents Simulate Multi-Turn Human Behavior? Evidence from Real Online Customer Behavior Data** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.2034)
+   - 69 citations | Layer 2 (Behavioral-Level)
+
+17. **SWE-Bench+: Enhanced Coding Benchmark for LLMs** (2024) — [DOI](https://doi.org/10.48550/arxiv.2410.06992)
+   - 174 citations | Layer 2 (Behavioral-Level)
+
+18. **Large Language Models for Constructing and Optimizing Machine Learning Workflows: A Survey** (2026) — [DOI](https://doi.org/10.1145/3773084)
+   - 68 citations | Layer 1 (Runtime-Level)
+
+19. **MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.15994)
+   - 66 citations | Layer 2 (Behavioral-Level)
+
+20. **VPI-Bench: Visual Prompt Injection Attacks for Computer-Use Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.02456)
+   - 66 citations | Layer 2 (Behavioral-Level)
+
+21. **OfficeQA Pro: An Enterprise Benchmark for End-to-End Grounded Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.08655)
+   - 65 citations | Layer 2 (Behavioral-Level)
+
+22. **TRAJECT-Bench:A Trajectory-Aware Benchmark for Evaluating Agentic Tool Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.04550)
+   - 64 citations | Layer 2 (Behavioral-Level)
+
+23. **DeepResearchGym: A Free, Transparent, and Reproducible Evaluation Sandbox for Deep Research** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.19253)
+   - 80 citations | Layer 2 (Behavioral-Level)
+
+24. **ForesightSafety-SAGE: A Fully Automated Scenario Generation and Safety Evaluation Framework for LLM Agents** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.277)
+   - 3 citations | Layer 2 (Behavioral-Level)
+
+25. **Counsel: A Meta-Evaluation Dataset for Agentic Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.21627)
+   - 3 citations | Layer 2 (Behavioral-Level)
+
+26. **KramaBench: A Benchmark for AI Systems on Data-to-Insight Pipelines over Data Lakes** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.06541)
+   - 62 citations | Layer 2 (Behavioral-Level)
+
+27. **Vision-DeepResearch: Incentivizing DeepResearch Capability in Multimodal Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.22060)
+   - 62 citations | Layer 1 (Runtime-Level)
+
+28. **Spectrum-Based Failure Attribution for Multi-agent Systems** (2026) — [DOI](https://doi.org/10.1145/3797113)
+   - 60 citations | Layer 2 (Behavioral-Level)
+
+29. **MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.04405)
+   - 59 citations | Layer 2 (Behavioral-Level)
+
+30. **Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.13602)
+   - 54 citations | Layer 2 (Behavioral-Level)
 
 ### November 28, 2026 scout addendum: 28 newly surfaced papers
 
