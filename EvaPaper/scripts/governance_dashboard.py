@@ -589,6 +589,20 @@ def build_dashboard_data(
             }
             for layer in range(4)
         ],
+        "topic_layer_matrix": [
+            {
+                "topic": topic,
+                "label": TOPICS[topic]["label"],
+                "color": TOPICS[topic]["color"],
+                "papers": topic_counts[topic],
+                "layers": [
+                    sum(1 for paper in papers if paper.topic == topic and layer in paper.layers)
+                    for layer in range(4)
+                ],
+                "no_layer": sum(1 for paper in papers if paper.topic == topic and not paper.layers),
+            }
+            for topic in TOPIC_PRECEDENCE
+        ],
         "runs": runs,
         "trending_topics": [
             {
@@ -633,6 +647,10 @@ def build_dashboard_data(
             "ratio": "Each paper receives one primary topic so topic ratios sum to 100%.",
             "layers": "Layer counts are multi-label and may exceed the total paper count.",
             "trend": "Trend lines use discovery dates from scout runs, not publication dates.",
+            "matrix": (
+                "The topic by layer matrix counts a multi-layer paper in each of its layers, "
+                "so a row can sum to more than its paper count."
+            ),
             "published": (
                 "Published dates are the first arXiv submission date for preprints and the "
                 "OpenAlex publication date for other DOIs; entries with neither show a dash."
@@ -770,6 +788,19 @@ HTML_TEMPLATE = """<!doctype html>
     th[aria-sort="ascending"] button::after { content:" \\2191"; }
     th[aria-sort="descending"] button::after { content:" \\2193"; }
     td.date { white-space:nowrap; font-variant-numeric:tabular-nums; }
+    .matrix th,.matrix td { text-align:center; }
+    .matrix th:first-child,.matrix td:first-child { text-align:left; }
+    .matrix td { padding:4px; }
+    .matrix td:first-child { padding:10px 8px; }
+    .matrix th small { display:block; margin-top:2px; font-weight:400; letter-spacing:0; text-transform:none; color:var(--muted); }
+    .matrix-topic { border:0; background:none; padding:0; color:inherit; font:inherit; font-weight:700; text-align:left; cursor:pointer; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+    .matrix-topic i { display:inline-block; width:9px; height:9px; margin-right:7px; background:var(--c); }
+    .matrix-cell { display:block; width:100%; min-width:54px; border:1px solid transparent; padding:9px 4px; background:rgba(23,32,31,var(--a)); color:var(--ink); font:inherit; font-weight:800; font-variant-numeric:tabular-nums; cursor:pointer; }
+    .matrix-cell.strong { color:#fffdf6; }
+    .matrix-cell:hover,.matrix-cell:focus-visible { border-color:var(--accent); outline:none; }
+    .matrix-cell small { display:block; font-weight:400; font-size:10px; opacity:.85; }
+    .matrix .zero { color:var(--muted); }
+    .matrix tfoot td { font-weight:800; border-top:2px solid var(--ink); border-bottom:0; padding:10px 8px; font-variant-numeric:tabular-nums; }
     .method { color:var(--muted); font-size:12px; margin-top:18px; }
     @media(max-width:850px) {
       header,.grid { grid-template-columns:1fr; }
@@ -806,6 +837,10 @@ HTML_TEMPLATE = """<!doctype html>
     <article class="panel"><div class="eyebrow">Momentum</div><h2>Cumulative topic growth</h2><div class="legend" id="legend"></div><svg id="trend" viewBox="0 0 820 330" role="img" aria-label="Cumulative paper topics over scout runs"></svg></article>
     <article class="panel"><div class="eyebrow">Coverage</div><h2>Governance layers</h2><div class="layers" id="layers"></div><p class="method">Multi-layer papers count in every applicable layer.</p></article>
     <article class="panel"><div class="eyebrow">Last three scout windows</div><h2>Topics gaining attention</h2><div class="signals" id="signals"></div><p class="method">Momentum is based on discovery dates, not publication dates.</p></article>
+    <article class="panel wide" id="matrix-panel"><div class="eyebrow">Cross-section</div><h2>Topics by governance layer</h2>
+      <div class="table-wrap"><table class="matrix"><thead><tr><th>Topic</th><th>L0<small>Spec</small></th><th>L1<small>Runtime</small></th><th>L2<small>Behavior</small></th><th>L3<small>Ecosystem</small></th><th>No layer</th><th>Papers</th></tr></thead><tbody id="matrix"></tbody><tfoot id="matrix-total"></tfoot></table></div>
+      <p class="method">Each cell counts the papers of that topic tagged with that layer; shading and the percentage show the share of the topic's papers. A paper tagged with several layers is counted in each, so a row can sum to more than its paper count. Select a cell to list those papers in the paper inventory.</p>
+    </article>
     <article class="panel wide wiki-panel" id="wiki">
       <div class="wiki-head"><div><div class="eyebrow">Living knowledge base</div><h2>eval-gov-paper Wiki</h2></div><input id="wiki-search" type="search" placeholder="Search wiki pages"></div>
       <div class="wiki-layout"><nav class="wiki-nav" id="wiki-nav"></nav><article class="wiki-page" id="wiki-page"></article></div>
@@ -919,7 +954,17 @@ document.querySelectorAll("#inventory th[data-sort] button").forEach(button=>but
 document.getElementById("topic-mix").addEventListener("click",event=>{const row=event.target.closest("[data-topic]");if(row)showTopic(row.dataset.topic);});
 document.getElementById("papers").addEventListener("click",event=>{const pill=event.target.closest("[data-topic]");if(pill)showTopic(pill.dataset.topic);});
 renderInventory();
-document.getElementById("method").textContent=`${data.methodology.ratio} ${data.methodology.layers} ${data.methodology.trend} ${data.methodology.published} ${data.methodology.graph}`;
+function showCell(topic,layer){inv.topic.value=topic;inv.layer.value=layer;inv.found.value=inv.published.value="all";renderInventory();document.getElementById("inventory").scrollIntoView({behavior:"smooth",block:"start"});}
+const matrixCell=(row,count,layer,name)=>{
+  if(!count)return `<td class="zero">0</td>`;
+  const share=count/row.papers;
+  return `<td><button type="button" class="matrix-cell${share>.62?" strong":""}" style="--a:${(.06+share*.8).toFixed(2)}" data-topic="${row.topic}" data-layer="${layer}" aria-label="Show ${count} ${row.label} papers in ${name}">${count}<small>${pct(share)}</small></button></td>`;
+};
+const layerNames=data.layer_mix.map(x=>`Layer ${x.layer} ${x.label}`);
+document.getElementById("matrix").innerHTML=data.topic_layer_matrix.map(row=>`<tr><td><button type="button" class="matrix-topic" data-topic="${row.topic}" data-layer="all"><i style="--c:${row.color}"></i>${row.label}</button></td>${row.layers.map((count,layer)=>matrixCell(row,count,String(layer),layerNames[layer])).join("")}${matrixCell(row,row.no_layer,"none","no layer")}<td>${row.papers}</td></tr>`).join("");
+document.getElementById("matrix-total").innerHTML=`<tr><td>All topics</td>${[0,1,2,3].map(layer=>`<td>${data.topic_layer_matrix.reduce((sum,row)=>sum+row.layers[layer],0)}</td>`).join("")}<td>${data.topic_layer_matrix.reduce((sum,row)=>sum+row.no_layer,0)}</td><td>${data.paper_count}</td></tr>`;
+document.getElementById("matrix").addEventListener("click",event=>{const cell=event.target.closest("[data-topic]");if(cell)showCell(cell.dataset.topic,cell.dataset.layer);});
+document.getElementById("method").textContent=`${data.methodology.ratio} ${data.methodology.layers} ${data.methodology.trend} ${data.methodology.matrix} ${data.methodology.published} ${data.methodology.graph}`;
 
 const wiki=data.knowledge_wiki,wikiNav=document.getElementById("wiki-nav"),wikiPage=document.getElementById("wiki-page"),wikiSearch=document.getElementById("wiki-search");
 const wikiById=Object.fromEntries(wiki.pages.map(page=>[page.id,page]));

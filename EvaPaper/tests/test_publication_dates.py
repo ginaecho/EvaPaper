@@ -99,6 +99,16 @@ class DashboardTests(unittest.TestCase):
             plain["analysis_freshness"]["corpus_fingerprint"], dated["analysis_freshness"]["corpus_fingerprint"],
         )
 
+    def test_topic_layer_matrix_counts_each_layer_of_a_multi_layer_paper(self):
+        papers = [*PAPERS, DashboardPaper("x:multi", "Multi", None, date(2026, 1, 5), "runtime", (1, 3))]
+        data = build_dashboard_data(papers)
+        rows = {row["topic"]: row for row in data["topic_layer_matrix"]}
+        self.assertEqual([row["topic"] for row in data["topic_layer_matrix"]], [t["id"] for t in data["topic_mix"]])
+        self.assertEqual((rows["runtime"]["papers"], rows["runtime"]["layers"]), (2, [0, 2, 0, 1]))
+        self.assertEqual((rows["policy"]["layers"], rows["policy"]["no_layer"]), ([0, 0, 0, 0], 1))
+        self.assertEqual(sum(row["papers"] for row in rows.values()), len(papers))
+        self.assertIn('id="matrix"', HTML_TEMPLATE)
+
     def test_inventory_has_filters_ranking_and_a_single_heading(self):
         self.assertNotIn("Evidence ledger", HTML_TEMPLATE)
         for control in ("inv-topic", "inv-layer", "inv-found", "inv-published", "inv-sort"):
