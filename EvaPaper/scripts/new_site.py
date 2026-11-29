@@ -22,6 +22,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import site_config  # noqa: E402
 
+# The shared knowledge net that every site links back to.
+HUB_URL = "https://lemon-sea-0de281603.4.azurestaticapps.net/hub/"
 CONSENT_TEXT = (
     "This site is public. Its topics, paper list and LLM-written analysis are published, and it is "
     "listed in the shared knowledge net so other sites can link to it. API keys and login tokens "
@@ -42,6 +44,7 @@ def create_site(config: dict, sites_dir: Path | None = None, consent: bool = Fal
     today = datetime.now(timezone.utc).date().isoformat()
     config["created"] = today
     config["consent"] = {"accepted": True, "date": today, "terms": CONSENT_TEXT}
+    config["publish"].setdefault("hub_url", HUB_URL)
 
     files = config["files"]
     (root / "data" / "daily_scouts").mkdir(parents=True)

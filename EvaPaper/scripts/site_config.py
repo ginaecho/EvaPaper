@@ -20,7 +20,7 @@ from pathlib import Path
 
 ENGINE_ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = ENGINE_ROOT.parent
-SITES_DIR = REPO_ROOT / "sites"
+SITES_DIR = Path(os.environ.get("EVAPAPER_SITES_DIR") or REPO_ROOT / "sites").resolve()
 ENV_VAR = "EVAPAPER_SITE"
 
 # Colours given to topics in order when a site does not choose its own.

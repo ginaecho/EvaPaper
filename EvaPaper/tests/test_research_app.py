@@ -1,0 +1,374 @@
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import threading
+import unittest
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
+from unittest.mock import patch
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
+
+ENGINE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ENGINE / "scripts"))
+sys.path.insert(0, str(ENGINE.parent))
+
+import build_hub
+import interview
+import llm
+import new_site
+import site_config
+
+
+def config(slug="demo-topic", axis=False):
+    data = {
+        "slug": slug, "name": slug, "headline": "Demo topic.", "scope": "a demo research area",
+        "topics": [
+            {"id": "alpha", "label": "Alpha work", "definition": "Papers about alpha.", "keywords": ["alpha"]},
+            {"id": "beta", "label": "Beta work", "definition": "Papers about beta.", "keywords": ["beta"]},
+        ],
+        "scout": {"queries": ["alpha beta"]},
+    }
+    if axis:
+        data["axis"] = {"name": "Stages", "item": "Stage", "values": [{"label": "Early"}, {"label": "Late"}]}
+    return data
+
+
+class SiteConfigTests(unittest.TestCase):
+    def test_the_original_site_is_the_default_and_carries_its_layer_axis(self):
+        self.assertEqual(site_config.SITE["slug"], "eval-gov-paper")
+        self.assertEqual([value["label"] for value in site_config.AXIS["values"]], ["Spec", "Runtime", "Behavior", "Ecosystem"])
+        self.assertEqual(site_config.resolve_root(""), ENGINE)
+
+    def test_normalise_fills_colours_files_and_an_absent_axis(self):
+        site = site_config.normalise(config())
+        self.assertIsNone(site["axis"])
+        self.assertEqual(site["files"]["dashboard"], "dashboard.html")
+        self.assertEqual(len({topic["color"] for topic in site["topics"]}), 2)
+        self.assertEqual(site["scout"]["min_relevance_hits"], 0)
+
+    def test_validate_rejects_configs_the_engine_cannot_run(self):
+        for change, message in (
+            ({"slug": "Bad Slug"}, "slug"),
+            ({"topics": config()["topics"][:1]}, "topics"),
+            ({"scout": {"queries": []}}, "queries"),
+            ({"topics": [{**config()["topics"][0], "id": "out_of_scope"}, config()["topics"][1]]}, "reserved"),
+            ({"axis": {"name": "Stages", "values": [{"label": "Only one"}]}}, "axis"),
+        ):
+            with self.assertRaisesRegex(ValueError, message):
+                site_config.validate({**config(), **change})
+
+
+class LlmTests(unittest.TestCase):
+    SCHEMA = {
+        "type": "object", "additionalProperties": False, "required": ["ok", "items"],
+        "properties": {"ok": {"type": "boolean"}, "items": {"type": "array", "items": {"type": "string", "enum": ["a", "b"]}}},
+    }
+
+    def test_schema_check_catches_missing_extra_and_wrong_values(self):
+        llm.check_schema({"ok": True, "items": ["a"]}, self.SCHEMA)
+        for bad in ({"ok": True}, {"ok": 1, "items": []}, {"ok": True, "items": ["c"]}, {"ok": True, "items": [], "more": 1}):
+            with self.assertRaises(ValueError):
+                llm.check_schema(bad, self.SCHEMA)
+
+    def test_json_is_found_inside_prose_and_code_fences(self):
+        self.assertEqual(llm.extract_json('Here you go:\n```json\n{"ok": true, "items": []}\n```'), {"ok": True, "items": []})
+        with self.assertRaisesRegex(RuntimeError, "no JSON"):
+            llm.extract_json("I cannot help with that.")
+
+    def test_settings_prefer_the_environment_and_reject_unknown_providers(self):
+        site = {"llm": {"provider": "codex-cli", "model": "m1"}}
+        self.assertEqual(llm.settings(site)["provider"], "codex-cli")
+        with patch.dict(os.environ, {"EVAPAPER_LLM_PROVIDER": "copilot-cli", "EVAPAPER_LLM_MODEL": "m2"}):
+            self.assertEqual(llm.settings(site), {"provider": "copilot-cli", "model": "m2", "endpoint": ""})
+        with patch.dict(os.environ, {"EVAPAPER_LLM_PROVIDER": "nonsense"}):
+            with self.assertRaisesRegex(RuntimeError, "unknown LLM provider"):
+                llm.settings(site)
+
+    def test_cli_backends_build_the_documented_commands(self):
+        calls = []
+
+        def fake_run(command, **kwargs):
+            calls.append((command, kwargs))
+            if command[0] == "codex":
+                Path(command[command.index("-o") + 1]).write_text('{"ok": true, "items": ["a"]}')
+
+            class Done:
+                returncode, stderr, stdout = 0, "", 'Sure.\n{"ok": true, "items": ["b"]}'
+            return Done()
+
+        with patch.object(llm.subprocess, "run", side_effect=fake_run):
+            codex = llm.complete_json("prompt", self.SCHEMA, "system", chosen={"provider": "codex-cli", "model": "gpt-x", "endpoint": ""})
+            copilot = llm.complete_json("prompt", self.SCHEMA, "system", chosen={"provider": "copilot-cli", "model": "", "endpoint": ""})
+        self.assertEqual((codex["items"], copilot["items"]), (["a"], ["b"]))
+        codex_command, codex_kwargs = calls[0]
+        self.assertEqual(codex_command[:2], ["codex", "exec"])
+        self.assertIn("--output-schema", codex_command)
+        self.assertEqual(codex_kwargs["input"], "system\n\nprompt")
+        self.assertEqual(calls[1][0][0], "copilot")
+        self.assertIn("-p", calls[1][0])
+
+    def test_a_reply_that_breaks_the_schema_is_rejected(self):
+        class Done:
+            returncode, stderr, stdout = 0, "", '{"ok": "yes", "items": []}'
+        with patch.object(llm.subprocess, "run", return_value=Done()):
+            with self.assertRaisesRegex(RuntimeError, "did not match"):
+                llm.complete_json("p", self.SCHEMA, "s", chosen={"provider": "copilot-cli", "model": "", "endpoint": ""})
+
+    def test_openai_compatible_endpoint_gets_the_key_and_falls_back_to_json_mode(self):
+        seen = []
+
+        class Handler(BaseHTTPRequestHandler):
+            def log_message(self, *_):
+                pass
+
+            def do_POST(self):
+                body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                seen.append((self.path, self.headers.get("Authorization"), body["response_format"]["type"], body["model"]))
+                if body["response_format"]["type"] == "json_schema":
+                    self.send_response(400)
+                    self.end_headers()
+                    self.wfile.write(b'{"error": "json_schema is not supported"}')
+                    return
+                payload = json.dumps({"choices": [{"message": {"content": '{"ok": true, "items": ["a", "b"]}'}}]}).encode()
+                self.send_response(200)
+                self.send_header("Content-Length", str(len(payload)))
+                self.end_headers()
+                self.wfile.write(payload)
+
+        server = HTTPServer(("127.0.0.1", 0), Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        chosen = {"provider": "openai-compatible", "model": "my-model", "endpoint": f"http://127.0.0.1:{server.server_address[1]}/v1"}
+        with patch.dict(os.environ, {"EVAPAPER_LLM_API_KEY": "secret-key"}):
+            output = llm.complete_json("prompt", self.SCHEMA, "system", chosen=chosen)
+        self.assertEqual(output, {"ok": True, "items": ["a", "b"]})
+        self.assertEqual(seen, [
+            ("/v1/chat/completions", "Bearer secret-key", "json_schema", "my-model"),
+            ("/v1/chat/completions", "Bearer secret-key", "json_object", "my-model"),
+        ])
+
+
+def turn(message="Next question?", complete=False, **fields):
+    return {"message": message, "draft": {**interview.EMPTY_DRAFT, **fields}, "complete": complete}
+
+
+FULL = dict(
+    scope="fairness in recommender systems.", name="RecSys Fairness!", headline="", tagline="One line.",
+    scope_in="In.", scope_out="Out.",
+    topics=[
+        {"id": "Fairness Metrics", "label": "Fairness metrics", "definition": "Measures.", "keywords": ["Metric "]},
+        {"id": "", "label": "Fairness metrics", "definition": "Duplicate label.", "keywords": []},
+        {"id": "9lives", "label": "Mitigation", "definition": "Fixes.", "keywords": []},
+    ],
+    queries=["fair recommendation", " "], relevance_terms=["Fair", "fair", "bias"],
+    monthly_budget_usd=10, schedule="weekly",
+)
+
+
+class InterviewTests(unittest.TestCase):
+    CHOSEN = {"provider": "claude-cli", "model": "claude-opus-5-5", "endpoint": ""}
+
+    def test_the_interview_never_runs_past_the_step_limit(self):
+        session = interview.new_session(self.CHOSEN)
+        prompts = []
+
+        def fake(prompt, chosen):
+            prompts.append(prompt)
+            return turn()
+
+        with patch.object(interview, "ask_llm", side_effect=fake):
+            for _ in range(interview.MAX_STEPS + 5):
+                interview.answer(session, "I don't know")
+        self.assertEqual(session["step"], interview.MAX_STEPS)
+        self.assertEqual(len(prompts), interview.MAX_STEPS)
+        self.assertTrue(session["complete"])
+        self.assertNotIn("This is the last turn", prompts[-2])
+        self.assertIn("This is the last turn", prompts[-1])
+        self.assertIn("You have 0 of 30 answers left", prompts[-1])
+
+    def test_finishing_early_forces_defaults_and_keeps_the_transcript(self):
+        session = interview.new_session(self.CHOSEN)
+        with patch.object(interview, "ask_llm", return_value=turn("Summary.", **FULL)) as ask:
+            interview.answer(session, "Explain it", finish=True)
+        self.assertIn("This is the last turn", ask.call_args[0][0])
+        self.assertEqual([entry["role"] for entry in session["transcript"]], ["assistant", "person", "assistant"])
+        self.assertTrue(session["complete"])
+
+    def test_a_finished_draft_becomes_a_config_the_engine_accepts(self):
+        site = interview.to_site_config({**interview.EMPTY_DRAFT, **FULL}, self.CHOSEN)
+        self.assertEqual((site["slug"], site["scope"]), ("recsys-fairness", "fairness in recommender systems"))
+        self.assertEqual([topic["id"] for topic in site["topics"]], ["fairness_metrics", "fairness_metrics_2", "topic_9lives"])
+        self.assertEqual(site["topics"][0]["keywords"], ["metric"])
+        self.assertEqual(site["scout"], {"queries": ["fair recommendation"], "relevance_terms": ["bias", "fair"]})
+        self.assertIsNone(site["axis"])
+        self.assertEqual(site["budget"], {"monthly_usd": 10, "schedule": "weekly"})
+        self.assertEqual(site["headline"], "Fairness in recommender systems.")
+        site_config.validate(site)
+
+    def test_an_axis_is_kept_only_when_it_has_a_name_and_two_values(self):
+        draft = {**interview.EMPTY_DRAFT, **FULL, "axis_name": "Pipeline stage", "axis_item": "stage",
+                 "axis_values": [{"label": "Data", "definition": ""}, {"label": "Ranking", "definition": ""}, {"label": " ", "definition": ""}]}
+        axis = interview.to_site_config(draft, self.CHOSEN)["axis"]
+        self.assertEqual((axis["item"], [value["label"] for value in axis["values"]]), ("Stage", ["Data", "Ranking"]))
+        self.assertIsNone(interview.to_site_config({**draft, "axis_name": ""}, self.CHOSEN)["axis"])
+
+    def test_an_unfinished_draft_is_reported_not_created(self):
+        with self.assertRaisesRegex(ValueError, "topics"):
+            interview.to_site_config({**interview.EMPTY_DRAFT, "scope": "something", "name": "x"}, self.CHOSEN)
+
+
+class NewSiteTests(unittest.TestCase):
+    def test_a_site_needs_consent_and_gets_its_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            sites = Path(temp)
+            with self.assertRaisesRegex(ValueError, "terms"):
+                new_site.create_site(config(), sites)
+            root = new_site.create_site(config(), sites, consent=True)
+            saved = json.loads((root / "site.json").read_text(encoding="utf-8"))
+            self.assertTrue(saved["consent"]["accepted"])
+            self.assertEqual(saved["publish"]["hub_url"], new_site.HUB_URL)
+            for name in ("report.md", "memory/scout_log.md", "data/daily_scouts"):
+                self.assertTrue((root / name).exists(), name)
+            with self.assertRaises(FileExistsError):
+                new_site.create_site(config(), sites, consent=True)
+
+    def test_the_engine_builds_a_dashboard_for_a_site_without_an_axis(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = new_site.create_site(config(), Path(temp), consent=True)
+            log = root / "memory" / "scout_log.md"
+            log.write_text(
+                log.read_text(encoding="utf-8")
+                + "## Run\n\n### New Papers (Found: 20270105)\n"
+                "1. **An alpha study** (arXiv:2701.00001) — 2027. Score=5.00, Citations=1. "
+                "URL: https://arxiv.org/abs/2701.00001 — **Level unassigned**\n"
+                "2. **Something else entirely** — 2027. Score=4.00, Citations=0. "
+                "URL: https://doi.org/10.1000/xyz — **Level unassigned**\n",
+                encoding="utf-8",
+            )
+            done = subprocess.run(
+                [sys.executable, str(ENGINE / "scripts" / "governance_dashboard.py")],
+                env={**os.environ, "EVAPAPER_SITE": str(root)}, capture_output=True, text=True,
+            )
+            self.assertEqual(done.returncode, 0, done.stderr)
+            data = json.loads((root / "data" / "dashboard.json").read_text(encoding="utf-8"))
+            self.assertIsNone(data["axis"])
+            self.assertEqual((data["site"]["slug"], data["paper_count"], data["layer_mix"]), ("demo-topic", 2, []))
+            self.assertEqual({paper["topic"] for paper in data["papers"]}, {"alpha", "unclassified"})
+            self.assertEqual(data["papers"][0]["discovered"], "2027-01-05")
+            html = (root / "dashboard.html").read_text(encoding="utf-8")
+            self.assertIn("<h1>Demo topic.</h1>", html)
+            self.assertIn("Knowledge net", html)
+            index = json.loads((root / "data" / "site_index.json").read_text(encoding="utf-8"))
+            self.assertEqual(sorted(paper["key"] for paper in index["papers"]), ["arxiv:2701.00001", "doi:10.1000/xyz"])
+            # The original site is untouched by a run for another site.
+            self.assertEqual(site_config.SITE["slug"], "eval-gov-paper")
+
+
+class HubTests(unittest.TestCase):
+    def index(self, slug, keys, topics):
+        return {"slug": slug, "name": slug, "headline": f"{slug}.", "scope": "", "updated": "2027-01-05",
+                "paper_count": len(keys), "topics": [{"id": t, "label": t, "count": 1} for t in topics],
+                "papers": [{"key": key, "title": f"Paper {key}", "url": f"https://example.org/{key}", "topic": "x"} for key in keys]}
+
+    def test_sites_are_linked_by_shared_papers_and_missing_indexes_are_tolerated(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+            (base / "registry").mkdir()
+            for slug, keys, topics in (
+                ("one", ["arxiv:1", "arxiv:2", "doi:a"], ["Agent safety"]),
+                ("two", ["arxiv:2", "doi:a", "doi:b"], ["Robot planning"]),
+                ("three", ["doi:z"], ["Protein folding"]),
+            ):
+                (base / f"{slug}.json").write_text(json.dumps(self.index(slug, keys, topics)), encoding="utf-8")
+            registry = [{"slug": slug, "index": f"{slug}.json", "url": f"https://{slug}.example/"} for slug in ("one", "two", "three")]
+            registry.append({"slug": "gone", "name": "Gone", "index": "missing.json"})
+            (base / "registry" / "sites.json").write_text(json.dumps(registry), encoding="utf-8")
+            net = build_hub.build(base / "registry" / "sites.json", base / "hub")
+            self.assertEqual([(link["source"], link["target"], link["shared_papers"]) for link in net["links"]], [("one", "two", 2)])
+            self.assertEqual(net["paper_count"], 5)
+            self.assertEqual([site["available"] for site in net["sites"]], [True, True, True, False])
+            page = (base / "hub" / "index.html").read_text(encoding="utf-8")
+            self.assertIn("2 shared papers", page)
+            self.assertIn('href="https://one.example/"', page)
+            self.assertIn("could not be read", page)
+
+    def test_related_topics_link_sites_only_with_enough_shared_vocabulary(self):
+        left = {"slug": "a", "index": "a.json"}
+        right = {"slug": "b", "index": "b.json"}
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+            (base / "a.json").write_text(json.dumps(self.index("a", ["k1"], ["Agent safety benchmarks", "Runtime guardrails"])), encoding="utf-8")
+            (base / "b.json").write_text(json.dumps(self.index("b", ["k2"], ["Safety benchmarks", "Guardrails audit", "Agent tools"])), encoding="utf-8")
+            net = build_hub.build_net([left, right], base)
+            self.assertEqual(net["links"][0]["shared_papers"], 0)
+            self.assertEqual(net["links"][0]["shared_terms"], ["agent", "benchmarks", "guardrails", "safety"])
+            (base / "b.json").write_text(json.dumps(self.index("b", ["k2"], ["Safety culture"])), encoding="utf-8")
+            self.assertEqual(build_hub.build_net([left, right], base)["links"], [])
+
+
+class AppServerTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        sites = Path(self.temp.name) / "sites"
+        sites.mkdir()
+        import app
+        self.app = app
+        for target, name, value in (
+            (site_config, "SITES_DIR", sites),
+            (app, "REGISTRY", Path(self.temp.name) / "registry" / "sites.json"),
+        ):
+            patcher = patch.object(target, name, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        app.STATE.update(session=None, runs={})
+        self.server = app.serve(0)
+        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+        self.addCleanup(self.server.server_close)
+        self.addCleanup(self.server.shutdown)
+        self.base = f"http://127.0.0.1:{self.server.server_address[1]}"
+
+    def call(self, path, body=None, host=None):
+        request = Request(self.base + path, data=json.dumps(body).encode() if body is not None else None,
+                          headers={"Content-Type": "application/json", **({"Host": host} if host else {})})
+        try:
+            with urlopen(request) as response:
+                return response.status, json.loads(response.read())
+        except HTTPError as error:
+            return error.code, json.loads(error.read())
+
+    def test_the_whole_flow_from_consent_to_a_created_site(self):
+        self.assertEqual(self.call("/api/state", host="evil.example")[0], 403)
+        state = self.call("/api/state")[1]
+        self.assertEqual((state["max_steps"], state["sites"]), (30, []))
+        self.assertEqual(self.call("/api/answer", {"text": "hi"})[0], 400)
+        status, body = self.call("/api/start", {"provider": "openai-compatible", "endpoint": "http://x/v1", "model": "m", "api_key": "k"})
+        self.assertEqual((status, "terms" in body["error"]), (400, True))
+        with patch.dict(os.environ, {}, clear=False):
+            status, session = self.call("/api/start", {"provider": "openai-compatible", "endpoint": "http://x/v1", "model": "m", "api_key": "k", "consent": True})
+            self.assertEqual((status, session["step"], session["transcript"][0]["text"]), (200, 0, interview.OPENING))
+            with patch.object(interview, "ask_llm", return_value=turn("What next?", scope="fairness")):
+                status, session = self.call("/api/answer", {"text": "fairness"})
+            self.assertEqual((session["step"], session["complete"], session["draft"]["scope"]), (1, False, "fairness"))
+            with patch.object(interview, "ask_llm", return_value=turn("Done.", complete=True, **FULL)):
+                status, session = self.call("/api/answer", {"text": "use defaults", "finish": True})
+            self.assertEqual((session["complete"], session["config"]["slug"]), (True, "recsys-fairness"))
+            self.assertEqual(session["config"]["llm"], {"provider": "openai-compatible", "model": "m", "endpoint": "http://x/v1"})
+            status, made = self.call("/api/create", {"config": session["config"]})
+            self.assertEqual((status, made["slug"]), (200, "recsys-fairness"))
+        saved = (site_config.SITES_DIR / "recsys-fairness" / "site.json").read_text(encoding="utf-8")
+        self.assertNotIn('"k"', saved)
+        self.assertNotIn("api_key", saved)
+        registry = json.loads(self.app.REGISTRY.read_text(encoding="utf-8"))
+        self.assertEqual(registry[0]["index"], "sites/recsys-fairness/data/site_index.json")
+        self.assertEqual(self.call("/api/create", {"config": session["config"]})[0], 400)
+        self.assertEqual(self.call("/api/run", {"slug": "../etc"})[0], 400)
+        self.assertEqual([site["slug"] for site in self.call("/api/state")[1]["sites"]], ["recsys-fairness"])
+
+
+if __name__ == "__main__":
+    unittest.main()

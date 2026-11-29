@@ -1,0 +1,107 @@
+name: Scout and publish a site
+
+# For a fork that hosts its own research site, created with `python app.py`.
+# Set the repository variable EVAPAPER_SITE to the site's folder name under
+# sites/, add ONE of the LLM secrets below, and set Pages to deploy from
+# GitHub Actions. Without the variable this workflow does nothing.
+#
+#   CLAUDE_CODE_OAUTH_TOKEN   Claude subscription (from `claude setup-token`)
+#   COPILOT_GITHUB_TOKEN      Copilot subscription (token with Copilot Requests)
+#   CODEX_API_KEY             OpenAI key for the Codex CLI
+#   EVAPAPER_LLM_API_KEY      key for the OpenAI-compatible endpoint in site.json
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      scout:
+        description: Search for new papers before publishing
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: vars.EVAPAPER_SITE != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      EVAPAPER_SITE: ${{ vars.EVAPAPER_SITE }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Check the schedule set for this site
+        id: plan
+        working-directory: EvaPaper
+        run: |
+          schedule="$(python -c "import json,sys;sys.path.insert(0,'scripts');import site_config;print(site_config.SITE.get('budget',{}).get('schedule','daily'))")"
+          run=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$schedule" = "manual" ]; then run=false; fi
+            if [ "$schedule" = "weekly" ] && [ "$(date -u +%u)" != "1" ]; then run=false; fi
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+      - name: Install the LLM command-line tool
+        if: steps.plan.outputs.run == 'true'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+          CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
+        run: |
+          if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then curl -fsSL https://claude.ai/install.sh | bash; echo "$HOME/.local/bin" >> "$GITHUB_PATH"; fi
+          if [ -n "$COPILOT_GITHUB_TOKEN" ]; then npm install -g @github/copilot; fi
+          if [ -n "$CODEX_API_KEY" ]; then npm install -g @openai/codex; fi
+      - name: Scout, classify, analyse and build
+        if: steps.plan.outputs.run == 'true'
+        working-directory: EvaPaper
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+          CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
+          EVAPAPER_LLM_API_KEY: ${{ secrets.EVAPAPER_LLM_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+        run: |
+          # A token pasted from a wrapped terminal line can carry line breaks.
+          if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            CLAUDE_CODE_OAUTH_TOKEN="$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')"
+            export CLAUDE_CODE_OAUTH_TOKEN
+          fi
+          scout_flag=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scout }}" != "true" ]; then scout_flag="--no-scout"; fi
+          python scripts/run_pipeline.py --site "$EVAPAPER_SITE" $scout_flag
+          python scripts/build_site.py --output ../site
+          python scripts/build_hub.py --output ../site/hub
+      - name: Archive updated findings
+        if: steps.plan.outputs.run == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "sites/$EVAPAPER_SITE"
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh $EVAPAPER_SITE"
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+        if: steps.plan.outputs.run == 'true'
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.plan.outputs.run == 'true'
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        if: steps.plan.outputs.run == 'true'
+        id: deploy

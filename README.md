@@ -8,6 +8,62 @@
 
 ---
 
+## Build your own research site
+
+This repository is also an app. Anyone can use it to start a site like this one
+for a different research area, and every site joins a shared **knowledge net**
+that links sites through the papers they have in common.
+
+```bash
+git clone https://github.com/ginaecho/EvaPaper
+cd EvaPaper
+python app.py
+```
+
+`app.py` needs only Python 3.10 or later. It opens a page in your browser, on
+your own machine, that walks through four steps:
+
+1. **Set up** — choose how to reach an LLM: a command-line tool you are logged
+   in to (Claude Code, Codex or GitHub Copilot), or your own API key with any
+   OpenAI-compatible endpoint. A key you type stays in memory and is never
+   written to a file. You also accept that the site will be public.
+2. **Interview** — the LLM asks about your research area and drafts the site as
+   you go: name, topics, an optional second axis, search queries, schedule and
+   budget. Answer "I don't know" and it proposes a default; answer "Explain it"
+   and it explains the question. It never takes more than 30 answers, and
+   "Use defaults for the rest" ends it at any point.
+3. **Review** — the finished configuration is shown for editing before anything
+   is created.
+4. **Build** — the site folder is created under `sites/<name>/`, and one button
+   runs the first scout and opens the dashboard.
+
+**Publishing and joining the net.** Push the new folder to your fork, set the
+repository variable `EVAPAPER_SITE` to the site's folder name, add the secret
+for your LLM, and set GitHub Pages to deploy from GitHub Actions. The workflow
+`.github/workflows/site-pages.yml` then scouts, classifies, analyses and
+publishes on the schedule you chose. To be listed in the net, open a pull
+request here that adds your site to `registry/sites.json` with the address of
+its `site-index.json`. The hub page is built by `EvaPaper/scripts/build_hub.py`
+and published at `/hub/` on the main site.
+
+**What a site costs.** Paper data comes from open indexes (OpenAlex, arXiv,
+Semantic Scholar) at no charge. Paid indexes such as Scopus are not used,
+because their terms do not allow showing records on a public site. The only
+running cost is the LLM, roughly one to two US dollars per run on a large model.
+
+**How it is organised.** The engine in `EvaPaper/scripts/` is shared by every
+site. What makes a site about one area is its `site.json`: scope, topics,
+optional second axis, scout queries and LLM provider. The original site keeps
+its files in `EvaPaper/` with `EvaPaper/site.json`; new sites live in
+`sites/<name>/`. Any engine script runs for another site with the environment
+variable `EVAPAPER_SITE=<name>`, and `scripts/run_pipeline.py --site <name>`
+runs the whole chain. LLM calls go through `scripts/llm.py`, which checks every
+reply against a schema whatever the backend.
+
+The Codex CLI, Copilot CLI and OpenAI-compatible backends are covered by unit
+tests with a stubbed command or server; only the Claude Code backend has been
+run against the real service. The fork workflow has not yet run on GitHub.
+
 ## What This Is
 
 A living research archive on **AI Agent Governance**, **Skill Markdown Validation**, and **Agent Behavior Evaluation**. Born from a single conversation and kept alive by a daily scout that runs on GitHub Actions.
