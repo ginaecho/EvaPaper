@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**November 29, 2026** — Scout Update: 28 papers](#november-29-2026-scout-update)
 - [**November 28, 2026** — Scout Update: 30 papers](#november-28-2026-scout-update-run-2)
 - [**November 28, 2026** — Scout Update: 28 papers](#november-28-2026-scout-update)
 - [**November 27, 2026** — Scout Update: 28 papers](#november-27-2026-scout-update-run-3)
@@ -35,6 +36,52 @@
 
 
 ---
+
+
+---
+
+## November 29, 2026 Scout Update
+
+New papers discovered: **28** across governance layers.
+
+### Layer 0 (Spec-Level) (4 papers)
+
+- **A Survey on the Memory Mechanism of Large Language Model-based Agents** (2025) — [DOI](https://doi.org/10.1145/3748302)
+- **The Attack and Defense Landscape of Agentic AI: A Comprehensive Survey** (2026) — [DOI](https://doi.org/10.70777/si.v3i4.18889)
+- **An empirical study of testing practices in open source AI agent frameworks and agentic applications** (2026) — [DOI](https://doi.org/10.1007/s10664-026-10857-9)
+- **RedTeamLLM: An Agentic AI Framework for Offensive Security** (2026) — [DOI](https://doi.org/10.1007/978-3-032-21184-2_26)
+
+### Layer 1 (Runtime-Level) (1 papers)
+
+- **Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.10487)
+
+### Layer 2 (Behavioral-Level) (23 papers)
+
+- **Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.10604)
+- **A Survey on LLMs from a Human-Centric Perspective** (2026) — [DOI](https://doi.org/10.1145/3859364)
+- **The Llama 3 Herd of Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2407.21783)
+- **MCP-AgentBench: Evaluating Real-World Language Agent Performance with MCP-Mediated Tools** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i37.40347)
+- **ICBCBench: An Industry Consortium Benchmark for Financial Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.17458)
+- **Reward Hacking in Rubric-Based Reinforcement Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.12474)
+- **BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions** (2025) — [DOI](https://doi.org/10.48550/arxiv.2406.15877)
+- **Deep Research Bench: Evaluating AI Web Research Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.06287)
+- **How to Ask the AI: A User Perspective Survey for Large Language Model Prompting** (2026) — [DOI](https://doi.org/10.1109/tai.2026.3700136)
+- **RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.03112)
+- **Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.16943)
+- **DRBench: A Realistic Benchmark for Enterprise Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.00172)
+- **Audio MultiChallenge: A Multi-Turn Evaluation of Spoken Dialogue Systems on Natural Human Interaction** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1654)
+- **Unified Software Engineering Agent as AI Software Engineer** (2026) — [DOI](https://doi.org/10.1145/3744916.3773202)
+- **InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents** (2024) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.624)
+- **Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.738)
+- **From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.20006)
+- **Performance-Aligned LLMs for Generating Fast HPC Code** (2026) — [DOI](https://doi.org/10.1109/tpds.2026.3675550)
+- **Scaling Generalist Data-Analytic Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.25084)
+- **Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards** (2026) — [DOI](https://doi.org/10.14778/3796195.3796206)
+- **A MODULAR BENCHMARKING FRAMEWORK FOR EVALUATING LLM-BASED AGENT APPLICATIONS** (2026) — [DOI](https://doi.org/10.34218/ijrcait_09_01_001)
+- **MM-DeepResearch: A Simple and Effective Multimodal Agentic Search Baseline** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.01050)
+- **SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.00520)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## November 28, 2026 Scout Update (run 2)
 

@@ -8,6 +8,40 @@
 
 
 
+
+## 2026-11-29 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 1129)
+1. **A Survey on the Memory Mechanism of Large Language Model-based Agents** — 2025. Score=6.74, Citations=1089. URL: https://doi.org/10.1145/3748302 — **Layer 0 (Spec-Level)**
+2. **The Attack and Defense Landscape of Agentic AI: A Comprehensive Survey** — 2026. Score=6.72, Citations=51. URL: https://doi.org/10.70777/si.v3i4.18889 — **Layer 0 (Spec-Level)**
+3. **Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters** — 2026. Score=6.71, Citations=50. URL: https://doi.org/10.48550/arxiv.2602.10604 — **Layer 2 (Behavioral-Level)**
+4. **A Survey on LLMs from a Human-Centric Perspective** — 2026. Score=6.70, Citations=49. URL: https://doi.org/10.1145/3859364 — **Layer 2 (Behavioral-Level)**
+5. **The Llama 3 Herd of Models** — 2024. Score=6.69, Citations=30649. URL: https://doi.org/10.48550/arxiv.2407.21783 — **Layer 2 (Behavioral-Level)**
+6. **MCP-AgentBench: Evaluating Real-World Language Agent Performance with MCP-Mediated Tools** — 2026. Score=6.68, Citations=47. URL: https://doi.org/10.1609/aaai.v40i37.40347 — **Layer 2 (Behavioral-Level)**
+7. **ICBCBench: An Industry Consortium Benchmark for Financial Deep Research** — 2026. Score=6.68, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.17458 — **Layer 2 (Behavioral-Level)**
+8. **Reward Hacking in Rubric-Based Reinforcement Learning** — 2026. Score=6.67, Citations=46. URL: https://doi.org/10.48550/arxiv.2605.12474 — **Layer 2 (Behavioral-Level)**
+9. **BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions** — 2025. Score=6.65, Citations=891. URL: https://doi.org/10.48550/arxiv.2406.15877 — **Layer 2 (Behavioral-Level)**
+10. **An empirical study of testing practices in open source AI agent frameworks and agentic applications** — 2026. Score=6.63, Citations=42. URL: https://doi.org/10.1007/s10664-026-10857-9 — **Layer 0 (Spec-Level)**
+11. **Deep Research Bench: Evaluating AI Web Research Agents** — 2025. Score=6.62, Citations=52. URL: https://doi.org/10.48550/arxiv.2506.06287 — **Layer 2 (Behavioral-Level)**
+12. **How to Ask the AI: A User Perspective Survey for Large Language Model Prompting** — 2026. Score=6.62, Citations=41. URL: https://doi.org/10.1109/tai.2026.3700136 — **Layer 2 (Behavioral-Level)**
+13. **RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents** — 2026. Score=6.62, Citations=41. URL: https://doi.org/10.48550/arxiv.2507.03112 — **Layer 2 (Behavioral-Level)**
+14. **Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents** — 2026. Score=6.61, Citations=40. URL: https://doi.org/10.48550/arxiv.2607.10487 — **Layer 1 (Runtime-Level)**
+15. **Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents** — 2026. Score=6.61, Citations=40. URL: https://doi.org/10.48550/arxiv.2602.16943 — **Layer 2 (Behavioral-Level)**
+16. **DRBench: A Realistic Benchmark for Enterprise Deep Research** — 2026. Score=6.60, Citations=39. URL: https://doi.org/10.48550/arxiv.2510.00172 — **Layer 2 (Behavioral-Level)**
+17. **Audio MultiChallenge: A Multi-Turn Evaluation of Spoken Dialogue Systems on Natural Human Interaction** — 2026. Score=6.59, Citations=38. URL: https://doi.org/10.18653/v1/2026.acl-long.1654 — **Layer 2 (Behavioral-Level)**
+18. **Unified Software Engineering Agent as AI Software Engineer** — 2026. Score=6.59, Citations=38. URL: https://doi.org/10.1145/3744916.3773202 — **Layer 2 (Behavioral-Level)**
+19. **InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents** — 2024. Score=6.56, Citations=1434. URL: https://doi.org/10.18653/v1/2024.findings-acl.624 — **Layer 2 (Behavioral-Level)**
+20. **Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities** — 2026. Score=6.56, Citations=35. URL: https://doi.org/10.18653/v1/2026.acl-long.738 — **Layer 2 (Behavioral-Level)**
+21. **From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents** — 2026. Score=6.54, Citations=34. URL: https://doi.org/10.48550/arxiv.2604.20006 — **Layer 2 (Behavioral-Level)**
+22. **RedTeamLLM: An Agentic AI Framework for Offensive Security** — 2026. Score=6.53, Citations=33. URL: https://doi.org/10.1007/978-3-032-21184-2_26 — **Layer 0 (Spec-Level)**
+23. **Performance-Aligned LLMs for Generating Fast HPC Code** — 2026. Score=6.52, Citations=32. URL: https://doi.org/10.1109/tpds.2026.3675550 — **Layer 2 (Behavioral-Level)**
+24. **Scaling Generalist Data-Analytic Agents** — 2026. Score=6.50, Citations=31. URL: https://doi.org/10.48550/arxiv.2509.25084 — **Layer 2 (Behavioral-Level)**
+25. **Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards** — 2026. Score=6.50, Citations=31. URL: https://doi.org/10.14778/3796195.3796206 — **Layer 2 (Behavioral-Level)**
+26. **A MODULAR BENCHMARKING FRAMEWORK FOR EVALUATING LLM-BASED AGENT APPLICATIONS** — 2026. Score=6.48, Citations=29. URL: https://doi.org/10.34218/ijrcait_09_01_001 — **Layer 2 (Behavioral-Level)**
+27. **MM-DeepResearch: A Simple and Effective Multimodal Agentic Search Baseline** — 2026. Score=6.48, Citations=29. URL: https://doi.org/10.48550/arxiv.2603.01050 — **Layer 2 (Behavioral-Level)**
+28. **SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark** — 2026. Score=6.48, Citations=29. URL: https://doi.org/10.48550/arxiv.2603.00520 — **Layer 2 (Behavioral-Level)**
+
 ## 2026-11-28 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 
