@@ -10,10 +10,10 @@ from pathlib import Path
 
 GAP_TYPES = {"corpus_gap", "field_gap", "evidence_gap", "translation_gap"}
 CONFIDENCE = {"low", "medium", "high"}
-TOPICS = {
-    "specification", "runtime", "evaluation", "supply_chain",
-    "identity", "coordination", "policy",
-}
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "scripts"))
+from site_config import AXIS_SIZE, SITE  # noqa: E402
+
+TOPICS = {topic["id"] for topic in SITE["topics"]}
 
 
 def require(condition: bool, message: str) -> None:
@@ -76,7 +76,7 @@ def validate(payload: dict) -> None:
             f"opportunity {rank}: invalid related topic",
         )
         require(
-            all(isinstance(layer, int) and 0 <= layer <= 3 for layer in item.get("related_layers", [])),
+            all(isinstance(layer, int) and 0 <= layer < AXIS_SIZE for layer in item.get("related_layers", [])),
             f"opportunity {rank}: invalid related layer",
         )
 

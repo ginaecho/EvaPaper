@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assign each paper a primary topic and its governance layers with Claude.
+"""Assign each paper a primary topic and its place on the site's second axis with an LLM.
 
 The dashboard used to classify papers with keyword counts. A paper that matched
 no keyword fell into the first topic by default, which filled "Specification &
@@ -27,7 +27,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from claude_cli import MODEL, run_claude  # noqa: E402
+import llm  # noqa: E402
+from site_config import AXIS, AXIS_SIZE, SITE  # noqa: E402
 from governance_dashboard import (  # noqa: E402
     OUT_OF_SCOPE, RESEARCH_TOPICS, TOPICS, collect_papers, load_classifications,
 )
@@ -36,69 +37,23 @@ from workspace_config import DEFAULT_WORKSPACE  # noqa: E402
 BATCH_SIZE = 40
 THIN_SUMMARY = re.compile(r"\d{4}\. Score=[\d.]+, Citations=\d+\.?")
 
-TOPIC_GUIDE = {
-    "specification": (
-        "How agent behaviour, skills and tools are specified and checked before execution: skill or "
-        "tool specifications and schemas, contracts, static analysis, validation of skill files, and "
-        "how skills are authored, represented, learned or evolved as artifacts."
-    ),
-    "supply_chain": (
-        "Security of skills, tools and plugins as third-party components: malicious or poisoned "
-        "skills and tools, MCP and marketplace risks, dependency and supply-chain attacks, and the "
-        "defences that vet such components."
-    ),
-    "identity": (
-        "Who an agent is and who is accountable for it: agent identity, authentication, delegation "
-        "chains, provenance, attestation, and attribution of actions or failures to an agent."
-    ),
-    "coordination": (
-        "Several agents or components working together: multi-agent coordination and protocols, "
-        "orchestration, composition of skills or agents, and risks that arise only in combination."
-    ),
-    "evaluation": (
-        "Measuring what agents do: benchmarks, evaluation methods and metrics, red teaming, judges, "
-        "and audits of the benchmarks themselves. Use this when the main contribution is a way to "
-        "test or score agents."
-    ),
-    "runtime": (
-        "Controlling an agent while it runs: sandboxing, guardrails, policy enforcement, "
-        "authorization of actions, monitoring, intervention and audit logging."
-    ),
-    "policy": (
-        "Governance frameworks and the wider landscape: taxonomies, surveys, standards and "
-        "regulation (for example OWASP or NIST), organisational governance, and position papers."
-    ),
-}
+TOPIC_GUIDE = {topic["id"]: topic["definition"] for topic in SITE["topics"]}
+LAYER_GUIDE = {index: value["definition"] or value["title"] for index, value in enumerate(AXIS["values"])} if AXIS else {}
+AXIS_ITEM = AXIS["item"].lower() if AXIS else "level"
+AXIS_PHRASE = AXIS.get("phrase", AXIS_ITEM) if AXIS else "level"
 
-LAYER_GUIDE = {
-    0: "Spec-level governance: what is fixed before execution, such as skill and tool specifications, "
-       "schemas, contracts, and static validation.",
-    1: "Runtime-level governance: what constrains or observes an agent during execution, such as "
-       "sandboxing, guardrails, authorization, monitoring and audit logs.",
-    2: "Behavioral-level governance: what is learned by observing behaviour, such as safety "
-       "benchmarks, task evaluation, red teaming and trustworthiness measurement.",
-    3: "Ecosystem-level governance: what sits above a single system, such as standards, regulation, "
-       "enterprise policy and risk management, registries and marketplaces, and societal impact.",
-}
-
-SYSTEM_PROMPT = """\
-You classify research papers for a curated corpus on the governance and \
-evaluation of AI agents (LLM-based agents, their skills and tools, and \
-multi-agent systems). You judge each paper only from the text you are given and \
-you do not guess at content that is not there."""
+SYSTEM_PROMPT = f"""\
+You classify research papers for a curated corpus on {SITE["scope"]}. You \
+judge each paper only from the text you are given and you do not guess at \
+content that is not there."""
 
 INSTRUCTIONS = """\
 Classify every paper in <papers>. The result drives a public dashboard, so a \
-researcher filtering by topic or layer should find the papers they expect.
+researcher filtering by topic should find the papers they expect.
 
 For each paper decide three things.
 
-1. in_scope: true when the paper is about governing, securing, specifying, \
-coordinating or evaluating AI agents, or is foundational agent work that the \
-governance literature builds on directly (for example a widely used agent \
-benchmark or agent architecture). Set it to false when the paper is general \
-LLM, machine learning or systems research with no specific bearing on agents, \
-such as model compression, inference efficiency, or a new base model. Papers \
+1. in_scope: {scope_in} {scope_out} Papers \
 reach this corpus by citation links, so some unrelated ones slip in. A paper \
 marked "curated": true was chosen and written up by the corpus curator, so it \
 is always in scope; its summary and curator_note describe why it matters here.
@@ -110,10 +65,7 @@ For a paper that is out of scope, still give the closest topic; it is ignored.
 An abstract occasionally belongs to a different paper because of a bad \
 identifier; when it plainly does not match the title, ignore it and say so.
 
-3. layers: every governance layer the paper's contribution operates at. Most \
-papers have one, some have two, and a paper may have none when no layer fits. \
-The layers:
-{layers}
+{axis_block}
 
 Also give a rationale of one sentence naming what in the text decided the topic \
 and layers. When a paper has only a title, classify from the title and say so in \
@@ -170,15 +122,25 @@ def paper_view(paper, abstracts: dict[str, dict]) -> dict:
 
 def build_prompt(views: list[dict]) -> str:
     topics = "\n".join(f"- {topic} ({TOPICS[topic]['label']}): {text}" for topic, text in TOPIC_GUIDE.items())
-    layers = "\n".join(f"- {layer}: {text}" for layer, text in LAYER_GUIDE.items())
+    if AXIS:
+        layers = "\n".join(f"- {layer}: {text}" for layer, text in LAYER_GUIDE.items())
+        axis_block = (
+            f"3. layers: every {AXIS_PHRASE} the paper's contribution operates at, as numbers. Most "
+            f"papers have one, some have two, and a paper may have none when no {AXIS_ITEM} fits. "
+            f"The numbered values:\n{layers}"
+        )
+    else:
+        axis_block = "3. layers: always an empty list; this corpus has no second axis."
     return (
         f"<papers>\n{json.dumps(views, ensure_ascii=False, indent=1)}\n</papers>\n\n"
-        + INSTRUCTIONS.format(topics=topics, layers=layers)
+        + INSTRUCTIONS.format(
+            topics=topics, axis_block=axis_block, scope_in=SITE["scope_in"], scope_out=SITE["scope_out"],
+        )
     )
 
 
-def call_claude(prompt: str) -> dict:
-    return run_claude(prompt, OUTPUT_SCHEMA, SYSTEM_PROMPT, label="classify")
+def call_llm(prompt: str) -> dict:
+    return llm.complete_json(prompt, OUTPUT_SCHEMA, SYSTEM_PROMPT, label="classify")
 
 
 def accept(
@@ -197,7 +159,7 @@ def accept(
             or item.get("topic") not in RESEARCH_TOPICS
             or not isinstance(item.get("in_scope"), bool)
             or not isinstance(layers, list)
-            or not all(isinstance(layer, int) and 0 <= layer <= 3 for layer in layers)
+            or not all(isinstance(layer, int) and 0 <= layer < AXIS_SIZE for layer in layers)
         ):
             continue
         in_scope = item["in_scope"] or paper_id in curated
@@ -206,7 +168,7 @@ def accept(
             "layers": sorted(set(layers)) if in_scope else [],
             "in_scope": in_scope,
             "rationale": " ".join(str(item.get("rationale", "")).split()),
-            "model": MODEL,
+            "model": llm.model_label(),
             "classified_at": today,
         }
     return accepted
@@ -239,7 +201,7 @@ def classify(
             print(prompt)
             return {"papers": len(papers), "pending": len(pending), "classified": 0, "errors": []}
         try:
-            output = call_claude(prompt)
+            output = call_llm(prompt)
         except RuntimeError as exc:
             errors.append(str(exc))
             break  # an auth or usage-limit failure will repeat for every batch

@@ -62,7 +62,7 @@ class GapAnalysisTests(unittest.TestCase):
         self.temp.cleanup()
 
     def test_refresh_writes_an_analysis_the_dashboard_accepts_as_current(self):
-        with patch.object(gap_analysis, "call_claude", return_value=self.output) as call:
+        with patch.object(gap_analysis, "call_llm", return_value=self.output) as call:
             self.assertEqual(gap_analysis.refresh(self.workspace, today="2099-01-01"), "refreshed")
             self.assertEqual(gap_analysis.refresh(self.workspace, today="2099-01-01"), "current")
         self.assertEqual(call.call_count, 1)
@@ -78,7 +78,7 @@ class GapAnalysisTests(unittest.TestCase):
         bad["opportunities"][0]["evidence"][1]["source"] = "https://example.org/invented"
         bad["opportunities"][1]["coverage_check"]["matched_titles"] = ["A Paper That Does Not Exist"]
         prompts = []
-        with patch.object(gap_analysis, "call_claude", side_effect=lambda prompt: prompts.append(prompt) or bad):
+        with patch.object(gap_analysis, "call_llm", side_effect=lambda prompt: prompts.append(prompt) or bad):
             with self.assertRaisesRegex(RuntimeError, "rejected after 2 attempts"):
                 gap_analysis.refresh(self.workspace, today="2099-01-01")
         self.assertEqual(len(prompts), 2)
@@ -89,7 +89,7 @@ class GapAnalysisTests(unittest.TestCase):
     def test_schema_violations_are_rejected(self):
         bad = json.loads(json.dumps(self.output))
         bad["opportunities"] = bad["opportunities"][:2]
-        with patch.object(gap_analysis, "call_claude", return_value=bad):
+        with patch.object(gap_analysis, "call_llm", return_value=bad):
             with self.assertRaisesRegex(RuntimeError, "3-6 entries"):
                 gap_analysis.refresh(self.workspace, attempts=1, today="2099-01-01")
         self.assertFalse(self.workspace.research_opportunities.exists())
@@ -123,10 +123,10 @@ class GapAnalysisTests(unittest.TestCase):
 
         with patch.object(claude_cli.subprocess, "run", return_value=Done()):
             with self.assertRaisesRegex(RuntimeError, "weekly limit"):
-                gap_analysis.call_claude("prompt")
+                gap_analysis.call_llm("prompt")
         with patch.object(claude_cli.subprocess, "run", side_effect=FileNotFoundError()):
             with self.assertRaisesRegex(RuntimeError, "not installed"):
-                gap_analysis.call_claude("prompt")
+                gap_analysis.call_llm("prompt")
 
 
 if __name__ == "__main__":

@@ -27,20 +27,11 @@ from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from paper_graph import discover_from_query  # noqa: E402  (supports include_semantic_scholar=True)
+from site_config import AXIS, SITE  # noqa: E402
 from workspace_config import DEFAULT_WORKSPACE  # noqa: E402
 
 # Default research topics to scout daily
-DEFAULT_TOPICS = [
-    "LLM agent evaluation benchmark 2025 2026",
-    "AI agent safety benchmark behavioral",
-    "agent governance skill validation framework",
-    "multi-agent evaluation reliability",
-    "LLM agent tool use evaluation",
-    "deep research agent benchmark",
-    "agent-as-a-judge evaluation",
-    "LLM coding agent benchmark SWE",
-    "agentic AI security vulnerability assessment",
-]
+DEFAULT_TOPICS = list(SITE["scout"]["queries"])
 
 SCOUT_REPORT_DIR = DEFAULT_WORKSPACE.root / "data" / "daily_scouts"
 SEEN_PAPERS_FILE = DEFAULT_WORKSPACE.root / "data" / "seen_papers.json"
@@ -197,29 +188,15 @@ def save_report(report: dict):
 # ---------------------------------------------------------------------------
 
 # Relevance filter: only papers matching these terms get integrated into reports
-_RELEVANCE_TERMS = {
-    "agent", "llm", "language model", "governance", "benchmark", "evaluation",
-    "safety", "security", "trust", "sandbox", "runtime", "skill", "tool use",
-    "multi-agent", "autonomous", "alignment", "guardrail", "prompt injection",
-    "specification", "validation", "policy", "authorization", "audit",
-    "adversarial", "red team", "vulnerability", "attack", "defense",
-    "coding agent", "web agent", "embodied agent", "robot",
-    "mcp", "protocol", "framework", "orchestrat", "agentic",
-}
+_RELEVANCE_TERMS = set(SITE["scout"]["relevance_terms"])
 
 # Irrelevant domains to reject
-_IRRELEVANT_TERMS = {
-    "biobank", "cancer imaging", "radiomics", "biopython", "bioinformatics",
-    "clinical trial", "drug discovery", "peptide", "genomic", "molecular biology",
-    "medical imaging", "radiology", "oncology", "pathology", "surgical",
-    "ecology", "agriculture", "astronomy", "geology", "chemistry",
-    "materials science", "quantum computing", "condensed matter",
-    "laundry", "cooking", "weather forecast",
-}
+_IRRELEVANT_TERMS = set(SITE["scout"]["irrelevant_terms"])
+_MIN_RELEVANCE_HITS = SITE["scout"]["min_relevance_hits"]
 
 
 def _is_relevant_paper(paper: dict) -> bool:
-    """Filter out papers not relevant to AI agent governance/evaluation."""
+    """Filter out papers that do not match the site's relevance terms."""
     url = urlparse(paper.get("url") or "")
     if url.scheme not in {"http", "https"} or not url.hostname:
         return False
@@ -233,40 +210,41 @@ def _is_relevant_paper(paper: dict) -> bool:
 
     # Accept if matches relevance terms
     relevance_hits = sum(1 for t in _RELEVANCE_TERMS if t in full_text)
-    return relevance_hits >= 2  # Need at least 2 relevance signals
+    return relevance_hits >= _MIN_RELEVANCE_HITS
 
 
-# Layer inference terms (same as integrate_graph_candidates.py)
-_STATIC_TERMS = {"certificate", "certificates", "cryptographic", "fingerprint", "identity",
-                 "registry", "skillbom", "validity", "validation", "specification", "schema",
-                 "contract", "lint", "static", "skill.md", "manifest"}
-_RUNTIME_TERMS = {"constrain", "execution", "harness", "monitor", "orchestrate", "runtime",
-                  "sandbox", "policy enforcement", "authorization", "audit"}
-_BEHAVIORAL_TERMS = {"behavior", "benchmark", "evaluation", "feedback", "mining",
-                     "reinforcement", "trustworthiness", "red team", "safety"}
-
-
-UNASSIGNED_LAYER = "Layer unassigned"
+# Provisional keyword guess along the site's second axis (governance layers on
+# the original site). Each axis value lists its own keywords in site.json.
+_AXIS_VALUES = AXIS["values"] if AXIS else []
+_AXIS_ITEM = AXIS["item"] if AXIS else "Level"
+_AXIS_NAMES = [f"{_AXIS_ITEM} {index} ({value['tag']})" for index, value in enumerate(_AXIS_VALUES)]
+UNASSIGNED_LAYER = f"{_AXIS_ITEM} unassigned"
 
 
 def _infer_layer(paper: dict) -> str:
-    """Provisional keyword guess at a paper's governance layer.
+    """Provisional keyword guess at where a paper sits on the second axis.
 
-    The dashboard replaces this with the Claude classification once
-    ``classify_papers.py`` has seen the paper. A paper matching no layer keyword
-    is left unassigned instead of defaulting to Layer 0.
+    The dashboard replaces this with the LLM classification once
+    ``classify_papers.py`` has seen the paper. A paper matching no keyword is
+    left unassigned instead of defaulting to the first value.
     """
     text = f"{paper.get('title', '')} {paper.get('abstract', '')}".lower()
-    s = sum(t in text for t in _STATIC_TERMS)
-    r = sum(t in text for t in _RUNTIME_TERMS)
-    b = sum(t in text for t in _BEHAVIORAL_TERMS)
-    if not (s or r or b):
+    hits = [sum(term in text for term in value["keywords"]) for value in _AXIS_VALUES]
+    if not any(hits):
         return UNASSIGNED_LAYER
-    if s >= max(r, b):
-        return "Layer 0 (Spec-Level)"
-    if r >= b:
-        return "Layer 1 (Runtime-Level)"
-    return "Layer 2 (Behavioral-Level)"
+    return _AXIS_NAMES[hits.index(max(hits))]
+
+
+def _layer_class(layer: str) -> str:
+    import re
+    match = re.match(rf"{re.escape(_AXIS_ITEM)} (\d)", layer)
+    return f"layer{match.group(1)}" if match else "layer-unassigned"
+
+
+def _site_file(key: str):
+    """Path of an optional deliverable named in site.json, or None."""
+    name = SITE["files"].get(key)
+    return DEFAULT_WORKSPACE.root / name if name else None
 
 
 def _extract_arxiv_id(paper: dict) -> str:
@@ -301,7 +279,7 @@ def integrate_into_scout_log(papers: list[dict]):
         scout_log.write_text("# Agent Governance Scout Log\n\n", encoding="utf-8")
 
     date_str = datetime.now().strftime("%Y-%m-%d")
-    date_token = datetime.now().strftime("%m%d")
+    date_token = datetime.now().strftime("%Y%m%d")
 
     section_lines = [
         "",
@@ -409,7 +387,7 @@ def integrate_into_main_report(papers: list[dict]):
 
 def integrate_into_three_questions(papers: list[dict]):
     """Append new papers to Agent_Governance_Three_Questions_Synthesis.md."""
-    three_q = DEFAULT_WORKSPACE.root / "Agent_Governance_Three_Questions_Synthesis.md"
+    three_q = _site_file("synthesis")
     if not three_q.exists():
         raise FileNotFoundError(three_q)
 
@@ -418,10 +396,7 @@ def integrate_into_three_questions(papers: list[dict]):
     content = three_q.read_text(encoding="utf-8")
 
     # Group papers by layer
-    by_layer = {
-        "Layer 0 (Spec-Level)": [], "Layer 1 (Runtime-Level)": [], "Layer 2 (Behavioral-Level)": [],
-        UNASSIGNED_LAYER: [],
-    }
+    by_layer = {**{name: [] for name in _AXIS_NAMES}, UNASSIGNED_LAYER: []}
     for paper in papers:
         layer = _infer_layer(paper)
         by_layer[layer].append(paper)
@@ -489,7 +464,7 @@ def integrate_into_three_questions(papers: list[dict]):
 def integrate_into_research_html(papers: list[dict]):
     """Add new paper entries to ai-agent-governance-research.html."""
     import re
-    html_path = DEFAULT_WORKSPACE.root / "ai-agent-governance-research.html"
+    html_path = _site_file("research_html")
     if not html_path.exists():
         raise FileNotFoundError(html_path)
 
@@ -505,7 +480,7 @@ def integrate_into_research_html(papers: list[dict]):
         layer = _infer_layer(paper)
         url = escape(paper.get("url", ""), quote=True)
         cites = paper.get("citation_count", 0)
-        layer_class = {"0": "layer0", "1": "layer1", "2": "layer2"}.get(layer[6:7], "layer-unassigned")
+        layer_class = _layer_class(layer)
 
         # Determine best link: arXiv > DOI > other URL
         if arxiv_id:
@@ -600,18 +575,17 @@ def integrate_all(papers: list[dict]):
         print("[integrate] No relevant papers passed the filter. Skipping integration.")
         return
 
-    for path in (
-        DEFAULT_WORKSPACE.report_md,
-        DEFAULT_WORKSPACE.root / "Agent_Governance_Three_Questions_Synthesis.md",
-        DEFAULT_WORKSPACE.root / "ai-agent-governance-research.html",
-    ):
+    extras = [path for path in (_site_file("synthesis"), _site_file("research_html")) if path]
+    for path in (DEFAULT_WORKSPACE.report_md, *extras):
         if not path.is_file():
             raise FileNotFoundError(path)
 
     integrate_into_scout_log(relevant)
     integrate_into_main_report(relevant)
-    integrate_into_three_questions(relevant)
-    integrate_into_research_html(relevant)
+    if _site_file("synthesis"):
+        integrate_into_three_questions(relevant)
+    if _site_file("research_html"):
+        integrate_into_research_html(relevant)
     regenerate_dashboard()
     rebuild_corpus_index()
 
@@ -691,15 +665,8 @@ def main():
         os.chdir(DEFAULT_WORKSPACE.root)
         # Stage ALL deliverables that may have been updated
         files_to_add = [
-            "data/daily_scouts/",
-            "data/seen_papers.json",
-            "data/paper_corpus.json",
-            "data/governance_dashboard.json",
-            "memory/agent_governance_scout_log.md",
-            "AI_Agent_Governance_Three_Layer_Stack_and_Papers.md",
-            "Agent_Governance_Three_Questions_Synthesis.md",
-            "ai-agent-governance-research.html",
-            "governance-dashboard.html",
+            "data/daily_scouts/", "data/seen_papers.json", "data/paper_corpus.json",
+            *[name for name in SITE["files"].values() if name],
         ]
         for f in files_to_add:
             p = DEFAULT_WORKSPACE.root / f

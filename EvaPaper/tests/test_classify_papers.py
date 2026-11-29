@@ -61,7 +61,7 @@ class ClassifierTests(unittest.TestCase):
             result("arxiv:2601.00002", "specification", (0,), in_scope=False),
             result("owasp:top-10", "policy", (3,)),
         ]}
-        with patch.object(classify_papers, "call_claude", return_value=output) as call:
+        with patch.object(classify_papers, "call_llm", return_value=output) as call:
             first = classify_papers.classify(self.workspace, today="2026-02-01")
             second = classify_papers.classify(self.workspace, today="2026-02-02")
         self.assertEqual((first["classified"], second["pending"], call.call_count), (3, 0, 1))
@@ -72,7 +72,7 @@ class ClassifierTests(unittest.TestCase):
 
     def test_a_curated_paper_stays_in_scope_whatever_the_model_says(self):
         output = {"papers": [result("owasp:top-10", "policy", (3,), in_scope=False), result("arxiv:2601.00002", in_scope=False)]}
-        with patch.object(classify_papers, "call_claude", return_value=output):
+        with patch.object(classify_papers, "call_llm", return_value=output):
             classify_papers.classify(self.workspace, today="2026-02-01")
         stored = self.stored()
         self.assertEqual((stored["owasp:top-10"]["topic"], stored["owasp:top-10"]["layers"]), ("policy", [3]))
@@ -85,7 +85,7 @@ class ClassifierTests(unittest.TestCase):
             result("arxiv:9999.99999"),
             {**result("owasp:top-10"), "topic": "out_of_scope"},
         ]}
-        with patch.object(classify_papers, "call_claude", return_value=output):
+        with patch.object(classify_papers, "call_llm", return_value=output):
             summary = classify_papers.classify(self.workspace, today="2026-02-01")
         self.assertEqual(summary["classified"], 1)
         self.assertEqual(list(self.stored()), ["arxiv:2601.00001"])
@@ -100,7 +100,7 @@ class ClassifierTests(unittest.TestCase):
                 raise value
             return value
 
-        with patch.object(classify_papers, "call_claude", side_effect=fake):
+        with patch.object(classify_papers, "call_llm", side_effect=fake):
             summary = classify_papers.classify(self.workspace, batch_size=1, today="2026-02-01")
         self.assertEqual(summary["classified"], 1)
         self.assertIn("weekly limit", summary["errors"][0])

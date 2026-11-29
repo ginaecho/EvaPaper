@@ -9,106 +9,37 @@ import json
 import re
 from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass
+from html import escape
 from datetime import date, datetime
 from pathlib import Path
 from typing import Iterable
 
 from paper_corpus import PaperRecord, parse_report, parse_scout_log
+from site_config import AXIS, AXIS_SIZE, SITE
 from workspace_config import DEFAULT_WORKSPACE
 
-
-TOPICS = {
-    "specification": {
-        "label": "Specification & validation",
-        "color": "#e4572e",
-        "keywords": (
-            "skill.md", "specification", "schema", "contract", "pseudocode",
-            "static analysis", "representation", "compiler", "well-defined",
-        ),
-    },
-    "runtime": {
-        "label": "Runtime enforcement",
-        "color": "#1d6f75",
-        "keywords": (
-            "runtime", "sandbox", "admission control", "policy enforcement",
-            "monitoring", "audit", "intervention", "capability", "authorization",
-        ),
-    },
-    "evaluation": {
-        "label": "Evaluation & benchmarks",
-        "color": "#f3a712",
-        "keywords": (
-            "benchmark", "evaluation", "red team", "testing", "assay",
-            "behavioral safety", "trustworthiness", "regression",
-        ),
-    },
-    "supply_chain": {
-        "label": "Skill & tool security",
-        "color": "#963484",
-        "keywords": (
-            "skill supply chain", "third-party", "tool poisoning", "mcp",
-            "marketplace", "skillattack", "skillguard", "dependency",
-        ),
-    },
-    "identity": {
-        "label": "Identity & provenance",
-        "color": "#4267ac",
-        "keywords": (
-            "identity", "provenance", "delegation", "attribution", "attestation",
-            "accountability", "machine identity",
-        ),
-    },
-    "coordination": {
-        "label": "Coordination & composition",
-        "color": "#5b8e3e",
-        "keywords": (
-            "multi-agent", "coordination", "composition", "compositional",
-            "message sequence", "orchestration", "agent economy",
-        ),
-    },
-    "policy": {
-        "label": "Policy & governance landscape",
-        "color": "#636363",
-        "keywords": (
-            "governance", "taxonomy", "survey", "framework", "constitutional",
-            "alignment", "owasp", "nist", "continuous assurance",
-        ),
-    },
-    "unclassified": {
-        "label": "Unclassified",
-        "color": "#b8b2a4",
-        "keywords": (),
-    },
-    "out_of_scope": {
-        "label": "Out of scope",
-        "color": "#8c8577",
-        "keywords": (),
-    },
-}
 
 UNCLASSIFIED = "unclassified"
 OUT_OF_SCOPE = "out_of_scope"
 # Shown only when at least one paper falls in them.
 FALLBACK_TOPICS = (UNCLASSIFIED, OUT_OF_SCOPE)
-RESEARCH_TOPICS = (
-    "specification",
-    "supply_chain",
-    "identity",
-    "coordination",
-    "evaluation",
-    "runtime",
-    "policy",
-)
-TOPIC_PRECEDENCE = (*RESEARCH_TOPICS, *FALLBACK_TOPICS)
-
-TOPIC_OVERRIDES = {
-    "BeSafe-Bench (BSB)": "evaluation",
-    "ST-WebAgentBench": "evaluation",
-    "Skilldex": "specification",
-    "GovernSpec / Contractual Skills": "specification",
-    "Layered Governance Architecture (LGA)": "runtime",
-    "TRACES: Proactive Safety Auditing for Multi-Turn LLM Agents via Trajectory-State Modeling": "runtime",
+RESEARCH_TOPICS = tuple(topic["id"] for topic in SITE["topics"])
+TOPICS = {
+    **{
+        topic["id"]: {"label": topic["label"], "color": topic["color"], "keywords": tuple(topic["keywords"])}
+        for topic in SITE["topics"]
+    },
+    UNCLASSIFIED: {"label": "Unclassified", "color": "#b8b2a4", "keywords": ()},
+    OUT_OF_SCOPE: {"label": "Out of scope", "color": "#8c8577", "keywords": ()},
 }
+TOPIC_PRECEDENCE = (*RESEARCH_TOPICS, *FALLBACK_TOPICS)
+TOPIC_OVERRIDES = dict(SITE["topic_overrides"])
+# The optional second axis (governance layers on the original site).
+AXIS_ITEM = AXIS["item"] if AXIS else "Level"
+AXIS_LABELS = tuple(value["label"] for value in AXIS["values"]) if AXIS else ()
+AXIS_TITLES = tuple(value["title"] for value in AXIS["values"]) if AXIS else ()
+AXIS_NAME_LOWER = AXIS["name"].lower() if AXIS else "levels"
+AXIS_PHRASE = AXIS.get("phrase", AXIS["item"].lower()) if AXIS else "level"
 
 TERM_STOPWORDS = {
     "about", "across", "agent", "agents", "based", "behavior", "behavioral",
@@ -140,6 +71,10 @@ def _normalize_title(title: str) -> str:
 
 
 def _parse_found_date(token: str, year: int = 2026) -> date:
+    full = re.fullmatch(r"(\d{4})(\d{2})(\d{2})", token.strip())
+    if full:
+        return date(int(full.group(1)), int(full.group(2)), int(full.group(3)))
+    # Entries written before 2027 carry only month and day and belong to 2026.
     match = re.match(r"(?P<month>\d{2})(?P<day>\d{2})", token)
     if not match:
         raise ValueError(f"Unsupported discovery date: {token}")
@@ -191,7 +126,7 @@ def _paper_id(text: str, title: str = "") -> str | None:
 def _extract_discovery_dates(log_path: Path, report_path: Path) -> tuple[dict[str, date], dict[str, date]]:
     title_dates: dict[str, date] = {}
     id_dates: dict[str, date] = {}
-    log = log_path.read_text(encoding="utf-8")
+    log = log_path.read_text(encoding="utf-8") if log_path.exists() else ""
 
     current_found: date | None = None
     for line in log.splitlines():
@@ -199,7 +134,7 @@ def _extract_discovery_dates(log_path: Path, report_path: Path) -> tuple[dict[st
         if heading:
             current_found = _parse_found_date(heading.group(1))
             continue
-        baseline = re.match(r"- (?:\*\*)?(.+?)(?:\*\*)?.*Found:\s*(\d{4})", line)
+        baseline = re.match(r"- (?:\*\*)?(.+?)(?:\*\*)?.*Found:\s*(\d{8}|\d{4})", line)
         if baseline:
             discovered = _parse_found_date(baseline.group(2))
             title_dates[_normalize_title(baseline.group(1))] = discovered
@@ -214,10 +149,10 @@ def _extract_discovery_dates(log_path: Path, report_path: Path) -> tuple[dict[st
             if identifier:
                 id_dates[identifier] = current_found
 
-    report = report_path.read_text(encoding="utf-8")
+    report = report_path.read_text(encoding="utf-8") if report_path.exists() else ""
     addendum_pattern = re.compile(
-        r"### ([A-Z][a-z]+ \d{1,2}, 2026) scout addendum.*?"
-        r"(?=\n### [A-Z][a-z]+ \d{1,2}, 2026 scout addendum|\n\*\*The Three-Layer Stack|\n## Papers & Products)",
+        r"### ([A-Z][a-z]+ \d{1,2}, \d{4}) scout addendum.*?"
+        r"(?=\n### [A-Z][a-z]+ \d{1,2}, \d{4} scout addendum|\n\*\*The Three-Layer Stack|\n## Papers & Products)",
         re.DOTALL,
     )
     for section in addendum_pattern.finditer(report):
@@ -259,9 +194,12 @@ def visible_topics(counts: Counter[str]) -> tuple[str, ...]:
 
 
 def parse_layers(record: PaperRecord) -> tuple[int, ...]:
+    if not AXIS_SIZE:
+        return ()
     text = f"{record.layer or ''} {_record_text(record)}"
-    layers = sorted({int(value) for value in re.findall(r"\bLayer\s*([0-3])\b", text, re.IGNORECASE)})
-    return tuple(layers)
+    pattern = rf"\b{re.escape(AXIS_ITEM)}\s*(\d)\b"
+    found = {int(value) for value in re.findall(pattern, text, re.IGNORECASE)}
+    return tuple(sorted(layer for layer in found if layer < AXIS_SIZE))
 
 
 def extract_terms(record: PaperRecord, limit: int = 24) -> tuple[str, ...]:
@@ -423,7 +361,7 @@ def build_association_graph(papers: Iterable[DashboardPaper], neighbors: int = 3
         ],
         "method": (
             "Each paper keeps its three strongest corpus neighbors. Association "
-            "strength combines primary topic, shared governance layers, and shared "
+            f"strength combines primary topic, shared {AXIS_NAME_LOWER}, and shared "
             "technical terms. These are conceptual associations, not claimed citations."
         ),
     }
@@ -442,16 +380,11 @@ def build_knowledge_wiki(papers: Iterable[DashboardPaper], graph: dict) -> dict:
         {
             "id": "overview",
             "type": "overview",
-            "title": "Agent Governance Research Overview",
+            "title": SITE["wiki_title"],
             "subtitle": f"{len(papers)} papers compiled into a living research wiki",
-            "body": (
-                "eval-gov-paper compiles specification, runtime, behavioral, ecosystem, "
-                "security, identity, and coordination research into maintained pages. "
-                "Use topic and layer pages to browse the corpus, then follow explicit "
-                "related-paper links to inspect local research trails."
-            ),
+            "body": SITE["wiki_intro"],
             "links": [f"topic:{topic}" for topic in shown_topics]
-            + [f"layer:{layer}" for layer in range(4)],
+            + [f"layer:{layer}" for layer in range(AXIS_SIZE)],
             "provenance": "Generated from the report, scout log, and dashboard taxonomy.",
         }
     ]
@@ -473,21 +406,20 @@ def build_knowledge_wiki(papers: Iterable[DashboardPaper], graph: dict) -> dict:
             }
         )
 
-    layer_names = {0: "Specification", 1: "Runtime", 2: "Behavioral", 3: "Ecosystem"}
-    for layer in range(4):
+    for layer in range(AXIS_SIZE):
         members = [paper for paper in papers if layer in paper.layers]
         pages.append(
             {
                 "id": f"layer:{layer}",
                 "type": "layer",
-                "title": f"Layer {layer}: {layer_names[layer]}",
-                "subtitle": f"{len(members)} papers mapped to this governance layer",
+                "title": f"{AXIS_ITEM} {layer}: {AXIS_TITLES[layer]}",
+                "subtitle": f"{len(members)} papers mapped to this {AXIS_PHRASE}",
                 "body": (
-                    "Layer membership is multi-label. A paper appears here when its "
-                    "methods or evaluation claims materially address this layer."
+                    f"{AXIS_ITEM} membership is multi-label. A paper appears here when its "
+                    f"methods or evaluation claims materially address this {AXIS_ITEM.lower()}."
                 ),
                 "links": [paper.paper_id for paper in members],
-                "provenance": "Layer mapping compiled from report and scout annotations.",
+                "provenance": f"{AXIS_ITEM} mapping compiled from report and scout annotations.",
             }
         )
 
@@ -509,7 +441,7 @@ def build_knowledge_wiki(papers: Iterable[DashboardPaper], graph: dict) -> dict:
                 "title": paper.title,
                 "subtitle": (
                     f"{TOPICS[paper.topic]['label']} · "
-                    + (" / ".join(f"Layer {layer}" for layer in paper.layers) or "Layer unassigned")
+                    + (" / ".join(f"{AXIS_ITEM} {layer}" for layer in paper.layers) or f"{AXIS_ITEM} unassigned")
                 ),
                 "body": paper.summary or "Summary pending corpus enrichment.",
                 "relevance": paper.relevance or "Relevance is represented by topic, layer, and association metadata.",
@@ -521,8 +453,7 @@ def build_knowledge_wiki(papers: Iterable[DashboardPaper], graph: dict) -> dict:
                 + [item["id"] for item in related],
                 "related": related,
                 "provenance": (
-                    "Generated from AI_Agent_Governance_Three_Layer_Stack_and_Papers.md "
-                    "and memory/agent_governance_scout_log.md."
+                    f"Generated from {SITE['files']['report']} and {SITE['files']['scout_log']}."
                 ),
             }
         )
@@ -613,6 +544,22 @@ def build_dashboard_data(
         freshness_message = "Gap analysis has not been generated."
     freshness_message += " The scheduled workflow regenerates the analysis with an LLM when the corpus changes; no person reviews it."
     return {
+        "site": {
+            "slug": SITE["slug"],
+            "name": SITE["name"],
+            "headline": SITE["headline"],
+            "tagline": SITE["tagline"],
+            "browser_title": SITE["browser_title"],
+            "scope": SITE["scope"],
+            "hub_url": SITE["publish"].get("hub_url"),
+        },
+        "axis": (
+            {
+                "name": AXIS["name"], "item": AXIS_ITEM, "phrase": AXIS_PHRASE,
+                "values": [{"label": label} for label in AXIS_LABELS],
+            }
+            if AXIS else None
+        ),
         "generated_from_latest_scout": latest_date.isoformat(),
         "paper_count": len(papers),
         "scout_run_count": len(runs),
@@ -620,15 +567,10 @@ def build_dashboard_data(
         "layer_mix": [
             {
                 "layer": layer,
-                "label": {
-                    0: "Spec",
-                    1: "Runtime",
-                    2: "Behavior",
-                    3: "Ecosystem",
-                }[layer],
+                "label": AXIS_LABELS[layer],
                 "count": layer_counts[layer],
             }
-            for layer in range(4)
+            for layer in range(AXIS_SIZE)
         ],
         "topic_layer_matrix": [
             {
@@ -638,7 +580,7 @@ def build_dashboard_data(
                 "papers": topic_counts[topic],
                 "layers": [
                     sum(1 for paper in papers if paper.topic == topic and layer in paper.layers)
-                    for layer in range(4)
+                    for layer in range(AXIS_SIZE)
                 ],
                 "no_layer": sum(1 for paper in papers if paper.topic == topic and not paper.layers),
             }
@@ -722,7 +664,7 @@ HTML_TEMPLATE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EVAL-GOV-PAPER RESEARCH SIGNAL</title>
+  <title>__BROWSER_TITLE__</title>
   <style>
     :root { --ink:#17201f; --paper:#f3efe4; --panel:#fffdf6; --line:#c9c1b1; --muted:#706c63; --accent:#e4572e; }
     * { box-sizing:border-box; }
@@ -757,7 +699,7 @@ HTML_TEMPLATE = """<!doctype html>
     .trend-hit { fill:none; stroke:transparent; stroke-width:16; vector-effect:non-scaling-stroke; pointer-events:stroke; cursor:pointer; }
     .trend-hit:hover + .trend-line { stroke-width:6; }
     .run-dot { stroke:var(--panel); stroke-width:2; }
-    .layers { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; align-items:end; min-height:250px; }
+    .layers { display:grid; grid-template-columns:repeat(var(--n,4),1fr); gap:8px; align-items:end; min-height:250px; }
     .layer { display:flex; flex-direction:column; justify-content:flex-end; min-width:0; }
     button.layer { border:0; background:none; padding:0; color:inherit; font:inherit; text-align:left; cursor:pointer; }
     button.layer:hover .layer-bar,button.layer:focus-visible .layer-bar { background:var(--accent); }
@@ -891,21 +833,21 @@ HTML_TEMPLATE = """<!doctype html>
 <body>
 <main>
   <header>
-    <div><div class="kicker">eval-gov-paper / Research intelligence</div><h1>Agent governance signal.</h1><p class="subtitle">Topic concentration, layer coverage, and the direction of research discovered across scout runs.</p></div>
+    <div><div class="kicker">__SITE_NAME__ / Research intelligence__HUB_LINK__</div><h1>__HEADLINE__</h1><p class="subtitle">__TAGLINE__</p></div>
     <div class="stamp"><span class="eyebrow">Latest evidence</span><strong id="latest-date"></strong><span id="latest-note"></span></div>
   </header>
   <section class="metrics" id="metrics"></section>
   <section class="grid">
     <article class="panel"><div class="eyebrow">Distribution</div><h2>What the corpus studies</h2><div id="topic-mix"></div><p class="topic-hint">Select a topic to list its papers in the paper inventory.</p></article>
     <article class="panel"><div class="eyebrow">Momentum</div><h2>Cumulative topic growth</h2><div class="legend" id="legend"></div><svg id="trend" viewBox="0 0 820 330" role="img" aria-label="Cumulative paper topics over scout runs"></svg><p class="method">Select a topic in the legend, or its line, to list its papers in the paper inventory.</p></article>
-    <article class="panel"><div class="eyebrow">Coverage</div><h2>Governance layers</h2><div class="layers" id="layers"></div><p class="method">Multi-layer papers count in every applicable layer. Select a layer to list its papers in the paper inventory.</p></article>
+    <article class="panel axis-only"><div class="eyebrow">Coverage</div><h2>__AXIS_NAME__</h2><div class="layers" id="layers"></div><p class="method">Multi-__AXIS_ITEM_LOWER__ papers count in every applicable __AXIS_ITEM_LOWER__. Select a __AXIS_ITEM_LOWER__ to list its papers in the paper inventory.</p></article>
     <article class="panel"><div class="eyebrow">Last three scout windows</div><h2>Topics gaining attention</h2><div class="signals" id="signals"></div><p class="method">Momentum is based on discovery dates, not publication dates. Select a topic to list its papers.</p></article>
-    <article class="panel wide" id="matrix-panel"><div class="eyebrow">Cross-section</div><h2>Topics by governance layer</h2>
-      <div class="table-wrap"><table class="matrix"><thead><tr><th>Topic</th><th>L0<small>Spec</small></th><th>L1<small>Runtime</small></th><th>L2<small>Behavior</small></th><th>L3<small>Ecosystem</small></th><th>No layer</th><th>Papers</th></tr></thead><tbody id="matrix"></tbody><tfoot id="matrix-total"></tfoot></table></div>
-      <p class="method">Each cell counts the papers of that topic tagged with that layer; shading and the percentage show the share of the topic's papers. A paper tagged with several layers is counted in each, so a row can sum to more than its paper count. Select a cell to list those papers in the paper inventory.</p>
+    <article class="panel wide axis-only" id="matrix-panel"><div class="eyebrow">Cross-section</div><h2>Topics by __AXIS_PHRASE__</h2>
+      <div class="table-wrap"><table class="matrix"><thead id="matrix-head"></thead><tbody id="matrix"></tbody><tfoot id="matrix-total"></tfoot></table></div>
+      <p class="method">Each cell counts the papers of that topic tagged with that __AXIS_ITEM_LOWER__; shading and the percentage show the share of the topic's papers. A paper tagged with several is counted in each, so a row can sum to more than its paper count. Select a cell to list those papers in the paper inventory.</p>
     </article>
     <article class="panel wide wiki-panel" id="wiki">
-      <div class="wiki-head"><div><div class="eyebrow">Living knowledge base</div><h2>eval-gov-paper Wiki</h2></div><input id="wiki-search" type="search" placeholder="Search wiki pages"></div>
+      <div class="wiki-head"><div><div class="eyebrow">Living knowledge base</div><h2>__SITE_NAME__ Wiki</h2></div><input id="wiki-search" type="search" placeholder="Search wiki pages"></div>
       <div class="wiki-layout"><nav class="wiki-nav" id="wiki-nav"></nav><article class="wiki-page" id="wiki-page"></article></div>
     </article>
     <article class="panel wide graph-panel">
@@ -930,14 +872,14 @@ HTML_TEMPLATE = """<!doctype html>
     <article class="panel wide" id="inventory"><h2>Paper inventory</h2>
       <div class="inventory-controls">
         <label>Topic<select id="inv-topic"><option value="all">All topics</option></select></label>
-        <label>Layer<select id="inv-layer"><option value="all">All layers</option><option value="0">L0 Spec</option><option value="1">L1 Runtime</option><option value="2">L2 Behavior</option><option value="3">L3 Ecosystem</option><option value="none">No layer</option></select></label>
+        <label class="axis-only">__AXIS_ITEM__<select id="inv-layer"><option value="all">All</option></select></label>
         <label>Found<select id="inv-found"><option value="all">Any date</option></select></label>
         <label>Published<select id="inv-published"><option value="all">Any year</option></select></label>
-        <label>Rank by<select id="inv-sort"><option value="discovered:desc">Found, newest first</option><option value="discovered:asc">Found, oldest first</option><option value="published:desc">Published, newest first</option><option value="published:asc">Published, oldest first</option><option value="topic:asc">Topic, A to Z</option><option value="layers:asc">Layer, lowest first</option><option value="layers:desc">Layer, highest first</option></select></label>
+        <label>Rank by<select id="inv-sort"><option value="discovered:desc">Found, newest first</option><option value="discovered:asc">Found, oldest first</option><option value="published:desc">Published, newest first</option><option value="published:asc">Published, oldest first</option><option value="topic:asc">Topic, A to Z</option><option value="layers:asc" class="axis-only">__AXIS_ITEM__, lowest first</option><option value="layers:desc" class="axis-only">__AXIS_ITEM__, highest first</option></select></label>
         <button id="inv-reset" type="button">Reset</button>
         <span class="inventory-count" id="inv-count" aria-live="polite"></span>
       </div>
-      <div class="table-wrap"><table><thead><tr><th data-sort="discovered"><button type="button">Found</button></th><th data-sort="published"><button type="button">Published</button></th><th>Paper</th><th data-sort="topic"><button type="button">Primary topic</button></th><th data-sort="layers"><button type="button">Layers</button></th></tr></thead><tbody id="papers"></tbody></table></div><p class="method">Hover over a topic tag to see why the paper was assigned to it.</p><p class="method" id="method"></p></article>
+      <div class="table-wrap"><table><thead><tr><th data-sort="discovered"><button type="button">Found</button></th><th data-sort="published"><button type="button">Published</button></th><th>Paper</th><th data-sort="topic"><button type="button">Primary topic</button></th><th data-sort="layers" class="axis-only"><button type="button">__AXIS_ITEM__s</button></th></tr></thead><tbody id="papers"></tbody></table></div><p class="method">Hover over a topic tag to see why the paper was assigned to it.</p><p class="method" id="method"></p></article>
   </section>
 </main>
 <script id="dashboard-data" type="application/json">__DATA__</script>
@@ -963,8 +905,12 @@ for(let i=0;i<=4;i++){const v=Math.round(max*i/4);chart+=`<line class="axis" opa
 runs.forEach((r,i)=>{if(i===0||i===runs.length-1||i%2===0)chart+=`<text class="chart-label" text-anchor="middle" x="${x(i)}" y="${H-12}">${r.date.slice(5)}</text>`;});
 data.topic_mix.forEach(t=>{const pts=runs.map((r,i)=>`${x(i)},${y(r.cumulative_topics[t.id])}`).join(" ");chart+=`<polyline class="trend-hit" data-topic="${t.id}" points="${pts}"><title>${t.label}: ${t.count} papers. Select to list them.</title></polyline><polyline class="trend-line" stroke="${t.color}" points="${pts}"/>`;});
 svg.innerHTML=chart;
+const axis=data.axis,axisItem=axis?axis.item:"Level",axisShort=axisItem.charAt(0).toUpperCase();
+if(!axis)document.querySelectorAll(".axis-only").forEach(element=>element.remove());
+const layersPanel=document.getElementById("layers");
+if(layersPanel)layersPanel.style.setProperty("--n",data.layer_mix.length);
 const layerMax=Math.max(1,...data.layer_mix.map(x=>x.count));
-document.getElementById("layers").innerHTML=data.layer_mix.map(x=>`<button type="button" class="layer" data-layer="${x.layer}" aria-label="Show ${x.count} Layer ${x.layer} ${x.label} papers in the paper inventory"><div class="layer-bar" style="--h:${Math.max(8,x.count/layerMax*190)}px"><b>${x.count}</b></div><small>Layer ${x.layer}<br><strong>${x.label}</strong></small></button>`).join("");
+if(layersPanel)layersPanel.innerHTML=data.layer_mix.map(x=>`<button type="button" class="layer" data-layer="${x.layer}" aria-label="Show ${x.count} ${axisItem} ${x.layer} ${x.label} papers in the paper inventory"><div class="layer-bar" style="--h:${Math.max(8,x.count/layerMax*190)}px"><b>${x.count}</b></div><small>${axisItem} ${x.layer}<br><strong>${x.label}</strong></small></button>`).join("");
 document.getElementById("signals").innerHTML=data.trending_topics.map(t=>`<button type="button" class="signal" data-topic="${t.id}" style="--c:${t.color}"><strong>${t.recent_count}</strong><b>${t.label}</b><span>${t.total_count} total</span></button>`).join("");
 const opportunityData=data.research_opportunities;
 function evidenceSource(source){
@@ -979,7 +925,7 @@ analysisFreshness.dataset.status=data.analysis_freshness.status;
 analysisFreshness.textContent=data.analysis_freshness.message;
 document.getElementById("opportunity-meta").innerHTML=opportunityData.generated_at?`Analyzed ${opportunityData.generated_at}<br>${opportunityData.analysis_model||"LLM sub-agent"}`:"Awaiting analysis";
 document.getElementById("opportunities").innerHTML=opportunityData.opportunities.length?opportunityData.opportunities.map(item=>`<section class="opportunity"><div class="opportunity-rank">0${item.rank}</div><div><span class="gap-tag">${item.gap_type.replace("_"," ")}</span><span class="gap-tag">${item.confidence} confidence</span><h3>${item.title}</h3><p>${item.scope}</p><p class="opportunity-reason"><strong>Why this is missing:</strong> ${item.why_missing}</p><p><strong>LLM reasoning:</strong> ${item.llm_reasoning}</p><h4>Evidence used</h4><ul>${item.evidence.map(evidence=>`<li>${evidence.observation} <small>(${evidenceSource(evidence.source)})</small></li>`).join("")}</ul><p class="opportunity-reason"><strong>Coverage check:</strong> ${item.coverage_check?.interpretation||"Not recorded."}</p><p class="opportunity-reason"><strong>Uncertainty:</strong> ${item.uncertainty}</p></div><aside class="opportunity-side"><div class="eyebrow">Priority</div><div class="opportunity-score">${item.priority_score}/100</div><div class="eyebrow">Research questions</div><ul>${item.research_questions.slice(0,3).map(question=>`<li>${question}</li>`).join("")}</ul></aside></section>`).join(""):`<p>No opportunity analysis is available.</p>`;
-const inv={topic:document.getElementById("inv-topic"),layer:document.getElementById("inv-layer"),found:document.getElementById("inv-found"),published:document.getElementById("inv-published"),sort:document.getElementById("inv-sort")};
+const inv={topic:document.getElementById("inv-topic"),layer:document.getElementById("inv-layer")||{value:"all",addEventListener(){}},found:document.getElementById("inv-found"),published:document.getElementById("inv-published"),sort:document.getElementById("inv-sort")};
 inv.topic.innerHTML+=data.topic_mix.map(t=>`<option value="${t.id}">${t.label} (${t.count})</option>`).join("");
 inv.found.innerHTML+=[...new Set(data.papers.map(p=>p.discovered))].sort().reverse().map(d=>`<option value="${d}">${d}</option>`).join("");
 inv.published.innerHTML+=[...new Set(data.papers.filter(p=>p.published).map(p=>p.published.slice(0,4)))].sort().reverse().map(y=>`<option value="${y}">${y}</option>`).join("")+(data.papers.some(p=>!p.published)?`<option value="unknown">Unknown</option>`:"");
@@ -1003,7 +949,7 @@ function inventoryRows(){
 }
 function renderInventory(){
   const rows=inventoryRows(),[field,direction]=inv.sort.value.split(":");
-  document.getElementById("papers").innerHTML=rows.map(p=>`<tr><td class="date">${p.discovered}</td><td class="date">${p.published||"—"}</td><td>${p.url?`<a href="${p.url}">${p.title}</a>`:p.title}</td><td><button type="button" class="pill" data-topic="${p.topic}" style="color:${topicById[p.topic].color}" title="${esc(whyTopic(p))}">${p.topic_label}</button></td><td>${p.layers.length?p.layers.map(x=>`L${x}`).join(" · "):"—"}</td></tr>`).join("")||`<tr><td colspan="5">No papers match these filters.</td></tr>`;
+  document.getElementById("papers").innerHTML=rows.map(p=>`<tr><td class="date">${p.discovered}</td><td class="date">${p.published||"—"}</td><td>${p.url?`<a href="${p.url}">${p.title}</a>`:p.title}</td><td><button type="button" class="pill" data-topic="${p.topic}" style="color:${topicById[p.topic].color}" title="${esc(whyTopic(p))}">${p.topic_label}</button></td>${axis?`<td>${p.layers.length?p.layers.map(x=>`${axisShort}${x}`).join(" · "):"—"}</td>`:""}</tr>`).join("")||`<tr><td colspan="5">No papers match these filters.</td></tr>`;
   document.getElementById("inv-count").textContent=`Showing ${rows.length} of ${data.papers.length} papers`;
   document.querySelectorAll("#inventory th[data-sort]").forEach(th=>{if(th.dataset.sort===field)th.setAttribute("aria-sort",direction==="asc"?"ascending":"descending");else th.removeAttribute("aria-sort");});
 }
@@ -1025,12 +971,16 @@ const matrixCell=(row,count,layer,name)=>{
   const share=count/row.papers;
   return `<td><button type="button" class="matrix-cell${share>.62?" strong":""}" style="--a:${(.06+share*.8).toFixed(2)}" data-topic="${row.topic}" data-layer="${layer}" aria-label="Show ${count} ${row.label} papers in ${name}">${count}<small>${pct(share)}</small></button></td>`;
 };
-const layerNames=data.layer_mix.map(x=>`Layer ${x.layer} ${x.label}`);
-document.getElementById("matrix").innerHTML=data.topic_layer_matrix.map(row=>`<tr><td><button type="button" class="matrix-topic" data-topic="${row.topic}" data-layer="all"><i style="--c:${row.color}"></i>${row.label}</button></td>${row.layers.map((count,layer)=>matrixCell(row,count,String(layer),layerNames[layer])).join("")}${matrixCell(row,row.no_layer,"none","no layer")}<td>${row.papers}</td></tr>`).join("");
-document.getElementById("matrix-total").innerHTML=`<tr><td>All topics</td>${[0,1,2,3].map(layer=>`<td>${data.topic_layer_matrix.reduce((sum,row)=>sum+row.layers[layer],0)}</td>`).join("")}<td>${data.topic_layer_matrix.reduce((sum,row)=>sum+row.no_layer,0)}</td><td>${data.paper_count}</td></tr>`;
+const layerNames=data.layer_mix.map(x=>`${axisItem} ${x.layer} ${x.label}`);
+if(axis){
+inv.layer.innerHTML=`<option value="all">All</option>`+data.layer_mix.map(x=>`<option value="${x.layer}">${axisShort}${x.layer} ${x.label}</option>`).join("")+`<option value="none">Not assigned</option>`;
+document.getElementById("matrix-head").innerHTML=`<tr><th>Topic</th>${data.layer_mix.map(x=>`<th>${axisShort}${x.layer}<small>${x.label}</small></th>`).join("")}<th>Not assigned</th><th>Papers</th></tr>`;
+document.getElementById("matrix").innerHTML=data.topic_layer_matrix.map(row=>`<tr><td><button type="button" class="matrix-topic" data-topic="${row.topic}" data-layer="all"><i style="--c:${row.color}"></i>${row.label}</button></td>${row.layers.map((count,layer)=>matrixCell(row,count,String(layer),layerNames[layer])).join("")}${matrixCell(row,row.no_layer,"none","no assignment")}<td>${row.papers}</td></tr>`).join("");
+document.getElementById("matrix-total").innerHTML=`<tr><td>All topics</td>${data.layer_mix.map(x=>x.layer).map(layer=>`<td>${data.topic_layer_matrix.reduce((sum,row)=>sum+row.layers[layer],0)}</td>`).join("")}<td>${data.topic_layer_matrix.reduce((sum,row)=>sum+row.no_layer,0)}</td><td>${data.paper_count}</td></tr>`;
 document.getElementById("matrix").addEventListener("click",event=>{const cell=event.target.closest("[data-topic]");if(cell)showCell(cell.dataset.topic,cell.dataset.layer);});
+layersPanel.addEventListener("click",event=>{const target=event.target.closest("[data-layer]");if(target)showCell("all",target.dataset.layer);});
+}
 ["legend","trend","signals"].forEach(id=>document.getElementById(id).addEventListener("click",event=>{const target=event.target.closest("[data-topic]");if(target)showCell(target.dataset.topic,"all");}));
-document.getElementById("layers").addEventListener("click",event=>{const target=event.target.closest("[data-layer]");if(target)showCell("all",target.dataset.layer);});
 document.getElementById("method").textContent=`${data.methodology.ratio} ${data.methodology.layers} ${data.methodology.trend} ${data.methodology.matrix} ${data.methodology.published} ${data.methodology.graph}`;
 
 const wiki=data.knowledge_wiki,wikiNav=document.getElementById("wiki-nav"),wikiPage=document.getElementById("wiki-page"),wikiSearch=document.getElementById("wiki-search");
@@ -1141,7 +1091,7 @@ function showDetail(node){
     return;
   }
   const links=edges.filter(edge=>edge.a===node||edge.b===node).sort((a,b)=>b.weight-a.weight);
-  graphDetail.innerHTML=`<div class="eyebrow">${node.topic_label}</div><h3>${node.title}</h3><p>Found ${node.discovered} · ${node.layers.length?node.layers.map(x=>`Layer ${x}`).join(", "):"Layer not assigned"}</p><p><button type="button" class="wiki-link" id="open-node-wiki">Open wiki page</button></p>${node.url?`<p><a href="${node.url}">Open paper ↗</a></p>`:""}<div class="graph-stat"><div><b>${node.degree}</b><span>associations</span></div><div><b>${links[0]?.weight.toFixed(1)||"0"}</b><span>top strength</span></div></div><div class="eyebrow">Strongest neighbors</div>${links.slice(0,5).map(edge=>{const other=edge.a===node?edge.b:edge.a;return `<p><strong>${other.title}</strong><br><small>${edge.reason}</small></p>`}).join("")}`;
+  graphDetail.innerHTML=`<div class="eyebrow">${node.topic_label}</div><h3>${node.title}</h3><p>Found ${node.discovered} · ${axis?(node.layers.length?node.layers.map(x=>`${axisItem} ${x}`).join(", "):`${axisItem} not assigned`):node.discovered}</p><p><button type="button" class="wiki-link" id="open-node-wiki">Open wiki page</button></p>${node.url?`<p><a href="${node.url}">Open paper ↗</a></p>`:""}<div class="graph-stat"><div><b>${node.degree}</b><span>associations</span></div><div><b>${links[0]?.weight.toFixed(1)||"0"}</b><span>top strength</span></div></div><div class="eyebrow">Strongest neighbors</div>${links.slice(0,5).map(edge=>{const other=edge.a===node?edge.b:edge.a;return `<p><strong>${other.title}</strong><br><small>${edge.reason}</small></p>`}).join("")}`;
   document.getElementById("open-node-wiki").addEventListener("click",()=>{openWikiPage(node.id);document.getElementById("wiki").scrollIntoView({behavior:"smooth"});});
 }
 canvas.addEventListener("pointerdown",event=>{canvas.setPointerCapture(event.pointerId);const node=hitNode(event.clientX,event.clientY);drag=node?{node}:{pan:true,startX:event.clientX,startY:event.clientY,viewX:view.x,viewY:view.y};canvas.classList.add("dragging");});
@@ -1162,7 +1112,25 @@ window.addEventListener("resize",resizeGraph);showDetail(null);resizeGraph();sim
 
 def render_dashboard(data: dict) -> str:
     payload = json.dumps(data, separators=(",", ":"), ensure_ascii=True).replace("</", "<\\/")
-    return HTML_TEMPLATE.replace("__DATA__", payload)
+    site = data.get("site") or {}
+    axis = data.get("axis") or {}
+    item = axis.get("item", "Level")
+    hub = site.get("hub_url")
+    replacements = {
+        "__BROWSER_TITLE__": escape(site.get("browser_title", "")),
+        "__SITE_NAME__": escape(site.get("name", "")),
+        "__HEADLINE__": escape(site.get("headline", "")),
+        "__TAGLINE__": escape(site.get("tagline", "")),
+        "__HUB_LINK__": f' / <a href="{escape(hub, quote=True)}">Knowledge net</a>' if hub else "",
+        "__AXIS_NAME__": escape(axis.get("name", "")),
+        "__AXIS_PHRASE__": escape(axis.get("phrase", item.lower())),
+        "__AXIS_ITEM_LOWER__": escape(item.lower()),
+        "__AXIS_ITEM__": escape(item),
+    }
+    html = HTML_TEMPLATE
+    for marker, value in replacements.items():
+        html = html.replace(marker, value)
+    return html.replace("__DATA__", payload)
 
 
 def write_dashboard(
@@ -1186,7 +1154,54 @@ def write_dashboard(
     data_path.parent.mkdir(parents=True, exist_ok=True)
     data_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
     html_path.write_text(render_dashboard(data), encoding="utf-8")
+    if data_path == DEFAULT_WORKSPACE.dashboard_data:
+        DEFAULT_WORKSPACE.site_index.write_text(
+            json.dumps(build_site_index(data), indent=1, ensure_ascii=False) + "\n", encoding="utf-8",
+        )
     return data
+
+
+def paper_key(paper_id: str, url: str | None) -> str:
+    """An identifier that is the same for one paper on every site."""
+    url = url or ""
+    arxiv = re.search(r"(?:arxiv\.org/(?:abs|pdf)/|10\.48550/arxiv\.)(\d{4}\.\d{4,5})", url, re.IGNORECASE)
+    if arxiv:
+        return f"arxiv:{arxiv.group(1)}"
+    if re.fullmatch(r"arxiv:\d{4}\.\d{4,5}", paper_id, re.IGNORECASE):
+        return paper_id.lower()
+    doi = re.search(r"doi\.org/(10\.\d{4,9}/\S+)", url, re.IGNORECASE)
+    if doi:
+        return f"doi:{doi.group(1).rstrip('.,)').lower()}"
+    return f"url:{url.lower().rstrip('/')}" if url else f"title:{_normalize_title(paper_id).lower()}"
+
+
+def build_site_index(data: dict) -> dict:
+    """The public summary of a site that the knowledge net reads to link sites."""
+    in_scope = [paper for paper in data["papers"] if paper["topic"] != OUT_OF_SCOPE]
+    return {
+        "schema": 1,
+        "slug": SITE["slug"],
+        "name": SITE["name"],
+        "headline": SITE["headline"],
+        "scope": SITE["scope"],
+        "url": SITE["publish"].get("url", ""),
+        "repo": SITE["publish"].get("repo", ""),
+        "updated": data["generated_from_latest_scout"],
+        "paper_count": len(in_scope),
+        "topics": [
+            {"id": topic["id"], "label": topic["label"], "count": topic["count"]}
+            for topic in data["topic_mix"] if topic["id"] not in FALLBACK_TOPICS
+        ],
+        "papers": [
+            {
+                "key": paper_key(paper["id"], paper["url"]),
+                "title": paper["title"],
+                "url": paper["url"],
+                "topic": paper["topic_label"],
+            }
+            for paper in in_scope
+        ],
+    }
 
 
 def main() -> int:

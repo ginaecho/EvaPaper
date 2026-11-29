@@ -29,18 +29,24 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
 sys.path.insert(0, str(SCRIPT_DIR.parent / "skills" / "analyze-research-gaps" / "scripts"))
 
-from claude_cli import MODEL, run_claude  # noqa: E402
+import llm  # noqa: E402
+from site_config import AXIS, SITE  # noqa: E402
 from governance_dashboard import OUT_OF_SCOPE, build_dashboard_data, collect_papers  # noqa: E402
 from validate_opportunities import CONFIDENCE, GAP_TYPES, TOPICS, validate  # noqa: E402
 from workspace_config import DEFAULT_WORKSPACE  # noqa: E402
 
-MODEL_LABEL = f"Claude Opus 5.5 ({MODEL}), automated corpus review"
-DASHBOARD_SOURCE = "data/governance_dashboard.json"
+MODEL_LABEL = f"{llm.model_label()}, automated corpus review"
+DASHBOARD_SOURCE = SITE["files"]["dashboard_data"]
+LAYER_RULE = (
+    "related_layers uses these integers: "
+    + ", ".join(f"{index} {value['label'].lower()}" for index, value in enumerate(AXIS["values"])) + "."
+    if AXIS else "related_layers is always an empty list; this corpus has no second axis."
+)
 SCHOLARLY_HOSTS = ("arxiv.org", "doi.org")
 
-SYSTEM_PROMPT = """\
-You are a careful research analyst reviewing a curated corpus on AI agent \
-governance and evaluation. You identify research gaps and opportunities that \
+SYSTEM_PROMPT = f"""\
+You are a careful research analyst reviewing a curated corpus on \
+{SITE["scope"]}. You identify research gaps and opportunities that \
 the corpus evidence supports, and you state plainly what that evidence cannot \
 establish. You reason only from the corpus you are given: titles, stored \
 summaries, abstracts where one is attached, topic and layer assignments, and \
@@ -67,7 +73,7 @@ translation_gap (research exists but is not carried into practice).
 - priority_score is an integer from 0 to 100 and decreases with rank.
 - evidence has at least two items. Each observation states a concrete corpus \
 fact (a count, a named entry, a topic or layer pattern). Each source is either \
-the exact string "data/governance_dashboard.json" for counts and patterns, or \
+the exact string "{dashboard_source}" for counts and patterns, or \
 the exact url of a corpus entry, copied character for character.
 - coverage_check.matched_titles lists the corpus entries most relevant to the \
 opportunity. Copy each title exactly as it appears in the corpus, because the \
@@ -77,7 +83,7 @@ matches do and do not establish.
 - scout_queries has at least two search queries that would find work on this \
 opportunity in a scholarly index.
 - related_topics uses only these values: {topics}.
-- related_layers uses integers 0 to 3 (0 spec, 1 runtime, 2 behavior, 3 ecosystem).
+- {layer_rule}
 - uncertainty names what could make the conclusion wrong, including that most \
 entries were reviewed from abstracts or stored summaries only.
 
@@ -196,7 +202,10 @@ def build_prompt(corpus: dict, previous: dict | None, feedback: str | None = Non
     parts = [
         f"<corpus>\n{json.dumps(corpus, ensure_ascii=False, indent=1)}\n</corpus>",
         f"<previous_analysis>\n{json.dumps(previous_view, ensure_ascii=False, indent=1)}\n</previous_analysis>",
-        INSTRUCTIONS.format(topics=", ".join(sorted(TOPICS)), latest_scout_hint=corpus["latest_scout"]),
+        INSTRUCTIONS.format(
+            topics=", ".join(sorted(TOPICS)), latest_scout_hint=corpus["latest_scout"], layer_rule=LAYER_RULE,
+            dashboard_source=DASHBOARD_SOURCE,
+        ),
     ]
     if feedback:
         parts.append(
@@ -206,9 +215,9 @@ def build_prompt(corpus: dict, previous: dict | None, feedback: str | None = Non
     return "\n\n".join(parts)
 
 
-def call_claude(prompt: str, model: str = MODEL) -> dict:
-    """Run one headless Claude Code request and return its structured output."""
-    return run_claude(prompt, _output_schema(), SYSTEM_PROMPT, model=model, label="gap-analysis")
+def call_llm(prompt: str) -> dict:
+    """Ask the configured LLM for the analysis and return its structured output."""
+    return llm.complete_json(prompt, _output_schema(), SYSTEM_PROMPT, label="gap-analysis")
 
 
 def check_grounding(output: dict, papers: list) -> None:
@@ -297,7 +306,7 @@ def refresh(
 
     feedback = None
     for attempt in range(1, attempts + 1):
-        output = call_claude(build_prompt(corpus, previous, feedback))
+        output = call_llm(build_prompt(corpus, previous, feedback))
         try:
             payload = assemble(output, papers, data, source_record_count, today, abstract_count)
             validate(payload)

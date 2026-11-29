@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage only the public research deliverables for Azure Static Web Apps."""
+"""Stage only the public deliverables of a site for static hosting."""
 
 from __future__ import annotations
 
@@ -8,15 +8,16 @@ import json
 import shutil
 from pathlib import Path
 
+from site_config import SITE
 from workspace_config import DEFAULT_WORKSPACE
 
-
-PUBLIC_FILES = (
-    "governance-dashboard.html",
-    "ai-agent-governance-research.html",
-    "AI_Agent_Governance_Three_Layer_Stack_and_Papers.md",
-    "Agent_Governance_Three_Questions_Synthesis.md",
+_FILES = SITE["files"]
+DASHBOARD = _FILES["dashboard"]
+# Deliverables published next to the dashboard; a site may have none.
+PUBLIC_FILES = tuple(
+    name for name in (DASHBOARD, _FILES["research_html"], _FILES["report"], _FILES["synthesis"]) if name
 )
+SITE_INDEX = "site-index.json"
 
 
 def build_site(source: Path, output: Path) -> None:
@@ -28,7 +29,10 @@ def build_site(source: Path, output: Path) -> None:
     output.mkdir(parents=True, exist_ok=True)
     for name in PUBLIC_FILES:
         shutil.copyfile(source / name, output / name)
-    shutil.copyfile(source / "governance-dashboard.html", output / "index.html")
+    shutil.copyfile(source / DASHBOARD, output / "index.html")
+    index = source / "data" / "site_index.json"
+    if index.is_file():
+        shutil.copyfile(index, output / SITE_INDEX)
     config = {
         "globalHeaders": {"Cache-Control": "no-cache", "X-Content-Type-Options": "nosniff"},
         "mimeTypes": {".md": "text/plain; charset=utf-8"},

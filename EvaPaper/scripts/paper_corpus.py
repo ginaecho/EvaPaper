@@ -162,6 +162,8 @@ def _infer_focus_profile(record: PaperRecord) -> None:
 
 
 def parse_report(report_path: Path = DEFAULT_REPORT) -> List[PaperRecord]:
+    if not report_path.exists():
+        return []
     content = report_path.read_text(encoding="utf-8")
     paper_section_match = re.search(
         r"## Papers & Products\n(.*?)(?=\n## The Three-Layer Stack in Detail)",
