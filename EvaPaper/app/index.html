@@ -38,7 +38,10 @@
   label.choice:has(input:checked) { border-color:var(--ink); box-shadow:inset 4px 0 0 var(--accent); }
   label.choice input { margin-top:5px; accent-color:var(--ink); }
   label.choice strong { display:block; }
-  label.choice.off { opacity:.55; cursor:default; }
+  label.choice .badge { display:inline-block; margin-left:8px; border:1px solid var(--line); padding:0 6px; font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); vertical-align:middle; }
+  .connect { border:1px solid var(--ink); background:#fff; padding:16px 18px; margin-top:14px; }
+  .connect ol { margin:8px 0 0; padding-left:20px; }
+  .connect li { margin:8px 0; }
   .note { border-left:4px solid var(--accent); background:#fff0d4; padding:10px 12px; margin-top:14px; font-size:14px; }
   .consent { display:flex; gap:10px; align-items:flex-start; }
   .consent input { margin-top:5px; accent-color:var(--ink); }
@@ -106,7 +109,13 @@
         <label class="field" for="cli-model">Model (leave empty for the tool's default)</label>
         <input type="text" id="cli-model" autocomplete="off" spellcheck="false">
       </div>
-      <div class="note" id="hosted-note" hidden>Using a Claude, ChatGPT or Copilot <strong>subscription</strong> instead of an API key? A web page cannot reach those logins. Download the project and run <code>python app.py</code> on your computer: it opens this same page with the subscription options switched on.</div>
+      <div class="connect" id="connect" hidden>
+        <div class="eyebrow">Runs on your computer</div>
+        <h3 id="connect-title"></h3>
+        <p id="connect-why" style="margin-top:6px"></p>
+        <ol id="connect-steps"></ol>
+        <p class="muted" style="margin-top:10px" id="connect-after"></p>
+      </div>
       <div class="note consent"><input type="checkbox" id="consent"><label for="consent" id="terms"></label></div>
       <div class="row"><button id="begin" type="button">Start the interview</button></div>
       <div class="error" id="setup-error" role="alert" hidden></div>
@@ -217,7 +226,7 @@ async function callEndpoint(prompt){
   for(const response_format of formats){
     let response;
     try{
-      response=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json",...(apiKey?{Authorization:"Bearer "+apiKey}:{})},body:JSON.stringify({model:chosen.model,messages,response_format})});
+      response=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json",...(apiKey?{Authorization:"Bearer "+apiKey}:{}),...(/(^|\.)anthropic\.com$/.test(new URL(url).hostname)?{"anthropic-dangerous-direct-browser-access":"true"}:{})},body:JSON.stringify({model:chosen.model,messages,response_format})});
     }catch(error){
       throw new Error("The browser could not reach that endpoint. Check the address; some providers also refuse calls made from a web page, in which case use the downloadable version of this app.");
     }
@@ -301,12 +310,37 @@ async function hostedAnswer(text,finish){
 
 /* ---------- screens ---------- */
 const providerNames={
-  "openai-compatible":["My own API key","Any OpenAI-compatible endpoint: OpenAI, OpenRouter, Azure OpenAI, a local model server."],
+  "openai-compatible":["My own API key","Works right here. Any OpenAI-compatible endpoint: OpenAI, the Claude API, OpenRouter, Azure OpenAI, a local model server."],
   "claude-cli":["Claude subscription","Through the Claude Code command you are logged in to."],
   "codex-cli":["ChatGPT subscription","Through the Codex command you are logged in to."],
   "copilot-cli":["GitHub Copilot subscription","Through the Copilot command you are logged in to."]
 };
-const presets=[["OpenAI","https://api.openai.com/v1"],["OpenRouter","https://openrouter.ai/api/v1"],["Local model (Ollama)","http://localhost:11434/v1"]];
+const presets=[["OpenAI","https://api.openai.com/v1",""],["Claude API","https://api.anthropic.com/v1","claude-opus-5-5"],["OpenRouter","https://openrouter.ai/api/v1",""],["Local model (Ollama)","http://localhost:11434/v1",""]];
+
+const tools={
+  "claude-cli":["Claude Code","claude","Install Claude Code and sign in with your Claude account (run claude once and follow the login)."],
+  "codex-cli":["Codex","codex","Install the Codex command-line tool and sign in with your ChatGPT account (run codex login)."],
+  "copilot-cli":["GitHub Copilot","copilot","Install the GitHub Copilot command-line tool and sign in with your GitHub account."]
+};
+function explainConnect(id,name){
+  const [tool,command,install]=tools[id];
+  $("connect-title").textContent=`Use your ${name}`;
+  const steps=$("connect-steps");steps.replaceChildren();
+  const step=(...parts)=>{const item=element("li");parts.forEach(part=>item.append(typeof part==="string"?document.createTextNode(part):part));steps.append(item);};
+  if(MODE==="local"){
+    $("connect-why").textContent=`The ${command} command was not found on this computer, so this option cannot run yet.`;
+    step(install);
+    step("Then reload this page. The option switches on by itself.");
+    $("connect-after").textContent="";
+    return;
+  }
+  $("connect-why").textContent=`Your ${name} is a sign-in inside the ${tool} tool on your own computer. No website is able to use it, this one included, so this option runs from a copy of this page on your computer.`;
+  const zip=element("a","Download the project (ZIP)","button quiet");zip.href=`https://github.com/${SPEC.repo}/archive/refs/heads/master.zip`;
+  step(zip," and unpack it. It needs Python 3.10 or later, which most computers already have.");
+  step(install);
+  step("Open a terminal in the unpacked folder and run ",element("code","python app.py"),".");
+  $("connect-after").textContent=`Your browser then opens this same page from your computer, with "${name}" ready to pick. Prefer to stay on this web page? Choose "My own API key" above.`;
+}
 
 async function load(){
   $("max-steps").textContent=SPEC.max_steps;
@@ -314,22 +348,28 @@ async function load(){
   $("last-step-name").textContent=MODE==="local"?"Build":"Publish";
   let state={providers:{"openai-compatible":true},default_models:{},sites:[]};
   if(MODE==="local")state=await api("/api/state");
-  $("hosted-note").hidden=MODE==="local";
   $("key-note").textContent=MODE==="local"
     ?"The key stays in this running program's memory. It is not saved to any file."
     :"The key stays in this browser tab and is sent only to the endpoint above. It is not stored, and it is not put in your site file.";
   const box=$("providers");
   Object.entries(providerNames).forEach(([id,[name,note]])=>{
     const available=!!state.providers[id];
-    const reason=MODE==="local"?"Not found on this computer.":"Needs the downloadable version.";
-    const row=element("label",undefined,"choice"+(available?"":" off"));
-    const radio=element("input");radio.type="radio";radio.name="provider";radio.value=id;radio.disabled=!available;
-    const text=element("span");text.append(element("strong",name),element("span",available?note:`${note} ${reason}`,"muted"));
+    const row=element("label",undefined,"choice");
+    const radio=element("input");radio.type="radio";radio.name="provider";radio.value=id;radio.dataset.available=available?"yes":"no";
+    const title=element("strong",name);
+    if(!available)title.append(element("span",MODE==="local"?"not installed":"on your computer","badge"));
+    const text=element("span");text.append(title,element("span",note,"muted"));
     row.append(radio,text);box.append(row);
-    radio.addEventListener("change",()=>{$("key-fields").hidden=id!=="openai-compatible";$("cli-fields").hidden=id==="openai-compatible";$("cli-model").placeholder=state.default_models[id]||"";});
+    radio.addEventListener("change",()=>{
+      const usingKey=id==="openai-compatible";
+      $("key-fields").hidden=!usingKey;$("cli-fields").hidden=usingKey||!available;
+      $("cli-model").placeholder=state.default_models[id]||"";
+      $("connect").hidden=available;$("begin").hidden=!available;
+      if(!available)explainConnect(id,name);
+    });
   });
-  presets.forEach(([name,url])=>{const chip=element("button",name,"chip");chip.type="button";chip.addEventListener("click",()=>{$("endpoint").value=url;$("model").focus();});$("presets").append(chip);});
-  const first=box.querySelector("input:not(:disabled)");
+  presets.forEach(([name,url,model])=>{const chip=element("button",name,"chip");chip.type="button";chip.addEventListener("click",()=>{$("endpoint").value=url;if(model)$("model").value=model;$("model").focus();});$("presets").append(chip);});
+  const first=box.querySelector('input[data-available="yes"]');
   if(first){first.checked=true;first.dispatchEvent(new Event("change"));}
   if(state.sites.length){
     $("existing").hidden=false;
@@ -402,7 +442,7 @@ $("begin").addEventListener("click",async()=>{
   const provider=document.querySelector("input[name=provider]:checked");
   try{
     if(!$("consent").checked)throw new Error("Tick the box to accept that your site will be public.");
-    if(!provider)throw new Error("Choose how to reach an LLM.");
+    if(!provider||provider.dataset.available!=="yes")throw new Error("Choose an LLM option that is ready to use.");
     const usingKey=provider.value==="openai-compatible";
     const model=(usingKey?$("model").value:$("cli-model").value).trim(),endpoint=$("endpoint").value.trim();
     if(usingKey&&(!endpoint||!model))throw new Error("Enter the endpoint and the model name for your API key.");
