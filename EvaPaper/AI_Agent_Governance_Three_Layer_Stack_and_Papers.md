@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**November 29, 2026** — 28 newly surfaced papers](#november-29-2026-scout-addendum-28-newly-surfaced-papers)
 - [**November 28, 2026** — 30 newly surfaced papers](#november-28-2026-scout-addendum-30-newly-surfaced-papers)
 - [**November 28, 2026** — 28 newly surfaced papers](#november-28-2026-scout-addendum-28-newly-surfaced-papers)
 - [**November 27, 2026** — 28 newly surfaced papers](#november-27-2026-scout-addendum-28-newly-surfaced-papers-run-2)
@@ -24,6 +25,92 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### November 29, 2026 scout addendum: 28 newly surfaced papers
+
+1. **A Survey on the Memory Mechanism of Large Language Model-based Agents** (2025) — [DOI](https://doi.org/10.1145/3748302)
+   - 1089 citations | Layer 0 (Spec-Level)
+
+2. **The Attack and Defense Landscape of Agentic AI: A Comprehensive Survey** (2026) — [DOI](https://doi.org/10.70777/si.v3i4.18889)
+   - 51 citations | Layer 0 (Spec-Level)
+
+3. **Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.10604)
+   - 50 citations | Layer 2 (Behavioral-Level)
+
+4. **A Survey on LLMs from a Human-Centric Perspective** (2026) — [DOI](https://doi.org/10.1145/3859364)
+   - 49 citations | Layer 2 (Behavioral-Level)
+
+5. **The Llama 3 Herd of Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2407.21783)
+   - 30649 citations | Layer 2 (Behavioral-Level)
+
+6. **MCP-AgentBench: Evaluating Real-World Language Agent Performance with MCP-Mediated Tools** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i37.40347)
+   - 47 citations | Layer 2 (Behavioral-Level)
+
+7. **ICBCBench: An Industry Consortium Benchmark for Financial Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.17458)
+   - 2 citations | Layer 2 (Behavioral-Level)
+
+8. **Reward Hacking in Rubric-Based Reinforcement Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.12474)
+   - 46 citations | Layer 2 (Behavioral-Level)
+
+9. **BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions** (2025) — [DOI](https://doi.org/10.48550/arxiv.2406.15877)
+   - 891 citations | Layer 2 (Behavioral-Level)
+
+10. **An empirical study of testing practices in open source AI agent frameworks and agentic applications** (2026) — [DOI](https://doi.org/10.1007/s10664-026-10857-9)
+   - 42 citations | Layer 0 (Spec-Level)
+
+11. **Deep Research Bench: Evaluating AI Web Research Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.06287)
+   - 52 citations | Layer 2 (Behavioral-Level)
+
+12. **How to Ask the AI: A User Perspective Survey for Large Language Model Prompting** (2026) — [DOI](https://doi.org/10.1109/tai.2026.3700136)
+   - 41 citations | Layer 2 (Behavioral-Level)
+
+13. **RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.03112)
+   - 41 citations | Layer 2 (Behavioral-Level)
+
+14. **Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.10487)
+   - 40 citations | Layer 1 (Runtime-Level)
+
+15. **Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.16943)
+   - 40 citations | Layer 2 (Behavioral-Level)
+
+16. **DRBench: A Realistic Benchmark for Enterprise Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.00172)
+   - 39 citations | Layer 2 (Behavioral-Level)
+
+17. **Audio MultiChallenge: A Multi-Turn Evaluation of Spoken Dialogue Systems on Natural Human Interaction** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1654)
+   - 38 citations | Layer 2 (Behavioral-Level)
+
+18. **Unified Software Engineering Agent as AI Software Engineer** (2026) — [DOI](https://doi.org/10.1145/3744916.3773202)
+   - 38 citations | Layer 2 (Behavioral-Level)
+
+19. **InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents** (2024) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.624)
+   - 1434 citations | Layer 2 (Behavioral-Level)
+
+20. **Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.738)
+   - 35 citations | Layer 2 (Behavioral-Level)
+
+21. **From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.20006)
+   - 34 citations | Layer 2 (Behavioral-Level)
+
+22. **RedTeamLLM: An Agentic AI Framework for Offensive Security** (2026) — [DOI](https://doi.org/10.1007/978-3-032-21184-2_26)
+   - 33 citations | Layer 0 (Spec-Level)
+
+23. **Performance-Aligned LLMs for Generating Fast HPC Code** (2026) — [DOI](https://doi.org/10.1109/tpds.2026.3675550)
+   - 32 citations | Layer 2 (Behavioral-Level)
+
+24. **Scaling Generalist Data-Analytic Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.25084)
+   - 31 citations | Layer 2 (Behavioral-Level)
+
+25. **Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards** (2026) — [DOI](https://doi.org/10.14778/3796195.3796206)
+   - 31 citations | Layer 2 (Behavioral-Level)
+
+26. **A MODULAR BENCHMARKING FRAMEWORK FOR EVALUATING LLM-BASED AGENT APPLICATIONS** (2026) — [DOI](https://doi.org/10.34218/ijrcait_09_01_001)
+   - 29 citations | Layer 2 (Behavioral-Level)
+
+27. **MM-DeepResearch: A Simple and Effective Multimodal Agentic Search Baseline** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.01050)
+   - 29 citations | Layer 2 (Behavioral-Level)
+
+28. **SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.00520)
+   - 29 citations | Layer 2 (Behavioral-Level)
 
 ### November 28, 2026 scout addendum: 30 newly surfaced papers
 
