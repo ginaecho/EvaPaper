@@ -39,6 +39,16 @@ def run(site: str, scout: bool = True, llm: bool = True, log=print) -> list[str]
         env["EVAPAPER_SITE"] = site
     from_year = str(datetime.now(timezone.utc).year - 1)
     failed = []
+    setup = subprocess.run(
+        [sys.executable, "-c",
+         "import new_site, site_config; made = new_site.ensure_files(site_config.SITE_ROOT, site_config.SITE); "
+         "print('created ' + ', '.join(made)) if made else None"],
+        env=env, cwd=SCRIPTS, capture_output=True, text=True,
+    )
+    if setup.returncode != 0:
+        raise RuntimeError(f"the site could not be loaded: {setup.stderr.strip()[-400:]}")
+    if setup.stdout.strip():
+        log(setup.stdout.strip())
     for script, arguments, required in STEPS:
         if script == "daily_scout.py" and not scout:
             continue

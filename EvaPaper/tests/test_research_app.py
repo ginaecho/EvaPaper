@@ -268,6 +268,40 @@ class NewSiteTests(unittest.TestCase):
             self.assertEqual(site_config.SITE["slug"], "eval-gov-paper")
 
 
+class BuilderPageTests(unittest.TestCase):
+    def test_the_page_carries_the_interview_and_knows_where_it_runs(self):
+        import build_app_page
+        hosted = build_app_page.render_page("hosted", "../hub/")
+        local = build_app_page.render_page("local", "https://example.org/hub/")
+        for page in (hosted, local):
+            for marker in ("__SPEC__", "__MODE__", "__HOME__"):
+                self.assertNotIn(marker, page)
+            self.assertIn(json.dumps(interview.OPENING)[1:-1][:60], page)
+        self.assertIn('const MODE="hosted";', hosted)
+        self.assertIn('const MODE="local";', local)
+        self.assertIn('href="../hub/"', hosted)
+        with self.assertRaises(ValueError):
+            build_app_page.render_page("cloud", "")
+
+    def test_the_spec_matches_what_the_python_interview_uses(self):
+        spec = interview.spec()
+        self.assertEqual((spec["max_steps"], spec["turn_schema"]), (interview.MAX_STEPS, interview.TURN_SCHEMA))
+        prompt = interview.build_prompt(interview.new_session({}), "hello", True)
+        self.assertTrue(prompt.endswith(
+            spec["instructions"].format(steps_left=30, max_steps=30, force=spec["force_text"])
+        ))
+
+    def test_a_site_that_starts_as_site_json_alone_gets_its_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp) / "demo-topic"
+            root.mkdir()
+            site = site_config.normalise(config())
+            (root / "site.json").write_text(json.dumps(site), encoding="utf-8")
+            self.assertEqual(new_site.ensure_files(root, site), ["report.md", "memory/scout_log.md"])
+            self.assertEqual(new_site.ensure_files(root, site), [])
+            self.assertTrue((root / "data" / "daily_scouts").is_dir())
+
+
 class HubTests(unittest.TestCase):
     def index(self, slug, keys, topics):
         return {"slug": slug, "name": slug, "headline": f"{slug}.", "scope": "", "updated": "2027-01-05",

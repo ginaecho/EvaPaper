@@ -138,6 +138,29 @@ EMPTY_DRAFT = {
 }
 
 
+FORCE_TEXT = (
+    "\n- This is the last turn. Do not ask anything more. Fill every field that is still "
+    "open with your best default, set complete to true, and sum up the site."
+)
+
+
+def spec() -> dict:
+    """Everything the web page needs to run the same interview inside a browser."""
+    import new_site
+    return {
+        "max_steps": MAX_STEPS,
+        "opening": OPENING,
+        "system_prompt": SYSTEM_PROMPT,
+        "instructions": INSTRUCTIONS,
+        "force_text": FORCE_TEXT,
+        "turn_schema": TURN_SCHEMA,
+        "empty_draft": EMPTY_DRAFT,
+        "terms": new_site.CONSENT_TEXT,
+        "hub_url": new_site.HUB_URL,
+        "repo": "ginaecho/EvaPaper",
+    }
+
+
 def new_session(chosen: dict) -> dict:
     """Start an interview. ``chosen`` is the LLM provider, model and endpoint to use."""
     return {
@@ -152,11 +175,7 @@ def new_session(chosen: dict) -> dict:
 def build_prompt(session: dict, answer: str, force: bool) -> str:
     steps_left = max(MAX_STEPS - session["step"], 0)
     conversation = "\n".join(f"{turn['role']}: {turn['text']}" for turn in session["transcript"])
-    forced = (
-        "\n- This is the last turn. Do not ask anything more. Fill every field that is still "
-        "open with your best default, set complete to true, and sum up the site."
-        if force else ""
-    )
+    forced = FORCE_TEXT if force else ""
     return (
         f"<draft>\n{json.dumps(session['draft'], ensure_ascii=False, indent=1)}\n</draft>\n\n"
         f"<conversation>\n{conversation}\n</conversation>\n\n"

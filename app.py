@@ -26,13 +26,13 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(REPO_ROOT / "EvaPaper" / "scripts"))
 
+import build_app_page  # noqa: E402
 import interview  # noqa: E402
 import llm  # noqa: E402
 import new_site  # noqa: E402
 import run_pipeline  # noqa: E402
 import site_config  # noqa: E402
 
-PAGE = REPO_ROOT / "EvaPaper" / "app" / "index.html"
 REGISTRY = site_config.SITES_DIR.parent / "registry" / "sites.json"
 MAX_BODY = 1_000_000
 
@@ -196,7 +196,8 @@ class Handler(BaseHTTPRequestHandler):
             return self._json(403, {"error": "local use only"})
         path = self.path.split("?")[0]
         if path == "/":
-            return self._send(200, PAGE.read_bytes(), "text/html; charset=utf-8")
+            page = build_app_page.render_page("local", new_site.HUB_URL)
+            return self._send(200, page.encode("utf-8"), "text/html; charset=utf-8")
         if path == "/api/state":
             return self._json(200, {
                 "providers": llm.available_providers(), "default_models": llm.DEFAULT_MODELS,

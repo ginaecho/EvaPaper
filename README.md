@@ -14,14 +14,26 @@ This repository is also an app. Anyone can use it to start a site like this one
 for a different research area, and every site joins a shared **knowledge net**
 that links sites through the papers they have in common.
 
+**On the web:** https://lemon-sea-0de281603.4.azurestaticapps.net/build/
+
+The web page runs the whole interview inside your browser with your own API key
+and any OpenAI-compatible endpoint. It has no server and no account: the key is
+sent only to the endpoint you type and is never stored. At the end it gives you
+your `site.json` and links that walk through putting the site online from your
+own fork.
+
+**On your computer**, for a Claude, ChatGPT or Copilot *subscription* instead of
+an API key (a web page cannot reach those logins):
+
 ```bash
 git clone https://github.com/ginaecho/EvaPaper
 cd EvaPaper
 python app.py
 ```
 
-`app.py` needs only Python 3.10 or later. It opens a page in your browser, on
-your own machine, that walks through four steps:
+`app.py` needs only Python 3.10 or later and opens the same page in your
+browser, with the subscription options switched on and a button that runs the
+first scout locally. Either way there are four steps:
 
 1. **Set up** — choose how to reach an LLM: a command-line tool you are logged
    in to (Claude Code, Codex or GitHub Copilot), or your own API key with any

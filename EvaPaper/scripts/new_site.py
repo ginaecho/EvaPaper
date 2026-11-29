@@ -46,21 +46,40 @@ def create_site(config: dict, sites_dir: Path | None = None, consent: bool = Fal
     config["consent"] = {"accepted": True, "date": today, "terms": CONSENT_TEXT}
     config["publish"].setdefault("hub_url", HUB_URL)
 
-    files = config["files"]
-    (root / "data" / "daily_scouts").mkdir(parents=True)
-    (root / files["scout_log"]).parent.mkdir(parents=True, exist_ok=True)
+    root.mkdir(parents=True)
     (root / "site.json").write_text(json.dumps(config, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    (root / files["report"]).write_text(
-        f"# {config['name']}\n\n{config['headline']}\n\nScope: {config['scope']}.\n\n"
-        "#### Scout History (newest first)\n\n",
-        encoding="utf-8",
-    )
-    (root / files["scout_log"]).write_text(
-        f"# {config['name']} scout log\n# Created: {today}\n"
-        "# Format: each entry includes its discovery date (Found: YYYYMMDD)\n\n",
-        encoding="utf-8",
-    )
+    ensure_files(root, config)
     return root
+
+
+def ensure_files(root: Path, config: dict) -> list[str]:
+    """Create the report, scout log and data folder a site needs, if missing.
+
+    A site made on the hosted builder page starts as a ``site.json`` alone;
+    the first engine run calls this. Returns the names of files it created.
+    """
+    files = {**site_config.DEFAULT_FILES, **config.get("files", {})}
+    today = datetime.now(timezone.utc).date().isoformat()
+    created = []
+    (root / "data" / "daily_scouts").mkdir(parents=True, exist_ok=True)
+    report, log = root / files["report"], root / files["scout_log"]
+    if not report.exists():
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text(
+            f"# {config['name']}\n\n{config['headline']}\n\nScope: {config['scope']}.\n\n"
+            "#### Scout History (newest first)\n\n",
+            encoding="utf-8",
+        )
+        created.append(files["report"])
+    if not log.exists():
+        log.parent.mkdir(parents=True, exist_ok=True)
+        log.write_text(
+            f"# {config['name']} scout log\n# Created: {today}\n"
+            "# Format: each entry includes its discovery date (Found: YYYYMMDD)\n\n",
+            encoding="utf-8",
+        )
+        created.append(files["scout_log"])
+    return created
 
 
 def main() -> int:

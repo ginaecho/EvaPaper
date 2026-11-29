@@ -3,170 +3,332 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research site builder</title>
+<title>START A RESEARCH SITE</title>
 <style>
-  :root { --ink:#17201f; --paper:#f3efe4; --panel:#fffdf6; --line:#c9c1b1; --muted:#706c63; --accent:#e4572e; }
+  :root { --ink:#17201f; --paper:#f3efe4; --panel:#fffdf6; --line:#c9c1b1; --muted:#706c63; --accent:#e4572e; --soft:#ece6d8; }
   * { box-sizing:border-box; }
-  body { margin:0; color:var(--ink); background:var(--paper); font-family:"Avenir Next","Gill Sans",sans-serif; line-height:1.45; }
-  main { max-width:1080px; margin:0 auto; padding:28px 16px 60px; }
-  header { border-top:8px solid var(--ink); padding-top:18px; margin-bottom:22px; }
-  .kicker { text-transform:uppercase; letter-spacing:.15em; font-size:11px; font-weight:800; }
-  h1 { font:700 clamp(34px,6vw,58px)/1 Georgia,serif; letter-spacing:-.03em; margin:6px 0 8px; }
-  h2 { font:700 24px Georgia,serif; margin:0 0 12px; }
+  body { margin:0; color:var(--ink); background:var(--paper); background-image:radial-gradient(#d9d2c4 1px,transparent 1px); background-size:14px 14px; font-family:"Avenir Next","Gill Sans",sans-serif; line-height:1.5; }
+  main { max-width:1120px; margin:0 auto; padding:28px 16px 70px; }
+  header { border-top:8px solid var(--ink); padding-top:18px; margin-bottom:20px; }
+  .kicker,.eyebrow { text-transform:uppercase; letter-spacing:.15em; font-size:11px; font-weight:800; }
+  .kicker a { color:inherit; }
+  h1 { font:700 clamp(36px,6.5vw,66px)/.95 Georgia,serif; letter-spacing:-.04em; margin:6px 0 10px; text-wrap:balance; }
+  h2 { font:700 24px Georgia,serif; margin:2px 0 10px; }
+  h3 { font:700 17px Georgia,serif; margin:0 0 2px; }
   p { margin:0 0 12px; }
+  .lede { color:var(--muted); max-width:70ch; }
   .muted { color:var(--muted); font-size:13px; }
-  .panel { background:var(--panel); border:1px solid var(--line); padding:20px; margin-bottom:18px; }
-  .steps { display:flex; flex-wrap:wrap; gap:6px 18px; margin:0 0 22px; padding:0; list-style:none; font-size:12px; text-transform:uppercase; letter-spacing:.08em; font-weight:800; color:var(--muted); }
-  .steps li[aria-current="step"] { color:var(--ink); border-bottom:3px solid var(--accent); }
-  label { display:block; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; margin:12px 0 4px; }
-  input[type=text],input[type=password],textarea,select { width:100%; border:1px solid var(--ink); background:#fff; color:var(--ink); padding:9px 10px; font:inherit; font-size:15px; }
-  textarea { min-height:86px; resize:vertical; }
+  .panel { background:var(--panel); border:1px solid var(--line); padding:22px; margin-bottom:18px; min-width:0; }
+  .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin:0 0 18px; padding:0; list-style:none; }
+  .steps li { background:var(--panel); padding:10px 14px; font-size:11px; text-transform:uppercase; letter-spacing:.1em; font-weight:800; color:var(--muted); }
+  .steps li b { display:block; font:700 20px Georgia,serif; letter-spacing:0; color:inherit; }
+  .steps li[aria-current="step"] { color:var(--ink); box-shadow:inset 0 -4px 0 var(--accent); }
+  .steps li.done { color:var(--ink); }
+  label.field { display:block; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; margin:14px 0 4px; }
+  input[type=text],input[type=password],textarea { width:100%; border:1px solid var(--ink); background:#fff; color:var(--ink); padding:10px 11px; font:inherit; font-size:15px; border-radius:0; }
+  input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  textarea { min-height:84px; resize:vertical; }
   button { border:1px solid var(--ink); background:var(--ink); color:#fffdf6; padding:10px 16px; font:inherit; font-weight:800; cursor:pointer; }
   button.quiet { background:var(--panel); color:var(--ink); }
+  button.chip { background:#fff; color:var(--ink); border-color:var(--line); padding:5px 10px; font-size:12px; font-weight:700; }
   button:disabled { opacity:.45; cursor:default; }
   .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:12px; }
-  .choices { display:grid; gap:8px; }
-  label.choice { display:flex; gap:10px; align-items:flex-start; border:1px solid var(--line); padding:10px 12px; background:#fff; margin:0; font-size:15px; font-weight:400; text-transform:none; letter-spacing:0; cursor:pointer; }
-  .choice input { margin-top:4px; }
-  .choice strong { display:block; }
-  .choice.off { opacity:.5; }
-  .consent { display:flex; gap:10px; align-items:flex-start; border-left:4px solid var(--accent); padding:10px 12px; background:#fff0d4; margin-top:14px; font-size:14px; }
-  .consent label { all:unset; cursor:pointer; }
-  .error { border-left:4px solid var(--accent); background:#fff0d4; padding:10px 12px; margin-top:12px; }
-  .layout { display:grid; grid-template-columns:1.25fr 1fr; gap:18px; align-items:start; }
-  .chat { display:grid; gap:10px; max-height:52vh; overflow-y:auto; padding-right:4px; }
-  .turn { padding:10px 12px; border:1px solid var(--line); background:#fff; white-space:pre-wrap; overflow-wrap:anywhere; }
-  .turn.person { background:var(--ink); color:#fffdf6; border-color:var(--ink); margin-left:12%; }
-  .turn.assistant { margin-right:6%; }
-  .counter { font-variant-numeric:tabular-nums; font-weight:800; }
-  .bar { height:8px; background:#ded8ca; margin:6px 0 14px; }
-  .bar i { display:block; height:100%; background:var(--accent); width:0; }
+  .choices { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+  label.choice { display:flex; gap:10px; align-items:flex-start; border:1px solid var(--line); padding:12px 14px; background:#fff; cursor:pointer; }
+  label.choice:has(input:checked) { border-color:var(--ink); box-shadow:inset 4px 0 0 var(--accent); }
+  label.choice input { margin-top:5px; accent-color:var(--ink); }
+  label.choice strong { display:block; }
+  label.choice.off { opacity:.55; cursor:default; }
+  .note { border-left:4px solid var(--accent); background:#fff0d4; padding:10px 12px; margin-top:14px; font-size:14px; }
+  .consent { display:flex; gap:10px; align-items:flex-start; }
+  .consent input { margin-top:5px; accent-color:var(--ink); }
+  .error { border-left:4px solid var(--accent); background:#fff0d4; padding:10px 12px; margin-top:12px; font-weight:700; }
+  .layout { display:grid; grid-template-columns:1.3fr 1fr; gap:18px; align-items:start; }
+  .progress-head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .counter { font:700 20px Georgia,serif; }
+  .bar { height:8px; background:#ded8ca; margin:8px 0 16px; }
+  .bar i { display:block; height:100%; background:var(--accent); width:0; transition:width .3s; }
+  .chat { display:grid; gap:12px; max-height:50vh; overflow-y:auto; padding:2px 4px 2px 0; }
+  .turn { padding:11px 14px; border:1px solid var(--line); background:#fff; white-space:pre-wrap; overflow-wrap:anywhere; max-width:92%; }
+  .turn .who { display:block; font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:3px; }
+  .turn.person { background:var(--ink); color:#fffdf6; border-color:var(--ink); justify-self:end; }
+  .turn.person .who { color:#c9c1b1; }
+  .turn.thinking { color:var(--muted); font-style:italic; }
+  .composer { border-top:1px solid var(--line); margin-top:16px; padding-top:4px; }
   dl { margin:0; font-size:14px; }
-  dt { font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-top:10px; }
+  dt { font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-top:12px; }
   dd { margin:2px 0 0; overflow-wrap:anywhere; }
-  dd ul { margin:2px 0 0; padding-left:18px; }
-  pre { background:#202b29; color:#f3efe4; padding:12px; overflow:auto; max-height:44vh; font-size:12px; white-space:pre-wrap; overflow-wrap:anywhere; margin:0; }
-  textarea.code { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:12px; min-height:44vh; }
+  .tags span { display:inline-block; border:1px solid var(--line); background:#fff; padding:2px 8px; margin:4px 4px 0 0; font-size:12px; }
+  pre,textarea.code { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:12px; }
+  pre { background:#202b29; color:#f3efe4; padding:12px; overflow:auto; max-height:44vh; white-space:pre-wrap; overflow-wrap:anywhere; margin:0 0 12px; }
+  textarea.code { min-height:46vh; }
+  ol.todo { margin:0; padding:0; list-style:none; counter-reset:todo; }
+  ol.todo > li { counter-increment:todo; border-top:1px solid var(--line); padding:14px 0 14px 46px; position:relative; }
+  ol.todo > li:first-child { border-top:0; }
+  ol.todo > li::before { content:counter(todo); position:absolute; left:0; top:12px; font:700 28px Georgia,serif; color:var(--accent); }
+  code { background:var(--soft); padding:1px 5px; overflow-wrap:anywhere; }
+  a { color:var(--ink); font-weight:700; text-underline-offset:3px; }
+  a.button { display:inline-block; border:1px solid var(--ink); background:var(--ink); color:#fffdf6; padding:9px 14px; text-decoration:none; font-weight:800; }
+  a.button.quiet { background:var(--panel); color:var(--ink); }
   [hidden] { display:none !important; }
-  a { color:var(--ink); font-weight:700; }
-  @media (max-width:820px) { .layout { grid-template-columns:1fr; } .turn.person { margin-left:0; } .turn.assistant { margin-right:0; } }
+  @media (max-width:860px) { .layout,.choices { grid-template-columns:1fr; } .steps { grid-template-columns:repeat(2,1fr); } .turn { max-width:100%; } }
+  @media (prefers-reduced-motion:reduce) { .bar i { transition:none; } }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <div class="kicker">Research site builder</div>
+    <div class="kicker"><a href="__HOME__">Research knowledge net</a> / Site builder</div>
     <h1>Start a research site.</h1>
-    <p class="muted">Answer a short interview and get a site that scouts papers on your research area, sorts them into topics and keeps a gap analysis up to date. It runs on your machine, with your own LLM access.</p>
+    <p class="lede">Tell an AI interviewer what you want to follow. In at most <span id="max-steps">30</span> answers you get a site that scouts new papers on your area, sorts them into topics and keeps a gap analysis up to date, and it joins a public net of sites linked by the papers they share.</p>
   </header>
   <ol class="steps" id="steps">
-    <li data-step="setup">1 Set up</li><li data-step="interview">2 Interview</li><li data-step="review">3 Review</li><li data-step="build">4 Build</li>
+    <li data-step="setup"><b>1</b>Connect an LLM</li><li data-step="interview"><b>2</b>Interview</li><li data-step="review"><b>3</b>Review</li><li data-step="build"><b>4</b><span id="last-step-name">Publish</span></li>
   </ol>
 
   <section id="setup">
     <div class="panel">
-      <h2>How should the site reach an LLM?</h2>
-      <p class="muted">The LLM runs the interview now, and later classifies papers and writes the gap analysis. Pick a command-line tool you are already logged in to, or use your own API key.</p>
+      <div class="eyebrow">Step 1</div>
+      <h2>Which LLM should run the interview?</h2>
+      <p class="muted">The same LLM later classifies the papers and writes the gap analysis for your site. You pay your provider directly; this page has no account and no server of its own.</p>
       <div class="choices" id="providers"></div>
       <div id="key-fields" hidden>
-        <label for="endpoint">Endpoint (OpenAI-compatible base URL)</label>
-        <input type="text" id="endpoint" placeholder="https://api.openai.com/v1" autocomplete="off">
-        <label for="api-key">API key</label>
+        <label class="field" for="endpoint">Endpoint</label>
+        <input type="text" id="endpoint" placeholder="https://api.openai.com/v1" autocomplete="off" spellcheck="false">
+        <div class="row" style="margin-top:6px" id="presets"></div>
+        <label class="field" for="model">Model name</label>
+        <input type="text" id="model" autocomplete="off" spellcheck="false">
+        <label class="field" for="api-key">API key</label>
         <input type="password" id="api-key" autocomplete="off">
-        <p class="muted">The key stays in this running program's memory. It is not saved to any file.</p>
+        <p class="muted" id="key-note" style="margin-top:6px"></p>
       </div>
-      <label for="model">Model (leave empty for the tool's default)</label>
-      <input type="text" id="model" autocomplete="off">
-      <div class="consent"><input type="checkbox" id="consent"><label for="consent" id="terms"></label></div>
+      <div id="cli-fields" hidden>
+        <label class="field" for="cli-model">Model (leave empty for the tool's default)</label>
+        <input type="text" id="cli-model" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="note" id="hosted-note" hidden>Using a Claude, ChatGPT or Copilot <strong>subscription</strong> instead of an API key? A web page cannot reach those logins. Download the project and run <code>python app.py</code> on your computer: it opens this same page with the subscription options switched on.</div>
+      <div class="note consent"><input type="checkbox" id="consent"><label for="consent" id="terms"></label></div>
       <div class="row"><button id="begin" type="button">Start the interview</button></div>
-      <div class="error" id="setup-error" hidden></div>
+      <div class="error" id="setup-error" role="alert" hidden></div>
     </div>
-    <div class="panel" id="existing" hidden><h2>Sites on this machine</h2><div id="site-list"></div></div>
+    <div class="panel" id="existing" hidden><div class="eyebrow">On this computer</div><h2>Sites you already made</h2><div id="site-list"></div></div>
   </section>
 
   <section id="interview" hidden>
     <div class="layout">
       <div class="panel">
-        <div class="counter" id="counter"></div>
+        <div class="progress-head"><span class="counter" id="counter"></span><span class="muted" id="left"></span></div>
         <div class="bar"><i id="progress"></i></div>
         <div class="chat" id="chat" aria-live="polite"></div>
-        <label for="answer">Your answer</label>
-        <textarea id="answer"></textarea>
-        <div class="row">
-          <button id="send" type="button">Send</button>
-          <button class="quiet" type="button" data-quick="I don't know. Please suggest something sensible.">I don't know</button>
-          <button class="quiet" type="button" data-quick="Please explain what you are asking and why it matters.">Explain it</button>
-          <button class="quiet" id="finish" type="button">Use defaults for the rest</button>
+        <div class="composer">
+          <label class="field" for="answer">Your answer</label>
+          <textarea id="answer" placeholder="Type your answer. Ctrl+Enter sends it."></textarea>
+          <div class="row">
+            <button id="send" type="button">Send</button>
+            <button class="quiet" type="button" data-quick="I don't know. Please suggest something sensible.">I don't know</button>
+            <button class="quiet" type="button" data-quick="Please explain what you are asking and why it matters.">Explain it</button>
+            <button class="quiet" id="finish" type="button">Use defaults for the rest</button>
+          </div>
+          <div class="error" id="interview-error" role="alert" hidden></div>
         </div>
-        <p class="muted" id="waiting" hidden>Thinking…</p>
-        <div class="error" id="interview-error" hidden></div>
       </div>
-      <div class="panel"><h2>Site so far</h2><dl id="draft"></dl></div>
+      <aside class="panel"><div class="eyebrow">Live draft</div><h2>Your site so far</h2><dl id="draft"></dl></aside>
     </div>
   </section>
 
   <section id="review" hidden>
-    <div class="panel">
-      <h2>Review the site</h2>
-      <p class="muted">This is the configuration the interview produced. You can edit it here before the site is created; it is saved as <code>site.json</code> in the site's folder and can be changed later.</p>
-      <textarea class="code" id="config" spellcheck="false"></textarea>
-      <div class="row"><button id="create" type="button">Create the site</button><button class="quiet" id="back" type="button">Back to the interview</button></div>
-      <div class="error" id="review-error" hidden></div>
+    <div class="layout">
+      <div class="panel">
+        <div class="eyebrow">Step 3</div>
+        <h2>Review the site</h2>
+        <p class="muted">This is the configuration the interview produced. Edit anything here before continuing. It is saved as <code>site.json</code> and can be changed later.</p>
+        <textarea class="code" id="config" spellcheck="false" aria-label="Site configuration"></textarea>
+        <div class="row"><button id="create" type="button">Looks right, continue</button><button class="quiet" id="back" type="button">Back to the interview</button></div>
+        <div class="error" id="review-error" role="alert" hidden></div>
+      </div>
+      <aside class="panel"><div class="eyebrow">Summary</div><h2 id="summary-title"></h2><dl id="summary"></dl></aside>
     </div>
   </section>
 
   <section id="build" hidden>
-    <div class="panel">
+    <div class="panel" id="local-build" hidden>
+      <div class="eyebrow">Step 4</div>
       <h2 id="built-title"></h2>
       <p id="built-path"></p>
-      <div class="row"><button id="run" type="button">Run the first scout now</button><a id="open" hidden target="_blank" rel="noopener">Open the dashboard</a></div>
-      <p class="muted">The first run searches the open indexes, fetches abstracts, classifies the papers and writes the gap analysis. It usually takes a few minutes.</p>
+      <div class="row"><button id="run" type="button">Run the first scout now</button><a class="button" id="open" hidden target="_blank" rel="noopener">Open the dashboard</a></div>
+      <p class="muted" style="margin-top:10px">The first run searches the open indexes, fetches abstracts, classifies the papers and writes the gap analysis. It usually takes a few minutes.</p>
       <pre id="log" hidden></pre>
     </div>
     <div class="panel">
-      <h2>Publish it and join the knowledge net</h2>
-      <p>1. Commit the new folder and push it to your fork of this repository.</p>
-      <p>2. In your fork's settings, add the repository variable <code>EVAPAPER_SITE</code> with the value <code id="var-value"></code>, add the secret for your LLM, and turn on GitHub Pages with "GitHub Actions" as the source. The workflow "Scout and publish a site" then runs on a schedule.</p>
-      <p>3. To be listed in the shared knowledge net, open a pull request on the main repository that adds this entry to <code>registry/sites.json</code>:</p>
-      <pre id="registry-entry"></pre>
+      <div class="eyebrow">Step 4</div>
+      <h2>Put your site online</h2>
+      <p class="muted">Your site runs from your own copy of the project on GitHub, on your own LLM key, and is published for free with GitHub Pages.</p>
+      <label class="field" for="gh-user">Your GitHub user name</label>
+      <input type="text" id="gh-user" placeholder="octocat" autocomplete="off" spellcheck="false" style="max-width:320px">
+      <ol class="todo" style="margin-top:14px">
+        <li><h3>Copy the project to your account</h3><p class="muted">Skip this if you already have a fork.</p><a class="button quiet" id="link-fork" target="_blank" rel="noopener">Fork on GitHub</a></li>
+        <li id="todo-file"><h3>Add your site file</h3><p class="muted">This opens GitHub with the file filled in; press "Commit changes" there. If the page opens empty, paste the downloaded file.</p>
+          <div class="row"><a class="button" id="link-file" target="_blank" rel="noopener">Add site.json to my fork</a><button class="quiet" id="download" type="button">Download site.json</button><button class="quiet" id="copy" type="button">Copy it</button></div></li>
+        <li><h3>Tell the workflow which site to run</h3><p>Add a repository <strong>variable</strong> named <code>EVAPAPER_SITE</code> with the value <code class="slug"></code>.</p><a class="button quiet" id="link-vars" target="_blank" rel="noopener">Open variables</a></li>
+        <li><h3>Add your LLM secret</h3><p id="secret-text"></p><a class="button quiet" id="link-secrets" target="_blank" rel="noopener">Open secrets</a></li>
+        <li><h3>Turn on publishing</h3><p>Under Pages, set the source to <strong>GitHub Actions</strong>. On the Actions tab, enable workflows if GitHub asks.</p><a class="button quiet" id="link-pages" target="_blank" rel="noopener">Open Pages settings</a></li>
+        <li><h3>Run it</h3><p>Start the workflow "Scout and publish a site". After a few minutes your site is at <a id="link-site" target="_blank" rel="noopener"></a>, and it then updates on the schedule you chose.</p><a class="button quiet" id="link-run" target="_blank" rel="noopener">Open the workflow</a></li>
+        <li><h3>Join the knowledge net</h3><p>Open a pull request on the main project that adds this entry to <code>registry/sites.json</code>. Once merged, your site appears on the <a id="link-hub" target="_blank" rel="noopener">hub page</a> and is linked to every site that holds the same papers.</p><pre id="registry-entry"></pre></li>
+      </ol>
     </div>
   </section>
 </main>
 <script>
+const SPEC=__SPEC__;
+const MODE="__MODE__";
 const $=id=>document.getElementById(id);
+const element=(tag,text,className)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(className)node.className=className;return node;};
+const fail=(id,error)=>{$(id).textContent=error.message||String(error);$(id).hidden=false;};
+const order=["setup","interview","review","build"];
+const show=name=>{
+  order.forEach(id=>$(id).hidden=id!==name);
+  document.querySelectorAll("#steps li").forEach(li=>{
+    li.classList.toggle("done",order.indexOf(li.dataset.step)<order.indexOf(name));
+    if(li.dataset.step===name)li.setAttribute("aria-current","step");else li.removeAttribute("aria-current");
+  });
+  window.scrollTo(0,0);
+};
 const api=async(path,body)=>{
   const response=await fetch(path,body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{});
   const data=await response.json();
   if(!response.ok)throw new Error(data.error||"Something went wrong.");
   return data;
 };
-const show=name=>{
-  for(const id of ["setup","interview","review","build"])$(id).hidden=id!==name;
-  document.querySelectorAll("#steps li").forEach(li=>li.dataset.step===name?li.setAttribute("aria-current","step"):li.removeAttribute("aria-current"));
-  window.scrollTo(0,0);
-};
-const fail=(id,error)=>{$(id).textContent=error.message||String(error);$(id).hidden=false;};
-const element=(tag,text,className)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(className)node.className=className;return node;};
+
+/* ---------- the interview, run in the browser when the page is hosted ---------- */
+let chosen=null,apiKey="",session=null,config=null,slug="";
+const jsonRule=schema=>"Reply with a single JSON object and nothing else: no prose and no code fence. The object must match this JSON Schema:\n"+JSON.stringify(schema);
+function extractJson(text){
+  const start=text.indexOf("{"),end=text.lastIndexOf("}");
+  if(start<0||end<=start)throw new Error("The model did not return the expected format. Try sending your answer again.");
+  return JSON.parse(text.slice(start,end+1));
+}
+async function callEndpoint(prompt){
+  let url=chosen.endpoint.replace(/\/+$/,"");
+  if(!url.endsWith("/chat/completions"))url+="/chat/completions";
+  const messages=[{role:"system",content:SPEC.system_prompt+"\n\n"+jsonRule(SPEC.turn_schema)},{role:"user",content:prompt}];
+  const formats=[{type:"json_schema",json_schema:{name:"result",schema:SPEC.turn_schema,strict:true}},{type:"json_object"}];
+  let lastError="";
+  for(const response_format of formats){
+    let response;
+    try{
+      response=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json",...(apiKey?{Authorization:"Bearer "+apiKey}:{})},body:JSON.stringify({model:chosen.model,messages,response_format})});
+    }catch(error){
+      throw new Error("The browser could not reach that endpoint. Check the address; some providers also refuse calls made from a web page, in which case use the downloadable version of this app.");
+    }
+    if(response.status===400){lastError=(await response.text()).slice(0,300);continue;}
+    if(response.status===401||response.status===403)throw new Error("The endpoint rejected the API key.");
+    if(!response.ok)throw new Error(`The endpoint answered with an error (${response.status}): ${(await response.text()).slice(0,300)}`);
+    const payload=await response.json();
+    const content=payload?.choices?.[0]?.message?.content;
+    if(typeof content!=="string")throw new Error("The endpoint sent an unexpected reply.");
+    return extractJson(content);
+  }
+  throw new Error("The endpoint refused the request: "+lastError);
+}
+function checkTurn(turn){
+  if(!turn||typeof turn.message!=="string"||typeof turn.draft!=="object"||turn.draft===null)throw new Error("The model did not return the expected format. Try sending your answer again.");
+  const draft={...SPEC.empty_draft,...turn.draft};
+  for(const key of ["topics","axis_values","queries","relevance_terms"])if(!Array.isArray(draft[key]))draft[key]=[];
+  draft.topics=draft.topics.filter(t=>t&&typeof t==="object").map(t=>({id:String(t.id||""),label:String(t.label||""),definition:String(t.definition||""),keywords:Array.isArray(t.keywords)?t.keywords.map(String):[]}));
+  draft.axis_values=draft.axis_values.filter(v=>v&&typeof v==="object").map(v=>({label:String(v.label||""),definition:String(v.definition||"")}));
+  draft.monthly_budget_usd=Number(draft.monthly_budget_usd)||0;
+  return {message:turn.message,draft,complete:turn.complete===true};
+}
+function buildPrompt(answer,force){
+  const left=Math.max(SPEC.max_steps-session.step,0);
+  const conversation=session.transcript.map(turn=>`${turn.role}: ${turn.text}`).join("\n");
+  const instructions=SPEC.instructions.replace("{steps_left}",left).replace("{max_steps}",SPEC.max_steps).replace("{force}",force?SPEC.force_text:"");
+  return `<draft>\n${JSON.stringify(session.draft,null,1)}\n</draft>\n\n<conversation>\n${conversation}\n</conversation>\n\n<answer>\n${answer}\n</answer>\n\n${instructions}`;
+}
+const slugify=text=>text.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/-+/g,"-").replace(/^-|-$/g,"").slice(0,48);
+function toSiteConfig(draft){
+  const taken=new Set();
+  const identifier=text=>{
+    let base=text.toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"");
+    if(!base||!/^[a-z]/.test(base))base=("topic_"+base).replace(/^_+|_+$/g,"");
+    let candidate=base,number=2;
+    while(taken.has(candidate)||candidate==="unclassified"||candidate==="out_of_scope")candidate=`${base}_${number++}`;
+    taken.add(candidate);return candidate;
+  };
+  const topics=draft.topics.map(t=>({id:identifier(t.id||t.label),label:t.label.trim(),definition:t.definition.trim(),keywords:t.keywords.map(k=>k.trim().toLowerCase()).filter(Boolean)}));
+  const values=draft.axis_values.filter(v=>v.label.trim());
+  let axis=null;
+  if(draft.axis_name.trim()&&values.length>=2){
+    const item=(draft.axis_item||"Level").trim();
+    axis={name:draft.axis_name.trim(),item:item.charAt(0).toUpperCase()+item.slice(1).toLowerCase(),values:values.map(v=>({label:v.label.trim(),definition:v.definition.trim()}))};
+  }
+  const scope=draft.scope.trim().replace(/\.+$/,"");
+  const name=slugify(draft.name)||slugify(scope);
+  const site={schema:1,slug:name,name,headline:draft.headline.trim()||(scope.charAt(0).toUpperCase()+scope.slice(1)+"."),tagline:draft.tagline.trim(),scope,topics,axis,
+    scout:{queries:draft.queries.map(q=>q.trim()).filter(Boolean),relevance_terms:[...new Set(draft.relevance_terms.map(t=>t.trim().toLowerCase()).filter(Boolean))].sort()},
+    llm:Object.fromEntries(Object.entries(chosen).filter(([,value])=>value)),
+    budget:{monthly_usd:draft.monthly_budget_usd,schedule:draft.schedule||"manual"}};
+  if(draft.scope_in.trim())site.scope_in=draft.scope_in.trim();
+  if(draft.scope_out.trim())site.scope_out=draft.scope_out.trim();
+  validate(site);
+  return site;
+}
+function validate(site){
+  const need=(ok,message)=>{if(!ok)throw new Error(message);};
+  need(typeof site.slug==="string"&&/^[a-z0-9]+(-[a-z0-9]+)*$/.test(site.slug),"The site name must be lowercase letters, digits and hyphens.");
+  for(const key of ["name","headline","scope"])need(typeof site[key]==="string"&&site[key].trim(),`The site needs a ${key}.`);
+  need(Array.isArray(site.topics)&&site.topics.length>=2&&site.topics.length<=12,"The site needs between 2 and 12 topics.");
+  need(new Set(site.topics.map(t=>t.id)).size===site.topics.length,"Topic ids must be unique.");
+  site.topics.forEach(t=>{need(/^[a-z][a-z0-9_]*$/.test(t.id||""),`Topic id "${t.id}" must be lowercase letters, digits and underscores.`);need((t.label||"").trim()&&(t.definition||"").trim(),`Topic "${t.id}" needs a label and a definition.`);});
+  if(site.axis)need(site.axis.name&&Array.isArray(site.axis.values)&&site.axis.values.length>=2&&site.axis.values.length<=8,"A second axis needs a name and 2 to 8 values.");
+  const queries=site.scout&&site.scout.queries;
+  need(Array.isArray(queries)&&queries.length>=1&&queries.length<=20,"The site needs between 1 and 20 search queries.");
+}
+async function hostedAnswer(text,finish){
+  session.step+=1;
+  const force=finish||session.step>=SPEC.max_steps;
+  let turn;
+  try{turn=checkTurn(await callEndpoint(buildPrompt(text,force)));}
+  catch(error){session.step-=1;throw error;}
+  session.transcript.push({role:"person",text},{role:"assistant",text:turn.message});
+  session.draft=turn.draft;
+  session.complete=turn.complete||force;
+  const result={...session,max_steps:SPEC.max_steps};
+  if(session.complete){try{result.config=toSiteConfig(session.draft);}catch(error){result.config_error=error.message;}}
+  return result;
+}
+
+/* ---------- screens ---------- */
 const providerNames={
-  "claude-cli":["Claude subscription","Uses the Claude Code command (claude) you are logged in to."],
-  "codex-cli":["ChatGPT / Codex subscription","Uses the Codex command (codex) you are logged in to."],
-  "copilot-cli":["GitHub Copilot subscription","Uses the Copilot command (copilot) you are logged in to."],
-  "openai-compatible":["My own API key and endpoint","Any OpenAI-compatible chat endpoint."]
+  "openai-compatible":["My own API key","Any OpenAI-compatible endpoint: OpenAI, OpenRouter, Azure OpenAI, a local model server."],
+  "claude-cli":["Claude subscription","Through the Claude Code command you are logged in to."],
+  "codex-cli":["ChatGPT subscription","Through the Codex command you are logged in to."],
+  "copilot-cli":["GitHub Copilot subscription","Through the Copilot command you are logged in to."]
 };
-let state={},config=null,slug="";
+const presets=[["OpenAI","https://api.openai.com/v1"],["OpenRouter","https://openrouter.ai/api/v1"],["Local model (Ollama)","http://localhost:11434/v1"]];
 
 async function load(){
-  state=await api("/api/state");
-  $("terms").textContent="I understand and agree: "+state.terms;
+  $("max-steps").textContent=SPEC.max_steps;
+  $("terms").textContent="I understand and agree: "+SPEC.terms;
+  $("last-step-name").textContent=MODE==="local"?"Build":"Publish";
+  let state={providers:{"openai-compatible":true},default_models:{},sites:[]};
+  if(MODE==="local")state=await api("/api/state");
+  $("hosted-note").hidden=MODE==="local";
+  $("key-note").textContent=MODE==="local"
+    ?"The key stays in this running program's memory. It is not saved to any file."
+    :"The key stays in this browser tab and is sent only to the endpoint above. It is not stored, and it is not put in your site file.";
   const box=$("providers");
   Object.entries(providerNames).forEach(([id,[name,note]])=>{
-    const available=state.providers[id];
+    const available=!!state.providers[id];
+    const reason=MODE==="local"?"Not found on this computer.":"Needs the downloadable version.";
     const row=element("label",undefined,"choice"+(available?"":" off"));
     const radio=element("input");radio.type="radio";radio.name="provider";radio.value=id;radio.disabled=!available;
-    const text=element("span");text.append(element("strong",name),element("span",available?note:note+" Not found on this machine.","muted"));
+    const text=element("span");text.append(element("strong",name),element("span",available?note:`${note} ${reason}`,"muted"));
     row.append(radio,text);box.append(row);
-    radio.addEventListener("change",()=>{$("key-fields").hidden=id!=="openai-compatible";$("model").placeholder=state.default_models[id]||"";});
+    radio.addEventListener("change",()=>{$("key-fields").hidden=id!=="openai-compatible";$("cli-fields").hidden=id==="openai-compatible";$("cli-model").placeholder=state.default_models[id]||"";});
   });
+  presets.forEach(([name,url])=>{const chip=element("button",name,"chip");chip.type="button";chip.addEventListener("click",()=>{$("endpoint").value=url;$("model").focus();});$("presets").append(chip);});
   const first=box.querySelector("input:not(:disabled)");
   if(first){first.checked=true;first.dispatchEvent(new Event("change"));}
   if(state.sites.length){
@@ -180,74 +342,125 @@ async function load(){
   show("setup");
 }
 
-function renderDraft(draft){
-  const list=$("draft");list.replaceChildren();
-  const add=(name,value)=>{
+function describe(list,draft){
+  list.replaceChildren();
+  const add=(name,value,tags)=>{
     if(value===""||value==null||(Array.isArray(value)&&!value.length))return;
     list.append(element("dt",name));
     const item=element("dd");
-    if(Array.isArray(value)){const ul=element("ul");value.forEach(v=>ul.append(element("li",v)));item.append(ul);}else item.textContent=value;
+    if(Array.isArray(value)){if(tags){item.className="tags";value.forEach(v=>item.append(element("span",v)));}else{const ul=element("ul");ul.style.margin="2px 0 0";ul.style.paddingLeft="18px";value.forEach(v=>ul.append(element("li",v)));item.append(ul);}}
+    else item.textContent=value;
     list.append(item);
   };
   add("Research area",draft.scope);add("Site name",draft.name);add("Headline",draft.headline);
-  add("Topics",draft.topics.map(t=>t.label));
-  add(draft.axis_name||"Second axis",draft.axis_values.map(v=>v.label));
+  add("Topics",draft.topics.map(t=>t.label),true);
+  add(draft.axis_name||"Second axis",draft.axis_values.map(v=>v.label),true);
   add("Search queries",draft.queries);
   add("Belongs",draft.scope_in);add("Does not belong",draft.scope_out);
-  if(draft.schedule)add("Schedule and budget",`${draft.schedule}, about $${draft.monthly_budget_usd} a month`);
-  if(!list.children.length)list.append(element("dd","Nothing decided yet.","muted"));
+  if(draft.schedule)add("Schedule and budget",`${draft.schedule}, about $${draft.monthly_budget_usd} a month for the LLM`);
+  if(!list.children.length)list.append(element("dd","Nothing decided yet. It fills in as you answer.","muted"));
 }
 
-function renderSession(session){
+function renderSession(current,thinking){
   const chat=$("chat");chat.replaceChildren();
-  session.transcript.forEach(turn=>chat.append(element("div",turn.text,"turn "+turn.role)));
+  current.transcript.forEach(turn=>{const bubble=element("div",undefined,"turn "+turn.role);bubble.append(element("span",turn.role==="person"?"You":"Interviewer","who"),document.createTextNode(turn.text));chat.append(bubble);});
+  if(thinking){const you=element("div",undefined,"turn person");you.append(element("span","You","who"),document.createTextNode(thinking));chat.append(you,element("div","The interviewer is thinking…","turn thinking"));}
   chat.scrollTop=chat.scrollHeight;
-  $("counter").textContent=`Step ${Math.min(session.step+1,session.max_steps)} of at most ${session.max_steps}`;
-  $("progress").style.width=`${Math.round(session.step/session.max_steps*100)}%`;
-  renderDraft(session.draft);
-  if(session.complete){
-    config=session.config||null;
-    $("config").value=JSON.stringify(config||session.draft,null,1);
-    $("review-error").hidden=!session.config_error;
-    if(session.config_error)$("review-error").textContent="This configuration needs a fix before the site can be created: "+session.config_error;
+  const step=Math.min(current.step+1,current.max_steps);
+  $("counter").textContent=`Question ${step}`;
+  $("left").textContent=`at most ${current.max_steps} · ${Math.max(current.max_steps-current.step,0)} left`;
+  $("progress").style.width=`${Math.round(current.step/current.max_steps*100)}%`;
+  describe($("draft"),current.draft);
+  if(current.complete&&!thinking){
+    config=current.config||null;
+    $("config").value=JSON.stringify(config||current.draft,null,1);
+    $("summary-title").textContent=current.draft.headline||current.draft.name||"Your site";
+    describe($("summary"),current.draft);
+    $("review-error").hidden=!current.config_error;
+    if(current.config_error)$("review-error").textContent="This needs a fix before continuing: "+current.config_error;
     show("review");
   }
 }
 
+let last=null;
 async function send(text,finish){
-  $("interview-error").hidden=true;$("waiting").hidden=false;
+  $("interview-error").hidden=true;
   document.querySelectorAll("#interview button").forEach(button=>button.disabled=true);
-  try{renderSession(await api("/api/answer",{text,finish}));$("answer").value="";}
-  catch(error){fail("interview-error",error);}
-  finally{$("waiting").hidden=true;document.querySelectorAll("#interview button").forEach(button=>button.disabled=false);$("answer").focus();}
+  renderSession(last,text);
+  try{
+    last=MODE==="local"?await api("/api/answer",{text,finish}):await hostedAnswer(text,finish);
+    $("answer").value="";
+  }catch(error){fail("interview-error",error);}
+  finally{
+    renderSession(last);
+    document.querySelectorAll("#interview button").forEach(button=>button.disabled=false);$("answer").focus();
+  }
 }
 
 $("begin").addEventListener("click",async()=>{
   $("setup-error").hidden=true;
   const provider=document.querySelector("input[name=provider]:checked");
   try{
-    const session=await api("/api/start",{provider:provider?provider.value:"",model:$("model").value,endpoint:$("endpoint").value,api_key:$("api-key").value,consent:$("consent").checked});
-    $("api-key").value="";show("interview");renderSession(session);$("answer").focus();
+    if(!$("consent").checked)throw new Error("Tick the box to accept that your site will be public.");
+    if(!provider)throw new Error("Choose how to reach an LLM.");
+    const usingKey=provider.value==="openai-compatible";
+    const model=(usingKey?$("model").value:$("cli-model").value).trim(),endpoint=$("endpoint").value.trim();
+    if(usingKey&&(!endpoint||!model))throw new Error("Enter the endpoint and the model name for your API key.");
+    if(MODE==="local"){
+      last=await api("/api/start",{provider:provider.value,model,endpoint,api_key:$("api-key").value,consent:true});
+      chosen={provider:provider.value,model,endpoint};
+    }else{
+      chosen={provider:"openai-compatible",model,endpoint};apiKey=$("api-key").value.trim();
+      session={step:0,draft:JSON.parse(JSON.stringify(SPEC.empty_draft)),transcript:[{role:"assistant",text:SPEC.opening}],complete:false};
+      last={...session,max_steps:SPEC.max_steps};
+    }
+    $("api-key").value="";show("interview");renderSession(last);$("answer").focus();
   }catch(error){fail("setup-error",error);}
 });
-$("send").addEventListener("click",()=>{if($("answer").value.trim())send($("answer").value,false);});
+$("send").addEventListener("click",()=>{if($("answer").value.trim())send($("answer").value.trim(),false);});
 $("answer").addEventListener("keydown",event=>{if(event.key==="Enter"&&(event.metaKey||event.ctrlKey)){event.preventDefault();$("send").click();}});
 document.querySelectorAll("[data-quick]").forEach(button=>button.addEventListener("click",()=>send(button.dataset.quick,false)));
 $("finish").addEventListener("click",()=>send("Please fill in everything that is still open with sensible defaults.",true));
 $("back").addEventListener("click",()=>show("interview"));
+
+function publishLinks(){
+  const user=$("gh-user").value.trim().replace(/^@/,"")||"YOUR-USER",repoName=SPEC.repo.split("/")[1],fork=`https://github.com/${user}/${repoName}`;
+  const pages=`https://${user.toLowerCase()}.github.io/${repoName}/`,file=JSON.stringify(config,null,1)+"\n";
+  $("link-fork").href=`https://github.com/${SPEC.repo}/fork`;
+  const prefilled=`${fork}/new/master?filename=${encodeURIComponent(`sites/${slug}/site.json`)}&value=${encodeURIComponent(file)}`;
+  $("link-file").href=prefilled.length<7500?prefilled:`${fork}/new/master?filename=${encodeURIComponent(`sites/${slug}/site.json`)}`;
+  $("link-vars").href=`${fork}/settings/variables/actions`;$("link-secrets").href=`${fork}/settings/secrets/actions`;
+  $("link-pages").href=`${fork}/settings/pages`;$("link-run").href=`${fork}/actions/workflows/site-pages.yml`;
+  $("link-site").href=pages;$("link-site").textContent=pages;$("link-hub").href=SPEC.hub_url;
+  $("registry-entry").textContent=JSON.stringify({slug,name:config.name,index_url:pages+"site-index.json",url:pages},null,1);
+}
+const secretFor={"openai-compatible":"EVAPAPER_LLM_API_KEY","claude-cli":"CLAUDE_CODE_OAUTH_TOKEN","codex-cli":"CODEX_API_KEY","copilot-cli":"COPILOT_GITHUB_TOKEN"};
 $("create").addEventListener("click",async()=>{
   $("review-error").hidden=true;
   try{
     const edited=JSON.parse($("config").value);
-    const made=await api("/api/create",{config:edited});
-    slug=made.slug;
-    $("built-title").textContent=`${slug} is created`;
-    $("built-path").textContent=`The site folder is ${made.path}.`;
-    $("var-value").textContent=slug;
-    $("registry-entry").textContent=JSON.stringify({slug,name:edited.name||slug,index_url:`https://YOUR-USER.github.io/YOUR-FORK/site-index.json`,url:`https://YOUR-USER.github.io/YOUR-FORK/`},null,1);
-    show("build");
-  }catch(error){fail("review-error",error);}
+    validate(edited);
+    if(MODE==="local"){
+      const made=await api("/api/create",{config:edited});
+      $("local-build").hidden=false;$("todo-file").hidden=true;
+      $("built-title").textContent=`${made.slug} is created`;$("built-path").textContent=`The site folder is ${made.path}. Commit it and push it to your fork.`;
+    }else{
+      const today=new Date().toISOString().slice(0,10);
+      edited.created=today;edited.consent={accepted:true,date:today,terms:SPEC.terms};
+      edited.publish={...(edited.publish||{}),hub_url:SPEC.hub_url};
+    }
+    config=edited;slug=edited.slug;
+    document.querySelectorAll(".slug").forEach(node=>node.textContent=slug);
+    const provider=(edited.llm&&edited.llm.provider)||"openai-compatible";
+    $("secret-text").replaceChildren(document.createTextNode("Add a repository secret named "),element("code",secretFor[provider]),document.createTextNode(provider==="openai-compatible"?" holding your API key. The key is never written into the site file.":" holding the token for that subscription."));
+    publishLinks();show("build");
+  }catch(error){fail("review-error",error.name==="SyntaxError"?new Error("The configuration is not valid JSON: "+error.message):error);}
 });
+$("gh-user").addEventListener("input",publishLinks);
+$("download").addEventListener("click",()=>{
+  const link=element("a");link.href=URL.createObjectURL(new Blob([JSON.stringify(config,null,1)+"\n"],{type:"application/json"}));link.download="site.json";link.click();URL.revokeObjectURL(link.href);
+});
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(JSON.stringify(config,null,1)+"\n");$("copy").textContent="Copied";}catch{$("copy").textContent="Copy failed; use Download";}});
 $("run").addEventListener("click",async()=>{
   $("run").disabled=true;$("log").hidden=false;$("log").textContent="Starting…";
   try{await api("/api/run",{slug});}catch(error){$("log").textContent=error.message;$("run").disabled=false;return;}
@@ -263,7 +476,7 @@ $("run").addEventListener("click",async()=>{
   };
   poll();
 });
-load();
+load().catch(error=>fail("setup-error",error));
 </script>
 </body>
 </html>
