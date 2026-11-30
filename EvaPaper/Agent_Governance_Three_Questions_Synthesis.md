@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**November 30, 2026** — Scout Update: 28 papers](#november-30-2026-scout-update)
 - [**November 29, 2026** — Scout Update: 28 papers](#november-29-2026-scout-update)
 - [**November 28, 2026** — Scout Update: 30 papers](#november-28-2026-scout-update-run-2)
 - [**November 28, 2026** — Scout Update: 28 papers](#november-28-2026-scout-update)
@@ -39,6 +40,55 @@
 
 
 ---
+
+
+---
+
+## November 30, 2026 Scout Update
+
+New papers discovered: **28** across governance layers.
+
+### Layer 0 (Spec-Level) (1 papers)
+
+- **Natural-Language Agent Harnesses** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.25723)
+
+### Layer 1 (Runtime-Level) (10 papers)
+
+- **SWE-bench: Can Language Models Resolve Real-World GitHub Issues?** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.06770)
+- **SKILLREVISE: Improving LLM-Authored Agent Skills via Trace-Conditioned Skill Revision** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.991)
+- **UI-TARS: Pioneering Automated GUI Interaction with Native Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.12326)
+- **ResearchGym: Evaluating Language Model Agents on Real-World AI Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.15112)
+- **ReCreate: Reasoning and Creating Domain Agents Driven by Experience** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1432)
+- **EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.18421)
+- **InnovatorBench: Evaluating Agents' Ability to Conduct Innovative LLM Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.27598)
+- **SWE-smith: Scaling Data for Software Engineering Agents** (2025) — [DOI](https://doi.org/10.52202/085713-3239)
+- **Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents** (2025) — [DOI](https://doi.org/10.70777/si.v2i3.15063)
+- **Training Software Engineering Agents and Verifiers with SWE-Gym** (2025) — [DOI](https://doi.org/10.48550/arxiv.2412.21139)
+
+### Layer 2 (Behavioral-Level) (15 papers)
+
+- **DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.11763)
+- **CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.01687)
+- **Hyperagents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.19461)
+- **SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.16746)
+- **SWE-Dev: Building Software Engineering Agents with Training and Inference Scaling** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.193)
+- **SWE-Master: Unleashing the Potential of Software Engineering Agents via Post-Training** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.03411)
+- **FLARE: Agentic Coverage-Guided Fuzzing for LLM-Based Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.05289)
+- **Are Your Agents Upward Deceivers?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2512.04864)
+- **The evolution of tool use in LLM agents: from single-tool call to multi-tool orchestration** (2026) — [DOI](https://doi.org/10.1007/s10462-026-11700-9)
+- **Trajectory2Task: Training Robust Tool-Calling Agents with Synthesized Yet Verifiable Data for Complex User Intents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.2037)
+- **GPT-4 Technical Report** (2023) — [DOI](https://doi.org/10.48550/arxiv.2303.08774)
+- **AgentIR: Reasoning-Aware Retrieval for Deep Research Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.04384)
+- **LongCLI-Bench: A Preliminary Benchmark and Study for Long-horizon Agentic Programming in Command-Line Interfaces** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.14337)
+- **AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.25256)
+- **ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.05080)
+
+### Layer unassigned (2 papers)
+
+- **A Systematic Literature Review on Large Language Models for Automated Program Repair** (2026) — [DOI](https://doi.org/10.1145/3799693)
+- **Defending Against Indirect Prompt Injection Attacks With Spotlighting** (2025) — [DOI](https://doi.org/10.48550/arxiv.2403.14720)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## November 29, 2026 Scout Update
 

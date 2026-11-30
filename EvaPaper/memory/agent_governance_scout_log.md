@@ -9,6 +9,40 @@
 
 
 
+
+## 2026-11-30 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261130)
+1. **SWE-bench: Can Language Models Resolve Real-World GitHub Issues?** — 2024. Score=8.05, Citations=2814. URL: https://doi.org/10.48550/arxiv.2310.06770 — **Layer 1 (Runtime-Level)**
+2. **DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents** — 2026. Score=7.56, Citations=365. URL: https://doi.org/10.48550/arxiv.2506.11763 — **Layer 2 (Behavioral-Level)**
+3. **A Systematic Literature Review on Large Language Models for Automated Program Repair** — 2026. Score=7.30, Citations=200. URL: https://doi.org/10.1145/3799693 — **Layer unassigned**
+4. **CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification** — 2026. Score=7.27, Citations=187. URL: https://doi.org/10.48550/arxiv.2604.01687 — **Layer 2 (Behavioral-Level)**
+5. **Hyperagents** — 2026. Score=7.18, Citations=152. URL: https://doi.org/10.48550/arxiv.2603.19461 — **Layer 2 (Behavioral-Level)**
+6. **Natural-Language Agent Harnesses** — 2026. Score=6.97, Citations=92. URL: https://doi.org/10.48550/arxiv.2603.25723 — **Layer 0 (Spec-Level)**
+7. **SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents** — 2026. Score=6.90, Citations=79. URL: https://doi.org/10.48550/arxiv.2601.16746 — **Layer 2 (Behavioral-Level)**
+8. **SKILLREVISE: Improving LLM-Authored Agent Skills via Trace-Conditioned Skill Revision** — 2026. Score=6.71, Citations=50. URL: https://doi.org/10.18653/2026.findings-emnlp.991 — **Layer 1 (Runtime-Level)**
+9. **UI-TARS: Pioneering Automated GUI Interaction with Native Agents** — 2025. Score=6.69, Citations=967. URL: https://doi.org/10.48550/arxiv.2501.12326 — **Layer 1 (Runtime-Level)**
+10. **ResearchGym: Evaluating Language Model Agents on Real-World AI Research** — 2026. Score=6.68, Citations=47. URL: https://doi.org/10.48550/arxiv.2602.15112 — **Layer 1 (Runtime-Level)**
+11. **ReCreate: Reasoning and Creating Domain Agents Driven by Experience** — 2026. Score=6.63, Citations=42. URL: https://doi.org/10.18653/v1/2026.acl-long.1432 — **Layer 1 (Runtime-Level)**
+12. **SWE-Dev: Building Software Engineering Agents with Training and Inference Scaling** — 2025. Score=6.61, Citations=50. URL: https://doi.org/10.18653/v1/2025.findings-acl.193 — **Layer 2 (Behavioral-Level)**
+13. **SWE-Master: Unleashing the Potential of Software Engineering Agents via Post-Training** — 2026. Score=6.52, Citations=32. URL: https://doi.org/10.48550/arxiv.2602.03411 — **Layer 2 (Behavioral-Level)**
+14. **FLARE: Agentic Coverage-Guided Fuzzing for LLM-Based Multi-Agent Systems** — 2026. Score=6.50, Citations=1. URL: https://doi.org/10.48550/arxiv.2604.05289 — **Layer 2 (Behavioral-Level)**
+15. **Are Your Agents Upward Deceivers?** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.48550/arxiv.2512.04864 — **Layer 2 (Behavioral-Level)**
+16. **The evolution of tool use in LLM agents: from single-tool call to multi-tool orchestration** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.1007/s10462-026-11700-9 — **Layer 2 (Behavioral-Level)**
+17. **Trajectory2Task: Training Robust Tool-Calling Agents with Synthesized Yet Verifiable Data for Complex User Intents** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.18653/v1/2026.acl-long.2037 — **Layer 2 (Behavioral-Level)**
+18. **GPT-4 Technical Report** — 2023. Score=6.46, Citations=57714. URL: https://doi.org/10.48550/arxiv.2303.08774 — **Layer 2 (Behavioral-Level)**
+19. **AgentIR: Reasoning-Aware Retrieval for Deep Research Agents** — 2026. Score=6.45, Citations=27. URL: https://doi.org/10.48550/arxiv.2603.04384 — **Layer 2 (Behavioral-Level)**
+20. **LongCLI-Bench: A Preliminary Benchmark and Study for Long-horizon Agentic Programming in Command-Line Interfaces** — 2026. Score=6.45, Citations=27. URL: https://doi.org/10.48550/arxiv.2602.14337 — **Layer 2 (Behavioral-Level)**
+21. **EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.48550/arxiv.2605.18421 — **Layer 1 (Runtime-Level)**
+22. **InnovatorBench: Evaluating Agents' Ability to Conduct Innovative LLM Research** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.48550/arxiv.2510.27598 — **Layer 1 (Runtime-Level)**
+23. **Defending Against Indirect Prompt Injection Attacks With Spotlighting** — 2025. Score=6.42, Citations=526. URL: https://doi.org/10.48550/arxiv.2403.14720 — **Layer unassigned**
+24. **SWE-smith: Scaling Data for Software Engineering Agents** — 2025. Score=6.42, Citations=524. URL: https://doi.org/10.52202/085713-3239 — **Layer 1 (Runtime-Level)**
+25. **AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.48550/arxiv.2604.25256 — **Layer 2 (Behavioral-Level)**
+26. **Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents** — 2025. Score=6.42, Citations=518. URL: https://doi.org/10.70777/si.v2i3.15063 — **Layer 1 (Runtime-Level)**
+27. **Training Software Engineering Agents and Verifiers with SWE-Gym** — 2025. Score=6.41, Citations=509. URL: https://doi.org/10.48550/arxiv.2412.21139 — **Layer 1 (Runtime-Level)**
+28. **ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery** — 2025. Score=6.39, Citations=492. URL: https://doi.org/10.48550/arxiv.2410.05080 — **Layer 2 (Behavioral-Level)**
+
 ## 2026-11-29 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 
