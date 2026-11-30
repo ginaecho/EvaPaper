@@ -118,7 +118,8 @@ All paths below are inside the `EvaPaper/` folder.
 
 ## Daily Scout
 
-GitHub Actions runs the paper scout **daily at 08:00 UTC**, archives the findings,
+GitHub Actions runs the paper scout **daily at 05:23 UTC**, with a backup run at
+13:23 UTC that skips the scout if the day's has already happened. It archives the findings,
 and publishes the existing dashboard to Azure Static Web Apps. GitHub may delay
 scheduled runs. The workflow can also be started manually from **Actions > Scout
 and publish**; turn off **Search for new papers before publishing** to redeploy

@@ -2,7 +2,11 @@ name: Scout and publish
 
 on:
   schedule:
-    - cron: '0 8 * * *'
+    # GitHub delays, and can drop, scheduled runs set on the hour. The first
+    # time is the daily run; the second is a backup that skips the scout when
+    # today's already happened.
+    - cron: '23 5 * * *'
+    - cron: '23 13 * * *'
   workflow_dispatch:
     inputs:
       scout:
@@ -42,7 +46,12 @@ jobs:
         env:
           SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python scripts/daily_scout.py --from-year "$(($(date -u +%Y) - 1))"
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "data/daily_scouts/scout_$(date -u +%F).json" ]; then
+            echo "Today's scout has already run; skipping it."
+            exit 0
+          fi
+          python scripts/daily_scout.py --from-year "$(($(date -u +%Y) - 1))"
       - name: Fetch paper dates and abstracts
         working-directory: EvaPaper
         env:
