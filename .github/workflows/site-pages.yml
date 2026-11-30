@@ -41,6 +41,10 @@ jobs:
       EVAPAPER_SITE: ${{ vars.EVAPAPER_SITE }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          # A run that waited in the queue must build on what the run before
+          # it pushed, not on the commit that was current when it was queued.
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
