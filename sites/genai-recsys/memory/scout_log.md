@@ -4,6 +4,42 @@
 
 
 
+
+## 2026-12-01 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261201)
+1. **Fusion and Alignment Enhancement with Large Language Models for Tail-item Sequential Recommendation** — 2026. Score=6.80, Citations=3. URL: https://doi.org/10.1145/3805712.3809741 — **Level unassigned**
+2. **SPARK: Search Personalization via Agent-Driven Retrieval and Knowledge-sharing** — 2026. Score=6.80, Citations=3. URL: https://doi.org/10.1145/3779211.3793173 — **Level unassigned**
+3. **USB-Rec: An Effective Framework for Improving Conversational Recommendation Capability of Large Language Model** — 2025. Score=6.80, Citations=4. URL: https://doi.org/10.1145/3705328.3748089 — **Level unassigned**
+4. **Collaborative Inference and Learning between Edge SLMs and Cloud LLMs: A Survey of Algorithms, Execution, and Open Challenges** — 2026. Score=6.78, Citations=59. URL: https://doi.org/10.1145/3838593 — **Level unassigned**
+5. **Differentiable Semantic ID for Generative Recommendation** — 2026. Score=6.76, Citations=56. URL: https://doi.org/10.1145/3805712.3809641 — **Level unassigned**
+6. **mKG-RAG: Leveraging Multimodal Knowledge Graphs in Retrieval-Augmented Generation for Knowledge-intensive VQA** — 2026. Score=6.74, Citations=54. URL: https://doi.org/10.1145/3805712.3809680 — **Level unassigned**
+7. **A Survey on the Memory Mechanism of Large Language Model-based Agents** — 2025. Score=6.74, Citations=1094. URL: https://doi.org/10.1145/3748302 — **Level unassigned**
+8. **The Latent Space: Foundation, Evolution, Mechanism, Ability, and Outlook** — 2026. Score=6.73, Citations=53. URL: https://doi.org/10.48550/arxiv.2604.02029 — **Level unassigned**
+9. **A Survey of Generative Recommendation from a Tri-Decoupled Perspective: Tokenization, Architecture, and Optimization** — 2025. Score=6.69, Citations=61. URL: https://doi.org/10.20944/preprints202512.0203.v1 — **Level unassigned**
+10. **Can Third-Party Annotators Reliably Evaluate Conversational Recommender Systems?** — 2026. Score=6.68, Citations=2. URL: https://doi.org/10.1145/3774935.3806172 — **Level unassigned**
+11. **DMESR: Dual-view MLLM-based Enhancing Framework for Multimodal Sequential Recommendation** — 2026. Score=6.68, Citations=2. URL: https://doi.org/10.48550/arxiv.2602.13715 — **Level unassigned**
+12. **LLaDA-Rec: Discrete Diffusion for Parallel Semantic ID Generation in Generative Recommendation** — 2026. Score=6.67, Citations=46. URL: https://doi.org/10.18653/2026.emnlp-main.616 — **Level unassigned**
+13. **LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey** — 2026. Score=6.67, Citations=46. URL: https://doi.org/10.18653/v1/2026.findings-acl.1811 — **Level unassigned**
+14. **Two Heads are Better Than One: Test-time Scaling of Multi-agent Collaborative Reasoning** — 2026. Score=6.67, Citations=46. URL: https://doi.org/10.18653/2026.findings-emnlp.427 — **Level unassigned**
+15. **REG4Rec: Reasoning-Enhanced Generative Model for Large-Scale Recommendation Systems** — 2026. Score=6.65, Citations=44. URL: https://doi.org/10.1109/icde65706.2026.00282 — **Level unassigned**
+16. **Enhancing Financial Report Question-Answering: A Retrieval-Augmented Generation System with Reranking Analysis** — 2026. Score=6.65, Citations=44. URL: https://doi.org/10.1109/icecet65726.2026.11632928 — **Level unassigned**
+17. **RecUserSim: A Realistic and Diverse User Simulator for Evaluating Conversational Recommender Systems** — 2025. Score=6.62, Citations=52. URL: https://doi.org/10.1145/3701716.3715258 — **Level unassigned**
+18. **Think-While-Generating: On-the-Fly Reasoning for Personalized Long-Form Generation** — 2026. Score=6.62, Citations=41. URL: https://doi.org/10.48550/arxiv.2512.06690 — **Level unassigned**
+19. **Diffusion Models in Recommendation Systems: A Survey** — 2026. Score=6.60, Citations=39. URL: https://doi.org/10.1145/3841169 — **Level unassigned**
+20. **NextQuill: Causal Preference Modeling for Enhancing LLM Personalization** — 2026. Score=6.60, Citations=39. URL: https://doi.org/10.48550/arxiv.2506.02368 — **Level unassigned**
+21. **Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions** — 2026. Score=6.58, Citations=37. URL: https://doi.org/10.48550/arxiv.2602.22680 — **Level unassigned**
+22. **MemRec: Collaborative Memory-Augmented Agentic Recommender System** — 2026. Score=6.58, Citations=37. URL: https://doi.org/10.18653/v1/2026.acl-long.2061 — **Level unassigned**
+23. **Towards Next-Generation Recommender Systems: A Benchmark for Personalized Recommendation Assistant with LLMs** — 2026. Score=6.58, Citations=37. URL: https://doi.org/10.1145/3773966.3777954 — **Level unassigned**
+24. **Using LLMs to Capture Users' Temporal Context for Recommendation** — 2025. Score=6.58, Citations=2. URL: https://doi.org/10.48550/arxiv.2508.08512 — **Level unassigned**
+25. **RecoWorld: Building Simulated Environments for Agentic Recommender Systems** — 2026. Score=6.56, Citations=35. URL: https://doi.org/10.1145/3774905.3794661 — **Level unassigned**
+26. **Large Language Model Enhanced Recommender Systems: Methods, Applications and Trends** — 2025. Score=6.53, Citations=42. URL: https://doi.org/10.1145/3711896.3736553 — **Level unassigned**
+27. **Thought-Augmented Planning for LLM-Powered Interactive Recommender Agent** — 2026. Score=6.53, Citations=33. URL: https://doi.org/10.1145/3770854.3780286 — **Level unassigned**
+28. **Exploring the application boundaries of LLMs in mental health: a systematic scoping review** — 2026. Score=6.53, Citations=33. URL: https://doi.org/10.3389/fpsyg.2025.1715306 — **Level unassigned**
+29. **Understanding Generative Recommendation with Semantic IDs from a Model-scaling View** — 2026. Score=6.52, Citations=32. URL: https://doi.org/10.1145/3770855.3817976 — **Level unassigned**
+30. **Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents** — 2025. Score=6.52, Citations=657. URL: https://doi.org/10.48550/arxiv.2410.02644 — **Level unassigned**
+
 ## 2026-12-01 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 

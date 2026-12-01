@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 01, 2026** — Scout Update: 30 papers](#december-01-2026-scout-update)
 - [**November 30, 2026** — Scout Update: 28 papers](#november-30-2026-scout-update)
 - [**November 29, 2026** — Scout Update: 28 papers](#november-29-2026-scout-update)
 - [**November 28, 2026** — Scout Update: 30 papers](#november-28-2026-scout-update-run-2)
@@ -43,6 +44,57 @@
 
 
 ---
+
+
+---
+
+## December 01, 2026 Scout Update
+
+New papers discovered: **30** across governance layers.
+
+### Layer 0 (Spec-Level) (3 papers)
+
+- **Context as a Tool: Context Management for Long-Horizon SWE-Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1032)
+- **SWE-MEM: Learning Adaptive Memory Management for Long-Horizon Coding Agents** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.1312)
+- **FASA: Frequency-aware Sparse Attention** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.03152)
+
+### Layer 1 (Runtime-Level) (6 papers)
+
+- **WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.27454)
+- **Skill VM: Write Once, Run Everywhere Efficiently** (2026) — [DOI](https://doi.org/10.1145/3830418.3843874)
+- **From Question Answering to Task Completion: A Survey on Agent System and Harness Design** (2026) — [DOI](https://doi.org/10.20944/preprints202606.1312.v1)
+- **Automated Benchmark Auditing for AI Agents and Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.26079)
+- **GeoJSON agents: a multi-agent LLM architecture for geospatial analysis—function calling vs. code generation** (2026) — [DOI](https://doi.org/10.1080/20964471.2026.2615511)
+- **SafeHarness: Lifecycle-Integrated Security Architecture for LLM-based Agent Deployment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.13630)
+
+### Layer 2 (Behavioral-Level) (18 papers)
+
+- **SafeSearch: Do Not Trade Safety for Utility in LLM Search Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-eacl.146)
+- **API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs** (2023) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.187)
+- **Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2508.06601)
+- **What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-10060294/v1)
+- **SWE-QA: Can Language Models Answer Repository-level Code Questions?** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.402)
+- **Relevance as a Vulnerability: How Web Retrieval Degrades Safety Alignment in LLM Agents** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.2408)
+- **SkillFlow:Benchmarking Lifelong Skill Discovery and Evolution for Autonomous Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.17308)
+- **SWE-Explore: Benchmarking How Coding Agents Explore Repositories** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.07297)
+- **Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows** (2025) — [DOI](https://doi.org/10.48550/arxiv.2411.07763)
+- **A Trajectory-Based Safety Audit of Clawdbot (OpenClaw)** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.14364)
+- **Agentic Trading: When LLM Agents Meet Financial Markets** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.19337)
+- **SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.14820)
+- **Memory in the Age of AI Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.13564)
+- **Identifying the Risks of LM Agents with an LM-Emulated Sandbox** (2024) — [DOI](https://doi.org/10.48550/arxiv.2309.15817)
+- **Multi-Agent Risks from Advanced AI** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.14143)
+- **Agent-as-a-Judge: Evaluate Agents with Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.10934)
+- **SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution** (2025) — [DOI](https://doi.org/10.52202/085713-2629)
+- **LH-Deception: Simulating and Understanding LLM Deceptive Behaviors in Long-Horizon Interactions** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.03999)
+
+### Layer unassigned (3 papers)
+
+- **Active Context Compression: Autonomous Memory Management in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.07190)
+- **Seeing Is Coding: On the Effectiveness of Vision Language Models in Code Understanding** (2026) — [DOI](https://doi.org/10.1145/3832167)
+- **A Survey of Context Engineering for Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.13334)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## November 30, 2026 Scout Update
 

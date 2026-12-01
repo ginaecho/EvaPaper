@@ -10,6 +10,42 @@
 
 
 
+
+## 2026-12-01 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261201)
+1. **SafeSearch: Do Not Trade Safety for Utility in LLM Search Agents** — 2026. Score=7.20, Citations=9. URL: https://doi.org/10.18653/v1/2026.findings-eacl.146 — **Layer 2 (Behavioral-Level)**
+2. **API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs** — 2023. Score=7.19, Citations=1217. URL: https://doi.org/10.18653/v1/2023.emnlp-main.187 — **Layer 2 (Behavioral-Level)**
+3. **Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs** — 2026. Score=6.91, Citations=80. URL: https://doi.org/10.48550/arxiv.2508.06601 — **Layer 2 (Behavioral-Level)**
+4. **What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification** — 2026. Score=6.90, Citations=4. URL: https://doi.org/10.21203/rs.3.rs-10060294/v1 — **Layer 2 (Behavioral-Level)**
+5. **SWE-QA: Can Language Models Answer Repository-level Code Questions?** — 2026. Score=6.79, Citations=61. URL: https://doi.org/10.18653/v1/2026.findings-acl.402 — **Layer 2 (Behavioral-Level)**
+6. **Relevance as a Vulnerability: How Web Retrieval Degrades Safety Alignment in LLM Agents** — 2026. Score=6.68, Citations=2. URL: https://doi.org/10.18653/2026.findings-emnlp.2408 — **Layer 2 (Behavioral-Level)**
+7. **SkillFlow:Benchmarking Lifelong Skill Discovery and Evolution for Autonomous Agents** — 2026. Score=6.64, Citations=43. URL: https://doi.org/10.48550/arxiv.2604.17308 — **Layer 2 (Behavioral-Level)**
+8. **SWE-Explore: Benchmarking How Coding Agents Explore Repositories** — 2026. Score=6.62, Citations=41. URL: https://doi.org/10.48550/arxiv.2606.07297 — **Layer 2 (Behavioral-Level)**
+9. **WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution** — 2026. Score=6.53, Citations=33. URL: https://doi.org/10.48550/arxiv.2608.27454 — **Layer 1 (Runtime-Level)**
+10. **Active Context Compression: Autonomous Memory Management in LLM Agents** — 2026. Score=6.53, Citations=33. URL: https://doi.org/10.48550/arxiv.2601.07190 — **Layer unassigned**
+11. **Context as a Tool: Context Management for Long-Horizon SWE-Agents** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.18653/v1/2026.findings-acl.1032 — **Layer 0 (Spec-Level)**
+12. **Seeing Is Coding: On the Effectiveness of Vision Language Models in Code Understanding** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.1145/3832167 — **Layer unassigned**
+13. **SWE-MEM: Learning Adaptive Memory Management for Long-Horizon Coding Agents** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.18653/2026.emnlp-main.1312 — **Layer 0 (Spec-Level)**
+14. **Skill VM: Write Once, Run Everywhere Efficiently** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.1145/3830418.3843874 — **Layer 1 (Runtime-Level)**
+15. **Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows** — 2025. Score=6.39, Citations=486. URL: https://doi.org/10.48550/arxiv.2411.07763 — **Layer 2 (Behavioral-Level)**
+16. **A Trajectory-Based Safety Audit of Clawdbot (OpenClaw)** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.48550/arxiv.2602.14364 — **Layer 2 (Behavioral-Level)**
+17. **From Question Answering to Task Completion: A Survey on Agent System and Harness Design** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.20944/preprints202606.1312.v1 — **Layer 1 (Runtime-Level)**
+18. **Agentic Trading: When LLM Agents Meet Financial Markets** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.48550/arxiv.2605.19337 — **Layer 2 (Behavioral-Level)**
+19. **FASA: Frequency-aware Sparse Attention** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2602.03152 — **Layer 0 (Spec-Level)**
+20. **SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2604.14820 — **Layer 2 (Behavioral-Level)**
+21. **Memory in the Age of AI Agents** — 2025. Score=6.36, Citations=453. URL: https://doi.org/10.48550/arxiv.2512.13564 — **Layer 2 (Behavioral-Level)**
+22. **Identifying the Risks of LM Agents with an LM-Emulated Sandbox** — 2024. Score=6.35, Citations=887. URL: https://doi.org/10.48550/arxiv.2309.15817 — **Layer 2 (Behavioral-Level)**
+23. **Multi-Agent Risks from Advanced AI** — 2025. Score=6.34, Citations=439. URL: https://doi.org/10.48550/arxiv.2502.14143 — **Layer 2 (Behavioral-Level)**
+24. **Agent-as-a-Judge: Evaluate Agents with Agents** — 2025. Score=6.33, Citations=428. URL: https://doi.org/10.48550/arxiv.2410.10934 — **Layer 2 (Behavioral-Level)**
+25. **Automated Benchmark Auditing for AI Agents and Large Language Models** — 2026. Score=6.32, Citations=20. URL: https://doi.org/10.48550/arxiv.2605.26079 — **Layer 1 (Runtime-Level)**
+26. **SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution** — 2025. Score=6.31, Citations=410. URL: https://doi.org/10.52202/085713-2629 — **Layer 2 (Behavioral-Level)**
+27. **A Survey of Context Engineering for Large Language Models** — 2025. Score=6.30, Citations=401. URL: https://doi.org/10.48550/arxiv.2507.13334 — **Layer unassigned**
+28. **GeoJSON agents: a multi-agent LLM architecture for geospatial analysis—function calling vs. code generation** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.1080/20964471.2026.2615511 — **Layer 1 (Runtime-Level)**
+29. **LH-Deception: Simulating and Understanding LLM Deceptive Behaviors in Long-Horizon Interactions** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.48550/arxiv.2510.03999 — **Layer 2 (Behavioral-Level)**
+30. **SafeHarness: Lifecycle-Integrated Security Architecture for LLM-based Agent Deployment** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.48550/arxiv.2604.13630 — **Layer 1 (Runtime-Level)**
+
 ## 2026-11-30 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 
