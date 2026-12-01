@@ -42,6 +42,10 @@
   .connect { border:1px solid var(--ink); background:#fff; padding:16px 18px; margin-top:14px; }
   .connect ol { margin:8px 0 0; padding-left:20px; }
   .connect li { margin:8px 0; }
+  .connect ol.todo > li { margin:0; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  details { margin-top:16px; border-top:1px solid var(--line); padding-top:12px; }
+  summary { cursor:pointer; font-weight:800; }
   .note { border-left:4px solid var(--accent); background:#fff0d4; padding:10px 12px; margin-top:14px; font-size:14px; }
   .consent { display:flex; gap:10px; align-items:flex-start; }
   .consent input { margin-top:5px; accent-color:var(--ink); }
@@ -74,7 +78,7 @@
   a.button { display:inline-block; border:1px solid var(--ink); background:var(--ink); color:#fffdf6; padding:9px 14px; text-decoration:none; font-weight:800; }
   a.button.quiet { background:var(--panel); color:var(--ink); }
   [hidden] { display:none !important; }
-  @media (max-width:860px) { .layout,.choices { grid-template-columns:1fr; } .steps { grid-template-columns:repeat(2,1fr); } .turn { max-width:100%; } }
+  @media (max-width:860px) { .layout,.choices,.pair { grid-template-columns:1fr; } .steps { grid-template-columns:repeat(2,1fr); } .turn { max-width:100%; } }
   @media (prefers-reduced-motion:reduce) { .bar i { transition:none; } }
 </style>
 </head>
@@ -118,11 +122,36 @@
         <input type="text" id="cli-model" autocomplete="off" spellcheck="false">
       </div>
       <div class="connect" id="connect" hidden>
-        <div class="eyebrow">Runs on your computer</div>
-        <h3 id="connect-title"></h3>
-        <p id="connect-why" style="margin-top:6px"></p>
-        <ol id="connect-steps"></ol>
-        <p class="muted" style="margin-top:10px" id="connect-after"></p>
+        <div id="online">
+          <div class="eyebrow">Online, through GitHub</div>
+          <h3 id="online-title"></h3>
+          <p id="online-why" style="margin-top:6px"></p>
+          <div class="pair">
+            <div><label class="field" for="brief-user">Your GitHub user name</label>
+              <input type="text" id="brief-user" placeholder="octocat" autocomplete="off" spellcheck="false"></div>
+            <div><label class="field" for="brief-name">Site name</label>
+              <input type="text" id="brief-name" placeholder="recsys-fairness" autocomplete="off" spellcheck="false"></div>
+          </div>
+          <p class="muted" style="margin-top:6px">The site name is lowercase words joined by hyphens. It becomes the web address.</p>
+          <label class="field" for="brief">Describe the site you want</label>
+          <textarea id="brief" style="min-height:230px" placeholder="Write it the way you would explain it to a colleague. For example:
+
+I want to follow how large language models are used in recommender systems.
+Themes I have in mind: (1) LLMs that enrich item features, (2) generative retrieval, (3) agents that recommend, (4) conversational recommendation.
+Papers I already know: https://arxiv.org/abs/2308.14296 ...
+Not interested in: classic collaborative filtering without any LLM.
+Update it every week."></textarea>
+          <p class="muted" style="margin-top:6px">There is no chat on this route: the LLM reads your description once and sets up the whole site. Themes you list become the topics. Papers you give with a link become the site's first entries. Whatever you leave out gets a sensible default, and you can change everything later in the site's <code>site.json</code>.</p>
+          <ol class="todo" id="online-steps" style="margin-top:6px"></ol>
+          <div class="error" id="online-error" role="alert" hidden></div>
+        </div>
+        <details id="offline">
+          <summary>Or run the interview on your own computer</summary>
+          <h3 id="connect-title" style="margin-top:10px"></h3>
+          <p id="connect-why" style="margin-top:6px"></p>
+          <ol id="connect-steps"></ol>
+          <p class="muted" style="margin-top:10px" id="connect-after"></p>
+        </details>
       </div>
       <div class="note consent"><input type="checkbox" id="consent"><label for="consent" id="terms"></label></div>
       <div class="row"><button id="begin" type="button">Start the interview</button></div>
@@ -179,18 +208,17 @@
     <div class="panel">
       <div class="eyebrow">Step 4</div>
       <h2>Put your site online</h2>
-      <p class="muted">Your site runs from your own copy of the project on GitHub, on your own LLM key, and is published for free with GitHub Pages.</p>
+      <p class="muted">Your site runs from your own copy of the project on GitHub, on your own LLM access, and is published for free with GitHub Pages.</p>
       <label class="field" for="gh-user">Your GitHub user name</label>
       <input type="text" id="gh-user" placeholder="octocat" autocomplete="off" spellcheck="false" style="max-width:320px">
       <ol class="todo" style="margin-top:14px">
-        <li><h3>Copy the project to your account</h3><p class="muted">Skip this if you already have a fork.</p><a class="button quiet" id="link-fork" target="_blank" rel="noopener">Fork on GitHub</a></li>
-        <li id="todo-file"><h3>Add your site file</h3><p class="muted">This opens GitHub with the file filled in; press "Commit changes" there. If the page opens empty, paste the downloaded file.</p>
-          <div class="row"><a class="button" id="link-file" target="_blank" rel="noopener">Add site.json to my fork</a><button class="quiet" id="download" type="button">Download site.json</button><button class="quiet" id="copy" type="button">Copy it</button></div></li>
-        <li><h3>Tell the workflow which site to run</h3><p>Add a repository <strong>variable</strong> named <code>EVAPAPER_SITE</code> with the value <code class="slug"></code>.</p><a class="button quiet" id="link-vars" target="_blank" rel="noopener">Open variables</a></li>
+        <li class="fork-only"><h3>Copy the project to your account</h3><p class="muted">Skip this if you already have a fork.</p><a class="button quiet" id="link-fork" target="_blank" rel="noopener">Fork on GitHub</a></li>
         <li><h3>Give the workflow LLM access</h3><p id="secret-text"></p><a class="button quiet" id="link-secrets" target="_blank" rel="noopener">Open secrets and variables</a></li>
-        <li><h3>Turn on publishing</h3><p>Under Pages, set the source to <strong>GitHub Actions</strong>. On the Actions tab, enable workflows if GitHub asks.</p><a class="button quiet" id="link-pages" target="_blank" rel="noopener">Open Pages settings</a></li>
-        <li><h3>Run it</h3><p>Start the workflow "Scout and publish a site". After a few minutes your site is at <a id="link-site" target="_blank" rel="noopener"></a>, and it then updates on the schedule you chose.</p><a class="button quiet" id="link-run" target="_blank" rel="noopener">Open the workflow</a></li>
-        <li><h3>Join the knowledge net</h3><p>Open a pull request on the main project that adds this entry to <code>registry/sites.json</code>. Once merged, your site appears on the <a id="link-hub" target="_blank" rel="noopener">hub page</a> and is linked to every site that holds the same papers.</p><pre id="registry-entry"></pre></li>
+        <li class="fork-only"><h3>Turn on publishing</h3><p>On the Actions tab, enable workflows if GitHub asks. Under Pages, set the source to <strong>GitHub Actions</strong>.</p><div class="row"><a class="button quiet" id="link-actions" target="_blank" rel="noopener">Open Actions</a><a class="button quiet" id="link-pages" target="_blank" rel="noopener">Open Pages settings</a></div></li>
+        <li id="todo-file"><h3>Add your site file</h3><p class="muted">This opens GitHub with the file filled in; press "Commit changes" there. If the page opens empty, paste the downloaded file. Committing it starts the first scout by itself.</p>
+          <div class="row"><a class="button" id="link-file" target="_blank" rel="noopener">Add site.json on GitHub</a><button class="quiet" id="download" type="button">Download site.json</button><button class="quiet" id="copy" type="button">Copy it</button></div></li>
+        <li><h3>Open your site</h3><p>The workflow "Create a site" scouts, classifies and analyses, then publishes. After about ten minutes your site is at <a id="link-site" target="_blank" rel="noopener"></a>, and it then updates on the schedule you chose.</p><a class="button quiet" id="link-run" target="_blank" rel="noopener">Watch the progress</a></li>
+        <li class="fork-only"><h3>Join the knowledge net</h3><p>Open a pull request on the main project that adds this entry to <code>registry/sites.json</code>. Once merged, your site appears on the <a id="link-hub" target="_blank" rel="noopener">hub page</a> and is linked to every site that holds the same papers.</p><pre id="registry-entry"></pre></li>
       </ol>
     </div>
   </section>
@@ -319,10 +347,17 @@ async function hostedAnswer(text,finish){
 /* ---------- screens ---------- */
 const providerNames={
   "openai-compatible":["My own API key","Works right here. Any OpenAI-compatible endpoint: OpenAI, the Claude API, OpenRouter, Azure OpenAI, a local model server."],
-  "claude-cli":["Claude subscription","Through the Claude Code command you are logged in to."],
-  "codex-cli":["ChatGPT subscription","Through the Codex command you are logged in to."],
-  "copilot-cli":["GitHub Copilot subscription","Through the Copilot command you are logged in to."],
-  "azure-cli":["Azure sign-in (az login)","Azure OpenAI or Foundry with your Azure account. No API key."]
+  "claude-cli":["Claude subscription",MODE==="local"?"Through the Claude Code command you are logged in to.":"Online through GitHub, or with the Claude Code command on your computer."],
+  "codex-cli":["ChatGPT subscription",MODE==="local"?"Through the Codex command you are logged in to.":"With the Codex command on your computer. Online it needs an OpenAI API key."],
+  "copilot-cli":["GitHub Copilot subscription",MODE==="local"?"Through the Copilot command you are logged in to.":"Online through GitHub, or with the Copilot command on your computer."],
+  "azure-cli":["Azure sign-in (az login)",MODE==="local"?"Azure OpenAI or Foundry with your Azure account. No API key.":"Azure OpenAI or Foundry with no API key. Online through GitHub, or with az login on your computer."]
+};
+/* How each option reaches GitHub Actions: what to store in the repository, and how to get it. */
+const online={
+  "claude-cli":["CLAUDE_CODE_OAUTH_TOKEN","On any computer with Claude Code, run claude setup-token once and sign in. It prints a long-lived token for your subscription. Save it as a repository secret named "],
+  "codex-cli":["CODEX_API_KEY","GitHub cannot sign in to a ChatGPT subscription. Codex on GitHub runs on an OpenAI API key, billed by use. Save the key as a repository secret named "],
+  "copilot-cli":["COPILOT_GITHUB_TOKEN","Create a fine-grained personal access token with the \"Copilot Requests\" permission on the account that has Copilot. Save it as a repository secret named "],
+  "azure-cli":["","GitHub cannot use the az login on your computer, so it signs in as an Azure app registration instead. Give that app a federated credential for your repository and the \"Cognitive Services OpenAI User\" role, then add these repository variables (not secrets): "]
 };
 const presets=[["OpenAI","https://api.openai.com/v1",""],["Claude API","https://api.anthropic.com/v1","claude-opus-5-5"],["OpenRouter","https://openrouter.ai/api/v1",""],["Local model (Ollama)","http://localhost:11434/v1",""]];
 
@@ -332,8 +367,62 @@ const tools={
   "copilot-cli":["GitHub Copilot","copilot","Install the GitHub Copilot command-line tool and sign in with your GitHub account."],
   "azure-cli":["Azure CLI","az","Install the Azure CLI and sign in by running az login."]
 };
+const ownerOf=user=>user.toLowerCase()===SPEC.repo.split("/")[0].toLowerCase();
+const siteHome=user=>ownerOf(user)?SPEC.hub_url.replace(/hub\/$/,""):`https://${user.toLowerCase()}.github.io/${SPEC.repo.split("/")[1]}/`;
+let onlineProvider="";
+function requestFile(){
+  return `name: ${slugify($("brief-name").value)}\naccept-public-terms: ${$("consent").checked?"yes":"no"}\n---\n${$("brief").value.trim()}\n`;
+}
+function explainOnline(id,name){
+  onlineProvider=id;
+  $("online-title").textContent=`Build the site online with your ${name}`;
+  $("online-why").textContent="A web page cannot use your sign-in, but GitHub can: you store it once in your copy of the project, and GitHub's servers run the LLM, build the site and publish it. Nothing runs on your computer.";
+  renderOnline();
+}
+function renderOnline(){
+  if(!onlineProvider)return;
+  const user=$("brief-user").value.trim().replace(/^@/,""),shown=user||"YOUR-USER",name=slugify($("brief-name").value)||"your-site";
+  const mine=!!user&&ownerOf(user),repoName=SPEC.repo.split("/")[1],repo=`https://github.com/${shown}/${repoName}`;
+  const steps=$("online-steps");steps.replaceChildren();
+  const step=(title,...parts)=>{const item=element("li");item.append(element("h3",title));const text=element("p");parts.forEach(part=>text.append(typeof part==="string"?document.createTextNode(part):part));item.append(text);steps.append(item);return item;};
+  const button=(label,href,quiet)=>{const link=element("a",label,"button"+(quiet?" quiet":""));link.href=href;link.target="_blank";link.rel="noopener";return link;};
+  if(!mine)step("Copy the project to your account","Skip this if you already have a fork. ").append(button("Fork on GitHub",`https://github.com/${SPEC.repo}/fork`,true));
+  const [secret,how]=online[onlineProvider];
+  if(mine&&onlineProvider==="claude-cli")step("LLM access","This repository already runs on a Claude subscription, so there is nothing to add.");
+  else if(secret)step("Store your LLM access in your copy",how,element("code",secret),". Only GitHub's workflow can read it. ").append(button("Open secrets",`${repo}/settings/secrets/actions`,true));
+  else step("Store your LLM access in your copy",how,element("code","AZURE_CLIENT_ID"),", ",element("code","AZURE_TENANT_ID"),", ",element("code","AZURE_SUBSCRIPTION_ID"),", ",element("code","EVAPAPER_LLM_ENDPOINT")," (your Azure endpoint) and ",element("code","EVAPAPER_LLM_MODEL")," (the deployment name). ").append(button("Open variables",`${repo}/settings/variables/actions`,true));
+  if(!mine){const item=step("Turn on publishing","On the Actions tab, enable workflows if GitHub asks. Under Pages, set the source to GitHub Actions. ");const row=element("div",undefined,"row");row.append(button("Open Actions",`${repo}/actions`,true),button("Open Pages settings",`${repo}/settings/pages`,true));item.append(row);}
+  const send=step("Send your description","This opens GitHub with your request filled in; press \"Commit changes\" there. If the page opens empty, use the copy button and paste. ");
+  const row=element("div",undefined,"row");
+  const go=element("button","Send to GitHub");go.type="button";
+  const copy=element("button","Copy the request","quiet");copy.type="button";
+  row.append(go,copy);send.append(row);
+  const ready=()=>{
+    $("online-error").hidden=true;
+    try{
+      if(!user)throw new Error("Enter your GitHub user name.");
+      if(!slugify($("brief-name").value))throw new Error("Give the site a name.");
+      if($("brief").value.trim().length<20)throw new Error("Describe the site you want in a few sentences.");
+      if(!$("consent").checked)throw new Error("Tick the box below to accept that your site will be public.");
+      return true;
+    }catch(error){fail("online-error",error);return false;}
+  };
+  go.addEventListener("click",()=>{
+    if(!ready())return;
+    const base=`${repo}/new/master?filename=${encodeURIComponent(`requests/${name}.md`)}`,full=`${base}&value=${encodeURIComponent(requestFile())}`;
+    if(full.length>=7500)navigator.clipboard.writeText(requestFile()).catch(()=>{});
+    window.open(full.length<7500?full:base,"_blank","noopener");
+    if(full.length>=7500){$("online-error").textContent="Your description is too long to pass along in a link, so it was copied instead. Paste it into the empty file that just opened on GitHub, then commit.";$("online-error").hidden=false;}
+  });
+  copy.addEventListener("click",async()=>{if(!ready())return;try{await navigator.clipboard.writeText(requestFile());copy.textContent="Copied";}catch{copy.textContent="Copy failed";}});
+  const address=`${siteHome(shown)}sites/${name}/`;
+  const done=step("Open your site","The workflow \"Create a site\" sets up the site, scouts, classifies and analyses, then publishes. After about ten minutes it is at ",button(address,address,true),". ");
+  done.append(button("Watch the progress",`${repo}/actions`,true));
+}
 function explainConnect(id,name){
   const [tool,command,install]=tools[id];
+  $("online").hidden=MODE==="local";$("offline").open=MODE==="local";
+  if(MODE!=="local")explainOnline(id,name);
   $("connect-title").textContent=`Use your ${name}`;
   const steps=$("connect-steps");steps.replaceChildren();
   const step=(...parts)=>{const item=element("li");parts.forEach(part=>item.append(typeof part==="string"?document.createTextNode(part):part));steps.append(item);};
@@ -344,12 +433,12 @@ function explainConnect(id,name){
     $("connect-after").textContent="";
     return;
   }
-  $("connect-why").textContent=`Your ${name} is a sign-in inside the ${tool} tool on your own computer. No website is able to use it, this one included, so this option runs from a copy of this page on your computer.`;
+  $("connect-why").textContent=`On your own computer the ${tool} tool can use the sign-in you already have, and you get the interview as a chat. It runs from a copy of this page on your computer.`;
   const zip=element("a","Download the project (ZIP)","button quiet");zip.href=`https://github.com/${SPEC.repo}/archive/refs/heads/master.zip`;
   step(zip," and unpack it. It needs Python 3.10 or later, which most computers already have.");
   step(install);
   step("In the unpacked folder, double-click ",element("code","Start site builder"),". On Windows use the .bat file, on a Mac the .command file. Or run ",element("code","python app.py")," in a terminal.");
-  $("connect-after").textContent=`Your browser then opens this same page from your computer, with "${name}" ready to pick. Prefer to stay on this web page? Choose "My own API key" above.`;
+  $("connect-after").textContent=`Your browser then opens this same page from your computer, with "${name}" ready to pick.`;
 }
 
 async function load(){
@@ -367,7 +456,7 @@ async function load(){
     const row=element("label",undefined,"choice");
     const radio=element("input");radio.type="radio";radio.name="provider";radio.value=id;radio.dataset.available=available?"yes":"no";
     const title=element("strong",name);
-    if(!available)title.append(element("span",MODE==="local"?"not installed":"on your computer","badge"));
+    if(!available)title.append(element("span",MODE==="local"?"not installed":"through GitHub","badge"));
     const text=element("span");text.append(title,element("span",note,"muted"));
     row.append(radio,text);box.append(row);
     radio.addEventListener("change",()=>{
@@ -379,6 +468,7 @@ async function load(){
       if(!available)explainConnect(id,name);
     });
   });
+  ["brief-user","brief-name"].forEach(id=>$(id).addEventListener("input",renderOnline));
   presets.forEach(([name,url,model])=>{const chip=element("button",name,"chip");chip.type="button";chip.addEventListener("click",()=>{$("endpoint").value=url;if(model)$("model").value=model;$("model").focus();});$("presets").append(chip);});
   const first=box.querySelector('input[data-available="yes"]');
   if(first){first.checked=true;first.dispatchEvent(new Event("change"));}
@@ -478,14 +568,15 @@ $("back").addEventListener("click",()=>show("interview"));
 
 function publishLinks(){
   const user=$("gh-user").value.trim().replace(/^@/,"")||"YOUR-USER",repoName=SPEC.repo.split("/")[1],fork=`https://github.com/${user}/${repoName}`;
-  const pages=`https://${user.toLowerCase()}.github.io/${repoName}/`,file=JSON.stringify(config,null,1)+"\n";
+  const address=`${siteHome(user)}sites/${slug}/`,file=JSON.stringify(config,null,1)+"\n";
+  document.querySelectorAll(".fork-only").forEach(node=>node.hidden=ownerOf(user));
   $("link-fork").href=`https://github.com/${SPEC.repo}/fork`;
   const prefilled=`${fork}/new/master?filename=${encodeURIComponent(`sites/${slug}/site.json`)}&value=${encodeURIComponent(file)}`;
   $("link-file").href=prefilled.length<7500?prefilled:`${fork}/new/master?filename=${encodeURIComponent(`sites/${slug}/site.json`)}`;
-  $("link-vars").href=`${fork}/settings/variables/actions`;$("link-secrets").href=`${fork}/settings/secrets/actions`;
-  $("link-pages").href=`${fork}/settings/pages`;$("link-run").href=`${fork}/actions/workflows/site-pages.yml`;
-  $("link-site").href=pages;$("link-site").textContent=pages;$("link-hub").href=SPEC.hub_url;
-  $("registry-entry").textContent=JSON.stringify({slug,name:config.name,index_url:pages+"site-index.json",url:pages},null,1);
+  $("link-secrets").href=`${fork}/settings/secrets/actions`;$("link-actions").href=`${fork}/actions`;
+  $("link-pages").href=`${fork}/settings/pages`;$("link-run").href=`${fork}/actions`;
+  $("link-site").href=address;$("link-site").textContent=address;$("link-hub").href=SPEC.hub_url;
+  $("registry-entry").textContent=JSON.stringify({slug,name:config.name,index_url:address+"site-index.json",url:address},null,1);
 }
 const secretFor={"azure-cli":"","openai-compatible":"EVAPAPER_LLM_API_KEY","claude-cli":"CLAUDE_CODE_OAUTH_TOKEN","codex-cli":"CODEX_API_KEY","copilot-cli":"COPILOT_GITHUB_TOKEN"};
 $("create").addEventListener("click",async()=>{
@@ -496,11 +587,11 @@ $("create").addEventListener("click",async()=>{
     if(MODE==="local"){
       const made=await api("/api/create",{config:edited});
       $("local-build").hidden=false;$("todo-file").hidden=true;
-      $("built-title").textContent=`${made.slug} is created`;$("built-path").textContent=`The site folder is ${made.path}. Commit it and push it to your fork.`;
+      $("built-title").textContent=`${made.slug} is created`;$("built-path").textContent=`The site folder is ${made.path}. Commit it and push it to your copy of the project on GitHub to put it online.`;
     }else{
       const today=new Date().toISOString().slice(0,10);
       edited.created=today;edited.consent={accepted:true,date:today,terms:SPEC.terms};
-      edited.publish={...(edited.publish||{}),hub_url:SPEC.hub_url};
+      edited.publish={...(edited.publish||{}),hub_url:"../../hub/"};
     }
     config=edited;slug=edited.slug;
     document.querySelectorAll(".slug").forEach(node=>node.textContent=slug);

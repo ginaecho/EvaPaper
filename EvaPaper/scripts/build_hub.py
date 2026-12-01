@@ -181,7 +181,7 @@ PAGE = """<!doctype html>
     <div>
       <article class="panel"><div class="eyebrow">Directory</div><h2>Sites in the net</h2>{sites}</article>
       <article class="panel"><div class="eyebrow">Join</div><h2>Add your research area</h2>
-        <p>A short interview with an AI sets up a site for your topic, using your own LLM access. It takes at most 30 answers.</p>
+        <p>Describe your topic, or answer a short interview with an AI, and you get a site for it, built on your own LLM access: an API key, or a Claude, Copilot or Azure sign-in through GitHub.</p>
         <p><a class="start" href="../build/">Start a research site</a></p>
         <p class="muted">Publish it from your own copy of the project, then open a pull request that adds your site to <code>registry/sites.json</code>.</p>
         <p class="muted">Every site in the net is public. Paper data comes from open scholarly indexes.</p></article>

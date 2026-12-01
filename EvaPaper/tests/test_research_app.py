@@ -19,7 +19,9 @@ import build_hub
 import interview
 import llm
 import new_site
+import publish_sites
 import site_config
+import site_from_brief
 
 
 def config(slug="demo-topic", axis=False):
@@ -320,7 +322,7 @@ class NewSiteTests(unittest.TestCase):
             root = new_site.create_site(config(), sites, consent=True)
             saved = json.loads((root / "site.json").read_text(encoding="utf-8"))
             self.assertTrue(saved["consent"]["accepted"])
-            self.assertEqual(saved["publish"]["hub_url"], new_site.HUB_URL)
+            self.assertEqual(saved["publish"]["hub_url"], new_site.LOCAL_HUB)
             for name in ("report.md", "memory/scout_log.md", "data/daily_scouts"):
                 self.assertTrue((root / name).exists(), name)
             with self.assertRaises(FileExistsError):
@@ -356,6 +358,123 @@ class NewSiteTests(unittest.TestCase):
             self.assertEqual(sorted(paper["key"] for paper in index["papers"]), ["arxiv:2701.00001", "doi:10.1000/xyz"])
             # The original site is untouched by a run for another site.
             self.assertEqual(site_config.SITE["slug"], "eval-gov-paper")
+
+
+class BriefTests(unittest.TestCase):
+    """A site made online from a written brief, with the LLM reply stubbed."""
+
+    BRIEF = (
+        "I follow alpha and beta work.\n"
+        "Known papers: [Alpha one](https://arxiv.org/pdf/2401.00001v2) and "
+        "https://dl.acm.org/doi/10.1145/1234567.7654321 on beta.\n"
+    )
+
+    def reply(self, *_args):
+        draft = {
+            **interview.EMPTY_DRAFT, "scope": "alpha and beta work", "name": "alpha-beta",
+            "headline": "Alpha and beta.", "queries": ["alpha beta"], "schedule": "weekly",
+            "topics": [
+                {"id": "alpha", "label": "Alpha work", "definition": "Papers about alpha.", "keywords": ["alpha"]},
+                {"id": "beta", "label": "Beta work", "definition": "Papers about beta.", "keywords": ["beta"]},
+            ],
+        }
+        seeds = [
+            {"title": "Alpha **one**", "url": "https://arxiv.org/pdf/2401.00001v2", "note": "Shows alpha.\nURL: x", "topic": "alpha"},
+            {"title": "Beta two", "url": "https://dl.acm.org/doi/10.1145/1234567.7654321", "note": "", "topic": "nowhere"},
+            {"title": "Invented", "url": "https://arxiv.org/abs/2499.99999", "note": "Not in the brief.", "topic": "beta"},
+        ]
+        return {"draft": draft, "seeds": seeds, "summary": "Made a site."}
+
+    def create(self, text, folder, **options):
+        with patch.object(site_from_brief, "ask_llm", self.reply):
+            return site_from_brief.create_from_brief(
+                text, sites_dir=Path(folder) / "sites", registry=Path(folder) / "registry" / "sites.json",
+                chosen={"provider": "claude-cli", "model": "", "endpoint": ""}, today="2026-12-01", **options,
+            )
+
+    def test_a_request_header_is_split_from_the_brief(self):
+        header, brief = site_from_brief.parse_request("name: my-site\naccept-public-terms: yes\n---\nThe brief.\n")
+        self.assertEqual(header, {"name": "my-site", "accept-public-terms": "yes"})
+        self.assertEqual(brief, "The brief.")
+        self.assertEqual(site_from_brief.parse_request("Topic: a list\nof things\n"), ({}, "Topic: a list\nof things"))
+
+    def test_a_brief_without_consent_creates_nothing(self):
+        with tempfile.TemporaryDirectory() as folder:
+            with self.assertRaisesRegex(ValueError, "public-site terms"):
+                self.create(self.BRIEF, folder)
+            self.assertFalse((Path(folder) / "sites").exists())
+
+    def test_a_brief_becomes_a_registered_site_with_only_the_papers_it_cites(self):
+        with tempfile.TemporaryDirectory() as folder:
+            made = self.create("name: My Topic\naccept-public-terms: yes\n---\n" + self.BRIEF, folder)
+            self.assertEqual((made["slug"], made["seeds"]), ("my-topic", 2))
+            root = Path(folder) / "sites" / "my-topic"
+            log = (root / "memory" / "scout_log.md").read_text(encoding="utf-8")
+            self.assertIn("### New Papers (Found: 20261201)", log)
+            self.assertIn(
+                "1. **Alpha one** (arXiv:2401.00001) — Shows alpha. URL x. Curator's topic: Alpha work. "
+                "URL: https://arxiv.org/abs/2401.00001", log,
+            )
+            self.assertIn("2. **Beta two** — Named in the site brief. URL: https://dl.acm.org/doi/10.1145/1234567.7654321", log)
+            self.assertNotIn("Invented", log)
+            self.assertEqual((root / "brief.md").read_text(encoding="utf-8"), self.BRIEF)
+            registry = json.loads((Path(folder) / "registry" / "sites.json").read_text(encoding="utf-8"))
+            self.assertEqual(registry[0]["url"], "../sites/my-topic/")
+            second = self.create(self.BRIEF, folder, name="my-topic", consent=True)
+            self.assertEqual(second["slug"], "my-topic-2")
+
+
+class PublishSitesTests(unittest.TestCase):
+    def site(self, folder, schedule, slug="demo-topic"):
+        root = Path(folder) / slug
+        root.mkdir(parents=True)
+        (root / "site.json").write_text(json.dumps({**config(slug), "budget": {"schedule": schedule}}), encoding="utf-8")
+        return publish_sites.list_sites(Path(folder))[-1]
+
+    def test_each_mode_decides_whether_to_scout_and_to_use_the_llm(self):
+        from datetime import datetime, timezone
+        monday = datetime(2026, 11, 30, tzinfo=timezone.utc)
+        tuesday = datetime(2026, 12, 1, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as folder:
+            weekly = self.site(folder, "weekly")
+            self.assertEqual(publish_sites.plan(weekly, "rebuild", monday), (False, False))
+            self.assertEqual(publish_sites.plan(weekly, "analyse", monday), (False, True))
+            self.assertEqual(publish_sites.plan(weekly, "full", tuesday), (True, True))
+            self.assertEqual(publish_sites.plan(weekly, "scheduled", monday), (True, True))
+            self.assertEqual(publish_sites.plan(weekly, "scheduled", tuesday), (False, False))
+            self.assertEqual(publish_sites.plan(weekly, "new", tuesday), (True, True))
+            scouts = weekly["root"] / "data" / "daily_scouts"
+            scouts.mkdir(parents=True)
+            (scouts / "scout_2026-11-30.json").write_text("{}", encoding="utf-8")
+            self.assertEqual(publish_sites.plan(weekly, "scheduled", monday), (False, False))
+            (weekly["root"] / "dashboard.html").write_text("built", encoding="utf-8")
+            self.assertEqual(publish_sites.plan(weekly, "new", tuesday), (False, False))
+        with tempfile.TemporaryDirectory() as folder:
+            self.assertEqual(publish_sites.plan(self.site(folder, "manual"), "scheduled", monday), (False, False))
+            self.assertEqual(publish_sites.plan(self.site(folder, "daily", "other-topic"), "scheduled", tuesday), (True, True))
+
+    def test_folders_without_a_usable_site_file_are_left_out(self):
+        with tempfile.TemporaryDirectory() as folder:
+            self.site(folder, "daily")
+            (Path(folder) / "renamed").mkdir()
+            (Path(folder) / "renamed" / "site.json").write_text(json.dumps(config("other-name")), encoding="utf-8")
+            (Path(folder) / "broken").mkdir()
+            (Path(folder) / "broken" / "site.json").write_text("{}", encoding="utf-8")
+            (Path(folder) / "notes").mkdir()
+            with patch("sys.stderr"):
+                found = publish_sites.list_sites(Path(folder))
+            self.assertEqual([site["slug"] for site in found], ["demo-topic"])
+
+    def test_a_site_is_staged_in_its_own_folder_without_hosting_settings(self):
+        with tempfile.TemporaryDirectory() as folder:
+            sites, output = Path(folder) / "sites", Path(folder) / "out"
+            site = self.site(sites, "manual")
+            new_site.ensure_files(site["root"], site["config"])
+            results = publish_sites.publish(sites, output, "rebuild", log=lambda *_: None)
+            self.assertEqual(results, {"demo-topic": "rebuilt"})
+            self.assertTrue((output / "demo-topic" / "index.html").is_file())
+            self.assertTrue((output / "demo-topic" / "site-index.json").is_file())
+            self.assertFalse((output / "demo-topic" / "staticwebapp.config.json").exists())
 
 
 class BuilderPageTests(unittest.TestCase):

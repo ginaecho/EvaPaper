@@ -1169,7 +1169,7 @@ def paper_key(paper_id: str, url: str | None) -> str:
         return f"arxiv:{arxiv.group(1)}"
     if re.fullmatch(r"arxiv:\d{4}\.\d{4,5}", paper_id, re.IGNORECASE):
         return paper_id.lower()
-    doi = re.search(r"doi\.org/(10\.\d{4,9}/\S+)", url, re.IGNORECASE)
+    doi = re.search(r"(?:doi\.org/|/doi/(?:abs/|full/|pdf/)?)(10\.\d{4,9}/[^\s?#]+)", url, re.IGNORECASE)
     if doi:
         return f"doi:{doi.group(1).rstrip('.,)').lower()}"
     return f"url:{url.lower().rstrip('/')}" if url else f"title:{_normalize_title(paper_id).lower()}"

@@ -22,9 +22,21 @@ sent only to the endpoint you type and is never stored. At the end it gives you
 your `site.json` and links that walk through putting the site online from your
 own fork.
 
-**On your computer**, for a Claude, ChatGPT or Copilot *subscription*, or for
-Azure OpenAI / Foundry signed in with `az login`, instead of an API key (a web
-page cannot reach those sign-ins). Download the project and double-click
+**Online with a subscription.** A web page cannot use a Claude, Copilot or
+Azure sign-in, but GitHub Actions can use one stored as a repository secret. On
+the same page, pick the subscription, write a description of the site you want
+(themes, papers you already know, what does not belong) and press "Send to
+GitHub". That commits a request file, `requests/<name>.md`, to your copy of the
+project. The workflow `.github/workflows/create-site.yml` then has the LLM turn
+the description into the site, runs the first scout, classification and gap
+analysis, and publishes the site at `/sites/<name>/`. There is no chat on this
+route; papers the description cites with a link become the site's first
+entries. A ChatGPT subscription cannot be used this way: Codex on GitHub needs
+an OpenAI API key.
+
+**On your computer**, for the interview as a chat on a Claude, ChatGPT or
+Copilot *subscription*, or on Azure OpenAI / Foundry signed in with
+`az login`. Download the project and double-click
 `Start site builder` (`.bat` on Windows, `.command` on a Mac), or run:
 
 ```bash
@@ -62,11 +74,15 @@ Either way there are four steps:
 4. **Build** — the site folder is created under `sites/<name>/`, and one button
    runs the first scout and opens the dashboard.
 
-**Publishing and joining the net.** Push the new folder to your fork, set the
-repository variable `EVAPAPER_SITE` to the site's folder name, add the secret
-for your LLM, and set GitHub Pages to deploy from GitHub Actions. The workflow
-`.github/workflows/site-pages.yml` then scouts, classifies, analyses and
-publishes on the schedule you chose. To be listed in the net, open a pull
+**Publishing and joining the net.** One repository can hold many sites. Each
+folder `sites/<name>/` is published at `/sites/<name>/`, next to a hub page
+that links them. In your fork, add the secret for your LLM, enable workflows,
+and set GitHub Pages to deploy from GitHub Actions. Committing
+`sites/<name>/site.json` (or a request file) starts `create-site.yml`, which
+runs the site for the first time; `.github/workflows/site-pages.yml` then
+scouts, classifies, analyses and publishes every site on the schedule each one
+chose. In this repository the same happens through `scout-publish.yml`, and the
+sites are served from the main address. To be listed in the net, open a pull
 request here that adds your site to `registry/sites.json` with the address of
 its `site-index.json`. The hub page is built by `EvaPaper/scripts/build_hub.py`
 and published at `/hub/` on the main site.
@@ -87,7 +103,8 @@ reply against a schema whatever the backend.
 
 The Codex CLI, Copilot CLI and OpenAI-compatible backends are covered by unit
 tests with a stubbed command or server; only the Claude Code backend has been
-run against the real service. The fork workflow has not yet run on GitHub.
+run against the real service. The workflows `create-site.yml` and
+`site-pages.yml` have not yet run on GitHub.
 
 ## What This Is
 

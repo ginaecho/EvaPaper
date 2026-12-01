@@ -34,7 +34,7 @@ analysis. Your job is to interview the person and fill in the site's \
 configuration. Many people who use this are not experts in bibliometrics or \
 software, so use plain words and concrete examples."""
 
-INSTRUCTIONS = """\
+HOW_TO_INTERVIEW = """\
 <draft> is the configuration so far, <conversation> is what has been said, and \
 <answer> is the person's latest reply. Update the draft with everything the \
 reply settles, then write your next message.
@@ -58,6 +58,10 @@ the person can decide. When few are left, fill the rest with sensible defaults.
 person has had a chance to react to the topics. Your final message then sums \
 up the site in three or four lines.{force}
 
+"""
+
+# What a finished configuration holds. Shared with ``site_from_brief.py``.
+DRAFT_GUIDE = """\
 What the draft needs:
 - scope: the research area as a phrase that completes "a corpus on ...".
 - name: a short site name, lowercase words joined by hyphens (it becomes the \
@@ -95,6 +99,8 @@ running cost is the LLM.
 links sites through the papers they have in common. The person accepted this \
 before the interview started.
 """
+
+INSTRUCTIONS = HOW_TO_INTERVIEW + DRAFT_GUIDE
 
 _TEXT = {"type": "string"}
 _TEXT_LIST = {"type": "array", "items": _TEXT}

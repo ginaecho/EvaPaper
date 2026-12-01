@@ -1,9 +1,11 @@
-name: Scout and publish a site
+name: Scout and publish sites
 
-# For a fork that hosts its own research site, created with `python app.py`.
-# Set the repository variable EVAPAPER_SITE to the site's folder name under
-# sites/, add ONE of the LLM secrets below, and set Pages to deploy from
-# GitHub Actions. Without the variable this workflow does nothing.
+# For a copy (fork) of the project that hosts its own research sites on GitHub
+# Pages. Every folder under sites/ is published at /sites/<name>/, next to a
+# hub page that links them. Sites are created by the workflow "Create a site".
+#
+# One-time setup in the copy: enable workflows on the Actions tab, set Pages to
+# deploy from GitHub Actions, and add ONE kind of LLM access:
 #
 #   CLAUDE_CODE_OAUTH_TOKEN   Claude subscription (from `claude setup-token`)
 #   COPILOT_GITHUB_TOKEN      Copilot subscription (token with Copilot Requests)
@@ -14,6 +16,10 @@ name: Scout and publish a site
 # AZURE_TENANT_ID and AZURE_SUBSCRIPTION_ID for an app registration that has a
 # federated credential for this repository. To run on a different LLM than the
 # one in site.json, set the variables EVAPAPER_LLM_PROVIDER and EVAPAPER_LLM_MODEL.
+#
+# The older single-site setup still works: with the variable EVAPAPER_SITE set
+# to a site's folder name, that site is also published at the top of the Pages
+# address.
 
 on:
   schedule:
@@ -36,14 +42,12 @@ concurrency:
 
 jobs:
   publish:
-    if: vars.EVAPAPER_SITE != ''
+    if: github.repository != 'ginaecho/EvaPaper' || vars.EVAPAPER_SITE != ''
     runs-on: ubuntu-latest
     timeout-minutes: 90
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
-    env:
-      EVAPAPER_SITE: ${{ vars.EVAPAPER_SITE }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -53,19 +57,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
-      - name: Check the schedule set for this site
-        id: plan
-        working-directory: EvaPaper
-        run: |
-          schedule="$(python -c "import json,sys;sys.path.insert(0,'scripts');import site_config;print(site_config.SITE.get('budget',{}).get('schedule','daily'))")"
-          run=true
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "$schedule" = "manual" ]; then run=false; fi
-            if [ "$schedule" = "weekly" ] && [ "$(date -u +%u)" != "1" ]; then run=false; fi
-          fi
-          echo "run=$run" >> "$GITHUB_OUTPUT"
       - name: Install the LLM command-line tool
-        if: steps.plan.outputs.run == 'true'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
@@ -75,14 +67,13 @@ jobs:
           if [ -n "$COPILOT_GITHUB_TOKEN" ]; then npm install -g @github/copilot; fi
           if [ -n "$CODEX_API_KEY" ]; then npm install -g @openai/codex; fi
       - name: Sign in to Azure
-        if: steps.plan.outputs.run == 'true' && vars.AZURE_CLIENT_ID != ''
+        if: vars.AZURE_CLIENT_ID != ''
         uses: azure/login@v2
         with:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
           subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
       - name: Scout, classify, analyse and build
-        if: steps.plan.outputs.run == 'true'
         working-directory: EvaPaper
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -91,35 +82,41 @@ jobs:
           EVAPAPER_LLM_API_KEY: ${{ secrets.EVAPAPER_LLM_API_KEY }}
           EVAPAPER_LLM_PROVIDER: ${{ vars.EVAPAPER_LLM_PROVIDER }}
           EVAPAPER_LLM_MODEL: ${{ vars.EVAPAPER_LLM_MODEL }}
+          EVAPAPER_LLM_ENDPOINT: ${{ vars.EVAPAPER_LLM_ENDPOINT }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+          SINGLE_SITE: ${{ vars.EVAPAPER_SITE }}
+          EVENT: ${{ github.event_name }}
+          SCOUT: ${{ inputs.scout }}
         run: |
           # A token pasted from a wrapped terminal line can carry line breaks.
-          if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
-            CLAUDE_CODE_OAUTH_TOKEN="$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')"
-            export CLAUDE_CODE_OAUTH_TOKEN
-          fi
-          scout_flag=""
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scout }}" != "true" ]; then scout_flag="--no-scout"; fi
-          python scripts/run_pipeline.py --site "$EVAPAPER_SITE" $scout_flag
-          python scripts/build_site.py --output ../site
+          CLAUDE_CODE_OAUTH_TOKEN="$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')"
+          export CLAUDE_CODE_OAUTH_TOKEN
+          # A timed run follows each site's own schedule (daily, weekly, manual).
+          mode=scheduled
+          if [ "$EVENT" = "workflow_dispatch" ]; then mode=analyse; fi
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$SCOUT" = "true" ]; then mode=full; fi
+          python scripts/publish_sites.py --mode "$mode" --output ../site/sites
           python scripts/build_hub.py --output ../site/hub
+          python scripts/build_app_page.py --output ../site/build
+          if [ -n "$SINGLE_SITE" ] && [ -d "../site/sites/$SINGLE_SITE" ]; then
+            cp -r "../site/sites/$SINGLE_SITE/." ../site/
+          else
+            printf '%s\n' '<!doctype html><meta charset="utf-8"><title>Research sites</title><meta http-equiv="refresh" content="0; url=hub/"><a href="hub/">Research sites</a>' > ../site/index.html
+          fi
       - name: Archive updated findings
-        if: steps.plan.outputs.run == 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add "sites/$EVAPAPER_SITE"
+          if [ -d sites ]; then git add sites; fi
+          git add registry
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh $EVAPAPER_SITE"
+            git commit -m "chore: refresh research sites"
             git push
           fi
       - uses: actions/configure-pages@v5
-        if: steps.plan.outputs.run == 'true'
       - uses: actions/upload-pages-artifact@v4
-        if: steps.plan.outputs.run == 'true'
         with:
           path: site
       - uses: actions/deploy-pages@v4
-        if: steps.plan.outputs.run == 'true'
         id: deploy

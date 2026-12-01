@@ -24,6 +24,10 @@ import site_config  # noqa: E402
 
 # The shared knowledge net that every site links back to.
 HUB_URL = "https://lemon-sea-0de281603.4.azurestaticapps.net/hub/"
+# A site kept in this repository is published at /sites/<name>/, two levels
+# below the hub page of whoever hosts the repository.
+LOCAL_HUB = "../../hub/"
+REGISTRY = site_config.REPO_ROOT / "registry" / "sites.json"
 CONSENT_TEXT = (
     "This site is public. Its topics, paper list and LLM-written analysis are published, and it is "
     "listed in the shared knowledge net so other sites can link to it. API keys and login tokens "
@@ -44,12 +48,31 @@ def create_site(config: dict, sites_dir: Path | None = None, consent: bool = Fal
     today = datetime.now(timezone.utc).date().isoformat()
     config["created"] = today
     config["consent"] = {"accepted": True, "date": today, "terms": CONSENT_TEXT}
-    config["publish"].setdefault("hub_url", HUB_URL)
+    config["publish"].setdefault("hub_url", LOCAL_HUB)
 
     root.mkdir(parents=True)
     (root / "site.json").write_text(json.dumps(config, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     ensure_files(root, config)
     return root
+
+
+def register(config: dict, registry: Path | None = None) -> bool:
+    """List a site kept in this repository in the registry the hub page reads.
+
+    Returns True when an entry was added, False when the site was listed already.
+    """
+    registry = registry or REGISTRY
+    entries = json.loads(registry.read_text(encoding="utf-8")) if registry.is_file() else []
+    if any(entry.get("slug") == config["slug"] for entry in entries):
+        return False
+    entries.append({
+        "slug": config["slug"], "name": config["name"],
+        "index": f"sites/{config['slug']}/data/site_index.json",
+        "url": f"../sites/{config['slug']}/",
+    })
+    registry.parent.mkdir(parents=True, exist_ok=True)
+    registry.write_text(json.dumps(entries, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return True
 
 
 def ensure_files(root: Path, config: dict) -> list[str]:

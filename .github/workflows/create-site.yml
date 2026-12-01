@@ -1,0 +1,161 @@
+name: Create a site
+
+# Creates a research site online, on the LLM access stored in this repository's
+# secrets, so a subscription can be used without anyone's own computer.
+#
+# Two ways in:
+#   - Commit a brief as requests/<name>.md (the site-builder page fills this in
+#     for you). One LLM call turns the brief into the site.
+#   - Commit a finished sites/<name>/site.json (what the interview produces).
+#
+# Either way the new site gets its first scout, classification and gap
+# analysis here, and the publishing workflow is then started to put it online
+# at /sites/<name>/. Only people who can push to this repository can do this.
+#
+# LLM access, one of:
+#   CLAUDE_CODE_OAUTH_TOKEN   Claude subscription (from `claude setup-token`)
+#   COPILOT_GITHUB_TOKEN      Copilot subscription (token with Copilot Requests)
+#   CODEX_API_KEY             OpenAI key for the Codex CLI
+#   EVAPAPER_LLM_API_KEY      key for an OpenAI-compatible endpoint; also set the
+#                             variables EVAPAPER_LLM_ENDPOINT and EVAPAPER_LLM_MODEL
+#   Azure sign-in             variables AZURE_CLIENT_ID, AZURE_TENANT_ID,
+#                             AZURE_SUBSCRIPTION_ID, EVAPAPER_LLM_ENDPOINT, EVAPAPER_LLM_MODEL
+# With more than one, the variable EVAPAPER_LLM_PROVIDER picks which to use.
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'requests/*.md'
+      - 'sites/*/site.json'
+  workflow_dispatch:
+    inputs:
+      brief:
+        description: Describe the research area, the topics you have in mind, and links to papers you already know
+        type: string
+        required: true
+      name:
+        description: Site name in lowercase words joined by hyphens (it becomes the web address)
+        type: string
+        default: ''
+      accept_public_terms:
+        description: I accept that the site, its paper list and its analysis are public and listed in the knowledge net
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+  id-token: write
+
+concurrency:
+  group: create-site
+  cancel-in-progress: false
+
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Choose the LLM and install its command-line tool
+        id: llm
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+          CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
+          EVAPAPER_LLM_API_KEY: ${{ secrets.EVAPAPER_LLM_API_KEY }}
+          AZURE_CLIENT_ID: ${{ vars.AZURE_CLIENT_ID }}
+          WANTED: ${{ vars.EVAPAPER_LLM_PROVIDER }}
+        run: |
+          provider="$WANTED"
+          if [ -z "$provider" ]; then
+            if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then provider=claude-cli
+            elif [ -n "$CODEX_API_KEY" ]; then provider=codex-cli
+            elif [ -n "$COPILOT_GITHUB_TOKEN" ]; then provider=copilot-cli
+            elif [ -n "$AZURE_CLIENT_ID" ]; then provider=azure-cli
+            elif [ -n "$EVAPAPER_LLM_API_KEY" ]; then provider=openai-compatible
+            else
+              echo "::warning::No LLM access is set up, so a brief cannot be turned into a site and papers are not classified. Add one of the secrets named at the top of .github/workflows/create-site.yml."
+            fi
+          fi
+          echo "provider=$provider" >> "$GITHUB_OUTPUT"
+          case "$provider" in
+            claude-cli) curl -fsSL https://claude.ai/install.sh | bash; echo "$HOME/.local/bin" >> "$GITHUB_PATH" ;;
+            codex-cli) npm install -g @openai/codex ;;
+            copilot-cli) npm install -g @github/copilot ;;
+          esac
+      - name: Sign in to Azure
+        if: steps.llm.outputs.provider == 'azure-cli'
+        uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Create the site and run it for the first time
+        working-directory: EvaPaper
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+          CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
+          EVAPAPER_LLM_API_KEY: ${{ secrets.EVAPAPER_LLM_API_KEY }}
+          EVAPAPER_LLM_PROVIDER: ${{ steps.llm.outputs.provider }}
+          EVAPAPER_LLM_MODEL: ${{ vars.EVAPAPER_LLM_MODEL }}
+          EVAPAPER_LLM_ENDPOINT: ${{ vars.EVAPAPER_LLM_ENDPOINT }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+          # Text typed by a person: passed as data, never pasted into the script.
+          BRIEF: ${{ inputs.brief }}
+          SITE_NAME: ${{ inputs.name }}
+          WANTED: ${{ vars.EVAPAPER_LLM_PROVIDER }}
+          ACCEPT: ${{ inputs.accept_public_terms }}
+        run: |
+          # A token pasted from a wrapped terminal line can carry line breaks.
+          CLAUDE_CODE_OAUTH_TOKEN="$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')"
+          export CLAUDE_CODE_OAUTH_TOKEN
+          status=0
+          if [ -n "$BRIEF" ]; then
+            printf '%s\n' "$BRIEF" > "$RUNNER_TEMP/brief.md"
+            accept=""
+            if [ "$ACCEPT" = "true" ]; then accept="--accept-public-terms"; fi
+            python scripts/site_from_brief.py "$RUNNER_TEMP/brief.md" --name "$SITE_NAME" $accept || status=1
+          fi
+          if [ -d ../requests ]; then
+            python scripts/site_from_brief.py --requests ../requests || status=1
+          fi
+          # A site that arrived as a finished site.json names its own LLM; only
+          # the repository variable, not the choice made above, may replace it.
+          if [ -z "$WANTED" ]; then unset EVAPAPER_LLM_PROVIDER; fi
+          python scripts/publish_sites.py --mode new | tee "$RUNNER_TEMP/sites.log"
+          {
+            echo "### Sites"
+            tail -n 1 "$RUNNER_TEMP/sites.log"
+            echo
+            echo "Each site is published at \`/sites/<name>/\` once the publishing workflow that starts next has finished."
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+      - name: Save the new site
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A sites registry
+          if [ -d requests ]; then git add -A requests; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "feat: create research site from request"
+            git push
+          fi
+      - name: Start publishing
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SINGLE_SITE: ${{ vars.EVAPAPER_SITE }}
+        run: |
+          workflow=site-pages.yml
+          if [ "$GITHUB_REPOSITORY" = "ginaecho/EvaPaper" ] && [ -z "$SINGLE_SITE" ]; then workflow=scout-publish.yml; fi
+          gh workflow run "$workflow" --ref "$GITHUB_REF_NAME" -f scout=false

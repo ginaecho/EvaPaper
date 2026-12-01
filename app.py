@@ -55,20 +55,6 @@ def list_sites() -> list[dict]:
     return sites
 
 
-def register(config: dict) -> None:
-    """List a new site in the local registry so the hub page includes it."""
-    entries = json.loads(REGISTRY.read_text(encoding="utf-8")) if REGISTRY.is_file() else []
-    if any(entry.get("slug") == config["slug"] for entry in entries):
-        return
-    entries.append({
-        "slug": config["slug"], "name": config["name"],
-        "index": f"sites/{config['slug']}/data/site_index.json",
-        "path": f"sites/{config['slug']}/",
-    })
-    REGISTRY.parent.mkdir(parents=True, exist_ok=True)
-    REGISTRY.write_text(json.dumps(entries, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-
-
 def public_session(session: dict) -> dict:
     return {
         "step": session["step"], "max_steps": interview.MAX_STEPS, "complete": session["complete"],
@@ -123,7 +109,7 @@ def create(body: dict) -> dict:
     if not isinstance(config, dict):
         config = interview.to_site_config(session["draft"], session["chosen"])
     root = new_site.create_site(config, consent=True)
-    register(config)
+    new_site.register(config, REGISTRY)
     return {"slug": config["slug"], "path": str(root.relative_to(REPO_ROOT)) if root.is_relative_to(REPO_ROOT) else str(root)}
 
 
