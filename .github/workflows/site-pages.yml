@@ -9,6 +9,11 @@ name: Scout and publish a site
 #   COPILOT_GITHUB_TOKEN      Copilot subscription (token with Copilot Requests)
 #   CODEX_API_KEY             OpenAI key for the Codex CLI
 #   EVAPAPER_LLM_API_KEY      key for the OpenAI-compatible endpoint in site.json
+#
+# Azure sign-in needs no secret: set the variables AZURE_CLIENT_ID,
+# AZURE_TENANT_ID and AZURE_SUBSCRIPTION_ID for an app registration that has a
+# federated credential for this repository. To run on a different LLM than the
+# one in site.json, set the variables EVAPAPER_LLM_PROVIDER and EVAPAPER_LLM_MODEL.
 
 on:
   schedule:
@@ -69,6 +74,13 @@ jobs:
           if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then curl -fsSL https://claude.ai/install.sh | bash; echo "$HOME/.local/bin" >> "$GITHUB_PATH"; fi
           if [ -n "$COPILOT_GITHUB_TOKEN" ]; then npm install -g @github/copilot; fi
           if [ -n "$CODEX_API_KEY" ]; then npm install -g @openai/codex; fi
+      - name: Sign in to Azure
+        if: steps.plan.outputs.run == 'true' && vars.AZURE_CLIENT_ID != ''
+        uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
       - name: Scout, classify, analyse and build
         if: steps.plan.outputs.run == 'true'
         working-directory: EvaPaper
@@ -77,6 +89,8 @@ jobs:
           COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
           CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
           EVAPAPER_LLM_API_KEY: ${{ secrets.EVAPAPER_LLM_API_KEY }}
+          EVAPAPER_LLM_PROVIDER: ${{ vars.EVAPAPER_LLM_PROVIDER }}
+          EVAPAPER_LLM_MODEL: ${{ vars.EVAPAPER_LLM_MODEL }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
         run: |

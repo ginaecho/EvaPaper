@@ -22,8 +22,10 @@ sent only to the endpoint you type and is never stored. At the end it gives you
 your `site.json` and links that walk through putting the site online from your
 own fork.
 
-**On your computer**, for a Claude, ChatGPT or Copilot *subscription* instead of
-an API key (a web page cannot reach those logins):
+**On your computer**, for a Claude, ChatGPT or Copilot *subscription*, or for
+Azure OpenAI / Foundry signed in with `az login`, instead of an API key (a web
+page cannot reach those sign-ins). Download the project and double-click
+`Start site builder` (`.bat` on Windows, `.command` on a Mac), or run:
 
 ```bash
 git clone https://github.com/ginaecho/EvaPaper
@@ -32,8 +34,19 @@ python app.py
 ```
 
 `app.py` needs only Python 3.10 or later and opens the same page in your
-browser, with the subscription options switched on and a button that runs the
-first scout locally. Either way there are four steps:
+browser, with the subscription and Azure options switched on and a button that
+runs the first scout locally.
+
+The Azure option takes the API endpoint of your Azure OpenAI or Foundry resource
+(a Foundry project endpoint also works) and a deployment name, and gets a token
+from `az account get-access-token`, so no key is stored anywhere. The signed-in
+account needs the "Cognitive Services OpenAI User" role on the resource. In a
+fork's workflow, Azure sign-in uses a federated credential through the
+repository variables `AZURE_CLIENT_ID`, `AZURE_TENANT_ID` and
+`AZURE_SUBSCRIPTION_ID`. The variable `EVAPAPER_LLM_PROVIDER` lets the workflow
+run on a different LLM than the one used for the interview.
+
+Either way there are four steps:
 
 1. **Set up** — choose how to reach an LLM: a command-line tool you are logged
    in to (Claude Code, Codex or GitHub Copilot), or your own API key with any

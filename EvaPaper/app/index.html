@@ -105,6 +105,14 @@
         <input type="password" id="api-key" autocomplete="off">
         <p class="muted" id="key-note" style="margin-top:6px"></p>
       </div>
+      <div id="azure-fields" hidden>
+        <label class="field" for="azure-endpoint">Azure endpoint</label>
+        <input type="text" id="azure-endpoint" placeholder="https://your-resource.openai.azure.com" autocomplete="off" spellcheck="false">
+        <p class="muted" style="margin-top:6px">The API endpoint of your Azure OpenAI or Foundry resource. A Foundry project endpoint also works; the project part is ignored.</p>
+        <label class="field" for="azure-model">Deployment name</label>
+        <input type="text" id="azure-model" placeholder="gpt-5" autocomplete="off" spellcheck="false">
+        <p class="muted" style="margin-top:6px">Uses the account from <code>az login</code> on this computer. That account needs the "Cognitive Services OpenAI User" role on the resource.</p>
+      </div>
       <div id="cli-fields" hidden>
         <label class="field" for="cli-model">Model (leave empty for the tool's default)</label>
         <input type="text" id="cli-model" autocomplete="off" spellcheck="false">
@@ -179,7 +187,7 @@
         <li id="todo-file"><h3>Add your site file</h3><p class="muted">This opens GitHub with the file filled in; press "Commit changes" there. If the page opens empty, paste the downloaded file.</p>
           <div class="row"><a class="button" id="link-file" target="_blank" rel="noopener">Add site.json to my fork</a><button class="quiet" id="download" type="button">Download site.json</button><button class="quiet" id="copy" type="button">Copy it</button></div></li>
         <li><h3>Tell the workflow which site to run</h3><p>Add a repository <strong>variable</strong> named <code>EVAPAPER_SITE</code> with the value <code class="slug"></code>.</p><a class="button quiet" id="link-vars" target="_blank" rel="noopener">Open variables</a></li>
-        <li><h3>Add your LLM secret</h3><p id="secret-text"></p><a class="button quiet" id="link-secrets" target="_blank" rel="noopener">Open secrets</a></li>
+        <li><h3>Give the workflow LLM access</h3><p id="secret-text"></p><a class="button quiet" id="link-secrets" target="_blank" rel="noopener">Open secrets and variables</a></li>
         <li><h3>Turn on publishing</h3><p>Under Pages, set the source to <strong>GitHub Actions</strong>. On the Actions tab, enable workflows if GitHub asks.</p><a class="button quiet" id="link-pages" target="_blank" rel="noopener">Open Pages settings</a></li>
         <li><h3>Run it</h3><p>Start the workflow "Scout and publish a site". After a few minutes your site is at <a id="link-site" target="_blank" rel="noopener"></a>, and it then updates on the schedule you chose.</p><a class="button quiet" id="link-run" target="_blank" rel="noopener">Open the workflow</a></li>
         <li><h3>Join the knowledge net</h3><p>Open a pull request on the main project that adds this entry to <code>registry/sites.json</code>. Once merged, your site appears on the <a id="link-hub" target="_blank" rel="noopener">hub page</a> and is linked to every site that holds the same papers.</p><pre id="registry-entry"></pre></li>
@@ -313,14 +321,16 @@ const providerNames={
   "openai-compatible":["My own API key","Works right here. Any OpenAI-compatible endpoint: OpenAI, the Claude API, OpenRouter, Azure OpenAI, a local model server."],
   "claude-cli":["Claude subscription","Through the Claude Code command you are logged in to."],
   "codex-cli":["ChatGPT subscription","Through the Codex command you are logged in to."],
-  "copilot-cli":["GitHub Copilot subscription","Through the Copilot command you are logged in to."]
+  "copilot-cli":["GitHub Copilot subscription","Through the Copilot command you are logged in to."],
+  "azure-cli":["Azure sign-in (az login)","Azure OpenAI or Foundry with your Azure account. No API key."]
 };
 const presets=[["OpenAI","https://api.openai.com/v1",""],["Claude API","https://api.anthropic.com/v1","claude-opus-5-5"],["OpenRouter","https://openrouter.ai/api/v1",""],["Local model (Ollama)","http://localhost:11434/v1",""]];
 
 const tools={
   "claude-cli":["Claude Code","claude","Install Claude Code and sign in with your Claude account (run claude once and follow the login)."],
   "codex-cli":["Codex","codex","Install the Codex command-line tool and sign in with your ChatGPT account (run codex login)."],
-  "copilot-cli":["GitHub Copilot","copilot","Install the GitHub Copilot command-line tool and sign in with your GitHub account."]
+  "copilot-cli":["GitHub Copilot","copilot","Install the GitHub Copilot command-line tool and sign in with your GitHub account."],
+  "azure-cli":["Azure CLI","az","Install the Azure CLI and sign in by running az login."]
 };
 function explainConnect(id,name){
   const [tool,command,install]=tools[id];
@@ -338,7 +348,7 @@ function explainConnect(id,name){
   const zip=element("a","Download the project (ZIP)","button quiet");zip.href=`https://github.com/${SPEC.repo}/archive/refs/heads/master.zip`;
   step(zip," and unpack it. It needs Python 3.10 or later, which most computers already have.");
   step(install);
-  step("Open a terminal in the unpacked folder and run ",element("code","python app.py"),".");
+  step("In the unpacked folder, double-click ",element("code","Start site builder"),". On Windows use the .bat file, on a Mac the .command file. Or run ",element("code","python app.py")," in a terminal.");
   $("connect-after").textContent=`Your browser then opens this same page from your computer, with "${name}" ready to pick. Prefer to stay on this web page? Choose "My own API key" above.`;
 }
 
@@ -362,7 +372,8 @@ async function load(){
     row.append(radio,text);box.append(row);
     radio.addEventListener("change",()=>{
       const usingKey=id==="openai-compatible";
-      $("key-fields").hidden=!usingKey;$("cli-fields").hidden=usingKey||!available;
+      const usingAzure=id==="azure-cli";
+      $("key-fields").hidden=!usingKey;$("azure-fields").hidden=!usingAzure||!available;$("cli-fields").hidden=usingKey||usingAzure||!available;
       $("cli-model").placeholder=state.default_models[id]||"";
       $("connect").hidden=available;$("begin").hidden=!available;
       if(!available)explainConnect(id,name);
@@ -443,9 +454,11 @@ $("begin").addEventListener("click",async()=>{
   try{
     if(!$("consent").checked)throw new Error("Tick the box to accept that your site will be public.");
     if(!provider||provider.dataset.available!=="yes")throw new Error("Choose an LLM option that is ready to use.");
-    const usingKey=provider.value==="openai-compatible";
-    const model=(usingKey?$("model").value:$("cli-model").value).trim(),endpoint=$("endpoint").value.trim();
+    const usingKey=provider.value==="openai-compatible",usingAzure=provider.value==="azure-cli";
+    const model=(usingKey?$("model").value:usingAzure?$("azure-model").value:$("cli-model").value).trim();
+    const endpoint=(usingAzure?$("azure-endpoint").value:usingKey?$("endpoint").value:"").trim();
     if(usingKey&&(!endpoint||!model))throw new Error("Enter the endpoint and the model name for your API key.");
+    if(usingAzure&&(!endpoint||!model))throw new Error("Enter your Azure endpoint and the deployment name.");
     if(MODE==="local"){
       last=await api("/api/start",{provider:provider.value,model,endpoint,api_key:$("api-key").value,consent:true});
       chosen={provider:provider.value,model,endpoint};
@@ -474,7 +487,7 @@ function publishLinks(){
   $("link-site").href=pages;$("link-site").textContent=pages;$("link-hub").href=SPEC.hub_url;
   $("registry-entry").textContent=JSON.stringify({slug,name:config.name,index_url:pages+"site-index.json",url:pages},null,1);
 }
-const secretFor={"openai-compatible":"EVAPAPER_LLM_API_KEY","claude-cli":"CLAUDE_CODE_OAUTH_TOKEN","codex-cli":"CODEX_API_KEY","copilot-cli":"COPILOT_GITHUB_TOKEN"};
+const secretFor={"azure-cli":"","openai-compatible":"EVAPAPER_LLM_API_KEY","claude-cli":"CLAUDE_CODE_OAUTH_TOKEN","codex-cli":"CODEX_API_KEY","copilot-cli":"COPILOT_GITHUB_TOKEN"};
 $("create").addEventListener("click",async()=>{
   $("review-error").hidden=true;
   try{
@@ -492,7 +505,8 @@ $("create").addEventListener("click",async()=>{
     config=edited;slug=edited.slug;
     document.querySelectorAll(".slug").forEach(node=>node.textContent=slug);
     const provider=(edited.llm&&edited.llm.provider)||"openai-compatible";
-    $("secret-text").replaceChildren(document.createTextNode("Add a repository secret named "),element("code",secretFor[provider]),document.createTextNode(provider==="openai-compatible"?" holding your API key. The key is never written into the site file.":" holding the token for that subscription."));
+    if(provider==="azure-cli")$("secret-text").replaceChildren(document.createTextNode("Azure sign-in needs no secret. Create a federated credential for GitHub Actions on an Azure app registration that has the \"Cognitive Services OpenAI User\" role, then add the repository variables "),element("code","AZURE_CLIENT_ID"),document.createTextNode(", "),element("code","AZURE_TENANT_ID"),document.createTextNode(" and "),element("code","AZURE_SUBSCRIPTION_ID"),document.createTextNode(". To run the workflow on a subscription instead, add that subscription's secret and set the variable "),element("code","EVAPAPER_LLM_PROVIDER"),document.createTextNode(" to claude-cli or codex-cli."));
+    else $("secret-text").replaceChildren(document.createTextNode("Add a repository secret named "),element("code",secretFor[provider]),document.createTextNode(provider==="openai-compatible"?" holding your API key. The key is never written into the site file.":" holding the token for that subscription."));
     publishLinks();show("build");
   }catch(error){fail("review-error",error.name==="SyntaxError"?new Error("The configuration is not valid JSON: "+error.message):error);}
 });

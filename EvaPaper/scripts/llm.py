@@ -5,6 +5,7 @@ Backends:
     claude-cli         Claude Code CLI on a Claude subscription (``claude -p``)
     codex-cli          Codex CLI on a ChatGPT subscription or key (``codex exec``)
     copilot-cli        GitHub Copilot CLI on a Copilot subscription (``copilot -p``)
+    azure-cli          Azure OpenAI / Foundry signed in with ``az login``, no API key
     openai-compatible  Any chat-completions endpoint, with your own key
 
 The backend and model come from the site's ``site.json`` (``llm.provider``,
@@ -30,8 +31,10 @@ from pathlib import Path
 
 from claude_cli import run_claude
 
-PROVIDERS = ("claude-cli", "codex-cli", "copilot-cli", "openai-compatible")
-CLI_BINARIES = {"claude-cli": "claude", "codex-cli": "codex", "copilot-cli": "copilot"}
+PROVIDERS = ("claude-cli", "codex-cli", "copilot-cli", "azure-cli", "openai-compatible")
+CLI_BINARIES = {"claude-cli": "claude", "codex-cli": "codex", "copilot-cli": "copilot", "azure-cli": "az"}
+# Token audiences Azure accepts for its OpenAI-compatible endpoint, tried in order.
+AZURE_RESOURCES = ("https://ai.azure.com", "https://cognitiveservices.azure.com")
 DEFAULT_MODELS = {"claude-cli": "claude-opus-5-5"}
 TIMEOUT_SECONDS = 1800
 
@@ -168,8 +171,62 @@ def _copilot(prompt: str, schema: dict, system_prompt: str, model: str) -> dict:
         return extract_json(_run(command, None, "copilot", cwd=temp))
 
 
+def azure_base_url(endpoint: str) -> str:
+    """Turn any Azure OpenAI or Foundry address into its ``/openai/v1`` base.
+
+    Accepts a resource endpoint (``https://name.openai.azure.com``), a Foundry
+    endpoint (``https://name.services.ai.azure.com``), or a Foundry project
+    endpoint (``.../api/projects/<project>``), with or without the v1 path.
+    """
+    url = endpoint.strip().rstrip("/")
+    for marker in ("/api/projects/", "/openai/"):
+        if marker in url:
+            url = url.split(marker)[0]
+    if url.endswith("/openai"):
+        url = url[: -len("/openai")]
+    return f"{url}/openai/v1"
+
+
+def _azure_token(resource: str) -> str:
+    token = _run(
+        ["az", "account", "get-access-token", "--resource", resource, "--query", "accessToken", "--output", "tsv"],
+        None, "az",
+    ).strip()
+    if not token:
+        raise RuntimeError("az returned no access token; run `az login` first")
+    return token
+
+
+def _azure(prompt: str, schema: dict, system_prompt: str, model: str, endpoint: str) -> dict:
+    if not endpoint:
+        raise RuntimeError("no Azure endpoint set: put llm.endpoint in site.json or set EVAPAPER_LLM_ENDPOINT")
+    if not model:
+        raise RuntimeError("no deployment name set: put llm.model in site.json or set EVAPAPER_LLM_MODEL")
+    base = azure_base_url(endpoint)
+    last_error: RuntimeError | None = None
+    for resource in AZURE_RESOURCES:
+        try:
+            return _chat_completions(prompt, schema, system_prompt, model, base, _azure_token(resource), azure=True)
+        except _Unauthorized as exc:
+            last_error = exc  # the token audience did not fit this resource; try the other one
+    raise RuntimeError(
+        f"Azure rejected the sign-in ({last_error}). Check that `az login` used the right account "
+        "and that it has the 'Cognitive Services OpenAI User' role on the resource."
+    )
+
+
+class _Unauthorized(RuntimeError):
+    pass
+
+
 def _openai_compatible(prompt: str, schema: dict, system_prompt: str, model: str, endpoint: str) -> dict:
     key = os.environ.get("EVAPAPER_LLM_API_KEY", "")
+    return _chat_completions(prompt, schema, system_prompt, model, endpoint, key)
+
+
+def _chat_completions(
+    prompt: str, schema: dict, system_prompt: str, model: str, endpoint: str, key: str, azure: bool = False,
+) -> dict:
     if not endpoint:
         raise RuntimeError("no endpoint set: put llm.endpoint in site.json or set EVAPAPER_LLM_ENDPOINT")
     if not model:
@@ -190,7 +247,9 @@ def _openai_compatible(prompt: str, schema: dict, system_prompt: str, model: str
         body = json.dumps({"model": model, "messages": messages, "response_format": response_format}).encode()
         request = urllib.request.Request(url, data=body, headers={
             "Content-Type": "application/json",
-            **({"Authorization": f"Bearer {key}", "api-key": key} if key else {}),
+            **({"Authorization": f"Bearer {key}"} if key else {}),
+            # Azure API keys travel in their own header; a sign-in token must not be sent there.
+            **({"api-key": key} if key and not azure else {}),
         })
         try:
             with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
@@ -199,6 +258,8 @@ def _openai_compatible(prompt: str, schema: dict, system_prompt: str, model: str
             last_error = f"HTTP {exc.code}: {exc.read().decode('utf-8', 'replace')[:400]}"
             if exc.code == 400:
                 continue  # the endpoint may not support strict schemas; try plain JSON mode
+            if exc.code in (401, 403) and azure:
+                raise _Unauthorized(last_error) from exc
             raise RuntimeError(f"the LLM endpoint refused the request ({last_error})") from exc
         except urllib.error.URLError as exc:
             raise RuntimeError(f"could not reach the LLM endpoint: {exc.reason}") from exc
@@ -227,6 +288,8 @@ def complete_json(
         output = _codex(prompt, schema, system_prompt, model)
     elif provider == "copilot-cli":
         output = _copilot(prompt, schema, system_prompt, model)
+    elif provider == "azure-cli":
+        output = _azure(prompt, schema, system_prompt, model, chosen["endpoint"])
     else:
         output = _openai_compatible(prompt, schema, system_prompt, model, chosen["endpoint"])
     try:

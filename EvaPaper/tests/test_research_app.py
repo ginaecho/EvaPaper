@@ -117,6 +117,96 @@ class LlmTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "did not match"):
                 llm.complete_json("p", self.SCHEMA, "s", chosen={"provider": "copilot-cli", "model": "", "endpoint": ""})
 
+    def test_azure_addresses_are_reduced_to_the_v1_base(self):
+        for given in (
+            "https://res.openai.azure.com",
+            "https://res.openai.azure.com/",
+            "https://res.openai.azure.com/openai/v1/",
+            "https://res.openai.azure.com/openai/deployments/gpt/chat/completions?api-version=2024-10-21",
+        ):
+            self.assertEqual(llm.azure_base_url(given), "https://res.openai.azure.com/openai/v1")
+        self.assertEqual(
+            llm.azure_base_url("https://res.services.ai.azure.com/api/projects/my-project"),
+            "https://res.services.ai.azure.com/openai/v1",
+        )
+
+    def test_azure_sign_in_uses_an_az_token_and_tries_the_second_audience_on_401(self):
+        seen = []
+
+        class Handler(BaseHTTPRequestHandler):
+            def log_message(self, *_):
+                pass
+
+            def do_POST(self):
+                body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                seen.append((self.path, self.headers.get("Authorization"), self.headers.get("api-key"), body["model"]))
+                if self.headers.get("Authorization") == "Bearer token-for-https://ai.azure.com":
+                    self.send_response(401)
+                    self.end_headers()
+                    self.wfile.write(b'{"error": "wrong audience"}')
+                    return
+                payload = json.dumps({"choices": [{"message": {"content": '{"ok": true, "items": ["a"]}'}}]}).encode()
+                self.send_response(200)
+                self.send_header("Content-Length", str(len(payload)))
+                self.end_headers()
+                self.wfile.write(payload)
+
+        server = HTTPServer(("127.0.0.1", 0), Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        commands = []
+
+        def fake_az(command, **kwargs):
+            commands.append(command)
+
+            class Done:
+                returncode, stderr = 0, ""
+                stdout = "token-for-" + command[command.index("--resource") + 1] + "\n"
+            return Done()
+
+        chosen = {"provider": "azure-cli", "model": "my-deployment",
+                  "endpoint": f"http://127.0.0.1:{server.server_address[1]}/api/projects/demo"}
+        with patch.object(llm.subprocess, "run", side_effect=fake_az):
+            output = llm.complete_json("prompt", self.SCHEMA, "system", chosen=chosen)
+        self.assertEqual(output, {"ok": True, "items": ["a"]})
+        self.assertEqual([command[:3] for command in commands], [["az", "account", "get-access-token"]] * 2)
+        self.assertEqual(seen, [
+            ("/openai/v1/chat/completions", "Bearer token-for-https://ai.azure.com", None, "my-deployment"),
+            ("/openai/v1/chat/completions", "Bearer token-for-https://cognitiveservices.azure.com", None, "my-deployment"),
+        ])
+
+    def test_azure_sign_in_that_is_refused_everywhere_says_what_to_check(self):
+        class Handler(BaseHTTPRequestHandler):
+            def log_message(self, *_):
+                pass
+
+            def do_POST(self):
+                self.rfile.read(int(self.headers["Content-Length"]))
+                self.send_response(403)
+                self.end_headers()
+                self.wfile.write(b'{"error": "no role"}')
+
+        server = HTTPServer(("127.0.0.1", 0), Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+
+        class Done:
+            returncode, stderr, stdout = 0, "", "tok\n"
+
+        chosen = {"provider": "azure-cli", "model": "d", "endpoint": f"http://127.0.0.1:{server.server_address[1]}"}
+        with patch.object(llm.subprocess, "run", return_value=Done()):
+            with self.assertRaisesRegex(RuntimeError, "Cognitive Services OpenAI User"):
+                llm.complete_json("p", self.SCHEMA, "s", chosen=chosen)
+
+        class Failed:
+            returncode, stderr, stdout = 1, "Please run 'az login' to setup account.", ""
+
+        with patch.object(llm.subprocess, "run", return_value=Failed()):
+            with self.assertRaisesRegex(RuntimeError, "az login"):
+                llm.complete_json("p", self.SCHEMA, "s", chosen=chosen)
+
     def test_openai_compatible_endpoint_gets_the_key_and_falls_back_to_json_mode(self):
         seen = []
 

@@ -89,6 +89,8 @@ def start(body: dict) -> dict:
         "model": (body.get("model") or "").strip() or llm.DEFAULT_MODELS.get(provider, ""),
         "endpoint": (body.get("endpoint") or "").strip(),
     }
+    if provider == "azure-cli" and (not chosen["endpoint"] or not chosen["model"]):
+        raise ValueError("An Azure endpoint and a deployment name are needed.")
     if provider == "openai-compatible":
         if not chosen["endpoint"] or not chosen["model"]:
             raise ValueError("An endpoint and a model name are needed for your own API key.")
