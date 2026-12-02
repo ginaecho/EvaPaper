@@ -6,7 +6,88 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 02, 2026 scout addendum: 26 newly surfaced papers
+
+1. **AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.16496)
+   - 18 citations | Level unassigned
+
+2. **Learning to Reason without External Rewards** (2026) — [DOI](https://doi.org/10.48550/arxiv.2505.19590)
+   - 277 citations | Level unassigned
+
+3. **LLaMA: Open and Efficient Foundation Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2302.13971)
+   - 30222 citations | Level unassigned
+
+4. **mmBERT: A Modern Multilingual Encoder with Annealed Language Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.06888)
+   - 175 citations | Level unassigned
+
+5. **VeriCache: Turning Lossy KV Cache into Lossless LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.17613)
+   - 10 citations | Level unassigned
+
+6. **Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.226)
+   - 162 citations | Level unassigned
+
+7. **Beyond Single-Turn: A Survey on Multi-Turn Interactions with Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2504.04717)
+   - 158 citations | Level unassigned
+
+8. **MemEvolve: Meta-Evolution of Agent Memory Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2512.18746)
+   - 141 citations | Level unassigned
+
+9. **AgentPRM: Process Reward Models for LLM Agents via Step-Wise Promise and Progress** (2026) — [DOI](https://doi.org/10.1145/3774904.3792551)
+   - 120 citations | Level unassigned
+
+10. **DeepAgent: A General Reasoning Agent with Scalable Toolsets** (2026) — [DOI](https://doi.org/10.1145/3774904.3792460)
+   - 117 citations | Level unassigned
+
+11. **Bayesian Optimization of Catalysis with In-Context Learning** (2026) — [DOI](https://doi.org/10.1021/acscentsci.5c02418)
+   - 117 citations | Level unassigned
+
+12. **AriadneMem: Threading the Maze of Lifelong Memory for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.03290)
+   - 6 citations | Level unassigned
+
+13. **Reducing Cost of LLM Agents with Trajectory Reduction** (2026) — [DOI](https://doi.org/10.1145/3797084)
+   - 108 citations | Level unassigned
+
+14. **The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.26494)
+   - 100 citations | Level unassigned
+
+15. **CompressKV: Semantic-Retrieval-Guided KV-Cache Compression for Resource-Efficient Long-Context LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.24467)
+   - 5 citations | Level unassigned
+
+16. **EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.2125)
+   - 93 citations | Level unassigned
+
+17. **CL-bench: A Benchmark for Context Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.03587)
+   - 91 citations | Level unassigned
+
+18. **MesaNet: Sequence Modeling by Locally Optimal Test-Time Training** (2026) — [DOI](https://doi.org/10.48550/arxiv.2506.05233)
+   - 88 citations | Level unassigned
+
+19. **DisComp: A Two-Stage Prompt Optimization Framework Combining Task-Agnostic and Task-Aware Compression** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-naacl.58)
+   - 6 citations | Level unassigned
+
+20. **A Survey of Token Compression for Efficient Multimodal Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.20198)
+   - 84 citations | Level unassigned
+
+21. **A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.09727)
+   - 201 citations | Level unassigned
+
+22. **Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.127)
+   - 1545 citations | Level unassigned
+
+23. **Meta Context Engineering via Agentic Skill Evolution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.21557)
+   - 73 citations | Level unassigned
+
+24. **Graph-based Agent Memory: Taxonomy, Techniques, and Applications** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.05665)
+   - 73 citations | Level unassigned
+
+25. **From Single to Multi-Granularity: Toward Long-Term Memory Association and Selection of Conversational Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2505.19549)
+   - 66 citations | Level unassigned
+
+26. **Cmprsr: Abstractive Token-Level Question-Agnostic Prompt Compressor** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.12281)
+   - 4 citations | Level unassigned
 
 ### December 01, 2026 scout addendum: 30 newly surfaced papers
 
