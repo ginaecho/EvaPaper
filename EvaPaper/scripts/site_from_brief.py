@@ -66,7 +66,7 @@ it under when there is one. Leave out anything cited without a link. An empty \
 list is fine.
 - summary: three or four lines telling the person what site you set up and \
 which choices were your defaults instead of theirs.
-- When the brief gives no schedule, use "weekly" and a monthly budget of 0.
+- When the brief gives no schedule, use "daily" and a monthly budget of 0.
 
 """
 

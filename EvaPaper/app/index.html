@@ -313,7 +313,7 @@ function toSiteConfig(draft){
   const site={schema:1,slug:name,name,headline:draft.headline.trim()||(scope.charAt(0).toUpperCase()+scope.slice(1)+"."),tagline:draft.tagline.trim(),scope,topics,axis,
     scout:{queries:draft.queries.map(q=>q.trim()).filter(Boolean),relevance_terms:[...new Set(draft.relevance_terms.map(t=>t.trim().toLowerCase()).filter(Boolean))].sort()},
     llm:Object.fromEntries(Object.entries(chosen).filter(([,value])=>value)),
-    budget:{monthly_usd:draft.monthly_budget_usd,schedule:draft.schedule||"manual"}};
+    budget:{monthly_usd:draft.monthly_budget_usd,schedule:draft.schedule||"daily"}};
   if(draft.scope_in.trim())site.scope_in=draft.scope_in.trim();
   if(draft.scope_out.trim())site.scope_out=draft.scope_out.trim();
   validate(site);

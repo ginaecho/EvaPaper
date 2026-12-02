@@ -269,7 +269,7 @@ def to_site_config(draft: dict, chosen: dict) -> dict:
         "llm": {key: value for key, value in chosen.items() if value},
         "budget": {
             "monthly_usd": draft.get("monthly_budget_usd", 0),
-            "schedule": draft.get("schedule") or "manual",
+            "schedule": draft.get("schedule") or "daily",
         },
     }
     for key in ("scope_in", "scope_out"):
