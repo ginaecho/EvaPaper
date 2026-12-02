@@ -65,7 +65,7 @@ def is_built(site: dict) -> bool:
     return (site["root"] / site["config"]["files"]["dashboard"]).is_file()
 
 
-def plan(site: dict, mode: str, now: datetime) -> tuple[bool, bool]:
+def plan(site: dict, mode: str, now: datetime, every_day: bool = False) -> tuple[bool, bool]:
     """Whether to scout and whether to use the LLM for one site in this run."""
     if mode == "full":
         return True, True
@@ -76,7 +76,9 @@ def plan(site: dict, mode: str, now: datetime) -> tuple[bool, bool]:
         return fresh, fresh
     if mode == "scheduled":
         schedule = site["config"].get("budget", {}).get("schedule", "daily")
-        due = schedule == "daily" or (schedule == "weekly" and now.isoweekday() == 1)
+        # A host can decide that every site it lists is scouted daily, whatever
+        # schedule the site itself asked for.
+        due = every_day or schedule == "daily" or (schedule == "weekly" and now.isoweekday() == 1)
         # The backup timed run must not repeat a scout that already ran today.
         today = site["root"] / "data" / "daily_scouts" / f"scout_{now.date().isoformat()}.json"
         due = due and not today.is_file()
@@ -108,6 +110,7 @@ def publish(
     registry: Path | None = None,
     now: datetime | None = None,
     log=print,
+    every_day: bool = False,
 ) -> dict:
     """Run and stage the sites. Returns what happened to each, keyed by slug."""
     if mode not in MODES:
@@ -118,7 +121,7 @@ def publish(
         slug = site["slug"]
         if slug in skip:
             continue
-        scout, use_llm = plan(site, mode, now)
+        scout, use_llm = plan(site, mode, now, every_day)
         if mode == "new" and not scout and output is None:
             continue  # built before, and nothing to stage
         log(f"\n#### {slug}: " + ("scout and analyse" if scout else "analyse" if use_llm else "rebuild"))
@@ -155,11 +158,13 @@ def main() -> int:
     parser.add_argument("--mode", choices=MODES, default="rebuild")
     parser.add_argument("--output", type=Path, help="Folder that receives one sub-folder per site")
     parser.add_argument("--sites-dir", type=Path, default=site_config.SITES_DIR)
+    parser.add_argument("--every-day", action="store_true",
+                        help="In a timed run, scout every site daily whatever schedule it asked for")
     parser.add_argument("--skip", default="", help="Comma-separated site names to leave alone")
     args = parser.parse_args()
     skip = {name.strip() for name in args.skip.split(",") if name.strip()}
     output = args.output.resolve() if args.output else None
-    results = publish(args.sites_dir.resolve(), output, args.mode, skip)
+    results = publish(args.sites_dir.resolve(), output, args.mode, skip, every_day=args.every_day)
     print("\n[sites] " + (", ".join(f"{slug}: {state}" for slug, state in results.items()) or "no sites to update"))
     return 0
 

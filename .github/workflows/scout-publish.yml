@@ -2,11 +2,13 @@ name: Scout and publish
 
 on:
   schedule:
-    # GitHub delays, and can drop, scheduled runs set on the hour. The first
-    # time is the daily run; the second is a backup that skips the scout when
-    # today's already happened.
+    # GitHub delays, and can drop, scheduled runs. The first time is the daily
+    # run; the others are backups. Each run scouts only the sites that have
+    # not been scouted yet today, so a backup that is not needed costs little.
     - cron: '23 5 * * *'
+    - cron: '23 9 * * *'
     - cron: '23 13 * * *'
+    - cron: '23 18 * * *'
   workflow_dispatch:
     inputs:
       scout:
@@ -109,7 +111,8 @@ jobs:
           if [ "$EVENT" = "workflow_dispatch" ] && [ "$SCOUT" = "true" ]; then mode=full; fi
           CLAUDE_CODE_OAUTH_TOKEN="$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')"
           export CLAUDE_CODE_OAUTH_TOKEN
-          python scripts/publish_sites.py --mode "$mode" --output ../site/sites
+          # Every site listed on this hub is scouted every day.
+          python scripts/publish_sites.py --mode "$mode" --every-day --output ../site/sites
       - name: Build the knowledge net and the site builder
         working-directory: EvaPaper
         run: |

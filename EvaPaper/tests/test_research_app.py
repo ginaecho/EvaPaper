@@ -442,6 +442,7 @@ class PublishSitesTests(unittest.TestCase):
             self.assertEqual(publish_sites.plan(weekly, "full", tuesday), (True, True))
             self.assertEqual(publish_sites.plan(weekly, "scheduled", monday), (True, True))
             self.assertEqual(publish_sites.plan(weekly, "scheduled", tuesday), (False, False))
+            self.assertEqual(publish_sites.plan(weekly, "scheduled", tuesday, every_day=True), (True, True))
             self.assertEqual(publish_sites.plan(weekly, "new", tuesday), (True, True))
             scouts = weekly["root"] / "data" / "daily_scouts"
             scouts.mkdir(parents=True)
@@ -450,7 +451,9 @@ class PublishSitesTests(unittest.TestCase):
             (weekly["root"] / "dashboard.html").write_text("built", encoding="utf-8")
             self.assertEqual(publish_sites.plan(weekly, "new", tuesday), (False, False))
         with tempfile.TemporaryDirectory() as folder:
-            self.assertEqual(publish_sites.plan(self.site(folder, "manual"), "scheduled", monday), (False, False))
+            manual = self.site(folder, "manual")
+            self.assertEqual(publish_sites.plan(manual, "scheduled", monday), (False, False))
+            self.assertEqual(publish_sites.plan(manual, "scheduled", monday, every_day=True), (True, True))
             self.assertEqual(publish_sites.plan(self.site(folder, "daily", "other-topic"), "scheduled", tuesday), (True, True))
 
     def test_folders_without_a_usable_site_file_are_left_out(self):
