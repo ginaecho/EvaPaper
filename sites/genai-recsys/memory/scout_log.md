@@ -5,6 +5,40 @@
 
 
 
+
+## 2026-12-02 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261202)
+1. **A Survey of Personalized Large Language Models: Progress and Future Directions** — 2025. Score=7.13, Citations=169. URL: https://doi.org/10.48550/arxiv.2502.11528 — **Level unassigned**
+2. **From Hidden Profiles to Governable Personalization: Recommender Systems in the Age of LLM Agents** — 2026. Score=7.10, Citations=7. URL: https://doi.org/10.48550/arxiv.2604.20065 — **Level unassigned**
+3. **Generative AI for Autonomous Driving: Frontiers and Opportunities** — 2026. Score=6.96, Citations=90. URL: https://doi.org/10.1145/3838726 — **Level unassigned**
+4. **Doc-to-LoRA: Learning to Instantly Internalize Contexts** — 2026. Score=6.89, Citations=76. URL: https://doi.org/10.48550/arxiv.2602.15902 — **Level unassigned**
+5. **OneSearch-V2: The Latent Reasoning Enhanced Self-distillation Generative Search Framework** — 2026. Score=6.52, Citations=32. URL: https://doi.org/10.48550/arxiv.2603.24422 — **Level unassigned**
+6. **TransFR: Transferable Federated Recommendation with Adapter Tuning on Pre-trained Language Models** — 2026. Score=6.52, Citations=32. URL: https://doi.org/10.1609/aaai.v40i33.40048 — **Level unassigned**
+7. **DiffGRM: Diffusion-based Generative Recommendation Model** — 2026. Score=6.50, Citations=31. URL: https://doi.org/10.1145/3774904.3792156 — **Level unassigned**
+8. **Self-Evolving Memory for Generative Recommendation** — 2026. Score=6.50, Citations=1. URL: https://doi.org/10.1145/3799682.3840721 — **Level unassigned**
+9. **Personalizing Large Language Models with User Profile Memory** — 2026. Score=6.50, Citations=1. URL: https://doi.org/10.1145/3770855.3817930 — **Level unassigned**
+10. **Rethinking the Evaluation for Conversational Recommendation in the Era of Large Language Models** — 2023. Score=6.49, Citations=245. URL: https://doi.org/10.18653/v1/2023.emnlp-main.621 — **Level unassigned**
+11. **Instant Personalized Large Language Model Adaptation via Hypernetwork** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.18653/v1/2026.acl-long.1081 — **Level unassigned**
+12. **A survey of controllable learning: methods and applications in information retrieval** — 2026. Score=6.48, Citations=29. URL: https://doi.org/10.1007/s11704-025-41366-5 — **Level unassigned**
+13. **A Dual-Process Memory-Augmented Large Language Model Agent for Explainable Sequential Recommendation** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.1109/access.2026.3741894 — **Level unassigned**
+14. **Reading Between the Lines: Towards Reliable Black-box LLM Fingerprinting via Zeroth-order Gradient Estimation** — 2026. Score=6.45, Citations=27. URL: https://doi.org/10.1145/3774904.3792196 — **Level unassigned**
+15. **The Trust Paradox in LLM-Based Multi-Agent Systems: When Collaboration Becomes a Security Vulnerability** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.1109/tcss.2026.3695070 — **Level unassigned**
+16. **CoFiRec: Coarse-to-Fine Tokenization for Generative Recommendation** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.1145/3773078.3831740 — **Level unassigned**
+17. **AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.1145/3805712.3808634 — **Level unassigned**
+18. **Recommendation as Instruction Following: A Large Language Model Empowered Recommendation Approach** — 2025. Score=6.41, Citations=513. URL: https://doi.org/10.1145/3708882 — **Level unassigned**
+19. **Reasoning over Semantic IDs Enhances Generative Recommendation** — 2026. Score=6.40, Citations=24. URL: https://doi.org/10.1145/3770855.3818122 — **Level unassigned**
+20. **Diffusion Generative Recommendation with Continuous Tokens** — 2026. Score=6.40, Citations=24. URL: https://doi.org/10.1145/3774904.3792428 — **Level unassigned**
+21. **GR2: Generative Reasoning Re-ranker** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.48550/arxiv.2602.07774 — **Level unassigned**
+22. **LLM agents security duality: a comprehensive survey of self-security and empowered cybersecurity** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.1007/s10462-026-11563-0 — **Level unassigned**
+23. **Large Language Model as Universal Retriever in Industrial-Scale Recommender System** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.1145/3799682.3840090 — **Level unassigned**
+24. **TalkPlayData 2: An Agentic Synthetic Data Pipeline for Multimodal Conversational Music Recommendation** — 2025. Score=6.35, Citations=27. URL: https://doi.org/10.48550/arxiv.2509.09685 — **Level unassigned**
+25. **Unleashing the Retrieval Potential of Large Language Models in Conversational Recommender Systems** — 2024. Score=6.32, Citations=52. URL: https://doi.org/10.1145/3640457.3688146 — **Level unassigned**
+26. **Expressiveness Limits of Autoregressive Semantic ID Generation in Generative Recommendation** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.48550/arxiv.2605.06331 — **Level unassigned**
+27. **EARN: Efficient Inference Acceleration for LLM-based Generative Recommendation by Register Tokens** — 2025. Score=6.30, Citations=24. URL: https://doi.org/10.1145/3711896.3736919 — **Level unassigned**
+28. **MemWeaver: A Hierarchical Memory from Textual Interactive Behaviors for Personalized Generation** — 2026. Score=6.28, Citations=18. URL: https://doi.org/10.1145/3774904.3792732 — **Level unassigned**
+
 ## 2026-12-01 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 

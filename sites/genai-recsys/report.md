@@ -6,8 +6,95 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 02, 2026 scout addendum: 28 newly surfaced papers
+
+1. **A Survey of Personalized Large Language Models: Progress and Future Directions** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.11528)
+   - 169 citations | Level unassigned
+
+2. **From Hidden Profiles to Governable Personalization: Recommender Systems in the Age of LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.20065)
+   - 7 citations | Level unassigned
+
+3. **Generative AI for Autonomous Driving: Frontiers and Opportunities** (2026) — [DOI](https://doi.org/10.1145/3838726)
+   - 90 citations | Level unassigned
+
+4. **Doc-to-LoRA: Learning to Instantly Internalize Contexts** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.15902)
+   - 76 citations | Level unassigned
+
+5. **OneSearch-V2: The Latent Reasoning Enhanced Self-distillation Generative Search Framework** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.24422)
+   - 32 citations | Level unassigned
+
+6. **TransFR: Transferable Federated Recommendation with Adapter Tuning on Pre-trained Language Models** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i33.40048)
+   - 32 citations | Level unassigned
+
+7. **DiffGRM: Diffusion-based Generative Recommendation Model** (2026) — [DOI](https://doi.org/10.1145/3774904.3792156)
+   - 31 citations | Level unassigned
+
+8. **Self-Evolving Memory for Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3799682.3840721)
+   - 1 citations | Level unassigned
+
+9. **Personalizing Large Language Models with User Profile Memory** (2026) — [DOI](https://doi.org/10.1145/3770855.3817930)
+   - 1 citations | Level unassigned
+
+10. **Rethinking the Evaluation for Conversational Recommendation in the Era of Large Language Models** (2023) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.621)
+   - 245 citations | Level unassigned
+
+11. **Instant Personalized Large Language Model Adaptation via Hypernetwork** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1081)
+   - 30 citations | Level unassigned
+
+12. **A survey of controllable learning: methods and applications in information retrieval** (2026) — [DOI](https://doi.org/10.1007/s11704-025-41366-5)
+   - 29 citations | Level unassigned
+
+13. **A Dual-Process Memory-Augmented Large Language Model Agent for Explainable Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1109/access.2026.3741894)
+   - 28 citations | Level unassigned
+
+14. **Reading Between the Lines: Towards Reliable Black-box LLM Fingerprinting via Zeroth-order Gradient Estimation** (2026) — [DOI](https://doi.org/10.1145/3774904.3792196)
+   - 27 citations | Level unassigned
+
+15. **The Trust Paradox in LLM-Based Multi-Agent Systems: When Collaboration Becomes a Security Vulnerability** (2026) — [DOI](https://doi.org/10.1109/tcss.2026.3695070)
+   - 26 citations | Level unassigned
+
+16. **CoFiRec: Coarse-to-Fine Tokenization for Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3773078.3831740)
+   - 25 citations | Level unassigned
+
+17. **AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment** (2026) — [DOI](https://doi.org/10.1145/3805712.3808634)
+   - 25 citations | Level unassigned
+
+18. **Recommendation as Instruction Following: A Large Language Model Empowered Recommendation Approach** (2025) — [DOI](https://doi.org/10.1145/3708882)
+   - 513 citations | Level unassigned
+
+19. **Reasoning over Semantic IDs Enhances Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3770855.3818122)
+   - 24 citations | Level unassigned
+
+20. **Diffusion Generative Recommendation with Continuous Tokens** (2026) — [DOI](https://doi.org/10.1145/3774904.3792428)
+   - 24 citations | Level unassigned
+
+21. **GR2: Generative Reasoning Re-ranker** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.07774)
+   - 23 citations | Level unassigned
+
+22. **LLM agents security duality: a comprehensive survey of self-security and empowered cybersecurity** (2026) — [DOI](https://doi.org/10.1007/s10462-026-11563-0)
+   - 23 citations | Level unassigned
+
+23. **Large Language Model as Universal Retriever in Industrial-Scale Recommender System** (2026) — [DOI](https://doi.org/10.1145/3799682.3840090)
+   - 22 citations | Level unassigned
+
+24. **TalkPlayData 2: An Agentic Synthetic Data Pipeline for Multimodal Conversational Music Recommendation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.09685)
+   - 27 citations | Level unassigned
+
+25. **Unleashing the Retrieval Potential of Large Language Models in Conversational Recommender Systems** (2024) — [DOI](https://doi.org/10.1145/3640457.3688146)
+   - 52 citations | Level unassigned
+
+26. **Expressiveness Limits of Autoregressive Semantic ID Generation in Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.06331)
+   - 19 citations | Level unassigned
+
+27. **EARN: Efficient Inference Acceleration for LLM-based Generative Recommendation by Register Tokens** (2025) — [DOI](https://doi.org/10.1145/3711896.3736919)
+   - 24 citations | Level unassigned
+
+28. **MemWeaver: A Hierarchical Memory from Textual Interactive Behaviors for Personalized Generation** (2026) — [DOI](https://doi.org/10.1145/3774904.3792732)
+   - 18 citations | Level unassigned
 
 ### December 01, 2026 scout addendum: 30 newly surfaced papers (run 2)
 

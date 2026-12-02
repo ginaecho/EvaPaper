@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 02, 2026** — Scout Update: 28 papers](#december-02-2026-scout-update)
 - [**December 01, 2026** — Scout Update: 30 papers](#december-01-2026-scout-update)
 - [**November 30, 2026** — Scout Update: 28 papers](#november-30-2026-scout-update)
 - [**November 29, 2026** — Scout Update: 28 papers](#november-29-2026-scout-update)
@@ -47,6 +48,55 @@
 
 
 ---
+
+
+---
+
+## December 02, 2026 Scout Update
+
+New papers discovered: **28** across governance layers.
+
+### Layer 0 (Spec-Level) (2 papers)
+
+- **RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.16198)
+- **Large Language Models for Scientific Idea Generation: A Creativity-Centered Survey** (2026) — [DOI](https://doi.org/10.48550/arxiv.2511.07448)
+
+### Layer 1 (Runtime-Level) (2 papers)
+
+- **Measuring What Tool-Using LLM Agents Actually Do: Structured Validation, Causal Error Propagation, and Fabricated Tool Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.16706)
+- **A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement** (2026) — [DOI](https://doi.org/10.1109/tse.2026.3717765)
+
+### Layer 2 (Behavioral-Level) (23 papers)
+
+- **CyberGym-E2E: Scalable Real-World Benchmark for AI Agents' End-to-End Cybersecurity Capabilities** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.04460)
+- **From Language Models to Agentic AI: A Survey of Autonomous, Action-Enabled, and Collaborative LLM Agents** (2026) — [DOI](https://doi.org/10.1007/s12559-026-10619-1)
+- **When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.2059)
+- **ToolFailBench: Diagnosing Tool-Use Failures in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.04686)
+- **PERM: Psychology-grounded Empathetic Reward Modeling for Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.10532)
+- **Revisiting the Six Human-Centered Artificial Intelligence Grand Challenges in the Age of Generative AI** (2026) — [DOI](https://doi.org/10.1080/10447318.2026.2641703)
+- **FALAT: Tracing Failures in LLM Agent Trajectories via Dependency-Guided Search** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.00765)
+- **Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2408.08926)
+- **LATTICE: a governance-first architecture for authorized autonomous AI operations** (2026) — [DOI](https://doi.org/10.3389/frai.2026.1800407)
+- **FinMCP-Bench: Benchmarking LLM Agents for Real-World Financial Tool Use Under the Model Context Protocol** (2026) — [DOI](https://doi.org/10.1109/icassp55912.2026.11460653)
+- **SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.08366)
+- **Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.12191)
+- **DeepResearchEval: An Automated Framework for Deep Research Task Construction and Agentic Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.09688)
+- **Personalization of Large Language Models: A Survey** (2025) — [DOI](https://doi.org/10.48550/arxiv.2411.00027)
+- **Agentic Large Language Models, a Survey** (2025) — [DOI](https://doi.org/10.1613/jair.1.18675)
+- **Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.02190)
+- **Memory in the LLM Era: Modular Architectures and Strategies in a Unified Framework** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.01707)
+- **BigFinanceBench: A Workflow-Grounded Benchmark for Financial-Research Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.03829)
+- **Reward Modeling from Natural Language Human Feedback** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.07349)
+- **Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.07972)
+- **Securing LLM-based agents against cyberattacks: a comprehensive survey on attack techniques and defense strategies** (2026) — [DOI](https://doi.org/10.1007/s11416-026-00622-3)
+- **LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-short.20)
+- **AgentChaos: Chaos Engineering for Agent Systems via Programmatic Fault Injection** (2026) — [DOI](https://doi.org/10.1145/3832783.3837437)
+
+### Layer unassigned (1 papers)
+
+- **Agent Security is a Systems Problem** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.18991)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 01, 2026 Scout Update
 
