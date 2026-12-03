@@ -6,9 +6,99 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 03, 2026** — 29 newly surfaced papers](#december-03-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 03, 2026 scout addendum: 29 newly surfaced papers
+
+1. **Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809632)
+   - 18 citations | Level unassigned
+
+2. **Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations** (2025) — [DOI](https://doi.org/10.1145/3731446)
+   - 377 citations | Level unassigned
+
+3. **Are LLMs Reliable Rankers? Rank Manipulation via Two-Stage Token Optimization** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.413)
+   - 17 citations | Level unassigned
+
+4. **LLM-as-a-Judge for Evaluating System Responses in Conversational Music Recommendation** (2026) — [DOI](https://doi.org/10.1145/3773078.3831800)
+   - 17 citations | Level unassigned
+
+5. **Zephyrus: An Agentic Framework for Weather Science** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.04017)
+   - 17 citations | Level unassigned
+
+6. **A Survey on Large Language Models in Multimodal Recommender Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.09777)
+   - 21 citations | Level unassigned
+
+7. **TalkPlay-Tools: Conversational Music Recommendation with LLM Tool Calling** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.01698)
+   - 21 citations | Level unassigned
+
+8. **Bringing Reasoning to Generative Recommendation Through the Lens of Cascaded Ranking** (2026) — [DOI](https://doi.org/10.1145/3774904.3792980)
+   - 16 citations | Level unassigned
+
+9. **How Well Does Generative Recommendation Generalize?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.19809)
+   - 16 citations | Level unassigned
+
+10. **RecSys Challenge 2026: Conversational Music Recommendation** (2026) — [DOI](https://doi.org/10.1145/3773078.3841245)
+   - 16 citations | Level unassigned
+
+11. **Knowledge Graph-Guided Retrieval Augmented Generation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.449)
+   - 321 citations | Level unassigned
+
+12. **Collab-REC: An LLM-based Agentic Framework for Balancing Recommendations in Tourism** (2026) — [DOI](https://doi.org/10.1145/3837862)
+   - 15 citations | Level unassigned
+
+13. **Token-level Collaborative Alignment for LLM-based Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3774904.3792727)
+   - 15 citations | Level unassigned
+
+14. **AlignUSER: Human-Aligned LLM Agents via World Models for Recommender System Evaluation** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.747)
+   - 15 citations | Level unassigned
+
+15. **LLM2Fx-Tools: Tool Calling For Music Post-Production** (2026) — [DOI](https://doi.org/10.48550/arxiv.2512.01559)
+   - 15 citations | Level unassigned
+
+16. **COMI: Coarse-to-fine Context Compression via Marginal Information Gain** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.01719)
+   - 15 citations | Level unassigned
+
+17. **LLMs Integration in Recommender Systems: A Comprehensive Survey of Frameworks, Taxonomies, and Applications** (2026) — [DOI](https://doi.org/10.1109/access.2026.3681933)
+   - 0 citations | Level unassigned
+
+18. **An Efficient and Effective Agentic Group Shilling Attack on Recommender Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.09551)
+   - 0 citations | Level unassigned
+
+19. **Multimodal knowledge graph-based retrieval-augmented generation for multimodal sequential recommendation** (2026) — [DOI](https://doi.org/10.1007/s12293-026-00534-1)
+   - 0 citations | Level unassigned
+
+20. **MATE: Adaptive Long- and Short-Term User Memory for LLM-Based Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.06050)
+   - 0 citations | Level unassigned
+
+21. **Adapting Large Language Models by Integrating Collaborative Semantics for Recommendation** (2024) — [DOI](https://doi.org/10.1109/icde60146.2024.00118)
+   - 621 citations | Level unassigned
+
+22. **LLaMA: Open and Efficient Foundation Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2302.13971)
+   - 30285 citations | Level unassigned
+
+23. **Why Thinking Hurts: Diagnosing and Rectifying Linguistic Inertia in Large Language Models for Recommendation** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.2424)
+   - 14 citations | Level unassigned
+
+24. **A Large Language Model Enhanced Conversational Recommender System** (2023) — [DOI](https://doi.org/10.48550/arxiv.2308.06212)
+   - 115 citations | Level unassigned
+
+25. **Unleash the Potential of Long Semantic IDs for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.13573)
+   - 13 citations | Level unassigned
+
+26. **Music Recommendation with Large Language Models: Challenges, Opportunities, and Evaluation** (2026) — [DOI](https://doi.org/10.1145/3844509)
+   - 13 citations | Level unassigned
+
+27. **Read As Human: Compressing Context via Parallelizable Close Reading and Skimming** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1309)
+   - 13 citations | Level unassigned
+
+28. **PerFit: Exploring Personalization Shifts in Representation Space of LLMs** (2026) — [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a1ac10ea9d98178a389c7fbb3575567-Abstract-Conference.html)
+   - 13 citations | Level unassigned
+
+29. **MLPs are Efficient Distilled Generative Recommenders** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.12617)
+   - 12 citations | Level unassigned
 
 ### December 02, 2026 scout addendum: 28 newly surfaced papers
 

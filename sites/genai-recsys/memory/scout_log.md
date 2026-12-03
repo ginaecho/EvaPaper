@@ -6,6 +6,41 @@
 
 
 
+
+## 2026-12-03 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261203)
+1. **Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation** — 2026. Score=6.28, Citations=18. URL: https://doi.org/10.1145/3805712.3809632 — **Level unassigned**
+2. **Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations** — 2025. Score=6.28, Citations=377. URL: https://doi.org/10.1145/3731446 — **Level unassigned**
+3. **Are LLMs Reliable Rankers? Rank Manipulation via Two-Stage Token Optimization** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.18653/v1/2026.acl-long.413 — **Level unassigned**
+4. **LLM-as-a-Judge for Evaluating System Responses in Conversational Music Recommendation** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.1145/3773078.3831800 — **Level unassigned**
+5. **Zephyrus: An Agentic Framework for Weather Science** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.48550/arxiv.2510.04017 — **Level unassigned**
+6. **A Survey on Large Language Models in Multimodal Recommender Systems** — 2025. Score=6.24, Citations=21. URL: https://doi.org/10.48550/arxiv.2505.09777 — **Level unassigned**
+7. **TalkPlay-Tools: Conversational Music Recommendation with LLM Tool Calling** — 2025. Score=6.24, Citations=21. URL: https://doi.org/10.48550/arxiv.2510.01698 — **Level unassigned**
+8. **Bringing Reasoning to Generative Recommendation Through the Lens of Cascaded Ranking** — 2026. Score=6.23, Citations=16. URL: https://doi.org/10.1145/3774904.3792980 — **Level unassigned**
+9. **How Well Does Generative Recommendation Generalize?** — 2026. Score=6.23, Citations=16. URL: https://doi.org/10.48550/arxiv.2603.19809 — **Level unassigned**
+10. **RecSys Challenge 2026: Conversational Music Recommendation** — 2026. Score=6.23, Citations=16. URL: https://doi.org/10.1145/3773078.3841245 — **Level unassigned**
+11. **Knowledge Graph-Guided Retrieval Augmented Generation** — 2025. Score=6.21, Citations=321. URL: https://doi.org/10.18653/v1/2025.naacl-long.449 — **Level unassigned**
+12. **Collab-REC: An LLM-based Agentic Framework for Balancing Recommendations in Tourism** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.1145/3837862 — **Level unassigned**
+13. **Token-level Collaborative Alignment for LLM-based Generative Recommendation** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.1145/3774904.3792727 — **Level unassigned**
+14. **AlignUSER: Human-Aligned LLM Agents via World Models for Recommender System Evaluation** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.18653/v1/2026.acl-long.747 — **Level unassigned**
+15. **LLM2Fx-Tools: Tool Calling For Music Post-Production** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.48550/arxiv.2512.01559 — **Level unassigned**
+16. **COMI: Coarse-to-fine Context Compression via Marginal Information Gain** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.48550/arxiv.2602.01719 — **Level unassigned**
+17. **LLMs Integration in Recommender Systems: A Comprehensive Survey of Frameworks, Taxonomies, and Applications** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.1109/access.2026.3681933 — **Level unassigned**
+18. **An Efficient and Effective Agentic Group Shilling Attack on Recommender Systems** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.09551 — **Level unassigned**
+19. **Multimodal knowledge graph-based retrieval-augmented generation for multimodal sequential recommendation** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.1007/s12293-026-00534-1 — **Level unassigned**
+20. **MATE: Adaptive Long- and Short-Term User Memory for LLM-Based Recommendation** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.06050 — **Level unassigned**
+21. **Adapting Large Language Models by Integrating Collaborative Semantics for Recommendation** — 2024. Score=6.19, Citations=621. URL: https://doi.org/10.1109/icde60146.2024.00118 — **Level unassigned**
+22. **LLaMA: Open and Efficient Foundation Language Models** — 2023. Score=6.18, Citations=30285. URL: https://doi.org/10.48550/arxiv.2302.13971 — **Level unassigned**
+23. **Why Thinking Hurts: Diagnosing and Rectifying Linguistic Inertia in Large Language Models for Recommendation** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.18653/2026.emnlp-main.2424 — **Level unassigned**
+24. **A Large Language Model Enhanced Conversational Recommender System** — 2023. Score=6.16, Citations=115. URL: https://doi.org/10.48550/arxiv.2308.06212 — **Level unassigned**
+25. **Unleash the Potential of Long Semantic IDs for Generative Recommendation** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2602.13573 — **Level unassigned**
+26. **Music Recommendation with Large Language Models: Challenges, Opportunities, and Evaluation** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.1145/3844509 — **Level unassigned**
+27. **Read As Human: Compressing Context via Parallelizable Close Reading and Skimming** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.18653/v1/2026.acl-long.1309 — **Level unassigned**
+28. **PerFit: Exploring Personalization Shifts in Representation Space of LLMs** — 2026. Score=6.15, Citations=13. URL: https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a1ac10ea9d98178a389c7fbb3575567-Abstract-Conference.html — **Level unassigned**
+29. **MLPs are Efficient Distilled Generative Recommenders** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.48550/arxiv.2605.12617 — **Level unassigned**
+
 ## 2026-12-02 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

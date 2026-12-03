@@ -4,6 +4,39 @@
 
 
 
+
+## 2026-12-03 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261203)
+1. **A comprehensive survey of AI agents in healthcare** — 2026. Score=6.81, Citations=63. URL: https://doi.org/10.1016/j.jbi.2026.105045 — **Level unassigned**
+2. **LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation** — 2026. Score=6.80, Citations=62. URL: https://doi.org/10.65109/vlua1303 — **Level unassigned**
+3. **HERMES: KV Cache as Hierarchical Memory for Efficient Streaming Video Understanding** — 2026. Score=6.79, Citations=60. URL: https://doi.org/10.18653/v1/2026.acl-long.381 — **Level unassigned**
+4. **LongCodeZip: Compress Long Context for Code Language Models** — 2025. Score=6.75, Citations=69. URL: https://doi.org/10.1109/ase63991.2025.00020 — **Level unassigned**
+5. **SkillReducer: Optimizing LLM Agent Skills for Token Efficiency** — 2026. Score=6.74, Citations=54. URL: https://doi.org/10.48550/arxiv.2603.29919 — **Level unassigned**
+6. **A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly** — 2024. Score=6.74, Citations=2180. URL: https://doi.org/10.1016/j.hcc.2024.100211 — **Level unassigned**
+7. **Talk Structurally, Act Hierarchically: A Collaborative Refinement Framework for LLM Multi-Agent Systems** — 2026. Score=6.72, Citations=52. URL: https://doi.org/10.1109/tai.2026.3676025 — **Level unassigned**
+8. **The Llama 3 Herd of Models** — 2024. Score=6.69, Citations=31059. URL: https://doi.org/10.48550/arxiv.2407.21783 — **Level unassigned**
+9. **Hidden in Memory: Sleeper Memory Poisoning in LLM Agents** — 2026. Score=6.69, Citations=48. URL: https://doi.org/10.48550/arxiv.2605.15338 — **Level unassigned**
+10. **FOCUS: Training-Free Decision-Preserving Context Compression for LLM Agents** — 2026. Score=6.68, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.37590 — **Level unassigned**
+11. **SeKV: Resolution-Adaptive KV Cache with Hierarchical Semantic Memory for Long-Context LLM Inference** — 2026. Score=6.68, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.31145 — **Level unassigned**
+12. **Towards Efficient Large Language Model Serving: A Survey on System-Aware KV Cache Optimization** — 2026. Score=6.66, Citations=45. URL: https://doi.org/10.18653/v1/2026.findings-acl.1916 — **Level unassigned**
+13. **InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation** — 2026. Score=6.65, Citations=44. URL: https://doi.org/10.48550/arxiv.2509.24663 — **Level unassigned**
+14. **The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break** — 2026. Score=6.64, Citations=43. URL: https://doi.org/10.48550/arxiv.2604.11978 — **Level unassigned**
+15. **Building Effective AI Coding Agents for the Terminal: Scaffolding, Harness, Context Engineering, and Lessons Learned** — 2026. Score=6.64, Citations=43. URL: https://doi.org/10.48550/arxiv.2603.05344 — **Level unassigned**
+16. **MEMMARK: State-Evolution Attribution Watermarking for Agent Long-Term Memory Systems** — 2026. Score=6.63, Citations=42. URL: https://doi.org/10.18653/2026.findings-emnlp.395 — **Level unassigned**
+17. **Flow caching for autoregressive video generation** — 2026. Score=6.62, Citations=41. URL: https://doi.org/10.48550/arxiv.2602.10825 — **Level unassigned**
+18. **Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations** — 2026. Score=6.60, Citations=39. URL: https://doi.org/10.48550/arxiv.2602.19320 — **Level unassigned**
+19. **Governing Evolving Memory in LLM Agents: Risks, Mechanisms, and the Stability and Safety Governed Memory (SSGM) Framework** — 2026. Score=6.59, Citations=38. URL: https://doi.org/10.48550/arxiv.2603.11768 — **Level unassigned**
+20. **Embodied Agents Meet Personalization: Investigating Challenges and Solutions Through the Lens of Memory Utilization** — 2026. Score=6.59, Citations=38. URL: https://doi.org/10.48550/arxiv.2505.16348 — **Level unassigned**
+21. **Context as a Tool: Context Management for Long-Horizon SWE-Agents** — 2025. Score=6.58, Citations=47. URL: https://doi.org/10.48550/arxiv.2512.22087 — **Level unassigned**
+22. **Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions** — 2026. Score=6.58, Citations=37. URL: https://doi.org/10.48550/arxiv.2602.22680 — **Level unassigned**
+23. **Task-agnostic Prompt Compression with Context-aware Sentence Embedding and Reward-guided Task Descriptor** — 2025. Score=6.58, Citations=2. URL: https://doi.org/10.48550/arxiv.2502.13374 — **Level unassigned**
+24. **WorldKV: Efficient World Memory with World Retrieval and Compression** — 2026. Score=6.57, Citations=36. URL: https://doi.org/10.48550/arxiv.2605.22718 — **Level unassigned**
+25. **Prime Agent: A Self-Improving RLM Harness** — 2026. Score=6.57, Citations=36. URL: https://doi.org/10.48550/arxiv.2608.23552 — **Level unassigned**
+26. **Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving** — 2026. Score=6.54, Citations=34. URL: https://doi.org/10.48550/arxiv.2603.18897 — **Level unassigned**
+27. **Efficient Autoregressive Video Diffusion with Dummy Head** — 2026. Score=6.53, Citations=33. URL: https://doi.org/10.48550/arxiv.2601.20499 — **Level unassigned**
+
 ## 2026-12-02 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (26 papers)
 

@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 03, 2026** — 30 newly surfaced papers](#december-03-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
 - [**November 30, 2026** — 28 newly surfaced papers](#november-30-2026-scout-addendum-28-newly-surfaced-papers)
@@ -28,6 +29,98 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 03, 2026 scout addendum: 30 newly surfaced papers
+
+1. **Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.13379)
+   - 41 citations | Layer 2 (Behavioral-Level)
+
+2. **Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.01990)
+   - 320 citations | Layer 2 (Behavioral-Level)
+
+3. **MemGym: a Long-Horizon Memory Environment for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.20833)
+   - 15 citations | Layer 2 (Behavioral-Level)
+
+4. **FinDeepForecast : A Live Multi-Agent System for Benchmarking Deep Research Agents in Financial Forecasting** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.634)
+   - 15 citations | Layer 2 (Behavioral-Level)
+
+5. **Governing Machine Agency A Governance Discipline and Operating Model for Autonomous, Multi-Agent, and Decision-Taking AI Systems in Regulated Enterprises** (2026) — [DOI](https://doi.org/10.2139/ssrn.7052199)
+   - 0 citations | Layer unassigned
+
+6. **The Paradigm Shift in Automated Evaluation: From Static LLM Judgments to Autonomous Agentic Arbiters** (2026) — [DOI](https://doi.org/10.5281/zenodo.22994056)
+   - 0 citations | Layer 0 (Spec-Level)
+
+7. **Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.243)
+   - 304 citations | Layer 2 (Behavioral-Level)
+
+8. **LLaMA: Open and Efficient Foundation Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2302.13971)
+   - 30285 citations | Layer 2 (Behavioral-Level)
+
+9. **Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.03691)
+   - 14 citations | Layer 1 (Runtime-Level)
+
+10. **AgentArk: Distilling Multi-Agent Intelligence into a Single LLM Agent** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.03955)
+   - 14 citations | Layer unassigned
+
+11. **The Causal Impact of Tool Affordance on Safety Alignment in LLM Agents** (2026) — [DOI](https://doi.org/10.1109/icecet65726.2026.11632769)
+   - 14 citations | Layer 2 (Behavioral-Level)
+
+12. **The Alpha Illusion: Reported Alpha from LLM Trading Agents Should Not Be Treated as Deployment Evidence** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.16895)
+   - 14 citations | Layer 1 (Runtime-Level)
+
+13. **A Survey of Reinforcement Learning for Large Reasoning Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.08827)
+   - 285 citations | Layer 2 (Behavioral-Level)
+
+14. **LLM-as-a-Judge in Healthcare: A Scoping Analysis of Applications, Methods, and Human Alignment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.25273)
+   - 13 citations | Layer 0 (Spec-Level)
+
+15. **CodeTaste: Can LLMs Generate Human-Level Code Refactorings?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.04177)
+   - 13 citations | Layer 2 (Behavioral-Level)
+
+16. **Large language models for agentic NetOps and AIOps: Architectures, evaluation, and safety** (2026) — [DOI](https://doi.org/10.1016/j.cosrev.2026.101075)
+   - 13 citations | Layer 1 (Runtime-Level)
+
+17. **When Agents Fail: A Comprehensive Study of Bugs in LLM Agents with Automated Labeling** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.15232)
+   - 13 citations | Layer unassigned
+
+18. **DiscoveryBench: Towards Data-Driven Discovery with Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2407.01725)
+   - 263 citations | Layer 2 (Behavioral-Level)
+
+19. **Towards a Science of Scaling Agent Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.08296)
+   - 261 citations | Layer 2 (Behavioral-Level)
+
+20. **DSCodeBench: A Realistic Benchmark for Data Science Code Generation** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i38.40540)
+   - 12 citations | Layer 2 (Behavioral-Level)
+
+21. **Evaluating Memory Structure in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.11243)
+   - 12 citations | Layer 2 (Behavioral-Level)
+
+22. **Safety Testing LLM Agents at Scale: From Risk Discovery to Evidence-Grounded Verification** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.01793)
+   - 12 citations | Layer 1 (Runtime-Level)
+
+23. **Crayotter: Traceable Multi-Agent Workflows for Long-Form Video Editing** (2026) — [DOI](https://doi.org/10.18653/2026.aacl-demo.1)
+   - 12 citations | Layer 1 (Runtime-Level)
+
+24. **GeoAgentbench: a dynamic execution benchmark for tool-augmented agents in spatial analysis** (2026) — [DOI](https://doi.org/10.1080/10095020.2026.2736957)
+   - 11 citations | Layer 1 (Runtime-Level)
+
+25. **StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety–Utility Balancing** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.1073)
+   - 11 citations | Layer 1 (Runtime-Level)
+
+26. **Why Your Deep Research Agent Fails? On Hallucination Evaluation in Full Research Trajectory** (2026) — [DOI](https://doi.org/10.18653/2026.groundlm-1.73)
+   - 11 citations | Layer 2 (Behavioral-Level)
+
+27. **Towards Retrieving Interaction Spaces for Agentic Search** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.06880)
+   - 11 citations | Layer unassigned
+
+28. **CogToM: A Comprehensive Theory of Mind Benchmark inspired by Human Cognition for Large Language Models** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1448)
+   - 11 citations | Layer 2 (Behavioral-Level)
+
+29. **LLM-Based Intelligent Agents for Cybersecurity: A Tutorial and Survey of Automated Vulnerability Discovery** (2026) — [DOI](https://doi.org/10.1109/access.2026.3707573)
+   - 11 citations | Layer 2 (Behavioral-Level)
+
+30. **LongWriter: Unleashing 10,000+ Word Generation from Long Context LLMs** (2025) — [DOI](https://doi.org/10.48550/arxiv.2408.07055)
+   - 228 citations | Layer 2 (Behavioral-Level)
 
 ### December 02, 2026 scout addendum: 28 newly surfaced papers
 

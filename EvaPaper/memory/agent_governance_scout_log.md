@@ -12,6 +12,42 @@
 
 
 
+
+## 2026-12-03 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261203)
+1. **Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents** — 2026. Score=6.62, Citations=41. URL: https://doi.org/10.48550/arxiv.2602.13379 — **Layer 2 (Behavioral-Level)**
+2. **Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems** — 2025. Score=6.21, Citations=320. URL: https://doi.org/10.48550/arxiv.2504.01990 — **Layer 2 (Behavioral-Level)**
+3. **MemGym: a Long-Horizon Memory Environment for LLM Agents** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.48550/arxiv.2605.20833 — **Layer 2 (Behavioral-Level)**
+4. **FinDeepForecast : A Live Multi-Agent System for Benchmarking Deep Research Agents in Financial Forecasting** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.18653/2026.emnlp-main.634 — **Layer 2 (Behavioral-Level)**
+5. **Governing Machine Agency A Governance Discipline and Operating Model for Autonomous, Multi-Agent, and Decision-Taking AI Systems in Regulated Enterprises** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.2139/ssrn.7052199 — **Layer unassigned**
+6. **The Paradigm Shift in Automated Evaluation: From Static LLM Judgments to Autonomous Agentic Arbiters** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.5281/zenodo.22994056 — **Layer 0 (Spec-Level)**
+7. **Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation** — 2025. Score=6.18, Citations=304. URL: https://doi.org/10.18653/v1/2025.naacl-long.243 — **Layer 2 (Behavioral-Level)**
+8. **LLaMA: Open and Efficient Foundation Language Models** — 2023. Score=6.18, Citations=30285. URL: https://doi.org/10.48550/arxiv.2302.13971 — **Layer 2 (Behavioral-Level)**
+9. **Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.48550/arxiv.2607.03691 — **Layer 1 (Runtime-Level)**
+10. **AgentArk: Distilling Multi-Agent Intelligence into a Single LLM Agent** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.48550/arxiv.2602.03955 — **Layer unassigned**
+11. **The Causal Impact of Tool Affordance on Safety Alignment in LLM Agents** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.1109/icecet65726.2026.11632769 — **Layer 2 (Behavioral-Level)**
+12. **The Alpha Illusion: Reported Alpha from LLM Trading Agents Should Not Be Treated as Deployment Evidence** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.48550/arxiv.2605.16895 — **Layer 1 (Runtime-Level)**
+13. **A Survey of Reinforcement Learning for Large Reasoning Models** — 2025. Score=6.16, Citations=285. URL: https://doi.org/10.48550/arxiv.2509.08827 — **Layer 2 (Behavioral-Level)**
+14. **LLM-as-a-Judge in Healthcare: A Scoping Analysis of Applications, Methods, and Human Alignment** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2605.25273 — **Layer 0 (Spec-Level)**
+15. **CodeTaste: Can LLMs Generate Human-Level Code Refactorings?** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2603.04177 — **Layer 2 (Behavioral-Level)**
+16. **Large language models for agentic NetOps and AIOps: Architectures, evaluation, and safety** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.1016/j.cosrev.2026.101075 — **Layer 1 (Runtime-Level)**
+17. **When Agents Fail: A Comprehensive Study of Bugs in LLM Agents with Automated Labeling** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2601.15232 — **Layer unassigned**
+18. **DiscoveryBench: Towards Data-Driven Discovery with Large Language Models** — 2025. Score=6.12, Citations=263. URL: https://doi.org/10.48550/arxiv.2407.01725 — **Layer 2 (Behavioral-Level)**
+19. **Towards a Science of Scaling Agent Systems** — 2025. Score=6.12, Citations=261. URL: https://doi.org/10.48550/arxiv.2512.08296 — **Layer 2 (Behavioral-Level)**
+20. **DSCodeBench: A Realistic Benchmark for Data Science Code Generation** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.1609/aaai.v40i38.40540 — **Layer 2 (Behavioral-Level)**
+21. **Evaluating Memory Structure in LLM Agents** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.48550/arxiv.2602.11243 — **Layer 2 (Behavioral-Level)**
+22. **Safety Testing LLM Agents at Scale: From Risk Discovery to Evidence-Grounded Verification** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.48550/arxiv.2607.01793 — **Layer 1 (Runtime-Level)**
+23. **Crayotter: Traceable Multi-Agent Workflows for Long-Form Video Editing** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.18653/2026.aacl-demo.1 — **Layer 1 (Runtime-Level)**
+24. **GeoAgentbench: a dynamic execution benchmark for tool-augmented agents in spatial analysis** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.1080/10095020.2026.2736957 — **Layer 1 (Runtime-Level)**
+25. **StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety–Utility Balancing** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.18653/2026.emnlp-main.1073 — **Layer 1 (Runtime-Level)**
+26. **Why Your Deep Research Agent Fails? On Hallucination Evaluation in Full Research Trajectory** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.18653/2026.groundlm-1.73 — **Layer 2 (Behavioral-Level)**
+27. **Towards Retrieving Interaction Spaces for Agentic Search** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.48550/arxiv.2606.06880 — **Layer unassigned**
+28. **CogToM: A Comprehensive Theory of Mind Benchmark inspired by Human Cognition for Large Language Models** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.18653/v1/2026.acl-long.1448 — **Layer 2 (Behavioral-Level)**
+29. **LLM-Based Intelligent Agents for Cybersecurity: A Tutorial and Survey of Automated Vulnerability Discovery** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.1109/access.2026.3707573 — **Layer 2 (Behavioral-Level)**
+30. **LongWriter: Unleashing 10,000+ Word Generation from Long Context LLMs** — 2025. Score=6.06, Citations=228. URL: https://doi.org/10.48550/arxiv.2408.07055 — **Layer 2 (Behavioral-Level)**
+
 ## 2026-12-02 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

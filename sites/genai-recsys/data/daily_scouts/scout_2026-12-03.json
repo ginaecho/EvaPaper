@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-03T05:25:30.036742",
+  "topics_searched": 10,
+  "total_seeds": 50,
+  "total_candidates_raw": 851,
+  "total_candidates_unique": 844,
+  "errors": [],
+  "top_papers": [
+    {
+      "paper_id": "W7154834653",
+      "title": "Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3809632",
+      "abstract": "Generative recommendation is emerging as a transformative paradigm by directly generating recommended items, rather than relying on matching. Building such a system typically involves two key components: (1) optimizing the tokenizer to derive suitable item identifiers, and (2) training the recommender based on those identifiers. Existing approaches often treat these components separately—either sequentially or in alternation—overlooking their interdependence. This separation can lead to misalignment: the tokenizer is trained without direct guidance from the recommendation objective, potentially yielding suboptimal identifiers that degrade recommendation performance. To address this, we propose BLOGER, a Bi-Level Optimization for GEnerative Recommendation framework, which explicitly models the interdependence between the tokenizer and the recommender in a unified optimization process. The lower level trains the recommender using tokenized sequences, while the upper level optimizes the tokenizer based on both the tokenization loss and recommendation loss. We adopt a meta-learning approach to solve this bi-level optimization efficiently, and introduce gradient surgery to mitigate gradient conflicts in the upper-level updates, thereby ensuring that item identifiers are both informative and recommendation-aligned. Extensive experiments on multiple real-world datasets demonstrate that BLOGER consistently outperforms state-of-the-art generative recommendation methods while maintaining practical efficiency with no significant additional computational overhead, effectively bridging the gap between item tokenization and autoregressive generation. We release our code at https://github.com/Ten-Mao/BLOGER.",
+      "citation_count": 18,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417088984"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.279
+    },
+    {
+      "paper_id": "W4409643680",
+      "title": "Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3731446",
+      "abstract": "Recommender models capture ever-changing user preferences by training with in-domain user behavior data. These models are typically lightweight, facilitating real-time and large-scale online services. However, these models often falter when tasked with providing more sophisticated functionalities, such as offering explanations or engaging in conversations. Recently, large language models (LLMs) have emerged as a significant advancement towards artificial general intelligence, demonstrating impressive capabilities in instruction comprehension, reasoning, and human interaction. Unfortunately, LLMs lack the understanding of domain-specific item catalogs and behavioral patterns, especially in areas that deviate from general world knowledge, such as online e-commerce. This limitation makes them unsuitable to function as recommender models directly. In this article, we bridge the gap between recommender models and LLMs, combining their respective strengths to create an interactive recommender system. We present an efficient framework, termed as InteRecAgent, which utilizes LLMs as the brain and recommender models as instrumental tools. We first outline a minimal set of essential tools required to transform LLMs into InteRecAgent. To overcome specific challenges associated with LLM-based agents for recommender systems, we enhance three core components, covering memory mechanism, task planning, and tool learning abilities. The InteRecAgent empowers traditional recommender systems, like ID-based matrix factorization models, to evolve into versatile and interactive systems with a natural language interface through the integration of LLMs. Experimental results derived from three public datasets demonstrate that the InteRecAgent delivers strong performance as a conversational recommender system, surpassing general LLMs such as GPT-4.",
+      "citation_count": 377,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4416034626"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "AI in Service Interactions"
+      ],
+      "score": 6.277
+    },
+    {
+      "paper_id": "W4415317037",
+      "title": "Are LLMs Reliable Rankers? Rank Manipulation via Two-Stage Token Optimization",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.413",
+      "abstract": "Large language models (LLMs) are increasingly used as rerankers in information retrieval, yet their ranking behavior can be steered by small, natural-sounding prompts. To expose this vulnerability, we present **R**ank **A**nything **F**irst (RAF), a two-stage token optimization method that crafts concise textual perturbations to consistently promote a target item in LLM-generated rankings while remaining hard to detect. Stage 1 uses Greedy Coordinate Gradient to shortlist candidate tokens at the current position by combining the gradient of the rank-target with a readability score; Stage 2 evaluates those candidates under exact ranking and readability losses using an entropy-based dynamic weighting scheme, and selects a token via temperature-controlled sampling. RAF generates ranking-promoting prompts token-by-token, guided by dual objectives: maximizing ranking effectiveness and preserving linguistic naturalness. Experiments across multiple LLMs show that RAF significantly boosts the rank of target items using naturalistic language, with greater robustness than existing methods in both promoting target items and maintaining naturalness. These findings underscore a critical security implication: LLM-based reranking is inherently susceptible to adversarial manipulation, raising new challenges for the trustworthiness and robustness of modern retrieval systems. Our code is available at: https://github.com/glad-lab/RAF.",
+      "citation_count": 17,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416034626"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.255
+    },
+    {
+      "paper_id": "W7171652698",
+      "title": "LLM-as-a-Judge for Evaluating System Responses in Conversational Music Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3773078.3831800",
+      "abstract": "Conversational Recommendation Systems (CRS) aim to achieve two primary objectives: recommending relevant items and generating natural language responses. While recommendation accuracy is effectively measured by established ranking metrics, the evaluation of response generation poses a more fundamental challenge. Although human evaluation remains the gold standard, its cost and scalability constraints have motivated the adoption of LLM-as-a-judge as a promising proxy, whose alignment with human judgment in the context of CRS remains an open question. In this paper, we present the first user study to empirically assess the reliability of LLM-as-a-judge for evaluating CRS responses. We sample 20 multi-turn music recommendation sessions and generate candidate system responses using four instruction-tuned LLMs, inducing variance in response quality across model scales. We collect n = 400 ratings from 20 domain-expert annotators, who evaluate each response across two dimensions: Personalization Quality and Explanation Quality. Through bootstrapped correlation analysis, we find that LLM-based judges exhibit moderate positive alignment with human assessments and outperform all reference-based baselines. Furthermore, we analyze how judge performance varies according to model scale and conditioning information, providing practical guidance for deploying LLM-as-a-judge. 1",
+      "citation_count": 17,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4407764961"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.255
+    },
+    {
+      "paper_id": "W4416373925",
+      "title": "Zephyrus: An Agentic Framework for Weather Science",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2510.04017",
+      "abstract": "Foundation models for weather science are pre-trained on vast amounts of structured numerical data and outperform traditional weather forecasting systems. However, these models lack language-based reasoning capabilities, limiting their utility in interactive scientific workflows. Large language models (LLMs) excel at understanding and generating text but cannot reason about high-dimensional meteorological datasets. We bridge this gap by building the first agentic framework for weather science. Our framework includes a Python code-based environment for agents (ZephyrusWorld) to interact with weather data, featuring tools including a WeatherBench 2 dataset indexer, geolocator for geocoding from natural language, weather forecasting, climate simulation capabilities, and a climatology module for querying precomputed climatological statistics (e.g., means, extremes, and quantiles) across multiple timescales. We design Zephyrus, a multi-turn LLM-based weather agent that iteratively analyzes weather datasets, observes results, and refines its approach through conversational feedback loops. We accompany the agent with a new benchmark, ZephyrusBench, with a scalable data generation pipeline that constructs diverse question-answer pairs across weather-related tasks, from basic lookups to advanced forecasting, extreme event detection, and counterfactual reasoning. Experiments on this benchmark demonstrate the strong performance of Zephyrus agents over text-only baselines, outperforming them by up to 44 percentage points in correctness. However, the hard tasks are still difficult even with frontier LLMs, highlighting the challenging nature of our benchmark and suggesting room for future development. Our codebase and benchmark are available at https://github.com/Rose-STL-Lab/Zephyrus.",
+      "citation_count": 17,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4407764961"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Meteorological Phenomena and Simulations",
+        "Topic Modeling"
+      ],
+      "score": 6.255
+    },
+    {
+      "paper_id": "W4415198489",
+      "title": "A Survey on Large Language Models in Multimodal Recommender Systems",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2505.09777",
+      "abstract": "Multimodal recommender systems (MRS) integrate heterogeneous user and item data, such as text, images, and structured information, to enhance recommendation performance. The emergence of large language models (LLMs) introduces new opportunities for MRS by enabling semantic reasoning, in-context learning, and dynamic input handling. Compared to earlier pre-trained language models (PLMs), LLMs offer greater flexibility and generalisation capabilities but also introduce challenges related to scalability and model accessibility. This survey presents a comprehensive review of recent work at the intersection of LLMs and MRS, focusing on prompting strategies, fine-tuning methods, and data adaptation techniques. We propose a novel taxonomy to characterise integration patterns, identify transferable techniques from related recommendation domains, provide an overview of evaluation metrics and datasets, and point to possible future directions. We aim to clarify the emerging role of LLMs in multimodal recommendation and support future research in this rapidly evolving field.",
+      "citation_count": 21,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4409365832",
+        "related:W4408637355"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Multimodal Machine Learning Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.242
+    },
+    {
+      "paper_id": "W4414818544",
+      "title": "TalkPlay-Tools: Conversational Music Recommendation with LLM Tool Calling",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2510.01698",
+      "abstract": "While the recent developments in large language models (LLMs) have successfully enabled generative recommenders with natural language interactions, their recommendation behavior is limited, leaving other simpler yet crucial components such as metadata or attribute filtering underutilized in the system. We propose an LLM-based music recommendation system with tool calling to serve as a unified retrieval-reranking pipeline. Our system positions an LLM as an end-to-end recommendation system that interprets user intent, plans tool invocations, and orchestrates specialized components: boolean filters (SQL), sparse retrieval (BM25), dense retrieval (embedding similarity), and generative retrieval (semantic IDs). Through tool planning, the system predicts which types of tools to use, their execution order, and the arguments needed to find music matching user preferences, supporting diverse modalities while seamlessly integrating multiple database filtering methods. We demonstrate that this unified tool-calling framework achieves competitive performance across diverse recommendation scenarios by selectively employing appropriate retrieval methods based on user queries, envisioning a new paradigm for conversational music recommendation systems.",
+      "citation_count": 21,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4407764961",
+        "cites_seed:W4407764961"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.242
+    },
+    {
+      "paper_id": "W7152668025",
+      "title": "Bringing Reasoning to Generative Recommendation Through the Lens of Cascaded Ranking",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3792980",
+      "abstract": "Generative Recommendation (GR) has become a promising end-to-end approach with high FLOPS utilization for resource-efficient recommendation. Despite the effectiveness, we show that current GR models suffer from a critical \\textbf{bias amplification} issue, where token-level bias escalates as token generation progresses, ultimately limiting the recommendation diversity and hurting the user experience. By comparing against the key factor behind the success of traditional multi-stage pipelines, we reveal two limitations in GR that can amplify the bias: homogeneous reliance on the encoded history, and fixed computational budgets that prevent deeper user preference understanding. To combat the bias amplification issue, it is crucial for GR to 1) incorporate more heterogeneous information, and 2) allocate greater computational resources at each token generation step. To this end, we propose CARE, a simple yet effective cascaded reasoning framework for debiased GR. To incorporate heterogeneous information, we introduce a progressive history encoding mechanism, which progressively incorporates increasingly fine-grained history information as the generation process advances. To allocate more computations, we propose a query-anchored reasoning mechanism, which seeks to perform a deeper understanding of historical information through parallel reasoning steps. We instantiate CARE on three GR backbones. Empirical results on four datasets show the superiority of CARE in recommendation accuracy, diversity, efficiency, and promising scalability. The codes and datasets are available at https://github.com/Linxyhaha/CARE.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4414818050"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.23
+    },
+    {
+      "paper_id": "W7140128697",
+      "title": "How Well Does Generative Recommendation Generalize?",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.19809",
+      "abstract": "A widely held hypothesis for why generative recommendation (GR) models outperform conventional item ID-based models is that they generalize better. However, there is few systematic way to verify this hypothesis beyond a superficial comparison of overall performance. To address this gap, we categorize each data instance based on the specific capability required for a correct prediction: either memorization (reusing item transition patterns observed during training) or generalization (composing known patterns to predict unseen item transitions). Extensive experiments show that GR models perform better on instances that require generalization, whereas item ID-based models perform better when memorization is more important. To explain this divergence, we shift the analysis from the item level to the token level and show that what appears to be item-level generalization often reduces to token-level memorization for GR models. Finally, we show that the two paradigms are complementary. We propose a simple memorization-aware indicator that adaptively combines them on a per-instance basis, leading to improved overall recommendation performance.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414744275"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.23
+    },
+    {
+      "paper_id": "W7214300953",
+      "title": "RecSys Challenge 2026: Conversational Music Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3773078.3841245",
+      "abstract": "The RecSys Challenge 2026 focuses on the evolving landscape of music discovery, where static recommendation lists are being replaced by dynamic, conversational interactions. As users increasingly interact with AI through natural language, there is a critical need for systems that can seamlessly integrate Natural Language Understanding (NLU) with high-precision Recommender Systems (RecSys). The challenge pushes the boundaries of how AI understands nuanced user preferences, explores musical tastes through dialogue, and provides contextually relevant track recommendations. The participants are asked to tackle the complexities of multi-turn preference elicitation, using the TalkPlayData-Challenge dataset, a large-scale conversation resource generated through an advanced agentic pipeline. The dataset features LLM-generated multi-turn dialogues paired with music metadata and user-item interaction data derived from publicly available research datasets. This challenge bridges the NLP and RecSys communities, driving innovation in interactive, personalized music information retrieval.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4407764961"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Speech and dialogue systems",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.23
+    },
+    {
+      "paper_id": "W4411119292",
+      "title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/v1/2025.naacl-long.449",
+      "abstract": "Retrieval-augmented generation (RAG) has emerged as a promising technology for addressing hallucination issues in the responses generated by large language models (LLMs). Existing studies on RAG primarily focus on applying semantic-based approaches to retrieve isolated relevant chunks, which ignore their intrinsic relationships. In this paper, we propose a novel Knowledge Graph-Guided Retrieval Augmented Generation (KG 2 RAG) framework that utilizes knowledge graphs (KGs) to provide fact-level relationships between chunks, improving the diversity and coherence of the retrieved results. Specifically, after performing a semantic-based retrieval to provide seed chunks, KG 2 RAG employs a KG-guided chunk expansion process and a KG-based chunk organization process to deliver relevant and important knowledge in well-organized paragraphs. Extensive experiments conducted on the HotpotQA dataset and its variants demonstrate the advantages of KG 2 RAG compared to existing RAG-based approaches, in terms of both response quality and retrieval quality.",
+      "citation_count": 321,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4412889887"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 6.208
+    },
+    {
+      "paper_id": "W4416050370",
+      "title": "Collab-REC: An LLM-based Agentic Framework for Balancing Recommendations in Tourism",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3837862",
+      "abstract": "We propose Collab-Rec, a multi-agent framework designed to counteract popularity bias and enhance diversity in tourism recommendations. In our setting, three LLM-based agents (Personalization, Popularity, and Sustainability) generate city suggestions from complementary perspectives. A non-LLM moderator then merges and refines these proposals through iterative constrained refinement, ensuring each agent’s viewpoint is incorporated while penalizing spurious or repeated responses. Extensive offline experiments on European city queries using LLMs from different sizes and model families demonstrate that Collab-Rec enhances diversity and overall relevance compared to a single-agent baseline, surfacing lesser-visited locales that are often overlooked. This balanced, context-aware approach better reflects a broader range of user and system-level considerations, highlighting the potential of multi-stakeholder collaboration in LLM-driven recommender systems. Code, data, and other artifacts are available here: https://github.com/ashmibanerjee/collab-rec while the prompts used are included in the appendix.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4410309468"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7152488006",
+      "title": "Token-level Collaborative Alignment for LLM-based Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3792727",
+      "abstract": "Large Language Models (LLMs) have demonstrated strong potential for generative recommendation by leveraging rich semantic knowledge. However, existing LLM-based recommender systems struggle to effectively incorporate collaborative filtering (CF) signals, due to a fundamental mismatch between item-level preference modeling in CF and token-level next-token prediction (NTP) optimization in LLMs. Prior approaches typically treat CF as contextual hints or representation bias, and resort to multi-stage training to reduce behavioral–semantic space discrepancies, leaving CF unable to explicitly regulate LLM generation. In this work, we propose Token-level Collaborative Alignment for Recommendation (TCA4Rec), a model-agnostic and plug-and-play framework that establishes an explicit optimization-level interface between CF supervision and LLM generation. TCA4Rec consists of (i) Collaborative Tokenizer, which projects raw item-level CF logits into token-level distributions aligned with the LLM token space, and (ii) Soft Label Alignment, which integrates these CF-informed distributions with one-hot supervision to optimize a soft NTP objective. This design preserves the generative nature of LLM training while enabling collaborative alignment with essential user preference of CF models. We highlight TCA4Rec is compatible with arbitrary traditional CF models and generalizes across a wide range of decoder-based LLM recommender architectures. Moreover, it provides an explicit mechanism to balance behavioral alignment and semantic fluency, yielding generative recommendations that are both accurate and controllable. Extensive experiments demonstrate that TCA4Rec consistently improves recommendation performance across a broad spectrum of CF models and LLM-based recommender systems. Our code is available at https://github.com/critical88/TCA4Rec",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4410309468"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7166871585",
+      "title": "AlignUSER: Human-Aligned LLM Agents via World Models for Recommender System Evaluation",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.747",
+      "abstract": "Evaluating recommender systems remains challenging due to the gap between offline metrics and real user behavior, as well as the scarcity of interaction data. Recent work explores large language model (LLM) agents as synthetic users, yet they typically rely on few-shot prompting, which yields a shallow understanding of the environment and limits their ability to faithfully reproduce user actions. We introduce AlignUSER, a framework that learns world-model-driven agents from human interactions. Given rollout sequences of actions and states, we formalize world modeling as a next state prediction task that helps the agent internalize the environment. To align actions with human personas, we generate counterfactual trajectories around demonstrations and prompt the LLM to compare its decisions with human choices, identify suboptimal actions, and extract lessons. The learned policy is then used to drive agent interactions with the recommender system. We evaluate AlignUSER across multiple datasets and demonstrate closer alignment with genuine humans than prior work, both at the micro and macro levels.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4412888073"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Reinforcement Learning in Robotics"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W4416966043",
+      "title": "LLM2Fx-Tools: Tool Calling For Music Post-Production",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2512.01559",
+      "abstract": "This paper introduces LLM2Fx-Tools, a multimodal tool-calling framework that generates executable sequences of audio effects (Fx-chain) for music post-production. LLM2Fx-Tools uses a large language model (LLM) to understand audio inputs, select audio effects types, determine their order, and estimate parameters, guided by chain-of-thought (CoT) planning. We also present LP-Fx, a new instruction-following dataset with structured CoT annotations and tool calls for audio effects modules. Experiments show that LLM2Fx-Tools can infer an Fx-chain and its parameters from pairs of unprocessed and processed audio, enabled by autoregressive sequence modeling, tool calling, and CoT reasoning. We further validate the system in a style transfer setting, where audio effects information is transferred from a reference source and applied to new content. Finally, LLM-as-a-judge evaluation demonstrates that our approach generates appropriate CoT reasoning and responses for music production queries. To our knowledge, this is the first work to apply LLM-based tool calling to audio effects modules, enabling interpretable and controllable music production.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4407764961"
+      ],
+      "topics": [
+        "Music and Audio Processing",
+        "Music Technology and Sound Studies",
+        "Speech Recognition and Synthesis"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7127321663",
+      "title": "COMI: Coarse-to-fine Context Compression via Marginal Information Gain",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.01719",
+      "abstract": "Large Language Models (LLMs) have demonstrated exceptional capabilities across diverse tasks. However, their deployment in long context scenarios remains hindered by computational inefficiency and information redundancy. Context compression methods address these challenges by significantly reducing input length and eliminating redundancy. We propose COMI, a coarse-to-fine adaptive context compression framework that jointly optimizes for semantic relevance and diversity under high compression rates. We introduce Marginal Information Gain (MIG), a metric defined as the relevance of a unit to the input query minus its semantic redundancy with other units, guiding the compression process to prioritize information that is both relevant and low redundant. The framework operates in two stages: (1) Coarse-Grained Group Reallocation, where the context is partitioned into groups and dynamically assigned compression rates based on inter-group MIG, ensuring compression budgets align with information value distribution; and (2) Fine-Grained Token Merging, where tokens within each group are fused via an intra-group MIG-based weighting mechanism, thereby preserving key semantics while avoiding the accumulation of redundancy. Extensive experiments across question-answering (e.g., NaturalQuestions, 2WikiMQA, HotpotQA and NarrativeQA), summarization (e.g., MultiNews) with various backbones (e.g., LLaMA-2-7B, Qwen2-7B) show that COMI outperforms existing baselines by a large margin, e.g., approximately 25-point Exact Match (EM) improvement under 32x compression constraint with Qwen2-7B on NaturalQuestions.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412877063"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7152085997",
+      "title": "LLMs Integration in Recommender Systems: A Comprehensive Survey of Frameworks, Taxonomies, and Applications",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/access.2026.3681933",
+      "abstract": "Recently, Large Language Models (LLMs) have proven to be powerful tools for tackling persistent challenges within recommendation systems. This systematic literature review (SLR) explores how LLMs are being integrated into recommender systems. By examining studies published between 2018 to 2025, this study aims to provide a comprehensive overview of existing approaches, real-world applications, and recent advances in this area. The study addresses three research questions including existing methodologies and frameworks for integrating LLMs into recommender systems, developing a comprehensive taxonomy of LLM-enhanced recommender systems, and examining domain-specific applications across a range of business contexts. Through our SLR method, we examined 55 primary studies and identified five major integration approaches: CLLM4Rec-based frameworks, knowledge graph–driven integration, LLMER-type architectures, the strategic placement of LLMs at various stages of the recommendation pipeline, and purpose-built frameworks such as LLM4Rec. To address the second research question, we introduce a taxonomy that captures cold-start mitigation approaches, integration strategies including embedding-based, prompt-based, fine-tuned, and agent-oriented methods, as well as system architectures and evaluation criteria. The third research question examines the practical impact of these systems across a range of real-world application domain. Recent studies indicate that recommendation systems powered by LLMs are reshaping sectors such as e-commerce, retail, news media, content platforms, and healthcare. In these settings, LLMs contribute to more accurate product recommendations, more personalized marketing initiatives, and stronger customer engagement. In healthcare contexts, these models assist practitioners by supporting patient data analysis and informing clinical decision-making processes. Our results indicate that recommender systems enhanced with LLMs achieve strong performance, while demonstrating an improved ability to capture semantic information and nuanced contextual relationships. This comprehensive review provides researchers and practitioners with structured insights into recent advances in recommender systems powered by LLMs.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4411030024",
+        "related:W7126716730"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.2
+    },
+    {
+      "paper_id": "W7212181719",
+      "title": "An Efficient and Effective Agentic Group Shilling Attack on Recommender Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.09551",
+      "abstract": "Recommender systems have become core infrastructure for modern online platforms, personalizing content at scale and strongly influencing what users see, click on, and purchase. However, this dependence on user interaction also exposes them to shilling attacks, where malicious actors can inject fake profiles to distort item rankings and control visibility. Existing attacks often rely on target-specific fine-tuning or fixed profile templates, making them either difficult to adapt to different victims or easier to detect. To overcome these limitations, we propose the Agentic Group Attack System (AGAS), a coordinated shilling framework where a central Coordinator directs a group of role-switching worker agents to adaptively promote a target item across different victim families. The Coordinator dynamically adjusts the strategy when progress stalls or suppression signals increase, while workers pursue a shared objective and switch between active and inactive roles to avoid repetitive patterns. Under the same attack budgets and evaluation protocols, AGAS consistently surpasses strong baselines in target promotion while better preserving benign recommendation quality, weakening representative detectors, and achieving higher efficiency than prior attacks. These findings also emphasize that defending recommender systems may require mechanisms that can handle adaptive shilling campaigns, not just isolated fake-profile injections. Our code is available at https://github.com/phkhanhtrinh23/AGAS.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7129095565",
+        "cites_seed:W7129095565"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Spam and Phishing Detection",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "score": 6.2
+    },
+    {
+      "paper_id": "W7160644166",
+      "title": "Improving Question Recommendation Through Oracle Recommendation Imitation",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-981-92-0363-5_12",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7118020489",
+        "cites_seed:W7118020489"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Intelligent Tutoring Systems and Adaptive Learning",
+        "Online Learning and Analytics"
+      ],
+      "score": 6.2
+    },
+    {
+      "paper_id": "W7223467972",
+      "title": "Multimodal knowledge graph-based retrieval-augmented generation for multimodal sequential recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s12293-026-00534-1",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4409365832",
+        "related:W4413051937"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Multimodal Machine Learning Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.2
+    },
+    {
+      "paper_id": "W7220678228",
+      "title": "MATE: Adaptive Long- and Short-Term User Memory for LLM-Based Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.06050",
+      "abstract": "Large language model (LLM)-enhanced recommender systems leverage rich item semantics to support personalized recommendation. However, semantic representations alone do not determine which historical behaviors reflect persistent preferences and which mainly indicate recent interests, leaving an important aspect of user understanding unresolved. Recent advances in LLM inference show that newly available information can be used to refine the internal state during inference, thereby improving subsequent predictions. Inspired by this principle, we propose MATE (Memory Adaptation with Temporal Evidence), an adaptive user modeling framework for LLM-enhanced sequential recommendation. MATE first evaluates each newly observed interaction from two temporal perspectives: whether it is repeatedly supported by historical behaviors and whether it is consistent with recent interactions. The resulting temporal evidence controls the updates of two user-specific memories, where the long-term memory conservatively preserves persistent preferences while the short-term memory rapidly adapts to recent interests. For each recommendation, a recent-context representation dynamically determines how strongly the two memories contribute to the current user representation. During offline training, next-item prediction is jointly optimized with temporal supervision, while during online adaptation, the shared model remains fixed and only the two user memories are updated from newly observed interactions. Experiments on MovieLens-10M, Amazon Luxury Beauty, and KuaiRec show that MATE improves mean NDCG@10 over the strongest external baseline by 7.0--13.2%. Further analyses support its ability to adapt to recent interests while retaining useful information about recurring earlier preferences.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415935814",
+        "related:W4416243708"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.2
+    },
+    {
+      "paper_id": "W4400909953",
+      "title": "Adapting Large Language Models by Integrating Collaborative Semantics for Recommendation",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/icde60146.2024.00118",
+      "abstract": "Recently, large language models (LLMs) have shown great potential in recommender systems, either improving existing recommendation models or serving as the backbone. However, there exists a large semantic gap between LLMs and recommender systems, since items to be recommended are often indexed by discrete identifiers (item ID) out of the LLM's vocabulary. In essence, LLMs capture language semantics while recommender systems imply collaborative semantics, making it difficult to sufficiently leverage the model capacity of LLMs for recommendation. To address this challenge, in this paper, we propose a new LLM-based recommendation model called LC-Rec, which can better integrate language and collaborative semantics for recommender systems. Our approach can directly generate items from the entire item set for recommendation, without relying on candidate items. Specifically, we make two major contributions in our approach. For item indexing, we design a learning-based vector quantization method with uniform semantic mapping, which can assign meaningful and non-conflicting IDs (called item indices) for items. For alignment tuning, we propose a series of specially designed tuning tasks to enhance the integration of collaborative semantics in LLMs. Our fine-tuning tasks enforce LLMs to deeply integrate language and collaborative semantics (characterized by the learned item indices), so as to achieve an effective adaptation to recommender systems. Extensive experiments demonstrate the effectiveness of our method, showing that our approach can outperform a number of competitive baselines including traditional recommenders and existing LLM-based recommenders. Our code is available at https://github.com/RUCAIBox/LC-Rec/.",
+      "citation_count": 621,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7214383090",
+        "references:W7214275318"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.194
+    },
+    {
+      "paper_id": "W4322718191",
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2302.13971",
+      "abstract": "We introduce LLaMA, a collection of foundation language models ranging from 7B to 65B parameters. We train our models on trillions of tokens, and show that it is possible to train state-of-the-art models using publicly available datasets exclusively, without resorting to proprietary and inaccessible datasets. In particular, LLaMA-13B outperforms GPT-3 (175B) on most benchmarks, and LLaMA-65B is competitive with the best models, Chinchilla-70B and PaLM-540B. We release all our models to the research community.",
+      "citation_count": 30285,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4412376956"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 6.181
+    },
+    {
+      "paper_id": "W7130572380",
+      "title": "Why Thinking Hurts: Diagnosing and Rectifying Linguistic Inertia in Large Language Models for Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.emnlp-main.2424",
+      "abstract": "Chain-of-Thought (CoT) reasoning is widely used to improve LLM performance, and recent foundation recommender models adopt it by generating textual reasoning before predicting target items represented by Semantic IDs (SIDs). However, we observe that enabling thinking mode in models such as OpenOneRec can degrade recommendation quality by up to 25%. We investigate this failure and identify Linguistic Inertia : when a textual CoT segment is inserted before SID generation, the model relies more on natural-language context and less on historical SID evidence. Further analyses show that this effect is amplified by reduced access to historical information and longer CoT lengths. To mitigate it, we propose Linguistic-Inertia-Calibrated Decoding (LICD), a training-free framework that combines Reasoning-Chain Compression and Bias-Subtracted Contrastive Inference . Experiments on three large-scale benchmarks show that LICD consistently outperforms both no-thinking and original-thinking baselines. Our code is available at https://github.com/USTC-StarTeam/LICD.",
+      "citation_count": 14,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4411235358"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.176
+    },
+    {
+      "paper_id": "W4385825689",
+      "title": "A Large Language Model Enhanced Conversational Recommender System",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2308.06212",
+      "abstract": "Conversational recommender systems (CRSs) aim to recommend high-quality items to users through a dialogue interface. It usually contains multiple sub-tasks, such as user preference elicitation, recommendation, explanation, and item information search. To develop effective CRSs, there are some challenges: 1) how to properly manage sub-tasks; 2) how to effectively solve different sub-tasks; and 3) how to correctly generate responses that interact with users. Recently, Large Language Models (LLMs) have exhibited an unprecedented ability to reason and generate, presenting a new opportunity to develop more powerful CRSs. In this work, we propose a new LLM-based CRS, referred to as LLMCRS, to address the above challenges. For sub-task management, we leverage the reasoning ability of LLM to effectively manage sub-task. For sub-task solving, we collaborate LLM with expert models of different sub-tasks to achieve the enhanced performance. For response generation, we utilize the generation ability of LLM as a language interface to better interact with users. Specifically, LLMCRS divides the workflow into four stages: sub-task detection, model matching, sub-task execution, and response generation. LLMCRS also designs schema-based instruction, demonstration-based instruction, dynamic sub-task and model matching, and summary-based generation to instruct LLM to generate desired results in the workflow. Finally, to adapt LLM to conversational recommendations, we also propose to fine-tune LLM with reinforcement learning from CRSs performance feedback, referred to as RLPF. Experimental results on benchmark datasets show that LLMCRS with RLPF outperforms the existing methods.",
+      "citation_count": 115,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4410089187",
+        "related:W7155205106",
+        "related:W4406242249"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "AI in Service Interactions"
+      ],
+      "score": 6.164
+    },
+    {
+      "paper_id": "W7129655334",
+      "title": "Unleash the Potential of Long Semantic IDs for Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.13573",
+      "abstract": "Semantic ID-based generative recommenders face a granularity-efficiency dilemma between efficient recommendation with short IDs and expressive item modeling with long IDs. To break this dilemma, we propose ACERec, a framework that preserves the semantic richness of long IDs while keeping the recommendation process efficient. Concretely, ACERec employs an Attentive Token Merger to compress long semantic IDs into compact yet faithful latent tokens. To better capture user intent from the compressed semantics, we further introduce a dedicated Intent Token, optimized by a dual-granularity objective that combines token-level generation with item-level intent-semantic alignment. Extensive experiments on nine real-world benchmarks show that ACERec consistently outperforms state-of-the-art methods, yielding average relative improvements of 12.92% in NDCG@10 and 7.49% in Recall@10 over the strongest baselines.",
+      "citation_count": 13,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4414744275"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.146
+    },
+    {
+      "paper_id": "W7106248926",
+      "title": "Music Recommendation with Large Language Models: Challenges, Opportunities, and Evaluation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3844509",
+      "abstract": "Music Recommender Systems (MRSs) have long relied on an information retrieval framing, where progress is measured mainly through accuracy on retrieval-oriented subtasks. While effective, this reductionist paradigm struggles to address the deeper question of what makes a good recommendation. Attempts to broaden evaluation, through user studies or fairness analyses, have had limited impact. The emergence of Large Language Models (LLMs) disrupts this framework: LLMs are generative rather than ranking-based, making standard accuracy metrics questionable. They also introduce challenges such as hallucinations, knowledge cutoffs, non-determinism, and opaque training data, rendering traditional train/test protocols difficult to interpret. At the same time, LLMs create new opportunities, enabling natural language (NL) interaction and even allowing models to act as evaluators. This work argues that the shift toward LLM-driven MRSs requires rethinking evaluation. We first review how LLMs have impacted user modeling, item modeling, and NL-based recommendation in music. We then analyze evaluation practices from NLP, highlighting methodologies and open challenges relevant to MRSs. Finally, we synthesize insights, focusing on how LLM prompting applies to MRSs, to outline a structured set of success and risk dimensions. Our goal is to provide the MRSs community with an updated, pedagogical, and cross-disciplinary perspective on evaluation.",
+      "citation_count": 13,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4411235358"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.146
+    },
+    {
+      "paper_id": "W7166808295",
+      "title": "Read As Human: Compressing Context via Parallelizable Close Reading and Skimming",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1309",
+      "abstract": "Large Language Models (LLMs) demonstrate exceptional capability across diverse tasks. However, their deployment in long-context scenarios is hindered by two challenges: computational inefficiency and redundant information. We propose RAM (Read As HuMan), a context compression framework that adopts an adaptive hybrid reading strategy, to address these challenges. Inspired by human reading behavior (i.e., close reading important content while skimming less relevant content), RAM partitions the context into segments and encodes them with the input query in parallel. High-relevance segments are fully retained (close reading), while low-relevance ones are query-guided compressed into compact summary vectors (skimming). Both explicit textual segments and implicit summary vectors are concatenated and fed into decoder to achieve both superior performance and natural language format interpretability. To refine the decision boundary between close reading and skimming, we further introduce a contrastive learning objective based on positive and negative query–segment pairs. Experiments demonstrate that RAM outperforms existing baselines on multiple question answering and summarization benchmarks across two backbones, while delivering up to a 12x end-to-end speedup on long inputs (average length 16K; maximum length 32K).",
+      "citation_count": 13,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412877063"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.146
+    },
+    {
+      "paper_id": "W7236533756",
+      "title": "PerFit: Exploring Personalization Shifts in Representation Space of LLMs",
+      "year": 2026,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a1ac10ea9d98178a389c7fbb3575567-Abstract-Conference.html",
+      "abstract": "Personalization has become a pivotal field of study in contemporary intelligent systems. While large language models (LLMs) excel at general knowledge tasks, they often struggle with personalization, i.e., adapting their outputs to individual user expectations. Existing approaches that steer LLM behavior to meet users’ implicit preferences and behavior patterns, primarily relying on tune-free methods (e.g., RAG, PAG) or parameter fine-tuning methods (e.g., LoRA), face challenges in effectively balancing effectiveness and efficiency. Moreover, the mechanisms underlying personalized preferences remain underexplored. To address these challenges, we first uncover key patterns of user-specific information embedded in the representation space. Specifically, we find that (1) personalized information lies within a low-rank subspace represented by vectors, and (2) these vectors demonstrate both a collective shift shared across users and a personalized shift unique to each individual user. Building on these insights, we introduce PerFit, a novel two-stage solution that directly fine-tunes interventions in the hidden representation space by addressing both collective and user-specific shifts, thereby achieving precise steering of LLM with minimal parameter overhead. Experimental results demonstrate that \\perfit delivers strong performance across six datasets while \\cutting the number of parameters by an average of 92.3% compared to the state-of-the-art method.",
+      "citation_count": 13,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416036679"
+      ],
+      "topics": [
+        "Domain Adaptation and Few-Shot Learning",
+        "Topic Modeling",
+        "Recommender Systems and Techniques"
+      ],
+      "score": 6.146
+    },
+    {
+      "paper_id": "W7161145850",
+      "title": "MLPs are Efficient Distilled Generative Recommenders",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.12617",
+      "abstract": "Generative recommendation models employing Semantic IDs (SIDs) exhibit strong potential, yet their practical deployment is bottlenecked by the high inference latency of beam-expanded autoregressive decoding. In this work, we identify that standard attention-heavy Transformer decoders represent a structural overkill for this task: the hierarchical nature of SIDs makes prediction difficulty drops sharply after the first token, rendering repeated attention computations highly redundant. Driven by this insight, we propose SID-MLP, a lightweight MLP-centric distillation framework that fundamentally simplifies the decoding paradigm for GR. Instead of executing complex, step-by-step attention mechanisms, our approach captures the global user context in a single operation, decoupled from sequential token prediction. We then distill the heavy autoregressive teacher into position-specific MLP heads, eliminating the dense attention overhead while preserving prefix and context dependencies. Extensive experiments demonstrate that SID-MLP matches the accuracy of teacher models while accelerating inference by 8.74x. Crucially, this distillation strategy can serve as a plug-and-play accelerator for different backbones and tokenizer settings. Furthermore, we introduce SID-MLP++, extending our distillation framework to replace the Transformer encoder, unlocking further latency reductions. Ultimately, our work reveals that decoder-side MLPs distillation is an effective acceleration path for structured SID recommendation, while full encoder replacement offers an additional speed--accuracy trade-off.",
+      "citation_count": 12,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414744275"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.114
+    }
+  ]
+}

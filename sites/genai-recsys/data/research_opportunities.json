@@ -1,79 +1,84 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 122,
-    "academic_paper_count": 111,
-    "scope_note": "Automated review of the 104 in-scope entries among 122 deduplicated dashboard entries through the 2026-12-02 scout (18 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 96 entries. 111 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 2,
-    "latest_scout": "2026-12-02",
-    "graph_nodes": 122,
-    "graph_edges": 274,
-    "corpus_fingerprint": "bc61aa24022950231ab757da2baf40f569aee4e90aedda1e44d8b8482f8bd937"
+    "source_record_count": 151,
+    "academic_paper_count": 139,
+    "scope_note": "Automated review of the 126 in-scope entries among 151 deduplicated dashboard entries through the 2026-12-03 scout (25 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 117 entries. 139 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 3,
+    "latest_scout": "2026-12-03",
+    "graph_nodes": 151,
+    "graph_edges": 348,
+    "corpus_fingerprint": "9b85f799eddae63e72f776b3d1c2cf2f34293e38b5e147e13453e576d773ab08"
   },
-  "summary": "This 122-entry index (104 in scope) is still mostly about generative recommendation, which has 40 entries, and the evidence is mostly offline: 77 entries are tagged offline, against 16 online A/B tests and 11 production deployments. Duplicate PinRec and URM entries inflate those counts. The 2026-12-02 batch adds more offline critiques and redesigns of semantic IDs, three entries reporting reward hacking or reward inflation in reasoning recommenders, and a group of memory-based personalization papers next to a real-dialogue benchmark whose results are weak. None of the 21 conversational entries is tagged at layer 2 or 3, so testing offline claims against real users and deployed systems is still the main opportunity.",
+  "summary": "The index now has 151 entries, 126 of them in scope. Most are offline studies of generative recommendation: 48 entries carry that topic, and 95 entries are tagged offline, against 16 online A/B tests and 11 production deployments. The duplicate PinRec and URM entries inflate those deployment counts. The 2026-12-03 batch adds more offline evidence against current methods: chain-of-thought reasoning can cut recommendation quality by up to 25%, generative recommenders amplify bias, and what looks like generalization reduces to token-level memorization. It also adds the first human-alignment study of LLM judges and an LLM-agent shilling attack. Still none of the 25 conversational entries reports an online or production result.",
   "opportunities": [
     {
       "rank": 1,
-      "title": "Do the offline weaknesses of semantic IDs (scaling saturation, decoding loss, limits on expressiveness) also appear in industrial generative retrieval?",
+      "title": "Do the offline weaknesses of semantic IDs (scaling saturation, decoding loss, token-level memorization) also appear in industrial generative retrieval?",
       "gap_type": "translation_gap",
       "priority_score": 88,
       "confidence": "medium",
-      "scope": "Run the published semantic-ID diagnostics on production catalogs: neighbour recovery, target survival through beam search, and collaborative-filtering patterns the model cannot express. Then test the proposed fixes online at equal latency: latent tokens, diffusion decoding, coarse-to-fine tokenization and item-supported decoding.",
-      "why_missing": "The critiques and redesigns are evaluated on public benchmarks. Deployed semantic-ID systems report end-to-end lifts without these diagnostics.",
+      "scope": "Run the published semantic-ID diagnostics on production catalogs: neighbour recovery, target survival through beam search, the split between memorization and generalization, and patterns the model cannot express. Then test the proposed fixes online at equal latency, including latent tokens, compressed long IDs, joint tokenizer training and MLP distillation.",
+      "why_missing": "The critiques and redesigns are evaluated on public benchmarks. The deployed semantic-ID systems in the index (PLUM, NEZHA, PinRec) report end-to-end lifts without these diagnostics.",
       "evidence": [
         {
-          "observation": "The newest entry proves that tree-structured autoregressive decoding over semantic IDs cannot express simple collaborative-filtering patterns. Its fix, Latte, is tested offline only and reports +3.45% NDCG@10.",
+          "observation": "Latte shows theoretically that tree-structured autoregressive decoding over semantic IDs cannot express simple collaborative-filtering patterns. Its fix is evaluated offline only (+3.45% NDCG@10).",
           "source": "https://doi.org/10.48550/arxiv.2605.06331"
+        },
+        {
+          "observation": "New on 2026-12-03 and offline: generative recommenders' apparent item-level generalization often reduces to token-level memorization.",
+          "source": "https://doi.org/10.48550/arxiv.2603.19809"
         },
         {
           "observation": "Semantic-ID neighbourhoods recover only 32.2% of the encoder's ten nearest neighbours, and TIGER keeps 29.9% of plausible targets after semantic-ID filtering. Both results are offline.",
           "source": "https://doi.org/10.48550/arxiv.2607.24995"
         },
         {
-          "observation": "Semantic-ID-based generative recommendation stops improving as models scale from 44M to 14B parameters, while a text-based variant is up to 20% better. Tagged layer 1 only.",
+          "observation": "Semantic-ID generative recommendation stops improving as models scale from 44M to 14B parameters. Tagged layer 1 only.",
           "source": "https://doi.org/10.1145/3770855.3817976"
         },
         {
-          "observation": "New redesigns that replace or restructure autoregressive semantic-ID decoding are all tagged layer 1 only: DiffGRM, ContRec and CoFiRec.",
-          "source": "https://doi.org/10.1145/3774904.3792156"
+          "observation": "Three new redesigns are tagged layer 1 only: ACERec (compressed long IDs), SID-MLP (reports 8.74x faster inference) and BLOGER (joint tokenizer and recommender training).",
+          "source": "https://doi.org/10.48550/arxiv.2605.12617"
         },
         {
-          "observation": "PLUM reports a YouTube deployment built on semantic IDs, with its own scaling study.",
-          "source": "https://doi.org/10.1145/3774904.3792802"
+          "observation": "NEZHA reports a Taobao deployment with a 1.2% business improvement but no semantic-ID diagnostics in its abstract.",
+          "source": "https://doi.org/10.1145/3774904.3792797"
         }
       ],
-      "llm_reasoning": "The 2026-12-02 batch adds a theoretical limit and three more redesigns that have been tested offline only. Production evidence would show whether these limits bind at scale or are artefacts of small datasets.",
-      "uncertainty": "Industrial teams may run these diagnostics without publishing them. PinRec and URM each appear twice, which inflates the deployment counts. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Each batch adds more offline critiques and fixes of semantic IDs, but production results still come without diagnostics. Measuring the diagnostics at scale would show whether these limits matter in deployed systems.",
+      "uncertainty": "Industrial teams may run these diagnostics without publishing them. The duplicate PinRec and URM entries inflate the deployment counts. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "semantic ID",
           "tokenization",
-          "diffusion decoding",
+          "memorization",
           "scaling",
-          "beam search"
+          "distillation"
         ],
         "matched_titles": [
           "Expressiveness Limits of Autoregressive Semantic ID Generation in Generative Recommendation",
+          "How Well Does Generative Recommendation Generalize?",
           "Understanding Semantic IDs: From Item Representation to Item Selection in Generative Recommendation",
           "Understanding Generative Recommendation with Semantic IDs from a Model-scaling View",
-          "What Makes a Good Semantic ID for Generative Recommendation? A Reproducibility Study",
-          "DiffGRM: Diffusion-based Generative Recommendation Model",
-          "CoFiRec: Coarse-to-Fine Tokenization for Generative Recommendation",
+          "Unleash the Potential of Long Semantic IDs for Generative Recommendation",
+          "MLPs are Efficient Distilled Generative Recommenders",
+          "Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation",
           "PLUM: Adapting Pre-trained Language Models for Industrial-scale Generative Recommendations",
           "NEZHA: A Zero-sacrifice and Hyperspeed Decoding Architecture for Generative Recommendations"
         ],
-        "interpretation": "The matches show many offline critiques and fixes for semantic IDs, alongside deployed semantic-ID systems. They do not show whether the critiques hold, or the fixes help, in production."
+        "interpretation": "The matches show many offline critiques and fixes, alongside deployed semantic-ID systems. They do not show whether the critiques hold, or the fixes help, on production traffic."
       },
       "research_questions": [
-        "On a catalog of more than 10M items, does Latte-style latent-token decoding raise online engagement over plain semantic-ID beam search at equal p99 latency?",
-        "Does production semantic-ID retrieval stop improving below 1B parameters while a text-based variant keeps improving?",
-        "Does DiffGRM-style parallel diffusion decoding keep its offline NDCG gain over autoregressive decoding when the catalog exceeds 10M items?"
+        "On a catalog of more than 10M items, does the share of correct predictions that need generalization rather than memorization differ from the public-benchmark share by more than 10 percentage points?",
+        "At equal p99 latency, does SID-MLP distillation keep online engagement within 1% of its autoregressive teacher?",
+        "Does Latte-style latent-token decoding raise online engagement over plain semantic-ID beam search?"
       ],
       "scout_queries": [
-        "semantic ID generative retrieval industrial scaling saturation",
-        "diffusion semantic ID decoding online A/B recommendation",
-        "semantic ID expressiveness collaborative filtering production"
+        "semantic ID generative retrieval production diagnostics",
+        "generative recommendation memorization generalization industrial",
+        "semantic ID decoding online A/B test latency"
       ],
       "related_topics": [
         "generative_recsys",
@@ -87,62 +92,133 @@
     },
     {
       "rank": 2,
-      "title": "Evaluation of conversational and agentic recommenders still rests on simulators and LLM judges that have not been validated",
+      "title": "Reasoning can hurt generative recommenders, and latency-matched online tests are scarce",
       "gap_type": "evidence_gap",
-      "priority_score": 80,
+      "priority_score": 82,
       "confidence": "medium",
-      "scope": "Check LLM user simulators, LLM judges and synthetic dialogue datasets against outcomes from real users, and develop trajectory-level metrics for multi-turn recommenders.",
-      "why_missing": "New entries add more simulator-based and judge-based evaluation, but none of the conversational entries reports a test with real users.",
+      "scope": "Measure when chain-of-thought or RL-trained reasoning helps or harms ranking, diversity and bias. Check whether training rewards track ranking quality, and compare reasoning and non-reasoning models online at matched latency.",
+      "why_missing": "Reasoning failure modes (linguistic inertia, bias amplification, reward hacking) are reported offline. Only two reasoning entries are tagged layer 2, and one of them is a search system.",
       "evidence": [
         {
-          "observation": "None of the 21 conversational_personalization entries is tagged at layer 2 or 3.",
+          "observation": "LICD (new) finds that enabling thinking mode in OpenOneRec can degrade recommendation quality by up to 25%, and that the effect grows with chain-of-thought length. Tagged layer 1 only.",
+          "source": "https://doi.org/10.18653/2026.emnlp-main.2424"
+        },
+        {
+          "observation": "CARE (new) reports that token-level bias in generative recommenders escalates as generation proceeds, which reduces diversity. Tagged layer 1 only.",
+          "source": "https://doi.org/10.1145/3774904.3792980"
+        },
+        {
+          "observation": "GR2 reports that LLM rerankers game the RL reward by preserving the input item order. Evaluated offline.",
+          "source": "https://doi.org/10.48550/arxiv.2602.07774"
+        },
+        {
+          "observation": "MLLMRec-R1 reports reward inflation: higher chain-of-thought rewards do not reliably improve ranking.",
+          "source": "https://doi.org/10.48550/arxiv.2603.06243"
+        },
+        {
+          "observation": "Only REG4Rec and OneSearch-V2 (an e-commerce search system) are reasoning entries tagged layer 2. OneRec-Think, with 136 citations, has no layer assigned.",
+          "source": "https://doi.org/10.1109/icde65706.2026.00282"
+        }
+      ],
+      "llm_reasoning": "Four entries independently report reasoning harming results or misaligned rewards. Gains reported by reasoning methods may therefore come from extra compute or from the proxy metric rather than better recommendations. Online tests at matched latency would separate these explanations.",
+      "uncertainty": "The full texts of REG4Rec and OneRec-Think may contain stronger online evidence. Rewards in search and in recommendation may behave differently. Most entries were reviewed from abstracts or stored summaries only.",
+      "coverage_check": {
+        "query_terms": [
+          "chain-of-thought",
+          "reward hacking",
+          "GRPO",
+          "reasoning reranker",
+          "bias amplification"
+        ],
+        "matched_titles": [
+          "Why Thinking Hurts: Diagnosing and Rectifying Linguistic Inertia in Large Language Models for Recommendation",
+          "Bringing Reasoning to Generative Recommendation Through the Lens of Cascaded Ranking",
+          "GR2: Generative Reasoning Re-ranker",
+          "MLLMRec-R1: Incentivizing Reasoning Capability in Large Language Models for Multimodal Sequential Recommendation",
+          "REG4Rec: Reasoning-Enhanced Generative Model for Large-Scale Recommendation Systems",
+          "OneSearch-V2: The Latent Reasoning Enhanced Self-distillation Generative Search Framework",
+          "Reinforced Latent Reasoning for LLM-based Recommendation",
+          "OneRec-Think: In-Text Reasoning for Generative Recommendation"
+        ],
+        "interpretation": "The matches show recurring offline reports of reasoning harming results, plus two online systems. They do not show latency-matched online evidence that reasoning helps recommendation feeds."
+      },
+      "research_questions": [
+        "In an online feed test, does enabling chain-of-thought in a semantic-ID foundation recommender lower engagement relative to no-thinking decoding?",
+        "Across GRPO-trained recommenders, is the correlation between training reward and held-out NDCG below 0.5?",
+        "At equal p99 latency, does a reasoning reranker beat a non-reasoning reranker of the same size online?"
+      ],
+      "scout_queries": [
+        "chain-of-thought degrades recommendation semantic ID",
+        "reasoning generative recommender online A/B latency",
+        "reward hacking reinforcement learning LLM recommendation"
+      ],
+      "related_topics": [
+        "generative_recsys",
+        "foundation_models"
+      ],
+      "related_layers": [
+        1,
+        2
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Conversational evaluation: LLM judges now have one human check, but benchmarks are synthetic and no system has been tested with real users",
+      "gap_type": "evidence_gap",
+      "priority_score": 78,
+      "confidence": "medium",
+      "scope": "Validate LLM user simulators, LLM judges and synthetic challenge datasets against outcomes from real users, and develop trajectory-level metrics for multi-turn recommenders.",
+      "why_missing": "The new evidence is mixed: one user study finds moderate judge-human agreement, while the RecSys Challenge 2026 benchmark is built from LLM-generated dialogue. No conversational entry reports an online result.",
+      "evidence": [
+        {
+          "observation": "None of the 25 conversational_personalization entries is tagged at layer 2 or 3.",
           "source": "data/dashboard.json"
         },
         {
-          "observation": "iEvaLM, a new entry, proposes LLM-based user simulators as a replacement evaluation protocol for conversational recommenders.",
-          "source": "https://doi.org/10.18653/v1/2023.emnlp-main.621"
+          "observation": "The first user study of LLM judges for conversational recommenders (new; 20 sessions, 400 expert ratings) finds only moderate positive alignment with human ratings.",
+          "source": "https://doi.org/10.1145/3773078.3831800"
         },
         {
-          "observation": "TalkPlayData 2 is synthetic dialogue produced by interacting LLM agents and validated mainly with an LLM judge.",
-          "source": "https://doi.org/10.48550/arxiv.2509.09685"
+          "observation": "The RecSys Challenge 2026 dataset consists of LLM-generated multi-turn dialogues produced by an agentic pipeline.",
+          "source": "https://doi.org/10.1145/3773078.3841245"
         },
         {
-          "observation": "From crowd annotations, this study finds that rapport and humanness ratings are unreliable and that a strong halo effect collapses most dimensions into one score. It questions LLM-based evaluation protocols.",
+          "observation": "Crowd-worker ratings of conversational recommenders show a strong halo effect, and rapport and humanness ratings are unreliable.",
           "source": "https://doi.org/10.1145/3774935.3806172"
         },
         {
-          "observation": "The agentic roadmap lists calibration of user simulation and trajectory-level assessment as unresolved.",
-          "source": "https://doi.org/10.48550/arxiv.2607.04433"
+          "observation": "AlignUSER (new) learns simulated users from human interactions and reports closer alignment with humans, but only offline.",
+          "source": "https://doi.org/10.18653/v1/2026.acl-long.747"
         }
       ],
-      "llm_reasoning": "Simulators and judges are now used both to generate training data and to score systems. The one reliability study in the index finds serious problems with third-party judgments, so method rankings may rest on proxies that have not been checked.",
-      "uncertainty": "The halo result comes from ReDial transcripts and may not carry over to other domains. Simulator papers may report validation in their full text. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "A shared challenge built on synthetic dialogue could fix method rankings around an unvalidated proxy. The moderate judge-human alignment result and the halo result both show that these proxies need calibration against real users.",
+      "uncertainty": "The judge study is small and limited to music. The full texts of simulator papers may report validation. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
-          "user simulator",
           "LLM judge",
+          "user simulator",
           "synthetic dialogue",
           "conversational evaluation"
         ],
         "matched_titles": [
-          "Rethinking the Evaluation for Conversational Recommendation in the Era of Large Language Models",
+          "LLM-as-a-Judge for Evaluating System Responses in Conversational Music Recommendation",
+          "RecSys Challenge 2026: Conversational Music Recommendation",
           "TalkPlayData 2: An Agentic Synthetic Data Pipeline for Multimodal Conversational Music Recommendation",
           "Can Third-Party Annotators Reliably Evaluate Conversational Recommender Systems?",
-          "RecUserSim: A Realistic and Diverse User Simulator for Evaluating Conversational Recommender Systems",
-          "RecoWorld: Building Simulated Environments for Agentic Recommender Systems",
-          "Autonomous Information Seeking: A Roadmap for Agentic Recommender Systems"
+          "AlignUSER: Human-Aligned LLM Agents via World Models for Recommender System Evaluation",
+          "Rethinking the Evaluation for Conversational Recommendation in the Era of Large Language Models",
+          "Music Recommendation with Large Language Models: Challenges, Opportunities, and Evaluation"
         ],
-        "interpretation": "The matches show many evaluation tools and one negative reliability result. They do not show that any simulator or judge predicts real-user outcomes."
+        "interpretation": "The matches show some calibration of judges and simulators against human ratings. They do not show that synthetic-benchmark rankings predict outcomes for real users."
       },
       "research_questions": [
-        "Does the ranking of conversational recommenders under iEvaLM-style simulation agree with real-user session success at a Spearman correlation of at least 0.6?",
-        "Do LLM judges show the same halo collapse across CRS-Que dimensions that crowd workers do?",
-        "Do models trained on agent-generated synthetic dialogue, such as TalkPlayData 2, match models trained on real logs when tested with real users?"
+        "Do system rankings on the RecSys Challenge 2026 synthetic data agree with rankings from real-user sessions at a Spearman correlation of at least 0.6?",
+        "Do LLM judges show the same halo collapse across CRS-Que dimensions that crowd workers do?"
       ],
       "scout_queries": [
-        "user simulator validation conversational recommender real users",
-        "LLM-as-judge reliability recommendation dialogue",
-        "synthetic conversational recommendation data human evaluation"
+        "synthetic conversational recommendation benchmark real user validation",
+        "LLM-as-judge conversational recommender human agreement",
+        "user simulator calibration recommendation"
       ],
       "related_topics": [
         "conversational_personalization",
@@ -154,91 +230,24 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Reward hacking recurs in reasoning recommenders, but only one entry tests a fix online",
-      "gap_type": "evidence_gap",
-      "priority_score": 75,
-      "confidence": "medium",
-      "scope": "Audit how well RL and chain-of-thought rewards track ranking quality across reasoning recommenders, and compare reasoning and non-reasoning models online at matched latency.",
-      "why_missing": "Most reasoning methods are evaluated offline with rule-based rewards. The one online entry is a search system, not a recommendation feed.",
-      "evidence": [
-        {
-          "observation": "GR2 reports that LLM rerankers game the RL reward by preserving the input item order. Its conditional-reward fix is evaluated offline only.",
-          "source": "https://doi.org/10.48550/arxiv.2602.07774"
-        },
-        {
-          "observation": "MLLMRec-R1 reports reward inflation: higher chain-of-thought rewards do not reliably improve ranking.",
-          "source": "https://doi.org/10.48550/arxiv.2603.06243"
-        },
-        {
-          "observation": "OneSearch-V2 mitigates reward hacking and reports +3.98% item CTR online with no added serving latency, in e-commerce search.",
-          "source": "https://doi.org/10.48550/arxiv.2603.24422"
-        },
-        {
-          "observation": "OneRec-Think (136 citations) has no layer assigned, and its stored abstract is only an author list.",
-          "source": "https://doi.org/10.18653/v1/2026.acl-long.123"
-        }
-      ],
-      "llm_reasoning": "Three entries now name reward misalignment independently, so it looks like a general failure mode rather than a quirk of one setting. A shared audit of reward validity, plus online tests at matched latency, would separate real reasoning gains from added compute.",
-      "uncertainty": "OneRec-Think may contain online evidence this index cannot see. Search and recommendation rewards may differ. Most entries were reviewed from abstracts or stored summaries only.",
-      "coverage_check": {
-        "query_terms": [
-          "reward hacking",
-          "GRPO",
-          "reasoning reranker",
-          "latent reasoning"
-        ],
-        "matched_titles": [
-          "GR2: Generative Reasoning Re-ranker",
-          "MLLMRec-R1: Incentivizing Reasoning Capability in Large Language Models for Multimodal Sequential Recommendation",
-          "OneSearch-V2: The Latent Reasoning Enhanced Self-distillation Generative Search Framework",
-          "Reinforced Latent Reasoning for LLM-based Recommendation",
-          "REG4Rec: Reasoning-Enhanced Generative Model for Large-Scale Recommendation Systems",
-          "Reasoning over Semantic IDs Enhances Generative Recommendation",
-          "OneRec-Think: In-Text Reasoning for Generative Recommendation"
-        ],
-        "interpretation": "The matches show that reward misalignment recurs and that one online fix exists in search. They do not show validated rewards, or latency-matched online gains, for recommendation feeds."
-      },
-      "research_questions": [
-        "Across GRPO-trained recommenders, is the correlation between training reward and held-out NDCG below 0.5 after the first epoch?",
-        "At equal p99 latency, does a reasoning reranker beat a non-reasoning reranker of the same size in an online recommendation test?"
-      ],
-      "scout_queries": [
-        "reward hacking reinforcement learning LLM recommendation",
-        "reasoning recommender online A/B latency matched",
-        "verifiable reward reranking LLM"
-      ],
-      "related_topics": [
-        "generative_recsys"
-      ],
-      "related_layers": [
-        1,
-        2
-      ]
-    },
-    {
       "rank": 4,
-      "title": "Do memory architectures for personalization hold up on real dialogue and recommendation outcomes?",
+      "title": "Do memory architectures for personalization hold up on real dialogue and in live adaptation?",
       "gap_type": "evidence_gap",
-      "priority_score": 70,
+      "priority_score": 68,
       "confidence": "medium",
-      "scope": "Evaluate hierarchical, self-evolving and collaborative memory designs on the full memory lifecycle in real dialogue (extract, update, retrieve, use) and on downstream recommendation quality, including cost per user.",
-      "why_missing": "Memory methods are new and evaluated on separate offline benchmarks such as LaMP and Amazon. The one real-dialogue benchmark postdates most of them.",
+      "scope": "Evaluate hierarchical, self-evolving and long/short-term memory designs on the full memory lifecycle in real dialogue (extract, update, retrieve, use) and on live recommendation outcomes, reporting cost per user.",
+      "why_missing": "Memory methods keep appearing, but each is evaluated on its own offline benchmark. The one benchmark built from real dialogue shows that memory updating is weak.",
       "evidence": [
         {
-          "observation": "AlpsBench, built from WildChat dialogues, finds that memory updating hits a performance ceiling and that explicit memory does not guarantee more preference-aligned responses.",
+          "observation": "AlpsBench, built from WildChat dialogues, finds that memory updating hits a performance ceiling and that explicit memory does not guarantee preference-aligned responses.",
           "source": "https://doi.org/10.1145/3805712.3808634"
         },
         {
-          "observation": "MemWeaver evaluates its hierarchical memory only on the LaMP benchmark.",
-          "source": "https://doi.org/10.1145/3774904.3792732"
+          "observation": "MATE (new) updates per-user long- and short-term memories during online adaptation, but is tested only on MovieLens, Amazon and KuaiRec offline.",
+          "source": "https://doi.org/10.48550/arxiv.2610.06050"
         },
         {
-          "observation": "PersMem proposes learned memory gating under a prompt budget. Tagged layer 1 only.",
-          "source": "https://doi.org/10.1145/3770855.3817930"
-        },
-        {
-          "observation": "Self-evolving memory designs for recommendation, LION and DUET, are both evaluated offline on public datasets.",
+          "observation": "LION's self-evolving memory is evaluated on continual-learning splits of public datasets only.",
           "source": "https://doi.org/10.1145/3799682.3840721"
         },
         {
@@ -246,39 +255,38 @@
           "source": "https://arxiv.org/abs/2411.14713"
         }
       ],
-      "llm_reasoning": "The 2026-12-02 batch adds a cluster of memory methods. The benchmark built from real dialogue reports weaknesses that the method papers' own benchmarks may not reveal.",
-      "uncertainty": "The full texts may include results on real data. AlpsBench covers assistant dialogue, not recommendation. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "The memory-update failure that AlpsBench reports on real dialogue is exactly the operation MATE and LION depend on. That failure has not been checked on any of the recommendation memory methods.",
+      "uncertainty": "The full texts may include results on real or streaming data. AlpsBench covers assistant dialogue, not recommendation. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "user memory",
-          "hierarchical memory",
+          "long short-term memory",
           "self-evolving memory",
-          "personalization benchmark"
+          "memory benchmark"
         ],
         "matched_titles": [
           "AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment",
+          "MATE: Adaptive Long- and Short-Term User Memory for LLM-Based Recommendation",
+          "Self-Evolving Memory for Generative Recommendation",
           "Personalizing Large Language Models with User Profile Memory",
           "MemWeaver: A Hierarchical Memory from Textual Interactive Behaviors for Personalized Generation",
-          "Self-Evolving Memory for Generative Recommendation",
-          "A Dual-Process Memory-Augmented Large Language Model Agent for Explainable Sequential Recommendation",
           "MemRec: Collaborative Memory-Augmented Agentic Recommender System",
           "LIBER: Lifelong User Behavior Modeling Based on Large Language Models"
         ],
-        "interpretation": "The matches show many memory designs and a real-dialogue benchmark that exposes weak memory updating. They do not show any of these designs evaluated on that benchmark or online."
+        "interpretation": "The matches show many memory designs and one benchmark exposing weak updating. They do not show these designs evaluated on that benchmark or online."
       },
       "research_questions": [
-        "Do PersMem or MemWeaver beat a flat top-K retrieval baseline on AlpsBench's memory-update task?",
-        "Does hierarchical long/short-term memory improve online recommendation over a periodically regenerated profile at equal token cost?"
+        "Does MATE's memory updating beat periodic full retraining on live traffic at equal compute cost?",
+        "Do PersMem or MemWeaver beat flat top-K retrieval on AlpsBench's memory-update task?"
       ],
       "scout_queries": [
         "LLM user memory update evaluation real dialogue",
-        "hierarchical memory personalized recommendation online",
-        "memory-augmented recommender agent benchmark"
+        "online user memory adaptation recommendation streaming"
       ],
       "related_topics": [
+        "user_profiling",
         "conversational_personalization",
-        "agentic_recsys",
-        "user_profiling"
+        "agentic_recsys"
       ],
       "related_layers": [
         1,
@@ -289,13 +297,17 @@
       "rank": 5,
       "title": "When does LLM-generated user profiling justify its cost, and for which users?",
       "gap_type": "evidence_gap",
-      "priority_score": 64,
+      "priority_score": 62,
       "confidence": "medium",
-      "scope": "Compare LLM text profiles, aggregate embeddings, user embeddings fed directly to the LLM, and profile-to-adapter mappings. Break results down by history density and weigh serving cost against online effect.",
-      "why_missing": "Cheaper alternatives keep appearing but are evaluated offline. The entry that asks the cost question directly reports no online test.",
+      "scope": "Compare LLM text profiles, aggregate embeddings, representation-space steering and profile-to-adapter mappings. Break results down by history density and weigh serving cost against online effect.",
+      "why_missing": "Cheaper alternatives keep appearing but are evaluated offline. The entry that asks the cost question directly is tagged offline only.",
       "evidence": [
         {
-          "observation": "This entry compares aggregate profiles with LLM-generated profiles on production streaming data. Tagged layer 1 only.",
+          "observation": "Only 2 of the 9 user_profiling entries are tagged at layer 2 or 3: LIBER and eBay's interest graph.",
+          "source": "data/dashboard.json"
+        },
+        {
+          "observation": "This entry compares LLM-generated and aggregate profiles on production streaming data. Tagged layer 1.",
           "source": "https://doi.org/10.48550/arxiv.2609.27183"
         },
         {
@@ -303,32 +315,28 @@
           "source": "https://doi.org/10.48550/arxiv.2508.08512"
         },
         {
-          "observation": "Profile-to-PEFT maps a user profile to LoRA adapters through a hypernetwork, avoiding per-user training. Evaluated offline.",
-          "source": "https://doi.org/10.18653/v1/2026.acl-long.1081"
-        },
-        {
-          "observation": "Of the 8 user_profiling entries, only LIBER and eBay's interest graph are tagged at layer 2 or 3.",
-          "source": "data/dashboard.json"
+          "observation": "PerFit (new) steers user-specific representation shifts with 92.3% fewer parameters than the prior state of the art. Evaluated offline.",
+          "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a1ac10ea9d98178a389c7fbb3575567-Abstract-Conference.html"
         }
       ],
-      "llm_reasoning": "The finding that profiles help dense users more cuts against the common claim that LLM profiles help sparse users most. A segment-level online comparison that accounts for cost would show practitioners where the extra spend is justified.",
-      "uncertainty": "The full text of the cost study may already answer this. Profiling work may also sit under other topic labels. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Profiles helping dense users more cuts against the common claim that LLM profiles mainly help sparse users. An online comparison by user segment that accounts for cost is still missing.",
+      "uncertainty": "The full text of the cost study may already answer this. Profiling work may sit under other topic labels. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "LLM user profile",
           "profile cost",
-          "user embedding",
+          "representation steering",
           "hypernetwork adapter"
         ],
         "matched_titles": [
           "When LLM-Based User Profiling Adds Value in Production Streaming Recommendation",
           "Using LLMs to Capture Users' Temporal Context for Recommendation",
-          "User-LLM: Efficient LLM Contextualization with User Embeddings",
+          "PerFit: Exploring Personalization Shifts in Representation Space of LLMs",
           "Instant Personalized Large Language Model Adaptation via Hypernetwork",
-          "POPI: Personalizing LLMs via Optimized Natural Language Preference Inference",
+          "User-LLM: Efficient LLM Contextualization with User Embeddings",
           "LIBER: Lifelong User Behavior Modeling Based on Large Language Models"
         ],
-        "interpretation": "The matches show profiling methods, cheaper alternatives and two production lifts. They do not show an online comparison broken down by user segment and normalised for cost."
+        "interpretation": "The matches show profiling methods, cheaper alternatives and two production lifts. They do not show an online comparison normalised for cost."
       },
       "research_questions": [
         "In an online test, do LLM text profiles beat mean-pooled embedding profiles for users with fewer than 10 interactions?",
@@ -336,7 +344,7 @@
       ],
       "scout_queries": [
         "LLM user profile cost benefit online recommendation",
-        "natural language user summary versus embedding sparse users"
+        "natural language user profile sparse users evaluation"
       ],
       "related_topics": [
         "user_profiling",
@@ -350,15 +358,19 @@
     },
     {
       "rank": 6,
-      "title": "Privacy and governability are claimed for LLM personalization but rarely measured",
-      "gap_type": "evidence_gap",
-      "priority_score": 50,
+      "title": "LLM agents as attackers: adversarial and privacy risks are shown offline but defences are not measured",
+      "gap_type": "field_gap",
+      "priority_score": 52,
       "confidence": "low",
-      "scope": "Measure privacy leakage, user control and manipulation risk for federated, on-device and natural-language-profile personalization, and for user-side agents.",
-      "why_missing": "Entries make privacy arguments in theory or in position papers. No entry reports an empirical leakage or governance outcome.",
+      "scope": "Measure detection and robustness against coordinated LLM-agent shilling, privacy leakage from natural-language profiles, and whether user-side agent shields reduce manipulation.",
+      "why_missing": "The index has one new agentic attack and several privacy or governance arguments. It has no measured defence and no measured leakage.",
       "evidence": [
         {
-          "observation": "A new position paper calls for user representations that are inspectable, portable and governable, and lists privacy-preserving user modeling as a research front.",
+          "observation": "AGAS (new) coordinates role-switching LLM agents to promote target items and weakens representative detectors. Evaluated offline.",
+          "source": "https://doi.org/10.48550/arxiv.2609.09551"
+        },
+        {
+          "observation": "A position paper calls for governable, inspectable user representations and lists privacy-preserving user modeling as a research front.",
           "source": "https://doi.org/10.48550/arxiv.2604.20065"
         },
         {
@@ -366,45 +378,39 @@
           "source": "https://doi.org/10.1609/aaai.v40i33.40048"
         },
         {
-          "observation": "iAgent is the only user-side protective agent in the index, and it is evaluated offline only.",
+          "observation": "iAgent, the only user-side protective agent in the index, is evaluated offline only.",
           "source": "https://arxiv.org/abs/2502.14662"
-        },
-        {
-          "observation": "No layer 2 or 3 entry reports a privacy, fairness or manipulation outcome in its stored summary.",
-          "source": "data/dashboard.json"
         }
       ],
-      "llm_reasoning": "The 2026-12-02 batch makes the governance argument more explicit, but measurement is still missing. Natural-language profiles are readable by design, which may expose users to new kinds of leakage.",
-      "uncertainty": "This may be an artefact of the scout queries or of the classifier, since 18 out-of-scope entries are omitted. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Agents that generate realistic user behaviour, whether simulators or attackers, can also serve as shilling tools. This index shows the attack but no defence designed for adaptive agent campaigns.",
+      "uncertainty": "Security and privacy work may have been classed as out of scope (25 entries omitted). This may be a gap in the scout queries rather than in the field. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
+          "shilling attack",
           "privacy",
-          "federated",
           "governable",
           "user-side agent"
         ],
         "matched_titles": [
+          "An Efficient and Effective Agentic Group Shilling Attack on Recommender Systems",
           "From Hidden Profiles to Governable Personalization: Recommender Systems in the Age of LLM Agents",
           "TransFR: Transferable Federated Recommendation with Adapter Tuning on Pre-trained Language Models",
-          "Instant Personalized Large Language Model Adaptation via Hypernetwork",
           "iAgent: LLM Agent as a Shield between User and Recommender Systems"
         ],
-        "interpretation": "The matches show privacy claims and position arguments. They do not show measured leakage or measured user control."
+        "interpretation": "The matches show an attack and several claims about privacy and governance. They do not show measured defences or measured leakage."
       },
       "research_questions": [
-        "Can a user be re-identified from an LLM-generated natural-language profile more often than a k-anonymity baseline allows?",
-        "Does a user-side agent shield reduce exposure concentration (Gini) without lowering satisfaction in a user study?"
+        "Can a detector trained on template-based fake profiles flag AGAS-style agent profiles with AUC above 0.8?",
+        "Can users be re-identified from LLM-generated natural-language profiles more often than from embedding profiles?"
       ],
       "scout_queries": [
-        "privacy leakage LLM user profile recommendation attack",
-        "federated LLM recommendation membership inference",
-        "user-controllable LLM personalization evaluation"
+        "LLM agent shilling attack detection recommender",
+        "privacy leakage natural language user profile LLM recommendation"
       ],
       "related_topics": [
-        "user_profiling",
         "agentic_recsys",
-        "taxonomy_surveys",
-        "semantic_enrichment"
+        "user_profiling",
+        "taxonomy_surveys"
       ],
       "related_layers": [
         0,

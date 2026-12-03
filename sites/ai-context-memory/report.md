@@ -6,8 +6,92 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 03, 2026 scout addendum: 27 newly surfaced papers
+
+1. **A comprehensive survey of AI agents in healthcare** (2026) — [DOI](https://doi.org/10.1016/j.jbi.2026.105045)
+   - 63 citations | Level unassigned
+
+2. **LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation** (2026) — [DOI](https://doi.org/10.65109/vlua1303)
+   - 62 citations | Level unassigned
+
+3. **HERMES: KV Cache as Hierarchical Memory for Efficient Streaming Video Understanding** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.381)
+   - 60 citations | Level unassigned
+
+4. **LongCodeZip: Compress Long Context for Code Language Models** (2025) — [DOI](https://doi.org/10.1109/ase63991.2025.00020)
+   - 69 citations | Level unassigned
+
+5. **SkillReducer: Optimizing LLM Agent Skills for Token Efficiency** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.29919)
+   - 54 citations | Level unassigned
+
+6. **A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly** (2024) — [DOI](https://doi.org/10.1016/j.hcc.2024.100211)
+   - 2180 citations | Level unassigned
+
+7. **Talk Structurally, Act Hierarchically: A Collaborative Refinement Framework for LLM Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.1109/tai.2026.3676025)
+   - 52 citations | Level unassigned
+
+8. **The Llama 3 Herd of Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2407.21783)
+   - 31059 citations | Level unassigned
+
+9. **Hidden in Memory: Sleeper Memory Poisoning in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.15338)
+   - 48 citations | Level unassigned
+
+10. **FOCUS: Training-Free Decision-Preserving Context Compression for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.37590)
+   - 2 citations | Level unassigned
+
+11. **SeKV: Resolution-Adaptive KV Cache with Hierarchical Semantic Memory for Long-Context LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.31145)
+   - 2 citations | Level unassigned
+
+12. **Towards Efficient Large Language Model Serving: A Survey on System-Aware KV Cache Optimization** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1916)
+   - 45 citations | Level unassigned
+
+13. **InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.24663)
+   - 44 citations | Level unassigned
+
+14. **The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.11978)
+   - 43 citations | Level unassigned
+
+15. **Building Effective AI Coding Agents for the Terminal: Scaffolding, Harness, Context Engineering, and Lessons Learned** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.05344)
+   - 43 citations | Level unassigned
+
+16. **MEMMARK: State-Evolution Attribution Watermarking for Agent Long-Term Memory Systems** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.395)
+   - 42 citations | Level unassigned
+
+17. **Flow caching for autoregressive video generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.10825)
+   - 41 citations | Level unassigned
+
+18. **Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.19320)
+   - 39 citations | Level unassigned
+
+19. **Governing Evolving Memory in LLM Agents: Risks, Mechanisms, and the Stability and Safety Governed Memory (SSGM) Framework** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.11768)
+   - 38 citations | Level unassigned
+
+20. **Embodied Agents Meet Personalization: Investigating Challenges and Solutions Through the Lens of Memory Utilization** (2026) — [DOI](https://doi.org/10.48550/arxiv.2505.16348)
+   - 38 citations | Level unassigned
+
+21. **Context as a Tool: Context Management for Long-Horizon SWE-Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.22087)
+   - 47 citations | Level unassigned
+
+22. **Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.22680)
+   - 37 citations | Level unassigned
+
+23. **Task-agnostic Prompt Compression with Context-aware Sentence Embedding and Reward-guided Task Descriptor** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.13374)
+   - 2 citations | Level unassigned
+
+24. **WorldKV: Efficient World Memory with World Retrieval and Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.22718)
+   - 36 citations | Level unassigned
+
+25. **Prime Agent: A Self-Improving RLM Harness** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.23552)
+   - 36 citations | Level unassigned
+
+26. **Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.18897)
+   - 34 citations | Level unassigned
+
+27. **Efficient Autoregressive Video Diffusion with Dummy Head** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.20499)
+   - 33 citations | Level unassigned
 
 ### December 02, 2026 scout addendum: 26 newly surfaced papers
 
