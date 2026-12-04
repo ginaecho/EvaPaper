@@ -6,10 +6,103 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 04, 2026** — 30 newly surfaced papers](#december-04-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 03, 2026** — 29 newly surfaced papers](#december-03-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 04, 2026 scout addendum: 30 newly surfaced papers
+
+1. **Memory Assisted LLM for Personalized Recommendation System** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.03824)
+   - 15 citations | Level unassigned
+
+2. **Unleashing the Native Recommendation Potential: LLM-Based Generative Recommendation via Structured Term Identifiers** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.984)
+   - 11 citations | Level unassigned
+
+3. **UserSimCRS v2: Simulation-Based Evaluation for Conversational Recommender Systems** (2026) — [DOI](https://doi.org/10.1007/978-3-032-21321-1_55)
+   - 11 citations | Level unassigned
+
+4. **Multimodal Large Language Models with Adaptive Preference Optimization for Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809590)
+   - 11 citations | Level unassigned
+
+5. **Comparative analysis of methodologies and approaches in recommender systems utilizing large language models** (2025) — [DOI](https://doi.org/10.1007/s10462-025-11189-8)
+   - 14 citations | Level unassigned
+
+6. **Reinforced Strategy Optimization for Conversational Recommender Systems via Network-of-Experts** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.26093)
+   - 14 citations | Level unassigned
+
+7. **ItemRAG: Item-Based Retrieval-Augmented Generation for LLM-Based Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809942)
+   - 10 citations | Level unassigned
+
+8. **MLLMRec: A Preference Reasoning Paradigm with Graph Refinement for Multimodal Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809749)
+   - 10 citations | Level unassigned
+
+9. **A Unified Language Model for Large Scale Search, Recommendation, and Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.17533)
+   - 10 citations | Level unassigned
+
+10. **CodeEdu: A Multi-agent Collaborative Platform for Personalized Coding Education** (2026) — [DOI](https://doi.org/10.1007/978-981-95-7144-4_24)
+   - 9 citations | Level unassigned
+
+11. **Conversational Recommender Systems Using Generative Models (Gen-CRS): A Literature Review** (2026) — [DOI](https://doi.org/10.1145/3828551)
+   - 9 citations | Level unassigned
+
+12. **LASAR: Latent Adaptive Semantic Aligned Reasoning for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.10207)
+   - 9 citations | Level unassigned
+
+13. **Drift-Aware Continual Tokenization for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.29705)
+   - 9 citations | Level unassigned
+
+14. **Knowledge Graph Retrieval-Augmented Generation for LLM-based Recommendation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1317)
+   - 198 citations | Level unassigned
+
+15. **Large Language Models for Recommender Systems: A Problem-Driven Survey** (2026) — [DOI](https://doi.org/10.26599/tst.2025.9010137)
+   - 8 citations | Level unassigned
+
+16. **Faithful Evaluation of Semantic-ID Tokenizers for Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3799682.3841124)
+   - 8 citations | Level unassigned
+
+17. **A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models** (2025) — [DOI](https://doi.org/10.1145/3711896.3736555)
+   - 176 citations | Level unassigned
+
+18. **A Large-Scale Empirical Study of LLM Orchestration and Ensemble Strategies for Sentiment Analysis in Recommender Systems** (2026) — [DOI](https://doi.org/10.3390/fi18020112)
+   - 7 citations | Level unassigned
+
+19. **Catalog-Native LLM: Speaking Item-ID Dialect with Less Entanglement for Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.05125)
+   - 7 citations | Level unassigned
+
+20. **Towards Fair Large Language Model-based Recommender Systems without Costly Retraining** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.17492)
+   - 7 citations | Level unassigned
+
+21. **Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck** (2026) — [DOI](https://doi.org/10.1145/3773078.3831806)
+   - 7 citations | Level unassigned
+
+22. **Semanticshield: LLM-Powered Audits Expose Shilling Attacks in Recommender Systems** (2026) — [DOI](https://doi.org/10.1109/icassp55912.2026.11463212)
+   - 7 citations | Level unassigned
+
+23. **Synthetic Participants Generated by Large Language Models: A Systematic Literature Review** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-9057643/v1)
+   - 7 citations | Level unassigned
+
+24. **Dual-space feature representation learning network for multimodal recommender systems** (2026) — [DOI](https://doi.org/10.1016/j.aei.2026.104462)
+   - 7 citations | Level unassigned
+
+25. **A Survey on AI Smart Glasses for Wearable Intelligence from Egocentric Sensing to Agentic Personalization** (2026) — [DOI](https://doi.org/10.20944/preprints202608.0648.v1)
+   - 7 citations | Level unassigned
+
+26. **Aligning Large Multimodal Model with Sequential Recommendation via Content-Behavior Guidance** (2025) — [DOI](https://doi.org/10.1145/3731715.3733273)
+   - 9 citations | Level unassigned
+
+27. **Harnessing Multimodal Large Language Models for Multimodal Sequential Recommendation** (2025) — [DOI](https://doi.org/10.1609/aaai.v39i12.33426)
+   - 144 citations | Level unassigned
+
+28. **Large Language Models for Generative Recommendation: A Survey and Visionary Discussions** (2024) — [DOI](https://doi.org/10.63317/4pmv5q3r3yc5)
+   - 279 citations | Level unassigned
+
+29. **Conversational recommender systems with large language models: A review of current developments** (2026) — [DOI](https://doi.org/10.1016/j.eswa.2026.132508)
+   - 6 citations | Level unassigned
+
+30. **RecGOAT: Graph Optimal Adaptive Transport for LLM-Enhanced Multimodal Recommendation with Dual Semantic Alignment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.00682)
+   - 6 citations | Level unassigned
 
 ### December 03, 2026 scout addendum: 29 newly surfaced papers
 

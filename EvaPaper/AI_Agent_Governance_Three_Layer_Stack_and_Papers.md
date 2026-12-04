@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 04, 2026** — 27 newly surfaced papers](#december-04-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 03, 2026** — 30 newly surfaced papers](#december-03-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
@@ -29,6 +30,89 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 04, 2026 scout addendum: 27 newly surfaced papers
+
+1. **Risk Evaluation for Agentic AI: A Survey of Benchmarks, Methods, and Open Problems** (2026) — [DOI](https://doi.org/10.2139/ssrn.7221020)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+2. **AI Sandbagging: Language Models can Strategically Underperform on Evaluations** (2025) — [DOI](https://doi.org/10.48550/arxiv.2406.07358)
+   - 289 citations | Layer 2 (Behavioral-Level)
+
+3. **InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.07510)
+   - 12 citations | Layer 2 (Behavioral-Level)
+
+4. **Autonomous Tester Agent Benchmark** (2023) — [DOI](https://doi.org/10.48550/arxiv.2307.13854)
+   - 1552 citations | Layer 2 (Behavioral-Level)
+
+5. **Recursive Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.24601)
+   - 226 citations | Layer 2 (Behavioral-Level)
+
+6. **LieCraft: A Multi-Agent Framework for Evaluating Deceptive Capabilities in Language Models** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i44.41116)
+   - 10 citations | Layer 2 (Behavioral-Level)
+
+7. **Safety, or Just Capability? A Validity Audit of Agent-Safety Benchmarks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.28685)
+   - 10 citations | Layer 2 (Behavioral-Level)
+
+8. **Emergence of Agentic AI: A Review on Evolution, Background, Working Principles, Applications, Adoption Factors, and Future Research Directions** (2026) — [DOI](https://doi.org/10.32604/cmc.2026.079525)
+   - 10 citations | Layer unassigned
+
+9. **MASEval: Extending Multi-Agent Evaluation from Models to Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.08835)
+   - 10 citations | Layer 2 (Behavioral-Level)
+
+10. **Reliable LLM-driven BIM automation through capability-based multi-dimensional evaluation** (2026) — [DOI](https://doi.org/10.1016/j.autcon.2026.106910)
+   - 10 citations | Layer 2 (Behavioral-Level)
+
+11. **From Legacy Fortran to Portable Kokkos: An Autonomous Agentic AI Workflow** (2026) — [DOI](https://doi.org/10.1109/tse.2026.3752617)
+   - 10 citations | Layer 2 (Behavioral-Level)
+
+12. **MTA-Agent: An Open Recipe for Multimodal Deep Search Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.06376)
+   - 10 citations | Layer 2 (Behavioral-Level)
+
+13. **Agentic-MME: What Agentic Capability Really Brings to Multimodal Intelligence?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.03016)
+   - 10 citations | Layer 1 (Runtime-Level)
+
+14. **FinanceHarness: Autonomous Financial Deep Research Framework** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.2251)
+   - 10 citations | Layer 1 (Runtime-Level)
+
+15. **Toward Securing AI Agents Like Operating Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.14932)
+   - 10 citations | Layer 1 (Runtime-Level)
+
+16. **A Survey of LLM-Driven Penetration Testing: Taxonomy, Co-Evolution, and Open Challenges** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.02605)
+   - 10 citations | Layer 2 (Behavioral-Level)
+
+17. **LlamaFirewall: An open source guardrail system for building secure AI agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.03574)
+   - 217 citations | Layer 1 (Runtime-Level)
+
+18. **SWE-bench Goes Live!** (2025) — [DOI](https://doi.org/10.52202/085713-4923)
+   - 214 citations | Layer 2 (Behavioral-Level)
+
+19. **DSBench: How Far Are Data Science Agents from Becoming Data Science Experts?** (2025) — [DOI](https://doi.org/10.48550/arxiv.2409.07703)
+   - 203 citations | Layer 2 (Behavioral-Level)
+
+20. **From prompt injections to protocol exploits: Threats in LLM-powered AI agents workflows** (2025) — [DOI](https://doi.org/10.1016/j.icte.2025.12.001)
+   - 200 citations | Layer 0 (Spec-Level)
+
+21. **Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.20857)
+   - 199 citations | Layer 2 (Behavioral-Level)
+
+22. **Repair or Resample? Rethinking Failure Debugging in LLM Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.25920)
+   - 9 citations | Layer 1 (Runtime-Level)
+
+23. **Towards Verifiable Multimodal Deep Research: A Multi-Agent Harness for Interleaved Report Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.29861)
+   - 9 citations | Layer 1 (Runtime-Level)
+
+24. **VistaHop: Benchmarking Long-Horizon Visual DeepSearch** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.03273)
+   - 9 citations | Layer 2 (Behavioral-Level)
+
+25. **TaxoBench: Can Deep Research Agents Retrieve and Organize? Evaluating the Synthesis Gap with Expert Taxonomies** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.12369)
+   - 9 citations | Layer 2 (Behavioral-Level)
+
+26. **Dissecting Adversarial Robustness of Multimodal LM Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2406.12814)
+   - 193 citations | Layer 2 (Behavioral-Level)
+
+27. **Generative to Agentic AI: Survey, Conceptualization, and Challenges** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.18875)
+   - 192 citations | Layer 2 (Behavioral-Level)
 
 ### December 03, 2026 scout addendum: 30 newly surfaced papers
 

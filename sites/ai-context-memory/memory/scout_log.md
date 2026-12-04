@@ -5,6 +5,40 @@
 
 
 
+
+## 2026-12-04 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261204)
+1. **CompactionRL: Reinforcement Learning with Context Compaction for Long-Horizon Agents** — 2026. Score=6.54, Citations=34. URL: https://doi.org/10.48550/arxiv.2607.05378 — **Level unassigned**
+2. **REMem: Reasoning with Episodic Memory in Language Agent** — 2026. Score=6.53, Citations=33. URL: https://doi.org/10.48550/arxiv.2602.13530 — **Level unassigned**
+3. **TriAttention: Efficient Long Reasoning with Trigonometric KV Compression** — 2026. Score=6.50, Citations=31. URL: https://doi.org/10.48550/arxiv.2604.04921 — **Level unassigned**
+4. **DepthWeave-KV: Token-Adaptive Cross-Layer Residual Factorization for Long-Context KV Cache Compression** — 2026. Score=6.50, Citations=1. URL: https://doi.org/10.48550/arxiv.2607.06523 — **Level unassigned**
+5. **MetaKV: Adaptive KV Cache Compression for Constrained LLM Inference** — 2026. Score=6.50, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.07966 — **Level unassigned**
+6. **More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.1145/3744916.3773250 — **Level unassigned**
+7. **Less is More: Compact Clue Selection for Efficient Retrieval-Augmented Generation Reasoning** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.1145/3774904.3792158 — **Level unassigned**
+8. **From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.18653/v1/2026.findings-acl.2069 — **Level unassigned**
+9. **Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.48550/arxiv.2606.06036 — **Level unassigned**
+10. **From 128K to 4M: Efficient Training of Ultra-Long Context Large Language Models** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.18653/v1/2026.findings-acl.640 — **Level unassigned**
+11. **General Decision Models: Benchmarking and Insights Beyond Jev** — 2026. Score=6.48, Citations=29. URL: https://doi.org/10.48550/arxiv.2610.03935 — **Level unassigned**
+12. **StructMem: Structured Memory for Long-Horizon Behavior in LLMs** — 2026. Score=6.45, Citations=27. URL: https://doi.org/10.18653/v1/2026.acl-short.12 — **Level unassigned**
+13. **A Survey of Scaling in Large Language Model Reasoning** — 2026. Score=6.45, Citations=27. URL: https://doi.org/10.1145/3820356.3820361 — **Level unassigned**
+14. **Long-context LLMs Struggle with Long In-context Learning** — 2025. Score=6.44, Citations=550. URL: https://doi.org/10.48550/arxiv.2404.02060 — **Level unassigned**
+15. **Semantic Integrity Matters: Benchmarking and Preserving High-Density Reasoning in KV Cache Compression** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.48550/arxiv.2502.01941 — **Level unassigned**
+16. **Cache What Lasts: Token Retention for Memory-Bounded KV Cache in LLMs** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.48550/arxiv.2512.03324 — **Level unassigned**
+17. **MEMENTO: Teaching LLMs to Manage Their Own Context** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.48550/arxiv.2604.09852 — **Level unassigned**
+18. **Persona2Web: Benchmarking Personalized Web Agents for Contextual Reasoning with User History** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.48550/arxiv.2602.17003 — **Level unassigned**
+19. **MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.48550/arxiv.2605.14906 — **Level unassigned**
+20. **ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.1145/3774904.3792143 — **Level unassigned**
+21. **From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck for Long-Horizon Video Agents** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.18653/v1/2026.acl-long.533 — **Level unassigned**
+22. **Memory in the Age of AI Agents** — 2025. Score=6.37, Citations=461. URL: https://doi.org/10.48550/arxiv.2512.13564 — **Level unassigned**
+23. **FASA: Frequency-aware Sparse Attention** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2602.03152 — **Level unassigned**
+24. **KVzap: Fast, Adaptive, and Faithful KV Cache Pruning** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2601.07891 — **Level unassigned**
+25. **From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2602.06008 — **Level unassigned**
+26. **SentenceKV: Efficient LLM Inference via Sentence-Level Semantic KV Caching** — 2025. Score=6.35, Citations=27. URL: https://doi.org/10.48550/arxiv.2504.00970 — **Level unassigned**
+27. **TiMem: Temporal-Hierarchical Memory Consolidation for Long-Horizon Conversational Agents** — 2026. Score=6.34, Citations=21. URL: https://doi.org/10.18653/v1/2026.findings-acl.1091 — **Level unassigned**
+28. **P3D-Bench: Benchmarking MLLMs for Parametric 3D Generation and Structural Reasoning** — 2026. Score=6.32, Citations=20. URL: https://doi.org/10.48550/arxiv.2606.11152 — **Level unassigned**
+
 ## 2026-12-03 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 
