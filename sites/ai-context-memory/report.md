@@ -6,10 +6,100 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 05, 2026** — 29 newly surfaced papers](#december-05-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 04, 2026** — 28 newly surfaced papers](#december-04-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 05, 2026 scout addendum: 29 newly surfaced papers
+
+1. **Poison Once, Exploit Forever: Environment-Injected Memory Poisoning Attacks on Web Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.02623)
+   - 33 citations | Level unassigned
+
+2. **From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.06716)
+   - 27 citations | Level unassigned
+
+3. **FlashAccel: Leveraging High-Bandwidth Flash (HBF) for High-Throughput LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.10186)
+   - 24 citations | Level unassigned
+
+4. **A Survey of Context Engineering for Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.13334)
+   - 409 citations | Level unassigned
+
+5. **DiffAdapt: Difficulty-Adaptive Reasoning for Token-Efficient LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.19669)
+   - 19 citations | Level unassigned
+
+6. **NextMem: Towards Latent Factual Memory for LLM-based Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.15634)
+   - 19 citations | Level unassigned
+
+7. **Memory Matters More: Event-Centric Memory as a Logic Map for Agent Searching and Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.04726)
+   - 19 citations | Level unassigned
+
+8. **HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.625)
+   - 19 citations | Level unassigned
+
+9. **Beyond Static Tools: Test-Time Tool Evolution for Scientific Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.07641)
+   - 19 citations | Level unassigned
+
+10. **CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.36)
+   - 392 citations | Level unassigned
+
+11. **Understanding the planning of LLM agents: A survey** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.02716)
+   - 755 citations | Level unassigned
+
+12. **Towards Reliable Benchmarking: A Contamination Free, Controllable Evaluation Framework for Multi-step LLM Function Calling** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.26553)
+   - 18 citations | Level unassigned
+
+13. **LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2309.12307)
+   - 751 citations | Level unassigned
+
+14. **PIXEL: Adaptive Steering Via Position-wise Injection with eXact Estimated Levels under a Subspace Calibration** (2026) — [DOI](https://doi.org/10.1145/3774904.3792273)
+   - 17 citations | Level unassigned
+
+15. **Do LLMs Benefit From Their Own Words?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.24287)
+   - 17 citations | Level unassigned
+
+16. **PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling** (2024) — [DOI](https://doi.org/10.48550/arxiv.2406.02069)
+   - 675 citations | Level unassigned
+
+17. **Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.29167)
+   - 16 citations | Level unassigned
+
+18. **One Battle After Another: Probing LLMs’ Limits on Multi-Turn Instruction Following with a Benchmark Evolving Framework** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.433)
+   - 16 citations | Level unassigned
+
+19. **T2-RAGBench: Text-and-Table Aware Retrieval-Augmented Generation** (2026) — [DOI](https://doi.org/10.18653/v1/2026.eacl-long.8)
+   - 16 citations | Level unassigned
+
+20. **Compressing Kv Cache for Long-Context LLM Inference with Inter-Layer Attention Similarity** (2026) — [DOI](https://doi.org/10.1109/icassp55912.2026.11464826)
+   - 15 citations | Level unassigned
+
+21. **Latent Context Compilation: Distilling Long Context into Compact Portable Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.21221)
+   - 15 citations | Level unassigned
+
+22. **The Missing Memory Hierarchy: Demand Paging for LLM Context Windows** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.09023)
+   - 15 citations | Level unassigned
+
+23. **From Prefix Cache to Fusion RAG Cache: Accelerating LLM Inference in Retrieval-Augmented Generation** (2026) — [DOI](https://doi.org/10.1145/3786655)
+   - 15 citations | Level unassigned
+
+24. **Beyond Semantic Organization: Memory as Execution State Management for Long-Horizon Agents** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.828)
+   - 15 citations | Level unassigned
+
+25. **MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.423)
+   - 15 citations | Level unassigned
+
+26. **LIFT: A Novel Framework for Enhancing Long-Context Understanding of LLMs via Long Input Fine-Tuning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2502.14644)
+   - 15 citations | Level unassigned
+
+27. **Rethinking Key-Value Cache Compression Techniques for Large Language Model Serving** (2025) — [DOI](https://doi.org/10.48550/arxiv.2503.24000)
+   - 19 citations | Level unassigned
+
+28. **Context Compression for Long-Horizon AI Agents: Lifecycle Management, Token Economics, and Production Patterns** (2026) — [DOI](https://doi.org/10.20944/preprints202607.0924.v1)
+   - 0 citations | Level unassigned
+
+29. **ARSM: Auto-Regressive State Machine for Agentic Reasoning Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.32852)
+   - 0 citations | Level unassigned
 
 ### December 04, 2026 scout addendum: 28 newly surfaced papers
 

@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 05, 2026** — Scout Update: 30 papers](#december-05-2026-scout-update)
 - [**December 04, 2026** — Scout Update: 27 papers](#december-04-2026-scout-update)
 - [**December 03, 2026** — Scout Update: 30 papers](#december-03-2026-scout-update)
 - [**December 02, 2026** — Scout Update: 28 papers](#december-02-2026-scout-update)
@@ -59,6 +60,57 @@
 
 
 ---
+
+
+---
+
+## December 05, 2026 Scout Update
+
+New papers discovered: **30** across governance layers.
+
+### Layer 0 (Spec-Level) (3 papers)
+
+- **From Logic Monopoly to Social Contract: Separation of Power and the Institutional Foundations for Autonomous Agent Economies** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.25100)
+- **PAIChecker: Uncovering and Checking PR-Issue Misalignment in SWE-Bench-Like Benchmarks** (2026) — [DOI](https://doi.org/10.1145/3832783.3837557)
+- **Tangent: An Empirical Study of Testing Practices for LLM-Based Agent Applications** (2026) — [DOI](https://doi.org/10.1145/3832783.3837414)
+
+### Layer 1 (Runtime-Level) (4 papers)
+
+- **Deep-Reporter: Deep Research for Grounded Multimodal Long-Form Generation** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1909)
+- **AgentCyberRange: Benchmarking Frontier AI Systems in Realistic Cyber Ranges** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.14295)
+- **"You're Right, Let Me Fix It": How LLM Agents Damage Correct Work When Falsely Accused** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.32616)
+- **Hybrid Inspection and Task-Based Access Control in Zero-Trust Agentic AI** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.02682)
+
+### Layer 2 (Behavioral-Level) (19 papers)
+
+- **INVESTORBENCH: A Benchmark for Financial Decision-Making Tasks with LLM-based Agent** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.126)
+- **Vibe Coding vs. Agentic Coding: Fundamentals and Practical Implications of Agentic AI** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.19443)
+- **MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.989)
+- **Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context** (2024) — [DOI](https://doi.org/10.48550/arxiv.2403.05530)
+- **A survey on large language model based autonomous agents** (2024) — [DOI](https://doi.org/10.1007/s11704-024-40231-1)
+- **LLM-Based Agents for Tool Learning: A Survey** (2025) — [DOI](https://doi.org/10.1007/s41019-025-00296-9)
+- **Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation** (2026) — [DOI](https://doi.org/10.1145/3803437.3805560)
+- **Rollout Cards: A Reproducibility Standard for Agent Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.12131)
+- **Mind2Report: Expert-Level Commercial Report Synthesis via Cognitive Deep Research Agent** (2026) — [DOI](https://doi.org/10.1145/3799682.3840672)
+- **FinResearchBench II: A Deep Research Benchmark with Consensus-Derived Gold Rubrics for Distinguishing Financial Report Quality** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.12252)
+- **Persona Prompting as a Lens on LLM Social Reasoning** (2026) — [DOI](https://doi.org/10.18653/v1/2026.eacl-long.52)
+- **CoACT: Action-Preserving Observation Compression for Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.02911)
+- **Autosecagent: a semi-automated AI-driven penetration testing framework through recursive memory and real-time RAG** (2026) — [DOI](https://doi.org/10.1007/s11227-026-08439-z)
+- **LLM Agents for Education: Advances and Applications** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.743)
+- **CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities** (2025) — [DOI](https://doi.org/10.48550/arxiv.2503.17332)
+- **GeoGPT: An assistant for understanding and processing geospatial tasks** (2024) — [DOI](https://doi.org/10.1016/j.jag.2024.103976)
+- **Reinforcement Learning from Human Feedback** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.12501)
+- **FinEval: A Chinese Financial Domain Knowledge Evaluation Benchmark for Large Language Models** (2025) — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.318)
+- **Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests** (2026) — [DOI](https://doi.org/10.1109/access.2026.3696573)
+
+### Layer unassigned (4 papers)
+
+- **From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.895)
+- **On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2408.00989)
+- **MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2304.10592)
+- **On protecting the data privacy of Large Language Models (LLMs) and LLM agents: A literature review** (2025) — [DOI](https://doi.org/10.1016/j.hcc.2025.100300)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 04, 2026 Scout Update
 

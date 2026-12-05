@@ -8,6 +8,41 @@
 
 
 
+
+## 2026-12-05 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261205)
+1. **Democratizing Large-Scale Re-Optimization with LLM-Guided Model Patches** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2605.18692 — **Level unassigned**
+2. **Learning from Unreachable Rewards: Hint-Conditioned Reinforcement Learning for Generative Recommendation** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.1145/3799682.3840842 — **Level unassigned**
+3. **Dynamic Feature-Embedding Communication via Codebook Distillation for Federated Recommendation** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.1145/3799682.3841023 — **Level unassigned**
+4. **ShiJianBench: From Dialogue to Decision for Long-Horizon Evaluation of Investment Advisors** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2608.01204 — **Level unassigned**
+5. **Generative AI for multimodal content: a survey with empirical and experimental evaluations** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.1007/s10462-026-11525-6 — **Level unassigned**
+6. **MusiCRS: Benchmarking Audio-Centric Conversational Recommendation** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.1109/icassp55912.2026.11462411 — **Level unassigned**
+7. **Preference-Aware Rubric Learning for Personalized Evaluation** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2605.31545 — **Level unassigned**
+8. **Democratizing Large Language Models via Personalized Parameter-Efficient Fine-tuning** — 2024. Score=5.84, Citations=275. URL: https://doi.org/10.18653/v1/2024.emnlp-main.372 — **Level unassigned**
+9. **TokenRec: Learning to Tokenize ID for LLM-Based Generative Recommendations** — 2025. Score=5.84, Citations=136. URL: https://doi.org/10.1109/tkde.2025.3599265 — **Level unassigned**
+10. **Tapping the Potential of Large Language Models as Recommender Systems: A Comprehensive Framework and Empirical Analysis** — 2025. Score=5.81, Citations=127. URL: https://doi.org/10.1145/3726871 — **Level unassigned**
+11. **From Local to Global: A Graph RAG Approach to Query-Focused Summarization** — 2024. Score=5.79, Citations=3900. URL: https://doi.org/10.48550/arxiv.2404.16130 — **Level unassigned**
+12. **A Survey on LLM-powered Agents for Recommender Systems** — 2025. Score=5.79, Citations=121. URL: https://doi.org/10.18653/v1/2025.findings-emnlp.620 — **Level unassigned**
+13. **From Token Generation to Item Ranking: Direct Generative Recommendation with Semantic IDs** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2602.07847 — **Level unassigned**
+14. **Neutralizing Popularity Bias in LLM-based Recommendation via Counterfactual Reasoning Guidelines** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3799682.3841148 — **Level unassigned**
+15. **Multimodal Generative Recommendation for Fusing Semantic and Collaborative Signals** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2602.03713 — **Level unassigned**
+16. **DOS: Dual-Flow Orthogonal Semantic IDs for Recommendation in Meituan** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2602.04460 — **Level unassigned**
+17. **A Modular Survey for Semantic ID-Based Generative Recommendation** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.20944/preprints202605.0619.v1 — **Level unassigned**
+18. **Breaking User-Centric Agency: A Tri-Party Framework for Agent-Based Recommendation** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2603.10673 — **Level unassigned**
+19. **AgentAttack : LLM agents for multi-strategy shilling attacks in recommenders** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1016/j.eswa.2026.131163 — **Level unassigned**
+20. **Meet Dynamic Individual Preferences: Resolving Conflicting Human Value with Paired Fine-Tuning** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2604.12479 — **Level unassigned**
+21. **HierLLM: Hierarchical Large Language Model for Question Recommendation** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1007/978-981-95-4155-3_24 — **Level unassigned**
+22. **HCF-MFGB: Hybrid Collaborative Filtering Based on Matrix Factorization and Gradient Boosting** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.32604/cmc.2025.073011 — **Level unassigned**
+23. **Stream-aware Side Adaptation for Large Pre-trained Multimodal Embedding Models in Sequential Recommendation** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3767308.3835073 — **Level unassigned**
+24. **Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.18653/v1/2026.acl-long.2205 — **Level unassigned**
+25. **NextAds: Towards Next-generation Personalized Video Advertising** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2603.02137 — **Level unassigned**
+26. **Efficient Memory Management for Large Language Model Serving with PagedAttention** — 2023. Score=5.78, Citations=11883. URL: https://doi.org/10.1145/3600006.3613165 — **Level unassigned**
+27. **Generative Recommendation with Semantic IDs: A Practitioner's Handbook** — 2025. Score=5.75, Citations=110. URL: https://doi.org/10.1145/3746252.3761612 — **Level unassigned**
+28. **Towards Retrieval-Augmented Large Language Model-Based Conversational Recommender System** — 2025. Score=5.75, Citations=6. URL: https://doi.org/10.1007/978-981-96-8180-8_25 — **Level unassigned**
+29. **Graph Machine Learning in the Era of Large Language Models (LLMs)** — 2025. Score=5.75, Citations=110. URL: https://doi.org/10.1145/3732786 — **Level unassigned**
+
 ## 2026-12-04 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 

@@ -1,72 +1,68 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 111,
-    "academic_paper_count": 110,
-    "scope_note": "Automated review of the 85 in-scope entries among 110 deduplicated dashboard entries through the 2026-12-04 scout (25 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 85 entries. 110 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 4,
-    "latest_scout": "2026-12-04",
-    "graph_nodes": 110,
-    "graph_edges": 264,
-    "corpus_fingerprint": "7eb4bb06f1ee7bb77bed868f0631651fd2a0d145b2cc1563933082d4866c6eac"
+    "source_record_count": 140,
+    "academic_paper_count": 138,
+    "scope_note": "Automated review of the 106 in-scope entries among 138 deduplicated dashboard entries through the 2026-12-05 scout (32 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 106 entries. 138 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 5,
+    "latest_scout": "2026-12-05",
+    "graph_nodes": 138,
+    "graph_edges": 341,
+    "corpus_fingerprint": "67240d3286afe7f18b8e0c1587dd8458ec81a12aa31c67dba35be9cb77022e20"
   },
-  "summary": "The index now has 110 entries. 85 are in scope, and context compression (29) and long-term agent memory (25) are still the largest topics. The 2026-12-04 run adds three kinds of work: more KV-cache methods, new memory benchmarks (ES-MemEval, MemLens, Persona2Web), and evidence that text-level compaction still relies on the KV states it leaves behind (MEMENTO). No entry tests KV compression and text compaction together, and new memory methods still report results on LoCoMo and LongMemEval. All judgements rest on abstracts only.",
+  "summary": "The index has 138 entries, 106 of them in scope. Context compression (37) and long-term agent memory (31) are still the largest topics. The 2026-12-05 run adds two kinds of evidence. First, the first measured memory defenses (PPMF, MemGuard) and a new poisoning route through the environment alone (eTAMP). Second, signs that plain context reduction can match full context: aggressive history filtering in \"Do LLMs Benefit From Their Own Words?\", and demand paging in Pichay. New memory methods still report results mainly on LoCoMo. KV compression and text compaction are still evaluated separately. All judgements here rest on abstracts only.",
   "opportunities": [
     {
       "rank": 1,
       "title": "Test recent memory systems on the harder benchmarks already in the index, with a fixed judge and backbone",
       "gap_type": "evidence_gap",
-      "priority_score": 88,
+      "priority_score": 87,
       "confidence": "high",
-      "scope": "Run StructMem, MRAgent, EverMemOS, LeanMem, TiMem and AdaMem in one EvolveLab harness on MemoryAgentBench, ES-MemEval and Persona2Web-style tasks, keeping the LLM judge and the backbone fixed.",
-      "why_missing": "The new 12-04 benchmarks test evolving user states, conflicts, abstention and implicit preferences. Yet the new 12-04 methods (StructMem, MRAgent) still report results on LoCoMo and LongMemEval only.",
+      "scope": "Run StructMem, MRAgent, CompassMem, HeLa-Mem, LeanMem, TiMem and AdaMem in one EvolveLab harness. Test them on MemoryAgentBench, ES-MemEval and Persona2Web-style tasks, keeping the backbone and the LLM judge fixed.",
+      "why_missing": "The 12-05 memory methods still report results on LoCoMo, sometimes with one more QA set. The harder benchmarks in the index (conflicts, evolving user states, abstention) are not used by any method entry.",
       "evidence": [
         {
-          "observation": "StructMem reports its gains on LoCoMo only.",
-          "source": "https://doi.org/10.18653/v1/2026.acl-short.12"
+          "observation": "HeLa-Mem reports its results on LoCoMo only.",
+          "source": "https://doi.org/10.18653/v1/2026.acl-long.625"
         },
         {
-          "observation": "MRAgent reports results on LoCoMo and LongMemEval.",
-          "source": "https://doi.org/10.48550/arxiv.2606.06036"
+          "observation": "CompassMem reports its results on LoCoMo and NarrativeQA.",
+          "source": "https://doi.org/10.48550/arxiv.2601.04726"
         },
         {
-          "observation": "ES-MemEval finds that RAG struggles with temporal dynamics and evolving user states, which static fact-retrieval benchmarks do not test.",
+          "observation": "ES-MemEval finds that RAG struggles with temporal dynamics and evolving user states.",
           "source": "https://doi.org/10.1145/3774904.3792143"
         },
         {
           "observation": "Anatomy of Agentic Memory reports benchmark saturation, judge sensitivity and accuracy that depends on the backbone.",
           "source": "https://doi.org/10.48550/arxiv.2602.19320"
-        },
-        {
-          "observation": "MemoryAgentBench finds that no method masters all four competencies, including selective forgetting.",
-          "source": "https://doi.org/10.48550/arxiv.2507.05257"
         }
       ],
-      "llm_reasoning": "The diagnosis, the harder benchmarks and a shared codebase are all in the index, but no method entry uses them together. This would be wrong if method rankings stay stable across the benchmarks.",
-      "uncertainty": "Full papers may report more benchmarks. I reviewed abstracts only, and 25 out-of-scope entries were omitted from the corpus.",
+      "llm_reasoning": "The diagnosis, the harder benchmarks and a shared codebase are all in the index, but no method entry uses them together. This would be wrong if method rankings stay stable across benchmarks and judges.",
+      "uncertainty": "Full papers may report more benchmarks than their abstracts mention. I reviewed abstracts only, and 32 out-of-scope entries were omitted from the corpus.",
       "coverage_check": {
         "query_terms": [
           "LoCoMo",
           "LongMemEval",
           "evolving user state",
           "abstention",
-          "benchmark saturation"
+          "judge sensitivity"
         ],
         "matched_titles": [
+          "HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents",
+          "Memory Matters More: Event-Centric Memory as a Logic Map for Agent Searching and Reasoning",
           "StructMem: Structured Memory for Long-Horizon Behavior in LLMs",
-          "Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents",
           "ES-MemEval: Benchmarking Conversational Agents on Personalized Long-Term Emotional Support",
-          "Persona2Web: Benchmarking Personalized Web Agents for Contextual Reasoning with User History",
           "Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations",
           "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
           "MemEvolve: Meta-Evolution of Agent Memory Systems"
         ],
-        "interpretation": "The matches show that benchmarks are concentrated and that harder alternatives exist. They do not show that methods would fail on those alternatives."
+        "interpretation": "The matches show that evaluation is concentrated on a few benchmarks and that harder alternatives exist in the index. They do not show that the methods would fail on those alternatives."
       },
       "research_questions": [
-        "Does the LoCoMo ranking of StructMem, MRAgent, LeanMem and TiMem hold on ES-MemEval conflict-detection and abstention (Spearman rho > 0.7)?",
-        "Does swapping the LLM judge change the order of any pair of these systems on LoCoMo?"
+        "Does the LoCoMo ranking of HeLa-Mem, CompassMem, LeanMem and TiMem hold on ES-MemEval conflict-detection tasks (Spearman rho > 0.7)?",
+        "Does swapping the LLM judge reverse the order of any pair of these systems on LoCoMo?"
       ],
       "scout_queries": [
         "cross-benchmark evaluation long-term conversational memory systems",
@@ -82,59 +78,59 @@
     },
     {
       "rank": 2,
-      "title": "What breaks when KV eviction is stacked on text-level compaction, given that compaction relies on residual KV state",
+      "title": "What breaks when KV eviction is stacked on text-level compaction or demand paging",
       "gap_type": "evidence_gap",
-      "priority_score": 84,
+      "priority_score": 83,
       "confidence": "medium",
-      "scope": "Apply KV methods (TRIM-KV, KVzap, ThinKV, TriAttention) under MEMENTO- or CompactionRL-style compaction, and under FOCUS or AgentDiet reduction, on SWE-bench and AIME. Measure tool-call drift and reasoning accuracy.",
-      "why_missing": "New evidence makes the interaction concrete. MEMENTO shows that summaries depend on KV states from the original block, and KVFundaBench shows that reasoning degrades under aggressive compression. The two layers are still evaluated separately.",
+      "scope": "Apply KV methods (TRIM-KV, KVzap, PyramidKV, ThinKV) under MEMENTO- or CompactionRL-style compaction and under Pichay paging, on SWE-bench and AIME. Measure accuracy, output length and tool-call drift.",
+      "why_missing": "The 12-05 lifecycle survey proposes evaluating the layers together, but no method entry does so. Rethinking KV compression adds a further risk: compression can lengthen outputs, which may cancel out savings.",
       "evidence": [
         {
-          "observation": "MEMENTO finds that removing the implicit KV channel behind its block summaries drops AIME24 accuracy by 15 points.",
+          "observation": "MEMENTO finds that removing the implicit KV channel behind its summaries drops AIME24 accuracy by 15 points.",
           "source": "https://doi.org/10.48550/arxiv.2604.09852"
         },
         {
-          "observation": "KVFundaBench shows that reasoning tasks degrade sharply under aggressive KV compression while retrieval tasks stay robust.",
-          "source": "https://doi.org/10.48550/arxiv.2502.01941"
+          "observation": "Rethinking KV compression reports that compression can lead to longer outputs and higher end-to-end latency.",
+          "source": "https://doi.org/10.48550/arxiv.2503.24000"
         },
         {
-          "observation": "CompactionRL trains agents with text compaction for SWE-bench, but its abstract does not mention KV compression.",
-          "source": "https://doi.org/10.48550/arxiv.2607.05378"
+          "observation": "The lifecycle survey maps KV and text compression into one session lifecycle and proposes a joint evaluation protocol.",
+          "source": "https://doi.org/10.20944/preprints202607.0924.v1"
         },
         {
           "observation": "VeriCache reports that lossy KV caches diverge over long decodes and break tool calling.",
           "source": "https://doi.org/10.48550/arxiv.2605.17613"
         }
       ],
-      "llm_reasoning": "If summaries depend on KV residue, then evicting KV underneath compaction could compound the losses rather than add savings. This would be wrong if accuracy holds when both layers are applied together.",
-      "uncertainty": "The MEMENTO finding may be specific to its training recipe. I reviewed abstracts only.",
+      "llm_reasoning": "If summaries depend on KV residue, evicting KV underneath compaction could compound the losses rather than add savings. This would be wrong if accuracy and output length hold when both layers are applied together.",
+      "uncertainty": "The MEMENTO effect may be specific to its training recipe. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
           "KV eviction",
           "context compaction",
-          "dual information stream",
-          "reasoning degradation",
+          "demand paging",
+          "output length",
           "tool calling"
         ],
         "matched_titles": [
           "MEMENTO: Teaching LLMs to Manage Their Own Context",
-          "Semantic Integrity Matters: Benchmarking and Preserving High-Density Reasoning in KV Cache Compression",
+          "Rethinking Key-Value Cache Compression Techniques for Large Language Model Serving",
+          "Context Compression for Long-Horizon AI Agents: Lifecycle Management, Token Economics, and Production Patterns",
+          "The Missing Memory Hierarchy: Demand Paging for LLM Context Windows",
           "CompactionRL: Reinforcement Learning with Context Compaction for Long-Horizon Agents",
           "VeriCache: Turning Lossy KV Cache into Lossless LLM Inference",
-          "Cache What Lasts: Token Retention for Memory-Bounded KV Cache in LLMs",
-          "FOCUS: Training-Free Decision-Preserving Context Compression for LLM Agents",
-          "Context Compression for LLM Agents: A Survey of Methods, Failure Modes, and Evaluation"
+          "Cache What Lasts: Token Retention for Memory-Bounded KV Cache in LLMs"
         ],
-        "interpretation": "Each layer is well covered on its own. No match measures the two layers stacked."
+        "interpretation": "Each layer is well covered on its own, and a survey calls for joint evaluation. No match measures the layers stacked."
       },
       "research_questions": [
         "Does adding TRIM-KV at a 10% budget to a MEMENTO model lower AIME24 accuracy by more than the sum of the two methods' individual drops?",
-        "On SWE-bench Verified, does KVzap under CompactionRL compaction lower Pass@1 by more than 2 points?"
+        "On SWE-bench Verified, does KVzap under CompactionRL compaction lengthen trajectories by more than 10% or lower Pass@1 by more than 2 points?"
       ],
       "scout_queries": [
         "KV cache compression combined with context summarization agents",
         "context compaction KV eviction interaction reasoning",
-        "KV compression multi-turn tool calling accuracy"
+        "KV compression output length agent latency"
       ],
       "related_topics": [
         "context_compression",
@@ -145,197 +141,79 @@
     },
     {
       "rank": 3,
-      "title": "Measured defenses against sleeper memory poisoning, including under consolidation",
+      "title": "Cross-test the new memory defenses against the poisoning attacks in the index",
       "gap_type": "evidence_gap",
       "priority_score": 76,
       "confidence": "medium",
-      "scope": "Run the sleeper poisoning attack against SSGM-style verification and decay, and against consolidating systems (EverMemOS, LightMem, StructMem). Measure write, retrieval and action rates for poisoned memories.",
-      "why_missing": "The 12-04 run added no security entries. The attack is still the only empirical security result, and the governance framework is still conceptual.",
+      "scope": "Run the eTAMP and sleeper poisoning attacks against PPMF, MemGuard verifier admission and SSGM-style checks. Measure poisoned write, retrieval and action rates, and the cost to benign tasks.",
+      "why_missing": "The 12-05 run adds measured defenses, so the previous gap has narrowed. Each defense, however, is evaluated under its own threat model. PPMF assumes intact provenance and fixed risk policies, and MemGuard targets unreliable rather than adversarial entries. No entry pits a defense against an attack from another paper.",
       "evidence": [
         {
-          "observation": "Hidden in Memory reports poisoned writes in up to 99.8% of attempts and attacker-intended actions in 60-89% of successful retrievals.",
+          "observation": "eTAMP poisons memory through environmental observation alone and reaches up to 32.5% attack success. Success rises up to 8 times when the agent is under stress.",
+          "source": "https://doi.org/10.48550/arxiv.2604.02623"
+        },
+        {
+          "observation": "PPMF blocks unauthorized high-risk actions in a schema-grounded evaluation that assumes intact platform provenance.",
+          "source": "https://doi.org/10.48550/arxiv.2607.29167"
+        },
+        {
+          "observation": "MemGuard attaches verifier metadata to filter unreliable memories, and is evaluated on task success rather than attacks.",
+          "source": "https://doi.org/10.18653/2026.emnlp-main.423"
+        },
+        {
+          "observation": "Sleeper poisoning writes poisoned memories in up to 99.8% of attempts.",
           "source": "https://doi.org/10.48550/arxiv.2605.15338"
-        },
-        {
-          "observation": "SSGM is supported by formal analysis, with no experiments in its abstract.",
-          "source": "https://doi.org/10.48550/arxiv.2603.11768"
-        },
-        {
-          "observation": "MEMMARK provides attribution and tamper detection, but its abstract does not claim to block poisoned writes.",
-          "source": "https://doi.org/10.18653/2026.findings-emnlp.395"
         }
       ],
-      "llm_reasoning": "Periodic consolidation, now common (StructMem, LightMem), could either wash out poisoned entries or harden them. This would be wrong if simple write filtering already drives attack success near zero.",
-      "uncertainty": "Defense papers may have been classified out of scope. I reviewed abstracts only.",
+      "llm_reasoning": "Provenance laundering during consolidation suggests that defenses relying on metadata may fail once memories are rewritten. This would be wrong if PPMF or MemGuard already drive eTAMP success near zero.",
+      "uncertainty": "Defense papers may have been classified out of scope. PPMF's full paper may include attack transfer tests. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
           "memory poisoning",
-          "governance",
-          "watermark",
-          "consolidation"
+          "provenance",
+          "verifier admission",
+          "governance"
         ],
         "matched_titles": [
+          "Poison Once, Exploit Forever: Environment-Injected Memory Poisoning Attacks on Web Agents",
+          "Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory",
+          "MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance",
           "Hidden in Memory: Sleeper Memory Poisoning in LLM Agents",
-          "Governing Evolving Memory in LLM Agents: Risks, Mechanisms, and the Stability and Safety Governed Memory (SSGM) Framework",
-          "MEMMARK: State-Evolution Attribution Watermarking for Agent Long-Term Memory Systems",
-          "LightMem: Lightweight and Efficient Memory-Augmented Generation",
-          "StructMem: Structured Memory for Long-Horizon Behavior in LLMs"
+          "Governing Evolving Memory in LLM Agents: Risks, Mechanisms, and the Stability and Safety Governed Memory (SSGM) Framework"
         ],
-        "interpretation": "The attack and the governance designs are both present. No match measures whether a defense works against the attack."
+        "interpretation": "Attacks and measured defenses now both exist in the index. No match evaluates a defense against an attack from a different paper."
       },
       "research_questions": [
-        "Do SSGM-style consistency checks keep the poisoned-write rate below 20% while LoCoMo F1 stays within 2 points?",
-        "After a LightMem sleep-time consolidation step, are poisoned memories retrieved more or less often than before?"
+        "Does PPMF keep eTAMP's attack success on WebArena below 5% when provenance passes through LLM consolidation?",
+        "Does MemGuard's verifier admission reject more than half of sleeper-poisoned writes while keeping its WebArena success within 2 points?"
       ],
       "scout_queries": [
-        "defense memory poisoning LLM agents persistent memory",
-        "memory injection attack consolidation",
-        "secure memory write filtering assistants"
+        "defense evaluation memory poisoning web agents",
+        "provenance tracking agent memory consolidation attack",
+        "adversarial robustness memory admission verifier"
       ],
       "related_topics": [
         "agent_long_term_memory",
-        "human_like_memory",
         "evaluation"
       ],
       "related_layers": []
     },
     {
       "rank": 4,
-      "title": "Adaptive per-query budget control across memory, context and turns",
-      "gap_type": "translation_gap",
-      "priority_score": 68,
-      "confidence": "medium",
-      "scope": "Extend MetaKV-style per-prompt configuration choice and dynamic turn limits to agent memory pipelines. Report cost per correct answer, counting memory construction, retrieval, KV and turns.",
-      "why_missing": "Memory economics grew to 10 entries with MetaKV and turn control, but these budget controllers act on KV caches or turns only. Memory frameworks still report savings in their own units.",
-      "evidence": [
-        {
-          "observation": "MetaKV improves the share of prompts answered correctly within latency and memory budgets by up to 0.135 by choosing a compression configuration per prompt.",
-          "source": "https://doi.org/10.48550/arxiv.2609.07966"
-        },
-        {
-          "observation": "Dynamic turn limits cut coding-agent cost by a further 12-24% beyond fixed limits.",
-          "source": "https://doi.org/10.1145/3744916.3773250"
-        },
-        {
-          "observation": "Memory economics has 10 of 110 entries, and none is a conversational memory framework.",
-          "source": "data/dashboard.json"
-        },
-        {
-          "observation": "Anatomy of Agentic Memory says system costs and memory-maintenance overhead are often overlooked.",
-          "source": "https://doi.org/10.48550/arxiv.2602.19320"
-        }
-      ],
-      "llm_reasoning": "The adaptive budget idea already works at the KV and turn levels, and no entry carries it to memory construction and retrieval. This would be wrong if a fixed memory configuration is already near-optimal across queries.",
-      "uncertainty": "Cost work may have been labelled out of scope. I reviewed abstracts only.",
-      "coverage_check": {
-        "query_terms": [
-          "budget",
-          "cost per correct answer",
-          "turn control",
-          "adaptive configuration"
-        ],
-        "matched_titles": [
-          "MetaKV: Adaptive KV Cache Compression for Constrained LLM Inference",
-          "More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents",
-          "Reducing Cost of LLM Agents with Trajectory Reduction",
-          "LightMem: Lightweight and Efficient Memory-Augmented Generation",
-          "LeanMem: Simple and Efficient Long-Term Memory for LLM Agents",
-          "Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations"
-        ],
-        "interpretation": "Budget controllers exist for KV caches and turns. No match covers the full memory pipeline in one cost unit."
-      },
-      "research_questions": [
-        "Does a per-query selector choosing between memory retrieval and compressed full context beat the best static choice in cost per correct LoCoMo answer by at least 15%?",
-        "Once offline consolidation is counted, is LightMem cheaper per correct answer than KVTC-compressed prefix reuse?"
-      ],
-      "scout_queries": [
-        "cost per correct answer agent memory",
-        "adaptive inference budget memory retrieval LLM",
-        "prompt caching versus external memory cost"
-      ],
-      "related_topics": [
-        "memory_economics",
-        "agent_long_term_memory",
-        "context_compression"
-      ],
-      "related_layers": []
-    },
-    {
-      "rank": 5,
-      "title": "Text-domain counterpart to MemLens: long-context models against external memory within their effective window",
+      "title": "Compare cognitive-inspired and learned memory designs with simple context-filtering baselines at equal budgets",
       "gap_type": "evidence_gap",
-      "priority_score": 58,
+      "priority_score": 66,
       "confidence": "medium",
-      "scope": "Repeat the MemLens design for text conversations. Compare UltraLong-8B, InfLLM-V2 and models run inside their effective windows (per LongBench Pro) with LeanMem, TiMem and StructMem across lengths from 32K to 1M tokens.",
-      "why_missing": "MemLens now compares long-context models with memory agents directly, but only for multimodal conversations. In text, memory papers do not describe how strong their full-context baselines are.",
+      "scope": "Compare HeLa-Mem, REMem, EverMemOS, CompassMem and AgeMem with recency truncation, assistant-turn omission and LeanMem-style heuristics at equal inference tokens.",
+      "why_missing": "New 12-05 evidence strengthens the concern. Keeping only the latest exchange, or summarizing assistant turns, often matches full context, yet the cognition-framed systems report their gains as whole systems.",
       "evidence": [
         {
-          "observation": "MemLens finds that long-context LVLMs degrade as conversations grow, while memory agents stay stable across length but lose visual fidelity. It concludes that hybrid architectures are needed.",
-          "source": "https://doi.org/10.48550/arxiv.2605.14906"
+          "observation": "\"Do LLMs Benefit From Their Own Words?\" finds that one-sentence summaries of assistant turns, or the latest exchange alone, often match full context at about 8x less context.",
+          "source": "https://doi.org/10.48550/arxiv.2602.24287"
         },
         {
-          "observation": "LongBench Pro finds that effective context length is usually shorter than the claimed length.",
-          "source": "https://doi.org/10.48550/arxiv.2601.02872"
-        },
-        {
-          "observation": "UltraLong-8B extends context to 4M tokens and releases its weights.",
-          "source": "https://doi.org/10.18653/v1/2026.findings-acl.640"
-        },
-        {
-          "observation": "Long-context models has 4 of 110 entries.",
-          "source": "data/dashboard.json"
-        }
-      ],
-      "llm_reasoning": "Open ultra-long models now make a text comparison cheap to run. This would be wrong if memory systems already win inside the effective window.",
-      "uncertainty": "The classifier may undercount long-context work. Baseline details are not visible in abstracts.",
-      "coverage_check": {
-        "query_terms": [
-          "long-context versus memory",
-          "effective context length",
-          "ultra-long context",
-          "hybrid"
-        ],
-        "matched_titles": [
-          "MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models",
-          "LongBench Pro: A More Realistic and Comprehensive Bilingual Long-Context Evaluation Benchmark",
-          "From 128K to 4M: Efficient Training of Ultra-Long Context Large Language Models",
-          "InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation",
-          "LeanMem: Simple and Efficient Long-Term Memory for LLM Agents"
-        ],
-        "interpretation": "The comparison exists for multimodal settings only. No text-domain match runs it."
-      },
-      "research_questions": [
-        "On LongMemEval-S, does UltraLong-8B with full history come within 3 points of LeanMem?",
-        "Does the crossover length where memory beats full context fall below the effective length measured on LongBench Pro?"
-      ],
-      "scout_queries": [
-        "long-context LLM versus memory-augmented agent conversation",
-        "effective context window external memory comparison",
-        "hybrid long-context retrieval memory dialogue"
-      ],
-      "related_topics": [
-        "long_context_models",
-        "evaluation",
-        "agent_long_term_memory"
-      ],
-      "related_layers": []
-    },
-    {
-      "rank": 6,
-      "title": "Budget-matched ablations of cognitive-inspired and learned memory designs against simple designs",
-      "gap_type": "evidence_gap",
-      "priority_score": 48,
-      "confidence": "low",
-      "scope": "Compare MM-Mem, REMem, EverMemOS, MemEvolve and AgeMem with LeanMem-style heuristics at equal inference tokens, counting search and training cost.",
-      "why_missing": "The new 12-04 entries add more cognition-framed designs (Fuzzy-Trace Theory, episodic memory) that report gains as whole systems. SkillReducer's 'less-is-more' result suggests that reducing context alone may explain part of those gains.",
-      "evidence": [
-        {
-          "observation": "MM-Mem bases its memory hierarchy on Fuzzy-Trace Theory and reports state-of-the-art results as a whole system.",
-          "source": "https://doi.org/10.18653/v1/2026.acl-long.533"
-        },
-        {
-          "observation": "REMem reports gains of 3.4 and 13.4 points over Mem0 and HippoRAG 2.",
-          "source": "https://doi.org/10.48550/arxiv.2602.13530"
+          "observation": "HeLa-Mem credits its LoCoMo gains to Hebbian association and consolidation.",
+          "source": "https://doi.org/10.18653/v1/2026.acl-long.625"
         },
         {
           "observation": "SkillReducer improves functional quality by 2.8% simply by removing content.",
@@ -347,37 +225,159 @@
         }
       ],
       "llm_reasoning": "Gains of similar size from very different design rationales point to context reduction as a shared driver. This would be wrong if budget-matched ablations keep the gains.",
-      "uncertainty": "Full papers may already contain these ablations. The split between human-like and agent memory comes from the classifier and is fuzzy.",
+      "uncertainty": "The filtering study used in-the-wild chats, not LoCoMo-style recall over many sessions. Full papers may contain these ablations. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
+          "context filtering",
           "cognitive-inspired",
-          "episodic memory",
-          "meta-evolution",
-          "less-is-more"
+          "less-is-more",
+          "budget-matched"
         ],
         "matched_titles": [
-          "From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck for Long-Horizon Video Agents",
+          "Do LLMs Benefit From Their Own Words?",
+          "HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents",
           "REMem: Reasoning with Episodic Memory in Language Agent",
           "EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning",
-          "MemEvolve: Meta-Evolution of Agent Memory Systems",
           "LeanMem: Simple and Efficient Long-Term Memory for LLM Agents",
           "SkillReducer: Optimizing LLM Agent Skills for Token Efficiency"
         ],
-        "interpretation": "All the design families are represented. No match compares them at a matched budget."
+        "interpretation": "Both the simple baselines and the complex designs are in the index. No match compares them at a matched budget."
       },
       "research_questions": [
-        "At equal inference tokens, does REMem beat LeanMem on LongMemEval by more than 3 points?",
-        "Does replacing EverMemOS semantic consolidation with recency truncation change LoCoMo accuracy by more than 2 points?"
+        "At equal inference tokens, does HeLa-Mem beat a recency-plus-summary baseline on LoCoMo by more than 3 points?",
+        "Does omitting assistant turns from EverMemOS input change LongMemEval accuracy by less than 2 points?"
       ],
       "scout_queries": [
-        "budget-matched ablation agent memory architectures",
-        "cognitive-inspired memory ablation LLM agents",
-        "learned versus heuristic memory management"
+        "simple baselines long-term conversational memory",
+        "context filtering multi-turn dialogue history ablation",
+        "budget-matched ablation agent memory architectures"
       ],
       "related_topics": [
         "human_like_memory",
         "agent_long_term_memory",
+        "context_compression",
         "evaluation"
+      ],
+      "related_layers": []
+    },
+    {
+      "rank": 5,
+      "title": "A single cost unit for agent memory that counts prefix-cache effects",
+      "gap_type": "translation_gap",
+      "priority_score": 60,
+      "confidence": "medium",
+      "scope": "Report cost per correct answer for memory pipelines, counting construction, retrieval, KV state, turns and prompt-cache hits. Test whether Pichay-style eviction or compaction invalidates cached prefixes.",
+      "why_missing": "Memory economics grew to 14 entries, but each controller (MetaKV, turn limits, DiffAdapt, Pichay) optimizes its own unit. The lifecycle survey flags preserving cacheable prefixes as a requirement, yet no method entry reports the effect.",
+      "evidence": [
+        {
+          "observation": "Pichay measures 21.8% structural waste across 857 sessions and cuts context by up to 93%, but its abstract does not report prompt-cache effects.",
+          "source": "https://doi.org/10.48550/arxiv.2603.09023"
+        },
+        {
+          "observation": "The lifecycle survey lists preserving cacheable prefixes and reporting cache behavior as requirements for compression.",
+          "source": "https://doi.org/10.20944/preprints202607.0924.v1"
+        },
+        {
+          "observation": "MetaKV chooses a KV configuration per prompt under latency and memory budgets.",
+          "source": "https://doi.org/10.48550/arxiv.2609.07966"
+        },
+        {
+          "observation": "Memory economics has 14 of 138 entries, and none is a conversational memory framework.",
+          "source": "data/dashboard.json"
+        }
+      ],
+      "llm_reasoning": "Eviction that rewrites early context can turn cheap cached tokens into recomputed ones, so savings counted in tokens may overstate savings in money. This would be wrong if cache invalidation costs are small next to the token savings.",
+      "uncertainty": "Provider pricing varies. Cost studies may have been classified out of scope. I reviewed abstracts only.",
+      "coverage_check": {
+        "query_terms": [
+          "prefix cache",
+          "cost per correct answer",
+          "demand paging",
+          "adaptive budget"
+        ],
+        "matched_titles": [
+          "The Missing Memory Hierarchy: Demand Paging for LLM Context Windows",
+          "Context Compression for Long-Horizon AI Agents: Lifecycle Management, Token Economics, and Production Patterns",
+          "MetaKV: Adaptive KV Cache Compression for Constrained LLM Inference",
+          "More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents",
+          "Reducing Cost of LLM Agents with Trajectory Reduction",
+          "From Prefix Cache to Fusion RAG Cache: Accelerating LLM Inference in Retrieval-Augmented Generation"
+        ],
+        "interpretation": "Budget controllers and the prefix-cache requirement are both present. No match measures compaction or eviction together with cache-aware cost."
+      },
+      "research_questions": [
+        "With prompt caching priced in, does Pichay-style eviction lower dollar cost per session by less than half of its token reduction?",
+        "Does a per-query selector choosing between memory retrieval and compressed full context beat the best static choice in cost per correct answer by at least 15%?"
+      ],
+      "scout_queries": [
+        "prompt caching cost context compaction agents",
+        "cost per correct answer agent memory",
+        "cache-aware context eviction LLM"
+      ],
+      "related_topics": [
+        "memory_economics",
+        "context_compression",
+        "agent_long_term_memory"
+      ],
+      "related_layers": []
+    },
+    {
+      "rank": 6,
+      "title": "Text-domain comparison of long context, external memory and parametric absorption",
+      "gap_type": "evidence_gap",
+      "priority_score": 52,
+      "confidence": "low",
+      "scope": "Repeat the MemLens design for text conversations. Compare UltraLong-8B within its effective window, LeanMem and TiMem, and parametric or latent options (LIFT, Latent Context Compilation, NextMem) across 32K to 1M tokens.",
+      "why_missing": "The 12-05 run adds parametric and latent ways to hold long inputs. They are evaluated on document tasks, not against conversational memory systems, and a head-to-head comparison still exists only for multimodal settings.",
+      "evidence": [
+        {
+          "observation": "MemLens finds that long-context LVLMs degrade with length while memory agents stay stable across length.",
+          "source": "https://doi.org/10.48550/arxiv.2605.14906"
+        },
+        {
+          "observation": "LIFT stores long inputs in parameters as an alternative to extending context.",
+          "source": "https://doi.org/10.48550/arxiv.2502.14644"
+        },
+        {
+          "observation": "Latent Context Compilation distills context into portable buffer tokens at 16x compression.",
+          "source": "https://doi.org/10.48550/arxiv.2602.21221"
+        },
+        {
+          "observation": "Long-context models has 6 of 138 entries.",
+          "source": "data/dashboard.json"
+        }
+      ],
+      "llm_reasoning": "Three ways of holding history (in context, in an external store, in parameters) are each represented in the index, but none is compared with the others on dialogue. This would be wrong if memory systems clearly win inside the effective window.",
+      "uncertainty": "The classifier may undercount long-context work. Baseline details are not visible in abstracts.",
+      "coverage_check": {
+        "query_terms": [
+          "long-context versus memory",
+          "parametric memory",
+          "effective context length"
+        ],
+        "matched_titles": [
+          "MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models",
+          "LIFT: A Novel Framework for Enhancing Long-Context Understanding of LLMs via Long Input Fine-Tuning",
+          "Latent Context Compilation: Distilling Long Context into Compact Portable Memory",
+          "NextMem: Towards Latent Factual Memory for LLM-based Agents",
+          "From 128K to 4M: Efficient Training of Ultra-Long Context Large Language Models",
+          "LongBench Pro: A More Realistic and Comprehensive Bilingual Long-Context Evaluation Benchmark"
+        ],
+        "interpretation": "All three families are present in the index. No text-domain match compares them."
+      },
+      "research_questions": [
+        "On LongMemEval-S, does UltraLong-8B with full history come within 3 points of LeanMem?",
+        "Does Latent Context Compilation at 16x match TiMem on LoCoMo temporal questions?"
+      ],
+      "scout_queries": [
+        "long-context LLM versus memory-augmented agent conversation",
+        "parametric memory versus retrieval long dialogue",
+        "test-time training long conversation memory"
+      ],
+      "related_topics": [
+        "long_context_models",
+        "evaluation",
+        "agent_long_term_memory"
       ],
       "related_layers": []
     }
