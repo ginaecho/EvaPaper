@@ -6,12 +6,99 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 05, 2026** — 29 newly surfaced papers](#december-05-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 04, 2026** — 30 newly surfaced papers](#december-04-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 03, 2026** — 29 newly surfaced papers](#december-03-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 06, 2026 scout addendum: 28 newly surfaced papers
+
+1. **A Survey of Generative Recommendation from a Tri-Decoupled Perspective: Tokenization, Architecture, and Optimization** (2026) — [DOI](https://doi.org/10.1109/tkde.2026.3760144)
+   - 63 citations | Level unassigned
+
+2. **Survey on the applications of large language models in recommender systems** (2026) — [Link](https://doaj.org/article/82fd345d3a3945899635b50aed30e93a)
+   - 1 citations | Level unassigned
+
+3. **CoSID: Concept-Conditioned Semantic-ID Decoding for Efficient Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3773078.3841283)
+   - 3 citations | Level unassigned
+
+4. **Rethinking Generative Recommender Tokenizer: Recsys-Native Encoding and Semantic Quantization Beyond LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.02338)
+   - 17 citations | Level unassigned
+
+5. **Evaluating Indirect Prompt Injection Defenses in Tool-Using LLM Agents: Security, Utility, and Replication** (2026) — [DOI](https://doi.org/10.3390/computers15090570)
+   - 9 citations | Level unassigned
+
+6. **RelayGR: Scaling Long-Sequence Generative Recommendation via Cross-Stage Relay-Race Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.01712)
+   - 5 citations | Level unassigned
+
+7. **PersonalLLM: Tailoring LLMs to Individual Preferences** (2025) — [DOI](https://doi.org/10.48550/arxiv.2409.20296)
+   - 108 citations | Level unassigned
+
+8. **ActionPiece: Contextually Tokenizing Action Sequences for Generative Recommendation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.13581)
+   - 106 citations | Level unassigned
+
+9. **IDProxy: CTR Prediction with Multimodal LLMs for Cold-Start Recommendation at Xiaohongshu** (2026) — [DOI](https://doi.org/10.1145/3773078.3831874)
+   - 4 citations | Level unassigned
+
+10. **UniRec: Unified Multimodal Encoding for LLM-Based Recommendations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.19423)
+   - 4 citations | Level unassigned
+
+11. **Rethinking Fairness in LLM-Based Recommender Systems: A Survey** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1197)
+   - 4 citations | Level unassigned
+
+12. **T-RoPE: Time-Aware Rotary Position Embedding for Sequential Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.30576)
+   - 4 citations | Level unassigned
+
+13. **A Survey of Item Identifiers in Generative Recommendation: Construction, Alignment, and Generation** (2026) — [DOI](https://doi.org/10.36227/techrxiv.176945895.52184668/v1)
+   - 4 citations | Level unassigned
+
+14. **Difficulty-Aware Semantic-ID Optimization for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.20611)
+   - 4 citations | Level unassigned
+
+15. **Harmonizing Generative Retrieval and Ranking in Chain-of-Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.25787)
+   - 4 citations | Level unassigned
+
+16. **RAG-Rec: Retrieval Augmented Generation for Robust Personalized Recommendation Systems** (2026) — [DOI](https://doi.org/10.1016/j.procs.2026.01.002)
+   - 4 citations | Level unassigned
+
+17. **Purchase Advice and Observable Buyer Responses in Real AI Conversations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.09878)
+   - 4 citations | Level unassigned
+
+18. **Beyond Task-Only Matching: Personalized Skill Routing with Counterfactual Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.28241)
+   - 4 citations | Level unassigned
+
+19. **Rethinking Personalization in Large Language Models at the Token Level** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.06595)
+   - 4 citations | Level unassigned
+
+20. **Data Distribution Matters: A Data-Centric Perspective on Context Compression for Large Language Model** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.01778)
+   - 4 citations | Level unassigned
+
+21. **Know You Before You Speak: User-State Modeling for LLM Personalization in Multi-Turn Conversation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.24647)
+   - 4 citations | Level unassigned
+
+22. **AI-Powered Mood Detection from User-Generated Text for Adaptive Music Recommendation** (2026) — [DOI](https://doi.org/10.1109/iccece69715.2026.11493065)
+   - 4 citations | Level unassigned
+
+23. **Retrieval-Augmented Generation for Large Language Models: A Survey** (2023) — [DOI](https://doi.org/10.48550/arxiv.2312.10997)
+   - 9305 citations | Level unassigned
+
+24. **Order-agnostic Identifier for Large Language Model-based Generative Recommendation** (2025) — [DOI](https://doi.org/10.1145/3726302.3730053)
+   - 92 citations | Level unassigned
+
+25. **Towards Agentic Recommender Systems in the Era of Multimodal Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2503.16734)
+   - 91 citations | Level unassigned
+
+26. **Unifying Large Language Models and Knowledge Graphs: A Roadmap** (2024) — [DOI](https://doi.org/10.1109/tkde.2024.3352100)
+   - 2782 citations | Level unassigned
+
+27. **Learning User Interests via Reasoning and Distillation for Cross-Domain News Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.15005)
+   - 3 citations | Level unassigned
+
+28. **On the Memorization and Generalization of Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3770855.3818148)
+   - 3 citations | Level unassigned
 
 ### December 05, 2026 scout addendum: 29 newly surfaced papers
 

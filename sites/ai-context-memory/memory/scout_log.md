@@ -7,6 +7,40 @@
 
 
 
+
+## 2026-12-06 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261206)
+1. **Escaping the Context Bottleneck: Active Context Curation for LLM Agents via Reinforcement Learning** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.48550/arxiv.2604.11462 — **Level unassigned**
+2. **FreqDepthKV: Frequency-Guided Depth Sharing for Robust KV Cache Compression in Long-Context LLM Inference** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.48550/arxiv.2607.06519 — **Level unassigned**
+3. **Remembering Beyond the Context Window: The Capacity, Consistency, and Control Gaps in Long-Term Memory for LLM Agents** — 2026. Score=6.20, Citations=0. URL: http://www.dawnclarity.press/index.php/ijaaa/article/view/182 — **Level unassigned**
+4. **Understanding Axes of Difficulty For Long Context Tasks Via PredicateLongBench** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.48550/arxiv.2607.08284 — **Level unassigned**
+5. **Dynamic Prompt Compression for Efficient Inference of Large Language Models** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.1109/tkde.2026.3669558 — **Level unassigned**
+6. **IntentKV: Cross-Turn Intent-Aware KV Cache Pruning for Agent Inference** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.48550/arxiv.2606.09916 — **Level unassigned**
+7. **MKA: Memory-Keyed Attention for Efficient Long-Context Reasoning** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.1145/3801487.3801812 — **Level unassigned**
+8. **Code4Scene: Benchmarking Coding Agents for Constructing and Editing 3D Scenes** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.48550/arxiv.2609.36777 — **Level unassigned**
+9. **NOSA: Native and Offloadable Sparse Attention** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.18653/2026.emnlp-main.279 — **Level unassigned**
+10. **∞Bench: Extending Long Context Evaluation Beyond 100K Tokens** — 2024. Score=6.16, Citations=574. URL: https://doi.org/10.18653/v1/2024.acl-long.814 — **Level unassigned**
+11. **LLM Agents Are Latent Context Managers: Eliciting Self-Managed Context via State Proprioception** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2606.30005 — **Level unassigned**
+12. **Network Edge Inference for Large Language Models: Principles, Techniques, and Opportunities** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.1145/3809166 — **Level unassigned**
+13. **DeepSeek Elastic Compute (DSec): A Sandbox Infrastructure for Effective Agentic Training at Scale** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2609.22978 — **Level unassigned**
+14. **RaMem: Contextual Reinstatement for Long-term Agentic Memory** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2606.22844 — **Level unassigned**
+15. **Position: Modular Memory is the Key to Continual Learning Agents** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2603.01761 — **Level unassigned**
+16. **RoPE Distinguishes Neither Positions Nor Tokens in Long Contexts, Provably** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2605.15514 — **Level unassigned**
+17. **Personal LLM Agents: Insights and Survey about the Capability, Efficiency and Security** — 2024. Score=6.13, Citations=536. URL: https://doi.org/10.48550/arxiv.2401.05459 — **Level unassigned**
+18. **Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory** — 2025. Score=6.12, Citations=262. URL: https://doi.org/10.3233/faia251160 — **Level unassigned**
+19. **MIRIX: Multi-Agent Memory System for LLM-Based Agents** — 2025. Score=6.12, Citations=259. URL: https://doi.org/10.48550/arxiv.2507.07957 — **Level unassigned**
+20. **Which Heads Matter for Reasoning? RL-Guided KV Cache Compression** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.48550/arxiv.2510.08525 — **Level unassigned**
+21. **DeepTutor: Towards Agentic Personalized Tutoring** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.48550/arxiv.2604.26962 — **Level unassigned**
+22. **Evaluating Memory Structure in LLM Agents** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.48550/arxiv.2602.11243 — **Level unassigned**
+23. **How Many Tools Should an LLM Agent See? A Chance-Corrected Answer** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.48550/arxiv.2605.24660 — **Level unassigned**
+24. **State Contamination in Memory-Augmented LLM Agents** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.48550/arxiv.2605.16746 — **Level unassigned**
+25. **FinTrace: Holistic Trajectory-Level Evaluation of LLM Tool Calling for Long-Horizon Financial Tasks** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.48550/arxiv.2604.10015 — **Level unassigned**
+26. **MedMT-Bench: Can LLMs Memorize and Understand Long Multi-Turn Conversations in Medical Scenarios?** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.18653/2026.findings-emnlp.762 — **Level unassigned**
+27. **Lost in the Middle: How Language Models Use Long Contexts** — 2024. Score=6.07, Citations=7457. URL: https://doi.org/10.1162/tacl_a_00638 — **Level unassigned**
+28. **LongWriter: Unleashing 10,000+ Word Generation from Long Context LLMs** — 2025. Score=6.06, Citations=228. URL: https://doi.org/10.48550/arxiv.2408.07055 — **Level unassigned**
+
 ## 2026-12-05 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

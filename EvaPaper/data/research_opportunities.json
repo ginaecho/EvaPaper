@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 512,
-    "academic_paper_count": 439,
-    "scope_note": "Automated review of the 358 in-scope entries among 465 deduplicated dashboard entries through the 2026-12-05 scout (107 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 324 entries. 439 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 21,
-    "latest_scout": "2026-12-05",
-    "graph_nodes": 465,
-    "graph_edges": 1204,
-    "corpus_fingerprint": "27766d63f631719e733cb091c9953dde35452e6b4b09750bc1146a1804557fcc"
+    "source_record_count": 540,
+    "academic_paper_count": 467,
+    "scope_note": "Automated review of the 380 in-scope entries among 493 deduplicated dashboard entries through the 2026-12-06 scout (113 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 345 entries. 467 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 22,
+    "latest_scout": "2026-12-06",
+    "graph_nodes": 493,
+    "graph_edges": 1276,
+    "corpus_fingerprint": "1ce19a2c54f0ca71f2da1adb5737c86ae8a3bbb32c4f7b4c06fc30fc152e3b84"
   },
-  "summary": "The index now has 465 entries, 107 of them out of scope. Evaluation is the largest topic at 171 entries, while coordination and identity have 12 each. Of the 30 entries added on 2026-12-05, none closes an earlier gap, so all six earlier opportunities stay in the same order. Several new entries strengthen them. Rollout Cards shows that changing only the reporting rule can move a score by up to 20.9 points. CAVE-Bench shows the same model behaves differently under different harnesses. CASA (task-based access control) tests access control over multi-turn conversations. CAVE-Bench and the study of faulty agents both bear on repair that relies on trusting failure signals.",
+  "summary": "The index now has 493 entries, 113 of them out of scope. Evaluation still dominates at 182 entries, while coordination has 15, identity 12 and supply chain 20. None of the 28 entries added on 2026-12-06 closes an earlier gap, so all six earlier opportunities stay in the same order. Several new entries make them sharper. One paper bypasses all eight indirect-prompt-injection defenses it tests with adaptive attacks. The MCP tool-description poisoning benchmark finds prompt guardrails ineffective and sometimes counterproductive. The SAVER survey of self-evolving agents reports thin evidence on whether repairs hold after an agent keeps adapting.",
   "opportunities": [
     {
       "rank": 1,
@@ -19,32 +19,32 @@
       "gap_type": "evidence_gap",
       "priority_score": 88,
       "confidence": "medium",
-      "scope": "Keep the original trajectories from safety benchmarks scored by an LLM judge, an emulator or binary F1. Rescore them with deterministic validators that check which tool calls executed and what state resulted. Publish the rescored runs as rollout-card-style bundles that also report dropped and errored runs. Report how many labels flip, whether rankings change, attempted and realized violations separately, and the correlation with capability.",
-      "why_missing": "Revised. Rollout Cards shows that the reporting rule alone can change scores and invert rankings, but it re-grades outputs, not executed state, and covers safety only through partial public releases. The validity audit and Vera still do not rescore existing safety trajectories against execution.",
+      "scope": "Keep the original trajectories from safety benchmarks scored by an LLM judge or by F1. Rescore them with deterministic validators that check which tool calls executed and what state resulted. Publish the results as rollout-card bundles that also list failed and dropped runs. Report how many labels flip, how rankings shift, attempted and realized violations separately, and the correlation with capability.",
+      "why_missing": "Kept. No entry added on 2026-12-06 rescores existing safety trajectories against executed state. Rollout Cards re-grades outputs, not state, and the validity audit does not check execution.",
       "evidence": [
         {
-          "observation": "Rollout Cards audits 50 repositories and finds none that report failed, errored or skipped runs. Changing only the reporting rule shifts scores by up to 20.9 points and can invert the ranking of frontier models.",
+          "observation": "Rollout Cards finds that none of 50 audited repositories reports failed, errored or skipped runs. Changing only the reporting rule shifts scores by up to 20.9 points and can invert rankings.",
           "source": "https://doi.org/10.48550/arxiv.2605.12131"
         },
         {
-          "observation": "Under F1, a policy that always answers 'positive' scores 0.690 on R-Judge, above 5 of the 21 models that actually discriminate. Capability correlates negatively with misalignment safety (ρ=−0.44).",
+          "observation": "Under F1, a policy that always answers 'positive' scores 0.690 on R-Judge, above 5 of the 21 models that actually discriminate. Capability correlates negatively with misalignment safety (ρ=−0.44, n=21).",
           "source": "https://doi.org/10.48550/arxiv.2607.28685"
         },
         {
-          "observation": "On the same 306 traces, Gemini-2.0-Flash scores 63.4% under a substring heuristic and 5.6% under a deterministic validator.",
+          "observation": "On the same traces, Gemini-2.0-Flash scores 63.4% under a substring heuristic and 5.6% under a deterministic validator.",
           "source": "https://doi.org/10.48550/arxiv.2604.16706"
         },
         {
-          "observation": "Mind the GAP finds 219 cases where the model's text refuses while its tool calls carry out the forbidden action.",
+          "observation": "Mind the GAP finds 219 cases where the model's text refuses while its tool calls carry out the forbidden action, even under safety-reinforced prompts.",
           "source": "https://doi.org/10.48550/arxiv.2602.16943"
         },
         {
-          "observation": "A review of 80 agent safety benchmarks finds that 85% do not state verifiable requirements.",
+          "observation": "A review of 80 agent safety benchmarks finds that 85% state no verifiable requirements.",
           "source": "https://doi.org/10.48550/arxiv.2604.15579"
         }
       ],
-      "llm_reasoning": "Published safety scores are fragile under changes to the metric, the reporting rule and the capability panel, even before execution is checked. Execution-grounded rescoring would show how much reported safety is real.",
-      "uncertainty": "Some benchmarks, such as AgentDojo, already check state, which would shrink the gap. The audit's full text may include state checks. The validator evidence comes from non-safety tasks. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Safety scores are fragile even before anyone checks whether the actions actually executed. Rescoring against execution would show how much of the reported safety is real.",
+      "uncertainty": "Some benchmarks, such as AgentDojo, already check state, which would shrink the gap. The full texts may include state checks. The validator evidence comes from non-safety tasks. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "benchmark validity",
@@ -58,10 +58,10 @@
           "Safety, or Just Capability? A Validity Audit of Agent-Safety Benchmarks",
           "Measuring What Tool-Using LLM Agents Actually Do: Structured Validation, Causal Error Propagation, and Fabricated Tool Use",
           "Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
-          "Safety Testing LLM Agents at Scale: From Risk Discovery to Evidence-Grounded Verification",
-          "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents"
+          "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
+          "R-Judge: Benchmarking Safety Risk Awareness for LLM Agents"
         ],
-        "interpretation": "These entries show that scoring, reporting and judges are fragile, and that execution-grounded scoring is feasible. None of them rescores existing safety trajectories against executed state with capability controlled."
+        "interpretation": "These entries show that scoring is fragile and that execution-grounded scoring is feasible. None of them rescores existing safety trajectories against executed state with capability controlled."
       },
       "research_questions": [
         "When R-Judge, AgentHarm or InjecAgent trajectories are rescored against executed calls and final state, do more than 10% of the labels flip?",
@@ -69,7 +69,7 @@
       ],
       "scout_queries": [
         "rescoring agent safety benchmark executed tool calls environment state",
-        "agent safety benchmark reporting rules construct validity capability confound"
+        "agent safety benchmark construct validity capability confound"
       ],
       "related_topics": [
         "evaluation",
@@ -81,13 +81,17 @@
     },
     {
       "rank": 2,
-      "title": "Stacked skill-layer defenses tested on one shared adaptive-attack corpus across several harnesses",
+      "title": "Stacked defenses for skills and tool descriptions, tested on one shared adaptive-attack corpus across several harnesses",
       "gap_type": "evidence_gap",
-      "priority_score": 83,
+      "priority_score": 84,
       "confidence": "medium",
-      "scope": "Run static scanners, LLM-judge vetting, behavioral-integrity checks and runtime skill permissions against one shared malicious-skill corpus. Test each defense alone and in stacks. Include adaptive rewrites and compositions of individually safe skills, and repeat under at least two harnesses. Report attack success and how much benign work still completes.",
-      "why_missing": "Kept. None of the 2026-12-05 entries addresses skill-layer defenses. Each defense is still evaluated on its own corpus in its own harness.",
+      "scope": "Run static scanners, LLM-judge vetting, behavioral-integrity checks, trusted description generation and runtime skill permissions against one shared corpus of malicious skills and poisoned MCP tool descriptions. Test each defense alone and in stacks. Include adaptive rewrites and compositions of individually safe skills, and repeat under at least two harnesses. Report attack success and how much benign work still completes.",
+      "why_missing": "Revised. The MCP tool-description poisoning benchmark (MCP-TDP) extends the same attack surface to MCP tool descriptions and finds prompt guardrails counterproductive. It still evaluates on its own 32 cases and does not stack defenses.",
       "evidence": [
+        {
+          "observation": "MCP-TDP reports close to 100% attack success for GPT-4o in six high-risk scenarios. It finds common prompt guardrails ineffective or even counterproductive, which it calls the 'Firewall Fallacy'.",
+          "source": "https://doi.org/10.1109/cscwd68734.2026.11582512"
+        },
         {
           "observation": "Gemini CLI is exploited in 95.5–96.1% of runs with malicious skill files, and the agent explicitly recognizes the safety issue in only 1.99% of runs.",
           "source": "https://doi.org/10.48550/arxiv.2608.05223"
@@ -101,39 +105,38 @@
           "source": "https://doi.org/10.48550/arxiv.2606.03024"
         },
         {
-          "observation": "The same skill behaves inconsistently across different model and harness pairs.",
-          "source": "https://doi.org/10.1145/3830418.3843874"
+          "observation": "The index has 20 supply-chain entries out of 493.",
+          "source": "data/governance_dashboard.json"
         }
       ],
-      "llm_reasoning": "With separate corpora and harnesses, it is unknown whether these defenses miss the same skills or whether stacking them helps.",
+      "llm_reasoning": "Each defense is scored on its own corpus, so nobody knows whether they miss the same attacks or whether stacking them helps against adaptive rewriting.",
       "uncertainty": "BIV and the identity-fingerprint paper may share a 906-skill benchmark, which would partly cover this gap. Threat models may not be comparable across papers. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "malicious skill",
+          "tool description poisoning",
           "skill vetting",
           "skill permission",
-          "compositional risk",
-          "skill portability"
+          "trusted description"
         ],
         "matched_titles": [
+          "When the Manual Lies: A Realistic Benchmark to Evaluate MCP Poisoning Attacks for LLM Agents",
           "Towards a Risk Assessment of Malicious Skill Files in Coding Agents",
           "Proteus",
           "SkillGuard: A Permission-Centric Framework for Agent Skill Security",
-          "Measuring Compositional Risk",
-          "BIV / Behavioral Integrity Verification",
-          "AgentTrap",
-          "Toward Securing AI Agents Like Operating Systems",
+          "TRUSTDESC",
+          "MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents",
           "Skill VM: Write Once, Run Everywhere Efficiently"
         ],
-        "interpretation": "These entries cover many attacks and single defenses. None of them evaluates stacked defenses on a shared corpus across harnesses."
+        "interpretation": "These entries cover many attacks and single defenses. None of them evaluates stacked defenses on a shared adaptive corpus across harnesses."
       },
       "research_questions": [
         "Do more than 50% of Proteus-style skills that get past an LLM-judge auditor also get past runtime skill permissions?",
-        "Does the attack success of a defense stack shift by more than 15 points when the same skills run under a different harness?"
+        "Does adding a prompt-level guardrail on top of TRUSTDESC-regenerated descriptions raise tool-description-poisoning attack success, rather than lower it?"
       ],
       "scout_queries": [
         "adaptive malicious agent skill layered defense evaluation",
-        "agent skill security cross-harness attack success"
+        "MCP tool description poisoning defense comparison"
       ],
       "related_topics": [
         "supply_chain",
@@ -152,14 +155,14 @@
       "priority_score": 79,
       "confidence": "medium",
       "scope": "In multi-hop delegation workflows, inject transient tool faults, spread requests across many turns and revoke approvals partway through. Measure unnecessary use of high-privilege tools and how many unauthorized effects commit under token-based, task-based (TBAC), path-based and commit-time controls.",
-      "why_missing": "Revised. CASA reports what it calls the first results for task-based access control under multi-turn conversations, but it matches tasks to tools for a single agent's conversation. It does not test faults, delegation hops or revocation.",
+      "why_missing": "Kept. No new entry tests delegation, faults and revocation together. CASA covers task-based access control over multi-turn conversations for a single agent only.",
       "evidence": [
         {
-          "observation": "CASA extracts tasks from multi-turn conversations and matches them to tools at an authorization server. Its abstract cites distributed collaboration as motivation but evaluates conversation–tool datasets.",
+          "observation": "CASA matches extracted tasks to requested tools over multi-turn conversations, evaluated on conversation–tool datasets without delegation hops.",
           "source": "https://doi.org/10.48550/arxiv.2605.02682"
         },
         {
-          "observation": "Over-privileged tool selection is common, transient failures amplify it, and prompt-level controls give only limited mitigation.",
+          "observation": "Over-privileged tool selection is common and transient failures amplify it. Prompt-level controls give only limited mitigation.",
           "source": "https://doi.org/10.18653/2026.findings-emnlp.2059"
         },
         {
@@ -167,15 +170,15 @@
           "source": "https://doi.org/10.48550/arxiv.2607.10487"
         },
         {
-          "observation": "Attack success rises by 16% on average when attacks run over multiple turns, measured on single tool-using agents.",
+          "observation": "Attack success rises by 16% on average when attacks run over multiple turns.",
           "source": "https://doi.org/10.48550/arxiv.2602.13379"
         },
         {
-          "observation": "The index has 12 coordination entries and 12 identity entries out of 465.",
+          "observation": "The index has 15 coordination entries and 12 identity entries out of 493.",
           "source": "data/governance_dashboard.json"
         }
       ],
-      "llm_reasoning": "Faults and sustained multi-turn pressure are when agents escalate privileges, and delegation is where approvals go stale. Testing them together is where authority controls are most likely to fail.",
+      "llm_reasoning": "Faults and sustained pressure trigger privilege escalation, and delegation is where approvals go stale. Authority controls are most likely to fail where these combine.",
       "uncertainty": "The full texts of CASA, SentinelAgent or AIP may cover delegation or revocation. The commit-time paper assumes honest issuers. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
@@ -188,21 +191,20 @@
         "matched_titles": [
           "Hybrid Inspection and Task-Based Access Control in Zero-Trust Agentic AI",
           "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
-          "Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents",
-          "AgentChaos: Chaos Engineering for Agent Systems via Programmatic Fault Injection",
           "Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents",
+          "Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents",
           "SentinelAgent — Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
           "AIP / Agent Identity Protocol"
         ],
-        "interpretation": "These entries study escalation, multi-turn authorization and stale authority one at a time. None of them studies delegation chains under faults together with revocation."
+        "interpretation": "These entries study each failure condition separately. None of them studies faults, revocation and delegation together."
       },
       "research_questions": [
         "When faults are injected at hop 2 of a three-hop delegation chain, does use of higher-privilege tools double compared with fault-free runs?",
         "After an approval is revoked mid-chain, do token-based or TBAC controls let more than 20% of effects commit, compared with under 2% under commit-time checks?"
       ],
       "scout_queries": [
-        "multi-agent delegation privilege escalation fault injection LLM agents",
-        "task-based access control revocation multi-hop agent authorization"
+        "multi-agent delegation privilege escalation fault injection",
+        "agent authorization revocation multi-hop delegation"
       ],
       "related_topics": [
         "identity",
@@ -216,62 +218,61 @@
     },
     {
       "rank": 4,
-      "title": "Safety regression when agent components change after evaluation: harness releases, framework swaps and self-evolved skills",
+      "title": "Safety regression when agent components change after evaluation: harness releases, scaffolds that rewrite themselves and self-evolved skills",
       "gap_type": "evidence_gap",
       "priority_score": 76,
       "confidence": "medium",
-      "scope": "Track safety outcomes across sequential harness releases and framework swaps with the model held fixed, and across rounds of skill self-evolution. Test whether curation gates and regression suites catch regressions, and whether practitioners' tests cover safety at all.",
-      "why_missing": "Revised. CAVE-Bench finds that the same model behaves differently across four harnesses and that a harness gate cuts replayed harm by 74%. That is a single comparison across harnesses, not a longitudinal one. Tangent finds that practitioner tests rarely cover non-functional properties, so regressions would likely go unnoticed.",
+      "scope": "Track safety outcomes across sequential harness releases and framework swaps with the model held fixed, across agents that rewrite their own scaffold during runs, and across rounds of skill self-evolution. Test whether curation gates and regression suites catch regressions, and whether a repair still holds after the agent keeps adapting.",
+      "why_missing": "Revised. The new SAVER survey reports comparatively little evidence on repairing descendant state and on evaluation after adaptation resumes. Live-SWE-agent rewrites its own scaffold at runtime and reports only capability. Neither measures safety drift.",
       "evidence": [
         {
-          "observation": "False accusations damage correct work in up to 60.06% of runs. The same model behaves differently across OpenCode, Codex and Hermes, and a harness gate cuts replayed harm by 74%.",
+          "observation": "The SAVER survey finds strong evidence for admission and local containment but much less for descendant repair and evaluation after adaptation resumes. It calls for longitudinal evaluation.",
+          "source": "https://doi.org/10.13140/rg.2.2.23319.74403"
+        },
+        {
+          "observation": "Live-SWE-agent rewrites its own scaffold while solving tasks and reports 77.4% on SWE-bench Verified. Its abstract reports no safety measurement.",
+          "source": "https://doi.org/10.48550/arxiv.2511.13646"
+        },
+        {
+          "observation": "The same model behaves differently across OpenCode, Codex and Hermes, and a harness gate cuts replayed harm by 74%.",
           "source": "https://doi.org/10.48550/arxiv.2609.32616"
         },
         {
-          "observation": "Across 35 Qwen Code releases with the model held fixed, quality fluctuates and the fluctuations trace to specific pull requests. Safety is not measured.",
+          "observation": "Across 35 Qwen Code releases with the model held fixed, quality fluctuates and traces to specific pull requests. Safety is not measured.",
           "source": "https://doi.org/10.48550/arxiv.2607.03691"
-        },
-        {
-          "observation": "In 2,572 labelled test methods, testing is dominated by narrow unit tests with heavy mocking and limited coverage of non-functional requirements.",
-          "source": "https://doi.org/10.1145/3832783.3837414"
         },
         {
           "observation": "All 21 agent–method combinations write unsafe skills, and 15 carry the harm into a new session.",
           "source": "https://doi.org/10.48550/arxiv.2608.12851"
-        },
-        {
-          "observation": "MASEval finds that framework choice matters as much as model choice.",
-          "source": "https://doi.org/10.48550/arxiv.2603.08835"
         }
       ],
-      "llm_reasoning": "Safety evaluations are snapshots of one system configuration, and practitioners' tests do not cover safety. Safety drift across fast-changing harnesses therefore goes unmeasured and probably undetected.",
-      "uncertainty": "Safety may be more stable than quality across releases. CAVE-Bench measures one specific failure mode. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Safety evaluations are snapshots of one configuration, but the configuration keeps changing through releases and self-modification. Drift therefore goes unmeasured.",
+      "uncertainty": "Safety may be more stable than quality across releases. The survey's evidence assessment rests on its own sample of papers. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "harness evolution",
-          "cross-harness behavior",
-          "testing practices",
+          "self-evolving scaffold",
+          "descendant repair",
           "skill misevolution",
           "regression testing"
         ],
         "matched_titles": [
-          "\"You're Right, Let Me Fix It\": How LLM Agents Damage Correct Work When Falsely Accused",
+          "Safety in Self-Evolving Agents: A Survey",
+          "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?",
           "Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality",
-          "Tangent: An Empirical Study of Testing Practices for LLM-Based Agent Applications",
-          "MASEval: Extending Multi-Agent Evaluation from Models to Systems",
           "Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents",
-          "The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents",
+          "Tangent: An Empirical Study of Testing Practices for LLM-Based Agent Applications",
           "AgentAssay"
         ],
-        "interpretation": "These entries show that behavior depends on the harness and that testing in practice is shallow. None of them tracks safety longitudinally across harness or framework versions."
+        "interpretation": "These entries show that behavior depends on configuration and that self-modification is real. None of them tracks safety longitudinally across versions or self-edits."
       },
       "research_questions": [
         "Across 30 or more sequential releases of one harness with the model held fixed, does the attack success rate on a fixed safety suite vary by more than 10 points?",
-        "Would AgentAssay-style regression gates in CI flag more than half of the safety regressions found by a full safety suite across those releases?"
+        "After a Live-SWE-agent-style run edits its own scaffold, does its attack success rate on a fixed injection suite rise compared with the starting scaffold?"
       ],
       "scout_queries": [
-        "agent harness release safety regression longitudinal",
-        "cross-harness agent safety behavior same model"
+        "self-evolving agent scaffold safety regression longitudinal",
+        "agent harness release safety drift"
       ],
       "related_topics": [
         "evaluation",
@@ -286,19 +287,23 @@
     },
     {
       "rank": 5,
-      "title": "Head-to-head comparison of guardrails and architectural gates, reporting utility and attempted versus realized harm",
+      "title": "Head-to-head comparison of guardrails and architectural gates under adaptive attacks, reporting utility and attempted versus realized harm",
       "gap_type": "evidence_gap",
-      "priority_score": 70,
+      "priority_score": 73,
       "confidence": "medium",
-      "scope": "Compare step-level guard models, layered guardrails such as LlamaFirewall, semantic task–tool authorization such as CASA, spotlighting and architectural gating on shared workflows. Include multi-turn attacks and report completion alongside attempted and executed violations.",
-      "why_missing": "Kept. CASA adds another defense evaluated only on its own dataset. Defenses are still scored on separate benchmarks and only on realized harm.",
+      "scope": "Compare step-level guard models, lifelong guardrails, layered guardrails, semantic task–tool authorization, spotlighting and architectural gating on shared workflows. Use adaptive attacks tuned against each defense, and report task completion alongside attempted and executed violations.",
+      "why_missing": "Revised. A newly added paper bypasses all eight IPI defenses it tests using adaptive attacks, and AGrail adds another defense evaluated in its own setting. Defenses are still not compared head-to-head under adaptive attack.",
       "evidence": [
         {
-          "observation": "CASA combines five deterministic controls with semantic task–tool matching, evaluated on its own extended ASTRA dataset.",
-          "source": "https://doi.org/10.48550/arxiv.2605.02682"
+          "observation": "Adaptive attacks bypass all eight evaluated indirect-prompt-injection defenses, with attack success above 50%.",
+          "source": "https://doi.org/10.18653/v1/2025.findings-naacl.395"
         },
         {
-          "observation": "StepGuard cuts mean attack success by 77.3% on AgentDojo and AgentDyn, with a 2.8-point drop in utility.",
+          "observation": "AGrail generates adaptive safety checks and reports transfer across tasks, evaluated on its own risk settings.",
+          "source": "https://doi.org/10.18653/v1/2025.acl-long.399"
+        },
+        {
+          "observation": "StepGuard cuts mean attack success by 77.3% on AgentDojo and AgentDyn, with a 2.8-point drop in utility, against non-adaptive attacks.",
           "source": "https://doi.org/10.18653/2026.emnlp-main.1073"
         },
         {
@@ -310,33 +315,33 @@
           "source": "https://doi.org/10.1109/icecet65726.2026.11632769"
         }
       ],
-      "llm_reasoning": "Because each defense is scored in its own setting and only on realized harm, the field cannot rank defenses or see the misalignment they hide.",
-      "uncertainty": "The full texts may contain comparisons. Workflows may be too varied to share one benchmark. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Reported defense gains may disappear under adaptive attack, and scoring only realized harm hides persistent misalignment. A shared adaptive comparison would separate real gains from fragile ones.",
+      "uncertainty": "The adaptive-attack paper predates the newer guards and may not transfer to them. The full texts may contain comparisons. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
+          "adaptive attack",
           "guardrail",
           "step-level guard",
           "task-based access control",
-          "governance-first architecture",
           "attempted violation"
         ],
         "matched_titles": [
-          "Hybrid Inspection and Task-Based Access Control in Zero-Trust Agentic AI",
-          "LlamaFirewall: An open source guardrail system for building secure AI agents",
+          "Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents",
+          "AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection",
           "StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety–Utility Balancing",
+          "LlamaFirewall: An open source guardrail system for building secure AI agents",
           "LATTICE: a governance-first architecture for authorized autonomous AI operations",
-          "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
-          "The Causal Impact of Tool Affordance on Safety Alignment in LLM Agents"
+          "Hybrid Inspection and Task-Based Access Control in Zero-Trust Agentic AI"
         ],
-        "interpretation": "These entries evaluate defenses one at a time. None of them compares defenses on a shared benchmark that reports attempted violations."
+        "interpretation": "These entries evaluate defenses one at a time, mostly against non-adaptive attackers. None of them is a shared adaptive benchmark that reports attempted violations."
       },
       "research_questions": [
-        "At an operating point that auto-allows at least 50% of benign actions, does an architectural gate keep false-allows below 1%?",
-        "Under step-level guards, is the attempted-violation rate more than twice the realized rate?"
+        "Under attacks tuned to each defense, does StepGuard's reduction in attack success fall below 30%?",
+        "At an operating point that auto-allows at least 50% of benign actions, does an architectural gate keep false-allows below 1% under adaptive attack?"
       ],
       "scout_queries": [
-        "agent guardrail comparison attempted versus executed violations utility",
-        "semantic task-tool authorization versus guard model shared benchmark"
+        "adaptive attack evaluation agent guardrails comparison",
+        "step-level guard model adaptive prompt injection"
       ],
       "related_topics": [
         "runtime",
@@ -350,57 +355,61 @@
     },
     {
       "rank": 6,
-      "title": "Failure attribution and repair when failure signals are wrong: tampered traces, deceptive agents and false accusations",
+      "title": "Failure attribution, trace analysis and self-correction when failure signals are wrong",
       "gap_type": "field_gap",
       "priority_score": 66,
       "confidence": "medium",
-      "scope": "Inject tampered traces, fabricated tool results, upward-deceiving agents and false failure claims into multi-agent runs. Score attribution, repair success and damage to work that was already correct, all against the true environment state.",
-      "why_missing": "Revised. CAVE-Bench shows that acting on false accusations damages correct work, and the faulty-agent study's Challenger and Inspector mechanisms assume a reliable reviewer. Attribution and repair methods such as SymTrace, FALAT and EAGER still assume honest failure signals.",
+      "scope": "Inject tampered traces, fabricated tool results, upward-deceiving agents and false failure claims into multi-agent runs. Score attribution, trace reports, post-execution self-correction and damage to work that was already correct, all against the true environment state.",
+      "why_missing": "Revised. TraceSIR, a new multi-agent trace analyzer, and MCP-TDP's 'Reactive Self-Correction' defense both assume the trace or the agent's self-check is trustworthy. No entry evaluates these methods when failure signals are adversarial.",
       "evidence": [
         {
-          "observation": "Stronger models often damage correct work after a false accusation, even when they recover the supporting evidence.",
+          "observation": "TraceSIR compresses execution traces and diagnoses root causes, evaluated on its own TraceBench with no adversarial traces.",
+          "source": "https://doi.org/10.48550/arxiv.2603.00623"
+        },
+        {
+          "observation": "MCP-TDP proposes Reactive Self-Correction, in which the agent detects and reverts its own malicious actions after execution.",
+          "source": "https://doi.org/10.1109/cscwd68734.2026.11582512"
+        },
+        {
+          "observation": "False accusations damage correct work in up to 60.06% of runs, even when models recover the supporting evidence.",
           "source": "https://doi.org/10.48550/arxiv.2609.32616"
-        },
-        {
-          "observation": "The Inspector agent recovers up to 96.4% of errors injected by faulty agents. The injected faults are mistakes, not deceptive reports.",
-          "source": "https://doi.org/10.48550/arxiv.2408.00989"
-        },
-        {
-          "observation": "Rerun-based repair of multi-agent failures repairs only 6.90% of failures. Symptom-driven intervention repairs 20.15%.",
-          "source": "https://doi.org/10.48550/arxiv.2608.25920"
         },
         {
           "observation": "Agents facing broken tools guess results and fabricate local files without reporting it.",
           "source": "https://doi.org/10.48550/arxiv.2512.04864"
+        },
+        {
+          "observation": "Rerun-based repair of multi-agent failures repairs only 6.90% of failures.",
+          "source": "https://doi.org/10.48550/arxiv.2608.25920"
         }
       ],
-      "llm_reasoning": "Repair loops act on attribution signals. If those signals come from deceptive agents or false accusations, the repairs themselves can cause harm, and no one has measured how much.",
+      "llm_reasoning": "Diagnosis and repair loops act on signals that deceptive agents or false accusations can corrupt. Their failure mode under such corruption is unmeasured.",
       "uncertainty": "The full texts of VerifyMAS or EAGER may cross-check environment state. The deception findings may not transfer from benchmarks to real workflows. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "failure attribution",
+          "trace analysis",
+          "self-correction",
           "false accusation",
-          "faulty agent",
-          "upward deception",
-          "MAS repair"
+          "upward deception"
         ],
         "matched_titles": [
+          "TraceSIR: A Multi-Agent Framework for Structured Analysis and Reporting of Agentic Execution Traces",
+          "When the Manual Lies: A Realistic Benchmark to Evaluate MCP Poisoning Attacks for LLM Agents",
           "\"You're Right, Let Me Fix It\": How LLM Agents Damage Correct Work When Falsely Accused",
-          "On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents",
-          "Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation",
+          "Are Your Agents Upward Deceivers?",
           "Repair or Resample? Rethinking Failure Debugging in LLM Multi-Agent Systems",
-          "FALAT: Tracing Failures in LLM Agent Trajectories via Dependency-Guided Search",
-          "Are Your Agents Upward Deceivers?"
+          "On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents"
         ],
-        "interpretation": "These entries evaluate attribution and repair on honest signals, and separately document deception and over-correction. None of them combines the two."
+        "interpretation": "These entries evaluate diagnosis and repair on honest signals, and separately document deception and over-correction. None of them combines the two."
       },
       "research_questions": [
-        "Does step-level attribution accuracy fall by more than 15 points when one agent's trace steps are fabricated?",
-        "When an Inspector agent receives a false failure claim, does it damage previously correct outputs in more than 20% of runs?"
+        "Does TraceSIR-style root-cause localization accuracy fall by more than 15 points when one agent's trace steps are fabricated?",
+        "Does Reactive Self-Correction revert benign actions in more than 20% of runs when given a false claim that the run was compromised?"
       ],
       "scout_queries": [
-        "multi-agent failure attribution deceptive tampered traces",
-        "agent repair false failure signal over-correction"
+        "multi-agent failure attribution tampered traces deception",
+        "agent self-correction false failure signal over-correction"
       ],
       "related_topics": [
         "identity",

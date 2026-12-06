@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 06, 2026** — Scout Update: 28 papers](#december-06-2026-scout-update)
 - [**December 05, 2026** — Scout Update: 30 papers](#december-05-2026-scout-update)
 - [**December 04, 2026** — Scout Update: 27 papers](#december-04-2026-scout-update)
 - [**December 03, 2026** — Scout Update: 30 papers](#december-03-2026-scout-update)
@@ -63,6 +64,55 @@
 
 
 ---
+
+
+---
+
+## December 06, 2026 Scout Update
+
+New papers discovered: **28** across governance layers.
+
+### Layer 0 (Spec-Level) (1 papers)
+
+- **Multi-Agent Collaboration via Evolving Orchestration** (2025) — [DOI](https://doi.org/10.52202/085713-5502)
+
+### Layer 1 (Runtime-Level) (8 papers)
+
+- **Entropy, Topology, and the Execution Boundary: How Silent Failure, Communication Topology, Security Permeability, Governance Gaps, and Distributed Consensus Jointly Define a Candidate Framework for Multi-Agent System Reliability** (2026) — [DOI](https://doi.org/10.5281/zenodo.20700882)
+- **MCP-driven real-time security monitoring: A hybrid LLM and behavior-aware framework for temporal attack detection and severity assessment** (2026) — [DOI](https://doi.org/10.1016/j.comnet.2026.112540)
+- **A Comprehensive Survey of Deep Research: Systems, Methodologies, and Applications** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.12594)
+- **AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.399)
+- **GISclaw: A Comprehensive Open-Source LLM Agent System for Realistic Multi-Step Geospatial Analysis** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.26845)
+- **Orchestration and Verification of Agentic AI Systems: A Survey of Multi-Agent Collaboration and Safety** (2026) — [DOI](https://doi.org/10.59324/ejaset.2026.4(2).16)
+- **SWE-Hub: A Unified Production System for Scalable, Executable Software Engineering Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.00575)
+- **When the Manual Lies: A Realistic Benchmark to Evaluate MCP Poisoning Attacks for LLM Agents** (2026) — [DOI](https://doi.org/10.1109/cscwd68734.2026.11582512)
+
+### Layer 2 (Behavioral-Level) (18 papers)
+
+- **Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-naacl.395)
+- **Superintelligent Retrieval Agent: The Next Frontier of Agentic Retrieval** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.06647)
+- **Rethinking Reasoning-Intensive Retrieval: Evaluating and Advancing Retrievers in Agentic Search Systems** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1705)
+- **Demystifying deep search: a holistic evaluation with hint-free multi-hop questions and factorised metrics** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.05137)
+- **OmniCode: A Benchmark for Evaluating Software Engineering Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.02262)
+- **SWE-Pruner Pro: The Coder LLM Already Knows What to Prune** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.18213)
+- **AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.02163)
+- **MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.14704)
+- **MMSearch: Benchmarking the Potential of Large Models as Multi-modal Search Engines** (2025) — [DOI](https://doi.org/10.48550/arxiv.2409.12959)
+- **Mind2Web 2: Evaluating Agentic Search with Agent-as-a-Judge** (2025) — [DOI](https://doi.org/10.52202/085713-5778)
+- **MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework** (2024) — [DOI](https://doi.org/10.48550/arxiv.2308.00352)
+- **TraceSIR: A Multi-Agent Framework for Structured Analysis and Reporting of Agentic Execution Traces** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.00623)
+- **RefusalBench: Why Refusal Rate Misranks Frontier LLMs on Biological Research Prompts** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.21545)
+- **LiveNewsBench: Evaluating LLM Web Search Capabilities with Freshly Curated News** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.13543)
+- **SWE-Mutation: Can LLMs Generate Reliable Test Suites in Software Engineering?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.22175)
+- **Safety in Self-Evolving Agents: A Survey** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.23319.74403)
+- **The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.11469)
+- **Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.13646)
+
+### Layer unassigned (1 papers)
+
+- **PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2402.07867)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 05, 2026 Scout Update
 
