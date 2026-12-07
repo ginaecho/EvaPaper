@@ -16,6 +16,41 @@
 
 
 
+
+## 2026-12-07 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261207)
+1. **Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks** — 2026. Score=7.10, Citations=124. URL: https://doi.org/10.48550/arxiv.2602.20156 — **Layer 1 (Runtime-Level)**
+2. **OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks** — 2026. Score=7.07, Citations=117. URL: https://doi.org/10.48550/arxiv.2606.29537 — **Layer 1 (Runtime-Level)**
+3. **RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments** — 2026. Score=6.83, Citations=67. URL: https://doi.org/10.48550/arxiv.2505.21936 — **Layer 2 (Behavioral-Level)**
+4. **ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces** — 2026. Score=6.68, Citations=47. URL: https://doi.org/10.48550/arxiv.2604.05172 — **Layer 2 (Behavioral-Level)**
+5. **Universal and Transferable Adversarial Attacks on Aligned Language Models** — 2023. Score=6.61, Citations=5121. URL: https://doi.org/10.48550/arxiv.2307.15043 — **Layer 2 (Behavioral-Level)**
+6. **Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks** — 2025. Score=6.54, Citations=687. URL: https://doi.org/10.48550/arxiv.2404.02151 — **Layer 2 (Behavioral-Level)**
+7. **Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection** — 2023. Score=6.48, Citations=3807. URL: https://doi.org/10.1145/3605764.3623985 — **Layer 1 (Runtime-Level)**
+8. **AgentHazard: A Benchmark for Evaluating Harmful Behavior in Computer-Use Agents** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.1145/3767308.3838633 — **Layer 2 (Behavioral-Level)**
+9. **The Blind Spot of Agent Safety: How Benign User Instructions Expose Critical Vulnerabilities in Computer-Use Agents** — 2026. Score=6.28, Citations=18. URL: https://doi.org/10.48550/arxiv.2604.10577 — **Layer 2 (Behavioral-Level)**
+10. **Responsible AI In The Agentic World Governance for AI That Acts, Not Just Answers** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.2139/ssrn.6330798 — **Layer unassigned**
+11. **LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.48550/arxiv.2605.10779 — **Layer 2 (Behavioral-Level)**
+12. **With Great Capabilities Come Great Responsibilities: Introducing the Agentic Risk & Capability Framework for Governing Agentic AI Systems** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.1609/iaseai.v2i1.43034 — **Layer 1 (Runtime-Level)**
+13. **OSGuard: A Benchmark for Safety in Computer-Use Agents** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2606.15034 — **Layer 2 (Behavioral-Level)**
+14. **Engineering Reliable Coding Agents: Evaluating and Operating the System Around the Model** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2608.13867 — **Layer 1 (Runtime-Level)**
+15. **A Survey of LLM-Driven AI Agent Communication: Protocols, Security Risks, and Defense Countermeasures** — 2025. Score=5.82, Citations=131. URL: https://doi.org/10.48550/arxiv.2506.19676 — **Layer unassigned**
+16. **Gemini: A Family of Highly Capable Multimodal Models** — 2023. Score=5.82, Citations=13176. URL: https://doi.org/10.48550/arxiv.2312.11805 — **Layer 2 (Behavioral-Level)**
+17. **Large Language Model Supply Chain: A Research Agenda** — 2025. Score=5.81, Citations=129. URL: https://doi.org/10.1145/3708531 — **Layer unassigned**
+18. **Fully Autonomous AI Agents Should Not be Developed** — 2025. Score=5.81, Citations=128. URL: https://doi.org/10.48550/arxiv.2502.02649 — **Layer 2 (Behavioral-Level)**
+19. **The Agentic AI Governance Framework: A Universal Model for Risk, Accountability, and Compliance in Autonomous Systems** — 2025. Score=5.80, Citations=7. URL: https://doi.org/10.2139/ssrn.5652350 — **Layer unassigned**
+20. **Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks** — 2025. Score=5.80, Citations=124. URL: https://doi.org/10.48550/arxiv.2508.00828 — **Layer 2 (Behavioral-Level)**
+21. **EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2601.03543 — **Layer 2 (Behavioral-Level)**
+22. **Lying to Win: Assessing LLM Deception through Human-AI Games and Parallel-World Probing** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2603.07202 — **Layer 2 (Behavioral-Level)**
+23. **Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.18653/2026.emnlp-main.73 — **Layer 2 (Behavioral-Level)**
+24. **Detecting Is Not Resolving: The Monitoring Control Gap in Retrieval Augmented LLMs** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2605.27157 — **Layer 2 (Behavioral-Level)**
+25. **CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2605.19240 — **Layer 2 (Behavioral-Level)**
+26. **BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2607.14479 — **Layer 2 (Behavioral-Level)**
+27. **SING: Synthetic Intention Graph for Scalable Active Tool Discovery in LLM Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2606.16591 — **Layer 0 (Spec-Level)**
+28. **The Convergence of Schema-Guided Dialogue Systems and the Model Context Protocol** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2602.18764 — **Layer 0 (Spec-Level)**
+29. **Evaluation and Benchmarking Suite for Financial Large Language Models and Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2602.19073 — **Layer 2 (Behavioral-Level)**
+
 ## 2026-12-06 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

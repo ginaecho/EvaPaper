@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 07, 2026** — Scout Update: 29 papers](#december-07-2026-scout-update)
 - [**December 06, 2026** — Scout Update: 28 papers](#december-06-2026-scout-update)
 - [**December 05, 2026** — Scout Update: 30 papers](#december-05-2026-scout-update)
 - [**December 04, 2026** — Scout Update: 27 papers](#december-04-2026-scout-update)
@@ -67,6 +68,56 @@
 
 
 ---
+
+
+---
+
+## December 07, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (2 papers)
+
+- **SING: Synthetic Intention Graph for Scalable Active Tool Discovery in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.16591)
+- **The Convergence of Schema-Guided Dialogue Systems and the Model Context Protocol** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.18764)
+
+### Layer 1 (Runtime-Level) (5 papers)
+
+- **Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.20156)
+- **OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.29537)
+- **Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection** (2023) — [DOI](https://doi.org/10.1145/3605764.3623985)
+- **With Great Capabilities Come Great Responsibilities: Introducing the Agentic Risk & Capability Framework for Governing Agentic AI Systems** (2026) — [DOI](https://doi.org/10.1609/iaseai.v2i1.43034)
+- **Engineering Reliable Coding Agents: Evaluating and Operating the System Around the Model** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.13867)
+
+### Layer 2 (Behavioral-Level) (18 papers)
+
+- **RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2505.21936)
+- **ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.05172)
+- **Universal and Transferable Adversarial Attacks on Aligned Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2307.15043)
+- **Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks** (2025) — [DOI](https://doi.org/10.48550/arxiv.2404.02151)
+- **AgentHazard: A Benchmark for Evaluating Harmful Behavior in Computer-Use Agents** (2026) — [DOI](https://doi.org/10.1145/3767308.3838633)
+- **The Blind Spot of Agent Safety: How Benign User Instructions Expose Critical Vulnerabilities in Computer-Use Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.10577)
+- **LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.10779)
+- **OSGuard: A Benchmark for Safety in Computer-Use Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.15034)
+- **Gemini: A Family of Highly Capable Multimodal Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2312.11805)
+- **Fully Autonomous AI Agents Should Not be Developed** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.02649)
+- **Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.00828)
+- **EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.03543)
+- **Lying to Win: Assessing LLM Deception through Human-AI Games and Parallel-World Probing** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.07202)
+- **Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.73)
+- **Detecting Is Not Resolving: The Monitoring Control Gap in Retrieval Augmented LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27157)
+- **CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.19240)
+- **BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.14479)
+- **Evaluation and Benchmarking Suite for Financial Large Language Models and Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.19073)
+
+### Layer unassigned (4 papers)
+
+- **Responsible AI In The Agentic World Governance for AI That Acts, Not Just Answers** (2026) — [DOI](https://doi.org/10.2139/ssrn.6330798)
+- **A Survey of LLM-Driven AI Agent Communication: Protocols, Security Risks, and Defense Countermeasures** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.19676)
+- **Large Language Model Supply Chain: A Research Agenda** (2025) — [DOI](https://doi.org/10.1145/3708531)
+- **The Agentic AI Governance Framework: A Universal Model for Risk, Accountability, and Compliance in Autonomous Systems** (2025) — [DOI](https://doi.org/10.2139/ssrn.5652350)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 06, 2026 Scout Update
 

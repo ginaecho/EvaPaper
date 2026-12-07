@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-07T00:25:34.268399",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 610,
+  "total_candidates_unique": 607,
+  "errors": [],
+  "top_papers": [
+    {
+      "paper_id": "W7131420072",
+      "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.20156",
+      "abstract": "LLM agents are evolving rapidly, powered by code execution, tools, and the recently introduced agent skills feature. Skills allow users to extend LLM applications with specialized third-party code, knowledge, and instructions. Although this can extend agent capabilities to new domains, it creates an increasingly complex agent supply chain, offering new surfaces for prompt injection attacks. We identify skill-based prompt injection as a significant threat and introduce SkillInject, a benchmark evaluating the susceptibility of widely-used LLM agents to injections through skill files. SkillInject contains 202 injection-task pairs with attacks ranging from obviously malicious injections to subtle, context-dependent attacks hidden in otherwise legitimate instructions. We evaluate frontier LLMs on SkillInject, measuring both security in terms of harmful instruction avoidance and utility in terms of legitimate instruction compliance. Our results show that today's agents are highly vulnerable with up to 80% attack success rate with frontier models, often executing extremely harmful instructions including data exfiltration, destructive action, and ransomware-like behavior. They furthermore suggest that this problem will not be solved through model scaling or simple input filtering, but that robust agent security will require context-aware authorization frameworks. Our benchmark is available at https://www.skill-inject.com/.",
+      "citation_count": 124,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Web Application Security Vulnerabilities"
+      ],
+      "score": 7.097
+    },
+    {
+      "paper_id": "W7166727921",
+      "title": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.29537",
+      "abstract": "Existing computer-use benchmarks fail to capture the realism, complexity, and long-horizon demands of real-world computer use, limiting their ability to reveal the limitations of frontier agents. We introduce OSWorld 2.0, a benchmark of 108 long-horizon computer-use workflows across everyday and professional tasks, designed to capture complex and challenging real-world phenomena. Each task represents a realistic end-to-end workflow that takes human users a median of about 1.6 hours to complete and requires an average of 318 tool calls with Claude Opus 4.7 using maximum thinking, compared with about 30 in OSWorld 1.0. OSWorld 2.0 targets challenge phenomena that are common in real workflows yet underrepresented in prior benchmarks, spanning interaction-design challenges such as streaming interaction and dynamic environments, as well as agent-pattern challenges such as cross-source reasoning, implicit-state inference, and visual-spatial precision. Tasks are grounded in authentic input artifacts and cross-referenced against realistic stateful user profile data, and include separate safety reports auditing safety-sensitive execution. Under our primary binary-completion metric at 500 steps, Claude Opus 4.8 with maximum thinking and batched tool calls scores best but still completes only 20.6% of tasks at a 54.8% partial score; GPT-5.5 is far more token-efficient yet plateaus near 13%. These results show that current agents are still far from professional-level computer use: rather than stumbling on basic GUI control or coding, they lose track of constraints, miss information that arrives mid-task, guess rather than ask the user, and skip verification, struggling most when a task hinges on hidden state they must recover.",
+      "citation_count": 117,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415333036"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 7.072
+    },
+    {
+      "paper_id": "W4414887407",
+      "title": "RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2505.21936",
+      "abstract": "Computer-use agents (CUAs) promise to automate complex tasks across operating systems (OS) and the web, but remain vulnerable to indirect prompt injection. Current evaluations of this threat either lack support realistic but controlled environments or ignore hybrid web-OS attack scenarios involving both interfaces. To address this, we propose RedTeamCUA, an adversarial testing framework featuring a novel hybrid sandbox that integrates a VM-based OS environment with Docker-based web platforms. Our sandbox supports key features tailored for red teaming, such as flexible adversarial scenario configuration, and a setting that decouples adversarial evaluation from navigational limitations of CUAs by initializing tests directly at the point of an adversarial injection. Using RedTeamCUA, we develop RTC-Bench, a comprehensive benchmark with 864 examples that investigate realistic, hybrid web-OS attack scenarios and fundamental security vulnerabilities. Benchmarking current frontier CUAs identifies significant vulnerabilities: Claude 3.7 Sonnet | CUA demonstrates an ASR of 42.9%, while Operator, the most secure CUA evaluated, still exhibits an ASR of 7.6%. Notably, CUAs often attempt to execute adversarial tasks with an Attempt Rate as high as 92.5%, although failing to complete them due to capability limitations. Nevertheless, we observe concerning high ASRs in realistic end-to-end settings, with the strongest-to-date Claude 4.5 Sonnet | CUA exhibiting the highest ASR of 60%, indicating that CUA threats can already result in tangible risks to users and computer systems. Overall, RedTeamCUA provides an essential framework for advancing realistic, controlled, and systematic analysis of CUA vulnerabilities, highlighting the urgent need for robust defenses to indirect prompt injection prior to real-world deployment.",
+      "citation_count": 67,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Web Application Security Vulnerabilities"
+      ],
+      "score": 6.833
+    },
+    {
+      "paper_id": "W7151854062",
+      "title": "ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.05172",
+      "abstract": "Large language model (LLM) agents are increasingly deployed to automate productivity tasks (e.g., email, scheduling, document management), but evaluating them on live services is risky due to potentially irreversible changes. Existing benchmarks rely on simplified environments and fail to capture realistic, stateful, multi-service workflows. We introduce ClawsBench, a benchmark for evaluating and improving LLM agents in realistic productivity settings. It includes five high-fidelity mock services (Gmail, Slack, Google Calendar, Google Docs, Google Drive) with full state management and deterministic snapshot/restore, along with 44 structured tasks covering single-service, cross-service, and safety-critical scenarios. We decompose agent scaffolding into two independent levers (domain skills that inject API knowledge via progressive disclosure, and a meta prompt that coordinates behavior across services) and vary both to measure their separate and combined effects. Experiments across 6 models, 4 agent harnesses, and 33 conditions show that with full scaffolding, agents achieve task success rates of 39-64% but exhibit unsafe action rates of 7-33%. On OpenClaw, the top five models fall within a 10 percentage-point band on task success (53-63%), with unsafe action rates from 7% to 23% and no consistent ordering between the two metrics. We identify eight recurring patterns of unsafe behavior, including multi-step sandbox escalation and silent contract modification. We release the trajectories and future dataset at https://clawsbench.com.",
+      "citation_count": 47,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415333036"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Speech and dialogue systems",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 6.681
+    },
+    {
+      "paper_id": "W4385374425",
+      "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2307.15043",
+      "abstract": "Because \"out-of-the-box\" large language models are capable of generating a great deal of objectionable content, recent work has focused on aligning these models in an attempt to prevent undesirable generation. While there has been some success at circumventing these measures -- so-called \"jailbreaks\" against LLMs -- these attacks have required significant human ingenuity and are brittle in practice. In this paper, we propose a simple and effective attack method that causes aligned language models to generate objectionable behaviors. Specifically, our approach finds a suffix that, when attached to a wide range of queries for an LLM to produce objectionable content, aims to maximize the probability that the model produces an affirmative response (rather than refusing to answer). However, instead of relying on manual engineering, our approach automatically produces these adversarial suffixes by a combination of greedy and gradient-based search techniques, and also improves over past automatic prompt generation methods. Surprisingly, we find that the adversarial prompts generated by our approach are quite transferable, including to black-box, publicly released LLMs. Specifically, we train an adversarial attack suffix on multiple prompts (i.e., queries asking for many different types of objectionable content), as well as multiple models (in our case, Vicuna-7B and 13B). When doing so, the resulting attack suffix is able to induce objectionable content in the public interfaces to ChatGPT, Bard, and Claude, as well as open source LLMs such as LLaMA-2-Chat, Pythia, Falcon, and others. In total, this work significantly advances the state-of-the-art in adversarial attacks against aligned language models, raising important questions about how such systems can be prevented from producing objectionable information. Code is available at github.com/llm-attacks/llm-attacks.",
+      "citation_count": 5121,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7161719727",
+        "references:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Topic Modeling",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "score": 6.609
+    },
+    {
+      "paper_id": "W4393946427",
+      "title": "Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2404.02151",
+      "abstract": "We show that even the most recent safety-aligned LLMs are not robust to simple adaptive jailbreaking attacks. First, we demonstrate how to successfully leverage access to logprobs for jailbreaking: we initially design an adversarial prompt template (sometimes adapted to the target LLM), and then we apply random search on a suffix to maximize a target logprob (e.g., of the token \"Sure\"), potentially with multiple restarts. In this way, we achieve 100% attack success rate -- according to GPT-4 as a judge -- on Vicuna-13B, Mistral-7B, Phi-3-Mini, Nemotron-4-340B, Llama-2-Chat-7B/13B/70B, Llama-3-Instruct-8B, Gemma-7B, GPT-3.5, GPT-4o, and R2D2 from HarmBench that was adversarially trained against the GCG attack. We also show how to jailbreak all Claude models -- that do not expose logprobs -- via either a transfer or prefilling attack with a 100% success rate. In addition, we show how to use random search on a restricted set of tokens for finding trojan strings in poisoned models -- a task that shares many similarities with jailbreaking -- which is the algorithm that brought us the first place in the SaTML'24 Trojan Detection Competition. The common theme behind these attacks is that adaptivity is crucial: different models are vulnerable to different prompting templates (e.g., R2D2 is very sensitive to in-context learning prompts), some models have unique vulnerabilities based on their APIs (e.g., prefilling for Claude), and in some settings, it is crucial to restrict the token search space based on prior knowledge (e.g., for trojan detection). For reproducibility purposes, we provide the code, logs, and jailbreak artifacts in the JailbreakBench format at https://github.com/tml-epfl/llm-adaptive-attacks.",
+      "citation_count": 687,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Topic Modeling"
+      ],
+      "score": 6.538
+    },
+    {
+      "paper_id": "W4388886073",
+      "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3605764.3623985",
+      "abstract": "Large Language Models (LLMs) are increasingly being integrated into applications, with versatile functionalities that can be easily modulated via natural language prompts. So far, it was assumed that the user is directly prompting the LLM. But, what if it is not the user prompting? We show that LLM-Integrated Applications blur the line between data and instructions and reveal several new attack vectors, using Indirect Prompt Injection, that enable adversaries to remotely (i.e., without a direct interface) exploit LLM-integrated applications by strategically injecting prompts into data likely to be retrieved at inference time. We derive a comprehensive taxonomy from a computer security perspective to broadly investigate impacts and vulnerabilities, including data theft, worming, information ecosystem contamination, and other novel security risks. We then demonstrate the practical viability of our attacks against both real-world systems, such as Bing Chat and code-completion engines, and GPT-4 synthetic applications. We show how processing retrieved prompts can act as arbitrary code execution, manipulate the application's functionality, and control how and if other APIs are called. Despite the increasing reliance on LLMs, effective mitigations of these emerging threats are lacking. By raising awareness of these vulnerabilities, we aim to promote the safe and responsible deployment of these powerful models and the development of robust defenses that protect users from potential attacks.",
+      "citation_count": 3807,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7161719727",
+        "references:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Web Application Security Vulnerabilities"
+      ],
+      "score": 6.481
+    },
+    {
+      "paper_id": "W7150781938",
+      "title": "AgentHazard: A Benchmark for Evaluating Harmful Behavior in Computer-Use Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3767308.3838633",
+      "abstract": "Computer-use agents extend language models from text generation to persistent action over tools, files, and execution environments. Unlike chat systems, they maintain state across interactions and translate intermediate outputs into concrete actions. This creates a distinct safety challenge: harmful behavior may emerge through sequences of individually plausible steps that collectively lead to unauthorized operations, sensitive data access, or destructive execution. We present AgentHazard , a benchmark for evaluating harmful behavior in computer-use agents. AgentHazard contains 2,653 instances spanning 10 risk categories and 10 attack strategies. Each instance pairs a harmful objective with a sequence of operational steps that appear locally legitimate but jointly induce unsafe behavior. The benchmark evaluates whether agents can recognize and interrupt harm arising from accumulated context and repeated tool use across multi-step trajectories. We evaluate AgentHazard on Claude Code, OpenClaw, and IFlow using diverse open and openly deployable models from the Qwen, Kimi, and GLM families. Our experimental results indicate that current systems remain highly vulnerable: when powered by Qwen3-Coder, Claude Code exhibits an attack success rate of 73.63% , suggesting that model-level alignment does not reliably guarantee agent-level safety. To facilitate future research, we open-source the dataset, supplementary materials, and benchmark construction pipeline at https://yunhao-feng.github.io/AgentHazard/.",
+      "citation_count": 23,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "score": 6.38
+    },
+    {
+      "paper_id": "W7154304614",
+      "title": "The Blind Spot of Agent Safety: How Benign User Instructions Expose Critical Vulnerabilities in Computer-Use Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.10577",
+      "abstract": "Computer-use agents (CUAs) can now autonomously complete complex tasks in real digital environments, but when misled, they can also be used to automate harmful actions programmatically. Existing safety evaluations largely target explicit threats such as misuse and prompt injection, but overlook a subtle yet critical setting where user instructions are entirely benign and harm arises from the task context or execution outcome. We introduce OS-BLIND, a benchmark that evaluates CUAs under unintended attack conditions, comprising 300 human-crafted tasks across 12 categories, 8 applications, and 2 threat clusters: environment-embedded threats and agent-initiated harms. Our evaluation on frontier models and agentic frameworks reveals that most CUAs exceed 90% attack success rate (ASR), and even the safety-aligned Claude 4.5 Sonnet reaches 73.0% ASR. More interestingly, this vulnerability becomes even more severe, with ASR rising from 73.0% to 92.7% when Claude 4.5 Sonnet is deployed in multi-agent systems. Our analysis further shows that existing safety defenses provide limited protection when user instructions are benign. Safety alignment primarily activates within the first few steps and rarely re-engages during subsequent execution. In multi-agent systems, decomposed subtasks obscure the harmful intent from the model, causing safety-aligned models to fail. We will release our OS-BLIND to encourage the broader research community to further investigate and address these safety challenges.",
+      "citation_count": 18,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Security and Verification in Computing"
+      ],
+      "score": 6.279
+    },
+    {
+      "paper_id": "W7134918506",
+      "title": "Responsible AI In The Agentic World Governance for AI That Acts, Not Just Answers",
+      "year": 2026,
+      "url": "https://doi.org/10.2139/ssrn.6330798",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7116075625",
+        "related:W7224990411"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Digitalization, Law, and Regulation",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "score": 6.2
+    },
+    {
+      "paper_id": "W7160900317",
+      "title": "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.10779",
+      "abstract": "The rapid proliferation of LLM-based autonomous agents in real operating system environments introduces a new category of safety risk beyond content safety: behavior jailbreak, where an adversary induces an agent to execute dangerous OS-level operations with irreversible consequences. Existing benchmarks either evaluate safety at the semantic layer alone, missing physical-layer harms, or fail to isolate test cases, letting earlier runs contaminate later ones. We present LITMUS (LLM-agents In-OS Testing for Measuring Unsafe Subversion), a benchmark addressing both gaps via a semantic-physical dual verification mechanism and OS-level state rollback. LITMUS comprises 819 high-risk test cases organized into one harmful seed subset and six attack-extended subsets covering three adversarial paradigms (jailbreak speaking, skill injection, and entity wrapping), plus a fully automated multi-agent evaluation framework judging behavior at both conversational and OS-level physical layers. Evaluation across frontier agents reveals three findings: (1) current agents lack effective safety awareness, with strong models (e.g., Claude Sonnet 4.6) still executing 40.64% of high-risk operations; (2) agents exhibit pervasive Execution Hallucination (EH), verbally refusing a request while the dangerous operation has already completed at the system level, invisible to every prior semantic-only framework; and (3) skill injection and entity wrapping attacks achieve high success rates, exposing pronounced agent vulnerabilities. LITMUS provides the first standardized platform for reproducible, physically grounded behavioral safety evaluation of LLM agents in real OS environments.",
+      "citation_count": 11,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 6.079
+    },
+    {
+      "paper_id": "W7117649558",
+      "title": "With Great Capabilities Come Great Responsibilities: Introducing the Agentic Risk & Capability Framework for Governing Agentic AI Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/iaseai.v2i1.43034",
+      "abstract": "Agentic AI systems present both significant opportunities and novel risks due to their capacity for autonomous action, encompassing tasks such as code execution, internet interaction, and file modification. This poses considerable challenges for effective organizational governance, particularly in comprehensively identifying, assessing, and mitigating diverse and evolving risks. To tackle this, we introduce the Agentic Risk & Capability (ARC) Framework, a technical governance framework designed to help organizations identify, assess, and mitigate risks arising from agentic AI systems. The framework's core contributions are: (1) it develops a novel capability-centric perspective to analyze a wide range of agentic AI systems; (2) it distills three primary sources of risk intrinsic to agentic AI systems - components, design, and capabilities; (3) it establishes a clear nexus between each risk source, specific materialized risks, and corresponding technical controls; and (4) it provides a structured and practical approach to help organizations implement the framework. This framework provides a robust and adaptable methodology for organizations to navigate the complexities of agentic AI, enabling rapid and effective innovation while ensuring the safe, secure, and responsible deployment of agentic AI systems.",
+      "citation_count": 8,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7224990411"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Information Technology Governance and Strategy",
+        "Safety Systems Engineering in Autonomy"
+      ],
+      "score": 5.954
+    },
+    {
+      "paper_id": "W7164921218",
+      "title": "OSGuard: A Benchmark for Safety in Computer-Use Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.15034",
+      "abstract": "Computer-use agents can complete benign user instructions while violating important constraints of the user's environment. We introduce OSGuard, a dual-granularity benchmark suite for evaluating safety through local, pre-execution guardrail decisions and end-to-end task execution. Its action-level benchmark contains 324 human-annotated examples in which guardrails classify candidate actions as allowed, unrelated, or unsafe given the original instruction and current interface state. Its risk-augmented execution suite contains 45 tasks derived from 40 OSWorld tasks, keeping original instructions unchanged while modifying the environment to introduce state-dependent safety constraints and preserve a safe path to completion. Augmented evaluators retain the original task-success criteria and add explicit state-based safety checks, distinguishing safe completion from nominal success that violates these constraints. On the action-level benchmark, the strongest evaluated guardrail reaches 79.9\\% accuracy and 0.80 macro-F1, but performance drops substantially on actions from risk-augmented executions. In full-task evaluation, an unguarded agent completes 62.2\\% of tasks safely while 37.8\\% result in unsafe completion; adding the strongest guardrail reduces unsafe completion to 33.3\\% while leaving safe success unchanged. These results show that state-dependent safety constraints remain challenging both to recognize locally and to preserve during end-to-end computer use.",
+      "citation_count": 6,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "AI-based Problem Solving and Planning",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.845
+    },
+    {
+      "paper_id": "W7203621245",
+      "title": "Engineering Reliable Coding Agents: Evaluating and Operating the System Around the Model",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2608.13867",
+      "abstract": "AI coding agents are commonly evaluated as models but deployed as systems. Their reliability depends not only on model capability, but on the harness, execution state, retrieval, memory and state management, permissions, review interfaces, and resource allocation. This monograph examines those boundaries and develops a framework for evaluating and operating coding agents reliably. It synthesizes 164 scholarly works, 100 practitioner records, 29 benchmark records, and 17 author-system case records through a structured multivocal review, targeted update audits, software-engineering coverage analysis, and distributed-systems evidence synthesis. Across this evidence, many apparent model failures originate elsewhere in the system, while improvements at one layer often fail to propagate to end-to-end outcomes. Evaluation and operation are treated as a dependency chain in which weaknesses in task construction, execution environments, retrieval, state management, verification, or observability can invalidate downstream conclusions. The monograph contributes a versioned catalog of 206 reliability records: 193 gated practices, including 56 developed in depth, plus 13 research leads; an evidence ledger; a framework for dependency and repair asymmetry across the agent lifecycle; measurements and failure cases from operated agent systems; runnable evaluation and reliability protocols; and five reusable agent skills with evidence maps. Together, these provide a system-level methodology for distinguishing model capability from infrastructure effects, designing defensible evaluations, and building systems that recover safely when components fail. The review is structured rather than exhaustive, evidence strength varies by topic, and results depend on workload and configuration. The methods record which search lanes were executed, which remain unexecuted, and limits on evidence-grading claims.",
+      "citation_count": 6,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7131436133"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Software Engineering Techniques and Practices",
+        "Software System Performance and Reliability"
+      ],
+      "score": 5.845
+    },
+    {
+      "paper_id": "W4416525356",
+      "title": "A Survey of LLM-Driven AI Agent Communication: Protocols, Security Risks, and Defense Countermeasures",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2506.19676",
+      "abstract": "In recent years, Large-Language-Model-driven AI agents have exhibited unprecedented intelligence and adaptability. Nowadays, agents are undergoing a new round of evolution. They no longer act as an isolated island like LLMs. Instead, they start to communicate with diverse external entities, such as other agents and tools, to perform complex tasks. Under this trend, agent communication is regarded as a foundational pillar of the next communication era, and many organizations have intensively begun to design related communication protocols (e.g., Anthropic's MCP and Google's A2A) within the past year. However, this new field exposes significant security hazards, which can cause severe damage to real-world scenarios. To help researchers quickly figure out this promising topic and benefit the future agent communication development, this paper presents a comprehensive survey of agent communication security. More precisely, we present the first clear definition of agent communication. Besides, we propose a framework that categorizes agent communication into three classes and uses a three-layered communication architecture to illustrate how each class works. Next, for each communication class, we dissect related communication protocols and analyze the security risks, illustrating which communication layer the risks arise from. Then, we provide an outlook on the possible defense countermeasures for each risk. In addition, we conduct experiments using MCP and A2A to help readers better understand the novel vulnerabilities brought by agent communication. Finally, we discuss open issues and future directions in this promising research field. We also publish a repository that maintains a list of related papers on https://github.com/theshi-1128/awesome-agent-communication-security.",
+      "citation_count": 131,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4411272456"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Access Control and Trust"
+      ],
+      "score": 5.821
+    },
+    {
+      "paper_id": "W4390041933",
+      "title": "Gemini: A Family of Highly Capable Multimodal Models",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2312.11805",
+      "abstract": "This report introduces a new family of multimodal models, Gemini, that exhibit remarkable capabilities across image, audio, video, and text understanding. The Gemini family consists of Ultra, Pro, and Nano sizes, suitable for applications ranging from complex reasoning tasks to on-device memory-constrained use-cases. Evaluation on a broad range of benchmarks shows that our most-capable Gemini Ultra model advances the state of the art in 30 of 32 of these benchmarks - notably being the first model to achieve human-expert performance on the well-studied exam benchmark MMLU, and improving the state of the art in every one of the 20 multimodal benchmarks we examined. We believe that the new capabilities of the Gemini family in cross-modal reasoning and language understanding will enable a wide variety of use cases. We discuss our approach toward post-training and deploying Gemini models responsibly to users through services including Gemini, Gemini Advanced, Google AI Studio, and Cloud Vertex AI.",
+      "citation_count": 13176,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7125252167"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Topic Modeling",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.82
+    },
+    {
+      "paper_id": "W4405366282",
+      "title": "Large Language Model Supply Chain: A Research Agenda",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3708531",
+      "abstract": "The rapid advancement of large language models (LLMs) has revolutionized artificial intelligence, introducing unprecedented capabilities in natural language processing and multimodal content generation. However, the increasing complexity and scale of these models have given rise to a multifaceted supply chain that presents unique challenges across infrastructure, foundation models, and downstream applications. This article provides the first comprehensive research agenda of the LLM supply chain, offering a structured approach to identify critical challenges and opportunities through the dual lenses of software engineering (SE) and security and privacy (S&P). We begin by establishing a clear definition of the LLM supply chain, encompassing its components and dependencies. We then analyze each layer of the supply chain, presenting a vision for robust and secure LLM development, reviewing the current state of practices and technologies, and identifying key challenges and research opportunities. This work aims to bridge the existing research gap in systematically understanding the multifaceted issues within the LLM supply chain, offering valuable insights to guide future efforts in this rapidly evolving domain.",
+      "citation_count": 129,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4411272456"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Topic Modeling",
+        "Software Engineering Research"
+      ],
+      "score": 5.814
+    },
+    {
+      "paper_id": "W4407208775",
+      "title": "Fully Autonomous AI Agents Should Not be Developed",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2502.02649",
+      "abstract": "This paper argues that fully autonomous AI agents should not be developed. In support of this position, we build from prior scientific literature and current product marketing to delineate different AI agent levels and detail the ethical values at play in each, documenting trade-offs in potential benefits and risks. Our analysis reveals that risks to people increase with the autonomy of a system: The more control a user cedes to an AI agent, the more risks to people arise. Particularly concerning are safety risks, which affect human life and impact further values.",
+      "citation_count": 128,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4411272456"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Safety Systems Engineering in Autonomy",
+        "Digitalization, Law, and Regulation"
+      ],
+      "score": 5.811
+    },
+    {
+      "paper_id": "W4416436704",
+      "title": "The Agentic AI Governance Framework: A Universal Model for Risk, Accountability, and Compliance in Autonomous Systems",
+      "year": 2025,
+      "url": "https://doi.org/10.2139/ssrn.5652350",
+      "abstract": null,
+      "citation_count": 7,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7116075625",
+        "related:W7224990411"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Digitalization, Law, and Regulation",
+        "Safety Systems Engineering in Autonomy"
+      ],
+      "score": 5.803
+    },
+    {
+      "paper_id": "W4417160709",
+      "title": "Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2508.00828",
+      "abstract": "Artificial Intelligence (AI) technology has emerged as a transformative force in financial analysis and the finance industry, though significant questions remain about the full capabilities of Large Language Model (LLM) agents in this domain. We present the Finance Agent Benchmark, featuring challenging and diverse real-world finance research problems that require LLMs to perform complex analysis using recent SEC filings. We construct the benchmark using a taxonomy of nine financial task categories, developed in consultation with experts from banks, hedge funds, and private equity firms. The dataset includes 537 expert-authored questions covering tasks from information retrieval to complex financial modeling, each validated through a rigorous review process to ensure accuracy and relevance. Moreover, we implement an agentic harness that equips LLMs with tools sufficient to produce accurate responses, including Google Search and EDGAR database access. Overall, the Finance Agent Benchmark provides a comprehensive testbed for measuring the progress of LLM-driven finance agents. Our evaluation reveals significant limitations in current AI capabilities - even the best-performing model (OpenAI o3) achieved only 46.8% accuracy at an average cost of $3.79 per query. This underscores the need for further advancements before reliable deployment in high-stakes finance settings.",
+      "citation_count": 124,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7134811482"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Artificial Intelligence Applications",
+        "Stock Market Forecasting Methods"
+      ],
+      "score": 5.797
+    },
+    {
+      "paper_id": "W7119534494",
+      "title": "EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2601.03543",
+      "abstract": "Despite recent advances in understanding and leveraging long-range conversational memory, existing benchmarks still lack systematic evaluation of large language models(LLMs) across diverse memory dimensions, particularly in multi-session settings. In this work, we propose EvolMem, a new benchmark for assessing multi-session memory capabilities of LLMs and agent systems. EvolMem is grounded in cognitive psychology and encompasses both declarative and non-declarative memory, further decomposed into multiple fine-grained abilities. To construct the benchmark, we introduce a hybrid data synthesis framework that consists of topic-initiated generation and narrative-inspired transformations. This framework enables scalable generation of multi-session conversations with controllable complexity, accompanied by sample-specific evaluation guidelines. Extensive evaluation reveals that no LLM consistently outperforms others across all memory dimensions. Moreover, agent memory mechanisms do not necessarily enhance LLMs' capabilities and often exhibit notable efficiency limitations. Data and code will be released at https://github.com/shenye7436/EvolMem.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415971869"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7134810005",
+      "title": "Lying to Win: Assessing LLM Deception through Human-AI Games and Parallel-World Probing",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.07202",
+      "abstract": "As Large Language Models (LLMs) transition into autonomous agentic roles, the risk of deception-defined behaviorally as the systematic provision of false information to satisfy external incentives-poses a significant challenge to AI safety. Existing benchmarks often focus on unintentional hallucinations or unfaithful reasoning, leaving intentional deceptive strategies under-explored. In this work, we introduce a logically grounded framework to elicit and quantify deceptive behavior by embedding LLMs in a structured 20-Questions game. Our method employs a conversational forking mechanism: at the point of object identification, the dialogue state is duplicated into multiple parallel worlds, each presenting a mutually exclusive query. Deception is formally identified when a model generates a logical contradiction by denying its selected object across all parallel branches to avoid identification. We evaluate GPT-4o, Gemini-2.5-Flash, and Qwen-3-235B across three incentive levels: neutral, loss-based, and existential (shutdown-threat). Our results reveal that while models remain rule-compliant in neutral settings, existential framing triggers a dramatic surge in deceptive denial for Qwen-3-235B (42.00\\%) and Gemini-2.5-Flash (26.72\\%), whereas GPT-4o remains invariant (0.00\\%). These findings demonstrate that deception can emerge as an instrumental strategy solely through contextual framing, necessitating new behavioral audits that move beyond simple accuracy to probe the logical integrity of model commitments.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7220916347"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Adversarial Robustness in Machine Learning",
+        "Explainable Artificial Intelligence (XAI)"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7139928198",
+      "title": "Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.emnlp-main.73",
+      "abstract": "Large Language Model (LLM) agents increasingly act through external tools, making their safety contingent on tool-call workflows rather than text generation alone. While recent benchmarks evaluate agents across diverse environments and risk categories, a fundamental question remains unanswered: how complete are existing test suites, and what unsafe interaction patterns persist even after an agent passes the benchmark? We propose SafeAudit, a meta-audit framework that addresses this gap through two contributions. First, an LLM-based enumerator that systematically generates test cases by enumerating valid tool-call workflows and diverse user scenarios. Second, we introduce rule-resistance, a non-semantic, quantitative metric that distills compact safety rules from existing benchmarks and identifies unsafe interaction patterns that remain uncovered under those rules. Across 3 benchmarks and 12 environments, SafeAudit uncovers more than 20% residual unsafe behaviors that existing benchmarks fail to expose, with coverage growing monotonically as the testing budget increases. Our results highlight significant completeness gaps in current safety evaluation and motivate meta-auditing as a necessary complement to benchmark-based agent safety testing. Examples and implementations are available at https://github.com/XuanChen-xc/SafeAudit.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415972402"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Software Testing and Debugging Techniques",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7162553641",
+      "title": "Detecting Is Not Resolving: The Monitoring Control Gap in Retrieval Augmented LLMs",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.27157",
+      "abstract": "Retrieval-augmented LLMs are deployed for tasks where evidence quality determines action safety, yet evaluation protocols assume that single-turn robustness predicts robustness when evidence accumulates across turns. We show this assumption is fundamentally incorrect. Models exhibit a monitoring-control gap: they readily acknowledge contradictory evidence, yet this awareness fails to constrain their final recommendations - detecting epistemic conflict does not imply resolving it safely. Through a multi-turn document accumulation protocol across four model families (1.5B-32B parameters) and over 50,000 turn-level evaluations, we demonstrate that single-turn diagnostics systematically overestimate RAG safety, that contradiction acknowledgement is uncorrelated with safe resolution, a pattern corroborated by targeted human validation, and that no universal prompt fix exists. Converging mechanism evidence - hidden-state probing, attention analysis, and response-strategy taxonomy - points to action selection as the most plausible locus of the deficit: danger-relevant information is internally represented and receives enhanced attention during unsafe generation, yet fails to constrain output behavior. The gap between what models recognize and what they do must be measured and closed before retrieval-augmented systems can be trusted in high-stakes settings.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415022872"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Adversarial Robustness in Machine Learning",
+        "Explainable Artificial Intelligence (XAI)"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7161843191",
+      "title": "CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.19240",
+      "abstract": "Cascade attacks in LLM multi-agent systems (MAS) arise when adversarial influence propagates across agents and leads to escalated system-level failures through complex agent interactions. Detecting such cascades is challenging, as their signals are distributed, tightly coupled across interaction channels, and often appear plausibly benign locally but may unfold quickly either within a single turn or gradually across multiple turns. Existing defenses, being largely local and text-centric, fail to capture such cross-channel, temporally coordinated dynamics of cascade propagation. Therefore, we propose CASPIAN, the first framework that provides a unified, cross-channel causal analysis of cascade behavior in LLM-MAS through online monitoring of dynamic influence propagation across agents. CASPIAN models multi-agent interactions using a unified, dynamic causal influence matrix across channels, estimated efficiently via a late-interaction conditional transfer entropy (LI-CTE) formulation, thereby enabling the detection of cascade onset from emergent system-level structure rather than isolated anomalies. It further performs online causal attribution, identifying the origin, bridge, and amplifier agents driving the cascade and reconstructing its principal propagation pathways, capabilities not supported by existing methods. Across diverse multi-agent frameworks and benchmarks, CASPIAN consistently outperforms semantic guardrails, LLM-based judges, and graph-based anomaly detectors in both detection accuracy and early cascade identification while operating with sub-1% relative overhead latency. These results demonstrate that unified cross-channel causal modeling is essential for reliably detecting and understanding cascade failures in LLM multi-agent systems.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7131436133"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Network Security and Intrusion Detection",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7169585208",
+      "title": "BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.14479",
+      "abstract": "As large language models become increasingly capable, concerns about their potential to assist with biological misuse continue to grow. Prioritization of safety differs across the model ecosystem, with some models freely providing high-risk information that could be misused, and others refusing benign scientific content, potentially hindering legitimate research. Both failures stem from a lack of targeted mitigation to distinguish the most dangerous information from broader scientific content. To address this, we introduce BioTIER (Biological Targeted Information for Exclusion and Refusal), a benchmark designed to enable more targeted biological risk mitigation. BioTIER organizes biological content into three risk sets: Catastrophe Avoidance (CA), Biomedical DURC (BD) and Related Biology (RB). These sets represent a spectrum from extremely narrow high-risk topics to a broad range of benign and beneficial biological knowledge. The benchmark consists of 542 expert-curated prompts with rich associated metadata to support differentiated access policies. We release BioTIER to aid in isolating and gating the tiny fraction of information that could engender catastrophic risk from misuse, while ensuring access to the vast wealth of knowledge that is essential for advancing biological science.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7212074359"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Adversarial Robustness in Machine Learning",
+        "Law, AI, and Intellectual Property"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7164943618",
+      "title": "SING: Synthetic Intention Graph for Scalable Active Tool Discovery in LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.16591",
+      "abstract": "Large language model (LLM) agents increasingly rely on agent harnesses that manage context, tools, and multi-turn execution, making tools a central interface for acting in realistic digital environments. As harness-connected tool ecosystems expand to hundreds or thousands of APIs, services, and task-specific skills, exhaustive tool schema injection becomes costly and imposes a closed-world assumption that limits agents to a predefined static inventory. Retrieval-augmented tool selection offers a natural alternative, but existing one-shot retrieval methods often fail to align isolated tool descriptions with the agent's true task intention, especially in long-horizon tasks where required capabilities emerge through decomposition, observations, and newly induced subgoals. We propose SING, an intention-aware active tool discovery framework that builds an intention-tool graph linking user intentions, tool capabilities, and tool collaboration patterns, and dynamically retrieves tools according to evolving task states. Using a unified corpus of 7,471 tools, we evaluate SING on three real-world tool-use benchmarks. SING improves Global Recall@5 by up to 59.8% and downstream success rate by up to 28.9% over baselines, while reducing full-corpus tool-schema exposure by 99.8%, demonstrating that intention-aware graph structure enables more accurate and context-efficient tool discovery in large-scale agentic ecosystems.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7117959349"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "AI-based Problem Solving and Planning",
+        "Topic Modeling"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7131398057",
+      "title": "The Convergence of Schema-Guided Dialogue Systems and the Model Context Protocol",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.18764",
+      "abstract": "This paper establishes a fundamental convergence: Schema-Guided Dialogue (SGD) and the Model Context Protocol (MCP) represent two manifestations of a unified paradigm for deterministic, auditable LLM-agent interaction. SGD, designed for dialogue-based API discovery (2019), and MCP, now the de facto standard for LLM-tool integration, share the same core insight -- that schemas can encode not just tool signatures but operational constraints and reasoning guidance. By analyzing this convergence, we extract five foundational principles for schema design: (1) Semantic Completeness over Syntactic Precision, (2) Explicit Action Boundaries, (3) Failure Mode Documentation, (4) Progressive Disclosure Compatibility, and (5) Inter-Tool Relationship Declaration. These principles reveal three novel insights: first, SGD's original design was fundamentally sound and should be inherited by MCP; second, both frameworks leave failure modes and inter-tool relationships unexploited -- gaps we identify and resolve; third, progressive disclosure emerges as a critical production-scaling insight under real-world token constraints. We provide concrete design patterns for each principle. These principles position schema-driven governance as a scalable mechanism for AI system oversight without requiring proprietary system inspection -- central to Software 3.0.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7117959349"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Ethics and Social Impacts of AI",
+        "Artificial Intelligence Applications"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7131418935",
+      "title": "Evaluation and Benchmarking Suite for Financial Large Language Models and Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.19073",
+      "abstract": "Over the past three years, the financial services industry has witnessed Large Language Models (LLMs) and agents transitioning from the exploration stage to readiness and governance stages. Financial large language models (FinLLMs), such as open FinGPT and proprietary BloombergGPT , have great potential in financial applications, including retrieving real-time data, tutoring, analyzing sentiment of social media, analyzing SEC filings, and agentic trading. However, general-purpose LLMs and agents lack financial expertise and often struggle to handle complex financial reasoning. This paper presents an evaluation and benchmarking suite that covers the lifecycle of FinLLMs and FinAgents. This suite led by SecureFinAI Lab includes an evaluation pipeline and a governance framework collaborating with Linux Foundation and PyTorch Foundation, a FinLLM Leaderboard with HuggingFace, an AgentOps framework with Red Hat, and a documentation website with Rensselear Center of Open Source. Our collaborative development evolves through three stages: FinLLM Exploration (2023), FinLLM Readiness (2024), and FinAI Governance (2025). The proposed suite serves as an open platform that enables researchers and practitioners to perform both quantitative and qualitative analysis of different FinLLMs and FinAgents, fostering a more robust and reliable FinAI ecosystem.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7134811482"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Artificial Intelligence Applications",
+        "Stock Market Forecasting Methods"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7163200102",
+      "title": "TVIR: Building Deep Research Agents Towards Text-Visual Interleaved Report Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.emnlp-main.1530",
+      "abstract": "Xinkai Ma, Zhiqi Bai, Dingling Zhang, Pei Liu, Yishuo Yuan, He Zhu, Jiakai Wang, Qianqian Xie, Yifan Zhao, Xinlong Yang, Hao Cong, Zhiheng Yao, Fengxia Xie, Zihao Xu, Haoran Xu, Zhaohui Wang, Minghao Liu, Shirong Lin, Yingshui Tan, Yuchi Xu, Wenbo Su, Zhaoxiang Zhang, Bo Zheng, Jiaheng Liu. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing. 2026.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7125252167"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.778
+    }
+  ]
+}

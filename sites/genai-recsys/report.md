@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 07, 2026** — 29 newly surfaced papers](#december-07-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 05, 2026** — 29 newly surfaced papers](#december-05-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 04, 2026** — 30 newly surfaced papers](#december-04-2026-scout-addendum-30-newly-surfaced-papers)
@@ -13,6 +14,95 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 07, 2026 scout addendum: 29 newly surfaced papers
+
+1. **Embedding in Recommender Systems: A Survey** (2026) — [DOI](https://doi.org/10.1145/3812652)
+   - 85 citations | Level unassigned
+
+2. **Large Language Model Can Interpret Latent Space of Sequential Recommender** (2026) — [DOI](https://doi.org/10.1145/3786201)
+   - 64 citations | Level unassigned
+
+3. **MMSRARec: Summarization and Retrieval Augumented Sequential Recommendation Based on Multimodal Large Language Model** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.20916)
+   - 3 citations | Level unassigned
+
+4. **Enhancing Search Efficiency through LLM-Based User Memory Systems for Query Matching and Intent Modeling** (2026) — [DOI](https://doi.org/10.1145/3819836.3819885)
+   - 24 citations | Level unassigned
+
+5. **Modality-Aware Diffusion Augmentation with Consistent Subspace Disentanglement for Session-based Recommendation** (2025) — [DOI](https://doi.org/10.1145/3711896.3737052)
+   - 8 citations | Level unassigned
+
+6. **Exploring prompt engineering with instructive shots to enhance LLMs as a recommender system** (2026) — [DOI](https://doi.org/10.1016/j.ins.2025.123064)
+   - 5 citations | Level unassigned
+
+7. **SPRec: Self-Play to Debias LLM-based Recommendation** (2025) — [DOI](https://doi.org/10.1145/3696410.3714524)
+   - 107 citations | Level unassigned
+
+8. **Generative Next POI Recommendation with Semantic ID** (2025) — [DOI](https://doi.org/10.1145/3711896.3736981)
+   - 104 citations | Level unassigned
+
+9. **Self-Consistency Improves Chain of Thought Reasoning in Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2203.11171)
+   - 10420 citations | Level unassigned
+
+10. **SPRINT: Scalable and Predictive Intent Refinement for LLM-Enhanced Session-based Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809756)
+   - 4 citations | Level unassigned
+
+11. **Hierarchical Time-Aware Mixture of Experts for Multi-Modal Sequential Recommendation** (2025) — [DOI](https://doi.org/10.1145/3696410.3714676)
+   - 79 citations | Level unassigned
+
+12. **Discrimination Is Generation: Unifying Ranking and Retrieval from a Tokenizer Perspective** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.14853)
+   - 3 citations | Level unassigned
+
+13. **Where Reasoning Matters: Rethinking Latent Reasoning in Semantic ID-based Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.12425)
+   - 3 citations | Level unassigned
+
+14. **Retrieval Augmented Conversational Recommendation with Reinforcement Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.04457)
+   - 3 citations | Level unassigned
+
+15. **Personalized Additive Modeling for Multi-level Federated Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2405.16472)
+   - 3 citations | Level unassigned
+
+16. **Logit-Attention Divergence: Mitigating Position Bias in Multi-Image Retrieval via Attention-Guided Calibration** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.11591)
+   - 3 citations | Level unassigned
+
+17. **ProMax: Exploring the Potential of LLM-derived Profiles with Distribution Shaping for Recommender Systems** (2026) — [DOI](https://doi.org/10.1145/3805712.3809600)
+   - 3 citations | Level unassigned
+
+18. **From Clues to Generation: Language-Guided Conditional Diffusion for Cross-Domain Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809563)
+   - 3 citations | Level unassigned
+
+19. **DIAURec: Dual-Intent Space Representation Optimization for Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809551)
+   - 3 citations | Level unassigned
+
+20. **Federated Heterogeneous Graph Contrastive Learning for Privacy-preserving Recommendation** (2026) — [DOI](https://doi.org/10.26599/tst.2026.9010005)
+   - 3 citations | Level unassigned
+
+21. **StreamProfileBench: A Benchmark for Fine-Grained User Profile Inference in Real-World Streaming Scenarios** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.25758)
+   - 3 citations | Level unassigned
+
+22. **IPQA: A Benchmark for Core Intent Identification in Personalized Question Answering** (2026) — [DOI](https://doi.org/10.1145/3805712.3809674)
+   - 3 citations | Level unassigned
+
+23. **POLAR: A Per-User Association Test in Embedding Space** (2026) — [DOI](https://doi.org/10.1609/icwsm.v20i1.42636)
+   - 3 citations | Level unassigned
+
+24. **Bridging Textual Profiles and Latent User Embeddings for Personalization** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.06981)
+   - 3 citations | Level unassigned
+
+25. **PERM: Psychology-grounded Empathetic Reward Modeling for Large Language Models** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.363)
+   - 3 citations | Level unassigned
+
+26. **Measuring What Makes You Unique: Difference-Aware User Modeling for Enhancing LLM Personalization** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.1095)
+   - 77 citations | Level unassigned
+
+27. **A LLM-based Controllable, Scalable, Human-Involved User Simulator Framework for Conversational Recommender Systems** (2025) — [DOI](https://doi.org/10.1145/3696410.3714858)
+   - 75 citations | Level unassigned
+
+28. **LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.00753)
+   - 72 citations | Level unassigned
+
+29. **Human-AI Co-Creation: A Framework for Collaborative Design in Intelligent Systems** (2025) — [DOI](https://doi.org/10.54941/ahfe1007036)
+   - 68 citations | Level unassigned
 
 ### December 06, 2026 scout addendum: 28 newly surfaced papers
 

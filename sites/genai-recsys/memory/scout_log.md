@@ -10,6 +10,41 @@
 
 
 
+
+## 2026-12-07 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261207)
+1. **Embedding in Recommender Systems: A Survey** — 2026. Score=6.93, Citations=85. URL: https://doi.org/10.1145/3812652 — **Level unassigned**
+2. **Large Language Model Can Interpret Latent Space of Sequential Recommender** — 2026. Score=6.81, Citations=64. URL: https://doi.org/10.1145/3786201 — **Level unassigned**
+3. **MMSRARec: Summarization and Retrieval Augumented Sequential Recommendation Based on Multimodal Large Language Model** — 2025. Score=6.70, Citations=3. URL: https://doi.org/10.48550/arxiv.2512.20916 — **Level unassigned**
+4. **Enhancing Search Efficiency through LLM-Based User Memory Systems for Query Matching and Intent Modeling** — 2026. Score=6.40, Citations=24. URL: https://doi.org/10.1145/3819836.3819885 — **Level unassigned**
+5. **Modality-Aware Diffusion Augmentation with Consistent Subspace Disentanglement for Session-based Recommendation** — 2025. Score=5.85, Citations=8. URL: https://doi.org/10.1145/3711896.3737052 — **Level unassigned**
+6. **Exploring prompt engineering with instructive shots to enhance LLMs as a recommender system** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1016/j.ins.2025.123064 — **Level unassigned**
+7. **SPRec: Self-Play to Debias LLM-based Recommendation** — 2025. Score=5.73, Citations=107. URL: https://doi.org/10.1145/3696410.3714524 — **Level unassigned**
+8. **Generative Next POI Recommendation with Semantic ID** — 2025. Score=5.72, Citations=104. URL: https://doi.org/10.1145/3711896.3736981 — **Level unassigned**
+9. **Self-Consistency Improves Chain of Thought Reasoning in Language Models** — 2023. Score=5.72, Citations=10420. URL: https://doi.org/10.48550/arxiv.2203.11171 — **Level unassigned**
+10. **SPRINT: Scalable and Predictive Intent Refinement for LLM-Enhanced Session-based Recommendation** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1145/3805712.3809756 — **Level unassigned**
+11. **Hierarchical Time-Aware Mixture of Experts for Multi-Modal Sequential Recommendation** — 2025. Score=5.60, Citations=79. URL: https://doi.org/10.1145/3696410.3714676 — **Level unassigned**
+12. **Discrimination Is Generation: Unifying Ranking and Retrieval from a Tokenizer Perspective** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2605.14853 — **Level unassigned**
+13. **Where Reasoning Matters: Rethinking Latent Reasoning in Semantic ID-based Generative Recommendation** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2607.12425 — **Level unassigned**
+14. **Retrieval Augmented Conversational Recommendation with Reinforcement Learning** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2604.04457 — **Level unassigned**
+15. **Personalized Additive Modeling for Multi-level Federated Learning** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2405.16472 — **Level unassigned**
+16. **Logit-Attention Divergence: Mitigating Position Bias in Multi-Image Retrieval via Attention-Guided Calibration** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2605.11591 — **Level unassigned**
+17. **ProMax: Exploring the Potential of LLM-derived Profiles with Distribution Shaping for Recommender Systems** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.1145/3805712.3809600 — **Level unassigned**
+18. **From Clues to Generation: Language-Guided Conditional Diffusion for Cross-Domain Recommendation** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.1145/3805712.3809563 — **Level unassigned**
+19. **DIAURec: Dual-Intent Space Representation Optimization for Recommendation** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.1145/3805712.3809551 — **Level unassigned**
+20. **Federated Heterogeneous Graph Contrastive Learning for Privacy-preserving Recommendation** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.26599/tst.2026.9010005 — **Level unassigned**
+21. **StreamProfileBench: A Benchmark for Fine-Grained User Profile Inference in Real-World Streaming Scenarios** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2605.25758 — **Level unassigned**
+22. **IPQA: A Benchmark for Core Intent Identification in Personalized Question Answering** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.1145/3805712.3809674 — **Level unassigned**
+23. **POLAR: A Per-User Association Test in Embedding Space** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.1609/icwsm.v20i1.42636 — **Level unassigned**
+24. **Bridging Textual Profiles and Latent User Embeddings for Personalization** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2605.06981 — **Level unassigned**
+25. **PERM: Psychology-grounded Empathetic Reward Modeling for Large Language Models** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.18653/v1/2026.findings-acl.363 — **Level unassigned**
+26. **Measuring What Makes You Unique: Difference-Aware User Modeling for Enhancing LLM Personalization** — 2025. Score=5.59, Citations=77. URL: https://doi.org/10.18653/v1/2025.findings-acl.1095 — **Level unassigned**
+27. **A LLM-based Controllable, Scalable, Human-Involved User Simulator Framework for Conversational Recommender Systems** — 2025. Score=5.58, Citations=75. URL: https://doi.org/10.1145/3696410.3714858 — **Level unassigned**
+28. **LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey** — 2025. Score=5.56, Citations=72. URL: https://doi.org/10.48550/arxiv.2505.00753 — **Level unassigned**
+29. **Human-AI Co-Creation: A Framework for Collaborative Design in Intelligent Systems** — 2025. Score=5.54, Citations=68. URL: https://doi.org/10.54941/ahfe1007036 — **Level unassigned**
+
 ## 2026-12-06 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

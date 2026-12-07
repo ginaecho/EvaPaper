@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 07, 2026** — 29 newly surfaced papers](#december-07-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 05, 2026** — 30 newly surfaced papers](#december-05-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 04, 2026** — 27 newly surfaced papers](#december-04-2026-scout-addendum-27-newly-surfaced-papers)
@@ -32,6 +33,95 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 07, 2026 scout addendum: 29 newly surfaced papers
+
+1. **Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.20156)
+   - 124 citations | Layer 1 (Runtime-Level)
+
+2. **OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.29537)
+   - 117 citations | Layer 1 (Runtime-Level)
+
+3. **RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2505.21936)
+   - 67 citations | Layer 2 (Behavioral-Level)
+
+4. **ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.05172)
+   - 47 citations | Layer 2 (Behavioral-Level)
+
+5. **Universal and Transferable Adversarial Attacks on Aligned Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2307.15043)
+   - 5121 citations | Layer 2 (Behavioral-Level)
+
+6. **Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks** (2025) — [DOI](https://doi.org/10.48550/arxiv.2404.02151)
+   - 687 citations | Layer 2 (Behavioral-Level)
+
+7. **Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection** (2023) — [DOI](https://doi.org/10.1145/3605764.3623985)
+   - 3807 citations | Layer 1 (Runtime-Level)
+
+8. **AgentHazard: A Benchmark for Evaluating Harmful Behavior in Computer-Use Agents** (2026) — [DOI](https://doi.org/10.1145/3767308.3838633)
+   - 23 citations | Layer 2 (Behavioral-Level)
+
+9. **The Blind Spot of Agent Safety: How Benign User Instructions Expose Critical Vulnerabilities in Computer-Use Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.10577)
+   - 18 citations | Layer 2 (Behavioral-Level)
+
+10. **Responsible AI In The Agentic World Governance for AI That Acts, Not Just Answers** (2026) — [DOI](https://doi.org/10.2139/ssrn.6330798)
+   - 0 citations | Layer unassigned
+
+11. **LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.10779)
+   - 11 citations | Layer 2 (Behavioral-Level)
+
+12. **With Great Capabilities Come Great Responsibilities: Introducing the Agentic Risk & Capability Framework for Governing Agentic AI Systems** (2026) — [DOI](https://doi.org/10.1609/iaseai.v2i1.43034)
+   - 8 citations | Layer 1 (Runtime-Level)
+
+13. **OSGuard: A Benchmark for Safety in Computer-Use Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.15034)
+   - 6 citations | Layer 2 (Behavioral-Level)
+
+14. **Engineering Reliable Coding Agents: Evaluating and Operating the System Around the Model** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.13867)
+   - 6 citations | Layer 1 (Runtime-Level)
+
+15. **A Survey of LLM-Driven AI Agent Communication: Protocols, Security Risks, and Defense Countermeasures** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.19676)
+   - 131 citations | Layer unassigned
+
+16. **Gemini: A Family of Highly Capable Multimodal Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2312.11805)
+   - 13176 citations | Layer 2 (Behavioral-Level)
+
+17. **Large Language Model Supply Chain: A Research Agenda** (2025) — [DOI](https://doi.org/10.1145/3708531)
+   - 129 citations | Layer unassigned
+
+18. **Fully Autonomous AI Agents Should Not be Developed** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.02649)
+   - 128 citations | Layer 2 (Behavioral-Level)
+
+19. **The Agentic AI Governance Framework: A Universal Model for Risk, Accountability, and Compliance in Autonomous Systems** (2025) — [DOI](https://doi.org/10.2139/ssrn.5652350)
+   - 7 citations | Layer unassigned
+
+20. **Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.00828)
+   - 124 citations | Layer 2 (Behavioral-Level)
+
+21. **EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.03543)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+22. **Lying to Win: Assessing LLM Deception through Human-AI Games and Parallel-World Probing** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.07202)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+23. **Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.73)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+24. **Detecting Is Not Resolving: The Monitoring Control Gap in Retrieval Augmented LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27157)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+25. **CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.19240)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+26. **BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.14479)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+27. **SING: Synthetic Intention Graph for Scalable Active Tool Discovery in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.16591)
+   - 5 citations | Layer 0 (Spec-Level)
+
+28. **The Convergence of Schema-Guided Dialogue Systems and the Model Context Protocol** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.18764)
+   - 5 citations | Layer 0 (Spec-Level)
+
+29. **Evaluation and Benchmarking Suite for Financial Large Language Models and Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.19073)
+   - 5 citations | Layer 2 (Behavioral-Level)
 
 ### December 06, 2026 scout addendum: 28 newly surfaced papers
 

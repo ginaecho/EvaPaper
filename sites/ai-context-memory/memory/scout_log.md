@@ -8,6 +8,39 @@
 
 
 
+
+## 2026-12-07 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261207)
+1. **Evaluating retrieval-augmented generation versus long-context input for clinical reasoning over electronic health records** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.1093/jamia/ocag139 — **Level unassigned**
+2. **Structured Episodic Event Memory** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.18653/v1/2026.acl-long.277 — **Level unassigned**
+3. **COLD-Steer: Steering Large Language Models via In-Context One-step Learning Dynamics** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.48550/arxiv.2603.06495 — **Level unassigned**
+4. **EntropyLong: Effective Long-Context Training via Predictive Uncertainty** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.48550/arxiv.2510.02330 — **Level unassigned**
+5. **Mid-Think: Training-Free Intermediate-Budget Reasoning via Token-Level Triggers** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.18653/v1/2026.findings-acl.299 — **Level unassigned**
+6. **HypoEval: Hypothesis-Guided Evaluation for Natural Language Generation** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.18653/v1/2026.acl-long.1963 — **Level unassigned**
+7. **From Human Memory to AI Memory: A Survey on Memory Mechanisms in the Era of LLMs** — 2025. Score=6.03, Citations=211. URL: https://doi.org/10.48550/arxiv.2504.15965 — **Level unassigned**
+8. **In-Context Learning with Long-Context Models: An In-Depth Exploration** — 2025. Score=6.02, Citations=207. URL: https://doi.org/10.18653/v1/2025.naacl-long.605 — **Level unassigned**
+9. **A Survey on Large Language Model Acceleration based on KV Cache Management** — 2025. Score=6.01, Citations=204. URL: https://doi.org/10.48550/arxiv.2412.19442 — **Level unassigned**
+10. **A Survey of Efficient Reasoning for Large Reasoning Models: Language, Multimodality, and Beyond** — 2025. Score=6.01, Citations=202. URL: https://doi.org/10.48550/arxiv.2503.21614 — **Level unassigned**
+11. **NoLiMa: Long-Context Evaluation Beyond Literal Matching** — 2025. Score=6.00, Citations=200. URL: https://doi.org/10.48550/arxiv.2502.05167 — **Level unassigned**
+12. **Efficient and accurate steering of large language models through attention-guided feature learning** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.1073/pnas.2609978123 — **Level unassigned**
+13. **Activation Steering for Aligned Open-ended Generation without Sacrificing Coherence** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.48550/arxiv.2604.08169 — **Level unassigned**
+14. **Activation-Space Personality Steering: Hybrid Layer Selection for Stable Trait Control in LLMs** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.18653/v1/2026.eacl-long.300 — **Level unassigned**
+15. **CliCARE: Grounding Large Language Models in Clinical Guidelines for Decision Support over Longitudinal Cancer Electronic Health Records** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.1609/aaai.v40i37.40421 — **Level unassigned**
+16. **Can LLMs reason over extended multilingual contexts? Towards long-context evaluation beyond retrieval over haystacks** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.18653/v1/2026.eacl-long.290 — **Level unassigned**
+17. **T2S-Bench & Structure-of-Thought: Benchmarking and Prompting Comprehensive Text-to-Structure Reasoning** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.48550/arxiv.2603.03790 — **Level unassigned**
+18. **SIN-Bench: Tracing Native Evidence Chains in Long-Context Multimodal Scientific Interleaved Literature** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.18653/2026.findings-emnlp.1052 — **Level unassigned**
+19. **HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly** — 2025. Score=6.00, Citations=197. URL: https://doi.org/10.48550/arxiv.2410.02694 — **Level unassigned**
+20. **Vibe Coding vs. Agentic Coding: Fundamentals and Practical Implications of Agentic AI** — 2025. Score=5.98, Citations=189. URL: https://doi.org/10.48550/arxiv.2505.19443 — **Level unassigned**
+21. **Key, Value, Compress: A Systematic Exploration of KV Cache Compression Techniques** — 2025. Score=5.98, Citations=11. URL: https://doi.org/10.1109/cicc63670.2025.10983416 — **Level unassigned**
+22. **L-Eval: Instituting Standardized Evaluation for Long Context Language Models** — 2024. Score=5.97, Citations=370. URL: https://doi.org/10.18653/v1/2024.acl-long.776 — **Level unassigned**
+23. **LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models** — 2023. Score=5.96, Citations=1134. URL: https://doi.org/10.18653/v1/2023.emnlp-main.825 — **Level unassigned**
+24. **CoACT: Action-Preserving Observation Compression for Coding Agents** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.48550/arxiv.2607.02911 — **Level unassigned**
+25. **Random Attention: Rethinking KV Cache Eviction for Efficient Reasoning** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.48550/arxiv.2609.03430 — **Level unassigned**
+26. **ActMem: Bridging the Gap Between Memory Retrieval and Reasoning in LLM Agents** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.48550/arxiv.2603.00026 — **Level unassigned**
+27. **When Does Belief-Based Agent Memory Help? Reliability-Conditional Updating and Provenance-Capped Poisoning Defense** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.48550/arxiv.2606.22030 — **Level unassigned**
+
 ## 2026-12-06 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

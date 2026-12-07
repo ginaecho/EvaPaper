@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 238,
-    "academic_paper_count": 224,
-    "scope_note": "Automated review of the 197 in-scope entries among 237 deduplicated dashboard entries through the 2026-12-06 scout (40 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 182 entries. 224 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 6,
-    "latest_scout": "2026-12-06",
-    "graph_nodes": 237,
-    "graph_edges": 558,
-    "corpus_fingerprint": "39c7edcf536cdc2f8d7a25f4f3d306b78ac175e05c8b41dd3e53d39c6460a6ce"
+    "source_record_count": 267,
+    "academic_paper_count": 252,
+    "scope_note": "Automated review of the 216 in-scope entries among 265 deduplicated dashboard entries through the 2026-12-07 scout (49 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 200 entries. 252 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 7,
+    "latest_scout": "2026-12-07",
+    "graph_nodes": 265,
+    "graph_edges": 634,
+    "corpus_fingerprint": "1850ba3089602e2864869b7281e92304b26d9ba1325298af8bffc6a86743e158"
   },
-  "summary": "The index now holds 237 entries, 197 of them in scope. Offline work still dominates: 148 entries are tagged offline, 20 online A/B and 14 production. Generative recommendation remains the largest topic with 82 entries. The 2026-12-06 batch mostly adds offline semantic-ID methods (ReSID, CoSID, SETRec, ActionPiece, DASO) and a second offline fix for GRPO groups that never reach the target. It also adds systems work tagged online or production (T-RoPE, RelayGR, IDProxy, plus a GRPO-trained news-interest model with an online A/B test). None of the 42 conversational entries is tested online, and a new audit of real assistant logs finds that purchase decisions are mostly not observable after advice is given.",
+  "summary": "The index now holds 265 entries, 216 of them in scope. 167 are tagged offline, 20 online A/B and 14 production, and generative recommendation is still the largest topic with 89 entries. All 19 in-scope entries added on 2026-12-07 are offline. They include new semantic-ID methods (DIG, IBA, GNPR-SID), five LLM user-profiling papers led by StreamProfileBench, which finds that LLMs fail to drop interests users have abandoned, and four conversational papers. None of the 46 conversational entries is tagged online or in production.",
   "opportunities": [
     {
       "rank": 1,
-      "title": "Re-score semantic-ID gains with collision-corrected item-level metrics, a direct item-scoring control and an LLM-free tokenizer control",
+      "title": "Re-score semantic-ID gains with collision-corrected item-level metrics and a direct item-scoring control",
       "gap_type": "evidence_gap",
       "priority_score": 90,
       "confidence": "medium",
-      "scope": "In GRID or UniGenRec, re-evaluate recent semantic-ID methods (ACERec, CoFiRec, ReSID, CoSID, SETRec) with ItemNDCG@K or zero-collision reassignment. Compare each against a DiGR-style item-scoring head and a text-based generative baseline.",
-      "why_missing": "The index has collision-corrected metrics, open frameworks and theory saying generation adds no ranking expressiveness, yet new method papers keep reporting gains without saying how they handle collisions. No entry applies these controls across methods.",
+      "scope": "In GRID or UniGenRec, re-evaluate recent semantic-ID methods (DIG, IBA, ReSID, CoSID, ACERec) with ItemNDCG@K or zero-collision reassignment. Compare each against a DiGR-style item-scoring head.",
+      "why_missing": "The index already has collision-corrected metrics and open frameworks, yet new method papers, including two added on 2026-12-07, report gains without saying in their abstracts how collisions are handled. No entry applies these controls across methods.",
       "evidence": [
         {
-          "observation": "Collision rates reach 30.52%, and SID-level Hit@10 is inflated by up to 103.36%, enough to reverse tokenizer rankings.",
+          "observation": "Collision rates reach 30.52%, and SID-level Hit@10 is inflated by up to 103.36%, enough to flip tokenizer rankings.",
           "source": "https://doi.org/10.1145/3799682.3841124"
         },
         {
-          "observation": "New on 2026-12-06: ReSID reports an average gain of more than 10% over SID baselines on ten datasets without using LLMs, and up to 122x lower tokenization cost. Its abstract does not mention collisions.",
-          "source": "https://doi.org/10.48550/arxiv.2602.02338"
+          "observation": "New on 2026-12-07: DIG trains the tokenizer inside a ranking model and reports gains on three public and two industrial datasets. Its abstract does not mention collisions.",
+          "source": "https://doi.org/10.48550/arxiv.2605.14853"
+        },
+        {
+          "observation": "New on 2026-12-07: IBA finds that earlier SID positions carry more information gain, and reports a better accuracy–compute trade-off. Offline; collisions not mentioned.",
+          "source": "https://doi.org/10.48550/arxiv.2607.12425"
         },
         {
           "observation": "DiGR argues that token-level generation either loses ranking information or adds nothing beyond direct item-level scoring.",
           "source": "https://doi.org/10.48550/arxiv.2602.07847"
         },
         {
-          "observation": "The model-scaling study finds that SID-based generative recommendation saturates with scale, while text-based generative recommendation improves by up to 20%.",
-          "source": "https://doi.org/10.1145/3770855.3817976"
-        },
-        {
-          "observation": "New on 2026-12-06: an item-identifier survey lists ID collision among the open challenges.",
-          "source": "https://doi.org/10.36227/techrxiv.176945895.52184668/v1"
+          "observation": "A reproducibility study finds that SID design effects are non-monotonic and that no single design is best on every dataset.",
+          "source": "https://doi.org/10.48550/arxiv.2609.24430"
         }
       ],
-      "llm_reasoning": "The pile of competing tokenizers keeps growing (ReSID, SETRec, ActionPiece, CoSID), and so does the cost of comparing them under inflated metrics. Open tooling now makes a controlled re-score cheap, and the result could redirect effort, for example toward LLM-free or text-based identifiers.",
-      "uncertainty": "Many papers may already map generated IDs back to unique items, and their full texts may say so. The inflation figure comes from one study. 'On the Memorization...' and 'How Well Does Generative Recommendation Generalize?' look like duplicates. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Tokenizer variants keep multiplying while known metric inflation goes uncorrected. A controlled re-score on open tooling is cheap and could change which designs the field pursues.",
+      "uncertainty": "Many papers may already map generated IDs back to unique items in their full texts. The inflation estimate comes from a single study. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "semantic ID collision",
@@ -54,20 +54,19 @@
         ],
         "matched_titles": [
           "Faithful Evaluation of Semantic-ID Tokenizers for Generative Recommendation",
-          "Rethinking Generative Recommender Tokenizer: Recsys-Native Encoding and Semantic Quantization Beyond LLMs",
+          "Discrimination Is Generation: Unifying Ranking and Retrieval from a Tokenizer Perspective",
+          "Where Reasoning Matters: Rethinking Latent Reasoning in Semantic ID-based Generative Recommendation",
           "From Token Generation to Item Ranking: Direct Generative Recommendation with Semantic IDs",
-          "Generative Recommendation with Semantic IDs: A Practitioner's Handbook",
-          "Understanding Generative Recommendation with Semantic IDs from a Model-scaling View",
+          "Rethinking Generative Recommender Tokenizer: Recsys-Native Encoding and Semantic Quantization Beyond LLMs",
           "What Makes a Good Semantic ID for Generative Recommendation? A Reproducibility Study",
-          "A Survey of Item Identifiers in Generative Recommendation: Construction, Alignment, and Generation",
-          "CoSID: Concept-Conditioned Semantic-ID Decoding for Efficient Generative Recommendation"
+          "Generative Recommendation with Semantic IDs: A Practitioner's Handbook"
         ],
-        "interpretation": "These entries show that metrics can be inflated, that results are sensitive to design choices, and that controls exist. They do not show which published gains survive those controls."
+        "interpretation": "These entries show that metrics can be inflated and that controls exist. They do not show which published gains survive those controls."
       },
       "research_questions": [
-        "When ACERec, CoFiRec and ReSID are re-scored with ItemNDCG@10 in GRID, does at least one lose its reported margin over TIGER?",
+        "When DIG, ReSID and ACERec are re-scored with ItemNDCG@10, does at least one lose its reported margin over TIGER?",
         "Does a DiGR-style item-scoring head match autoregressive SID decoding on item-level metrics on at least three of four public datasets?",
-        "Does the shrinkage in relative gain after correction correlate with collision rate (Spearman correlation above 0.5)?"
+        "Across methods, does the shrinkage in relative gain after correction correlate with collision rate (Spearman correlation above 0.5)?"
       ],
       "scout_queries": [
         "semantic ID collision item-level evaluation generative recommendation",
@@ -83,23 +82,89 @@
     },
     {
       "rank": 2,
-      "title": "Offline semantic-ID diagnostics have not been measured on industrial generative retrievers",
-      "gap_type": "translation_gap",
-      "priority_score": 84,
+      "title": "LLM user profiles under streaming updates: measured failures on interest decay are not yet linked to recommendation outcomes",
+      "gap_type": "evidence_gap",
+      "priority_score": 85,
       "confidence": "medium",
-      "scope": "On production catalogs, measure collision rate, neighbour recovery, target survival through beam search, and code drift under churn. Then test fixes (DACT, Latte, ISD) online at equal latency.",
-      "why_missing": "Deployed systems report end-to-end lifts or serving gains (DOS, PLUM, and on 2026-12-06 RelayGR and T-RoPE), but none reports these diagnostics in its abstract. The diagnostics themselves are offline only.",
+      "scope": "Feed StreamProfileBench-style continuously updated profiles into profile-based recommenders (ProMax, BLUE, MATE). Measure whether failures to drop decayed interests reduce next-item accuracy, and test refresh cadence against serving cost.",
+      "why_missing": "The five user-profiling entries added on 2026-12-07 evaluate profiles on static splits or in isolation. Only LIBER updates profiles incrementally in production, and it reports no measure of profile staleness.",
       "evidence": [
         {
-          "observation": "New on 2026-12-06: RelayGR is tagged as a production system on Huawei Ascend NPUs, reporting up to 1.5x longer sequences under a fixed P99 SLO. It reports serving metrics only.",
+          "observation": "New on 2026-12-07: across 14 LLMs on more than 120,000 posts from over 7,000 users, StreamProfileBench finds a conservative bias. Models keep past interests and fail to recognize interest decay.",
+          "source": "https://doi.org/10.48550/arxiv.2605.25758"
+        },
+        {
+          "observation": "Three of 16 user_profiling entries are tagged at layer 2 or 3. All five user_profiling entries added on 2026-12-07 are tagged layer 1.",
+          "source": "data/dashboard.json"
+        },
+        {
+          "observation": "AlpsBench finds that memory updating hits a performance ceiling even for the strongest models.",
+          "source": "https://doi.org/10.1145/3805712.3808634"
+        },
+        {
+          "observation": "MATE separates long- and short-term memories and improves NDCG@10 by 7.0–13.2% offline. It is not evaluated on profile staleness.",
+          "source": "https://doi.org/10.48550/arxiv.2610.06050"
+        },
+        {
+          "observation": "LIBER partitions behaviour incrementally and reports +3.01% play count and +7.69% play time in Huawei Music.",
+          "source": "https://arxiv.org/abs/2411.14713"
+        }
+      ],
+      "llm_reasoning": "If LLM profiles hold on to stale interests, the profile-based gains reported on static splits may shrink in live systems. The benchmark and the downstream methods now exist side by side, so linking them is a direct next experiment.",
+      "uncertainty": "StreamProfileBench's annotation-free evaluation may not reflect what matters for recommendation, and over-retention could even help with long-term interests. Most entries were reviewed from abstracts or stored summaries only.",
+      "coverage_check": {
+        "query_terms": [
+          "streaming user profiling",
+          "interest decay",
+          "profile memory update",
+          "LLM user profile recommendation"
+        ],
+        "matched_titles": [
+          "StreamProfileBench: A Benchmark for Fine-Grained User Profile Inference in Real-World Streaming Scenarios",
+          "AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment",
+          "MATE: Adaptive Long- and Short-Term User Memory for LLM-Based Recommendation",
+          "LIBER: Lifelong User Behavior Modeling Based on Large Language Models",
+          "Bridging Textual Profiles and Latent User Embeddings for Personalization",
+          "SPRINT: Scalable and Predictive Intent Refinement for LLM-Enhanced Session-based Recommendation",
+          "When LLM-Based User Profiling Adds Value in Production Streaming Recommendation",
+          "Self-Evolving Memory for Generative Recommendation"
+        ],
+        "interpretation": "These entries show that profile updating fails and that update mechanisms are being proposed. They do not show whether those failures cost recommendation quality."
+      },
+      "research_questions": [
+        "Does a profile's StreamProfileBench decay-recognition score correlate with downstream NDCG@10 when the profile feeds a ProMax- or BLUE-style recommender?",
+        "Does an explicit short-/long-term split (MATE-style) cut over-retention errors on StreamProfileBench by at least 20% relative to single-summary profiles?",
+        "Online, does refreshing profiles daily rather than weekly raise engagement enough to justify the added LLM inference cost?"
+      ],
+      "scout_queries": [
+        "streaming user profile update LLM interest drift recommendation",
+        "LLM user profile staleness interest decay evaluation"
+      ],
+      "related_topics": [
+        "user_profiling",
+        "conversational_personalization"
+      ],
+      "related_layers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Offline semantic-ID diagnostics have not been measured on industrial generative retrievers",
+      "gap_type": "translation_gap",
+      "priority_score": 80,
+      "confidence": "medium",
+      "scope": "On production catalogs, measure collision rate, nearest-neighbour recovery, target survival through beam search, and code drift under catalog churn. Then test fixes such as DACT and ISD online at equal latency.",
+      "why_missing": "Deployed systems report end-to-end lifts or serving gains, but none reports these diagnostics in its abstract. DIG (2026-12-07) uses industrial data, but only offline.",
+      "evidence": [
+        {
+          "observation": "RelayGR is tagged as a production system and reports up to 1.5x longer sequences under a fixed P99 SLO. It reports serving metrics only.",
           "source": "https://doi.org/10.48550/arxiv.2601.01712"
         },
         {
-          "observation": "New on 2026-12-06: T-RoPE reports an online A/B lift of +0.33% in conversion in the Shop app, with no identifier diagnostics.",
-          "source": "https://doi.org/10.48550/arxiv.2609.30576"
-        },
-        {
-          "observation": "DOS is deployed at Meituan, targets semantic loss from quantization, and reports no collision or drift measurement in its abstract.",
+          "observation": "DOS is deployed at Meituan and reports no collision or drift measurement in its abstract.",
           "source": "https://doi.org/10.48550/arxiv.2602.04460"
         },
         {
@@ -107,12 +172,16 @@
           "source": "https://doi.org/10.48550/arxiv.2607.24995"
         },
         {
-          "observation": "DACT addresses collisions and drift from new items, tested on public datasets only.",
+          "observation": "DACT addresses collisions and drift caused by new items. It is tested on public datasets only.",
           "source": "https://doi.org/10.48550/arxiv.2603.29705"
+        },
+        {
+          "observation": "New on 2026-12-07: DIG reports results on two industrial datasets, all tagged offline.",
+          "source": "https://doi.org/10.48550/arxiv.2605.14853"
         }
       ],
-      "llm_reasoning": "Catalog churn and serving constraints exist only in production, so production is where the offline critiques would either matter or turn out to be irrelevant. Deployed semantic-ID systems keep appearing in the index.",
-      "uncertainty": "Industrial teams may track these quantities without publishing them. The duplicate PinRec and URM entries inflate deployment counts. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Catalog churn and latency limits exist only in production, so production is where the offline critiques either matter or turn out to be irrelevant.",
+      "uncertainty": "Industrial teams may track these quantities without publishing them. Duplicate PinRec and URM entries inflate the deployment count. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "semantic ID drift",
@@ -121,17 +190,17 @@
         ],
         "matched_titles": [
           "RelayGR: Scaling Long-Sequence Generative Recommendation via Cross-Stage Relay-Race Inference",
-          "T-RoPE: Time-Aware Rotary Position Embedding for Sequential Recommendation",
           "DOS: Dual-Flow Orthogonal Semantic IDs for Recommendation in Meituan",
           "PLUM: Adapting Pre-trained Language Models for Industrial-scale Generative Recommendations",
           "Drift-Aware Continual Tokenization for Generative Recommendation",
-          "Understanding Semantic IDs: From Item Representation to Item Selection in Generative Recommendation"
+          "Understanding Semantic IDs: From Item Representation to Item Selection in Generative Recommendation",
+          "Discrimination Is Generation: Unifying Ranking and Retrieval from a Tokenizer Perspective"
         ],
         "interpretation": "These entries pair offline diagnostics with deployed systems. They do not show the diagnostics measured on production traffic."
       },
       "research_questions": [
         "On a production catalog with daily churn, does the SID collision rate exceed 10% within 30 days without reassignment?",
-        "Does DACT-style continual tokenization match full retraining in online engagement at less than 25% of the compute?"
+        "Does DACT-style continual tokenization match full retraining on online engagement at less than 25% of the compute?"
       ],
       "scout_queries": [
         "semantic ID drift production catalog online A/B",
@@ -148,103 +217,37 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "GRPO post-training for semantic-ID recommenders: offline fixes for unreachable targets are multiplying, but none is tested online",
-      "gap_type": "evidence_gap",
-      "priority_score": 78,
-      "confidence": "medium",
-      "scope": "Compare hint-conditioned (HCGRec) and difficulty-aware (DASO) rollout fixes head to head, then test whether GRPO-trained SID recommenders beat SFT online at matched latency.",
-      "why_missing": "Two independent papers now diagnose the same failure (GRPO groups that miss the target) and fix it offline. The one online GRPO entry trains query generation for news, not SID generation.",
-      "evidence": [
-        {
-          "observation": "New on 2026-12-06: DASO finds that under SFT the target is absent from the first 16 of 50 beam candidates for many prompts. It improves 11 of 12 metrics over MiniOneRec-style GRPO. Offline.",
-          "source": "https://doi.org/10.48550/arxiv.2608.20611"
-        },
-        {
-          "observation": "HCGRec reports that more than 70% of samples give zero advantage under vanilla post-training, cut below 20% with hints. Offline.",
-          "source": "https://doi.org/10.1145/3799682.3840842"
-        },
-        {
-          "observation": "New on 2026-12-06: a GRPO-trained interest-query generator, distilled to a smaller model, reports gains in large-scale online A/B tests in production news recommendation.",
-          "source": "https://doi.org/10.48550/arxiv.2602.15005"
-        },
-        {
-          "observation": "Turning on thinking mode in OpenOneRec can degrade quality by up to 25%.",
-          "source": "https://doi.org/10.18653/2026.emnlp-main.2424"
-        },
-        {
-          "observation": "GR2 reports that its RL reranker games the reward by preserving item order.",
-          "source": "https://doi.org/10.48550/arxiv.2602.07774"
-        }
-      ],
-      "llm_reasoning": "Two independent fixes for the same failure make a direct comparison possible. The news result shows that RL can pay off online, but in a pipeline where the policy generates queries rather than item IDs.",
-      "uncertainty": "The full texts of REG4Rec or OneRec-Think may contain online RL ablations. DASO also reports results on an internal task. Most entries were reviewed from abstracts or stored summaries only.",
-      "coverage_check": {
-        "query_terms": [
-          "GRPO",
-          "zero advantage",
-          "target-missing rollouts",
-          "reward hacking"
-        ],
-        "matched_titles": [
-          "Difficulty-Aware Semantic-ID Optimization for Generative Recommendation",
-          "Learning from Unreachable Rewards: Hint-Conditioned Reinforcement Learning for Generative Recommendation",
-          "Learning User Interests via Reasoning and Distillation for Cross-Domain News Recommendation",
-          "Why Thinking Hurts: Diagnosing and Rectifying Linguistic Inertia in Large Language Models for Recommendation",
-          "GR2: Generative Reasoning Re-ranker",
-          "REG4Rec: Reasoning-Enhanced Generative Model for Large-Scale Recommendation Systems"
-        ],
-        "interpretation": "These entries show a recurring failure, competing offline fixes, and one online RL success in a different setup. They do not show GRPO on SIDs beating SFT online."
-      },
-      "research_questions": [
-        "On the same benchmarks, does DASO beat HCGRec on NDCG@10 and on the share of zero-advantage groups?",
-        "At equal p99 latency, does a GRPO-trained SID recommender beat its SFT checkpoint in an online test?"
-      ],
-      "scout_queries": [
-        "GRPO semantic ID generative recommendation rollout target missing",
-        "reinforcement learning generative recommender online A/B SFT comparison"
-      ],
-      "related_topics": [
-        "generative_recsys",
-        "user_profiling"
-      ],
-      "related_layers": [
-        1,
-        2
-      ]
-    },
-    {
       "rank": 4,
-      "title": "Conversational recommenders have no online tests, and the new real-log audit shows decision outcomes are rarely observed",
+      "title": "Conversational recommenders still have no online tests, and new simulators claim realism without being checked against outcomes",
       "gap_type": "evidence_gap",
-      "priority_score": 74,
+      "priority_score": 72,
       "confidence": "medium",
-      "scope": "Link conversational recommendation logs to downstream decisions, then calibrate simulators, LLM judges and synthetic challenge data against individual outcomes. Start from MusiCRS and consent-based assistant logs.",
-      "why_missing": "None of the 42 conversational entries is tagged at layer 2 or 3. The newest real-log study finds that buyer decisions after advice are mostly not observable in the logs.",
+      "scope": "Link conversational recommendation logs to downstream decisions. Then calibrate simulators such as CSHI, LLM judges and retrieval-augmented conversational recommenders (CRS) such as RAR against what individual users actually decide.",
+      "why_missing": "None of the 46 conversational entries is tagged at layer 2 or 3. The four conversational entries added on 2026-12-07 are all offline, and one of them claims simulator realism.",
       "evidence": [
         {
-          "observation": "None of the 42 conversational_personalization entries is tagged at layer 2 or 3.",
+          "observation": "None of the 46 conversational_personalization entries is tagged at layer 2 or 3.",
           "source": "data/dashboard.json"
         },
         {
-          "observation": "New on 2026-12-06: of 67 purchase-directed episodes in real assistant logs, only 18 (26.9%) have a later user turn within the same purchase mission. No episode records a completed purchase.",
+          "observation": "New on 2026-12-07: the CSHI simulator claims its feedback closely mirrors real users. The claim rests on experiments and case studies in two scenarios.",
+          "source": "https://doi.org/10.1145/3696410.3714858"
+        },
+        {
+          "observation": "Of 67 purchase-directed episodes in real assistant logs, only 18 (26.9%) have a later user turn within the same purchase mission, and no episode records a completed purchase.",
           "source": "https://doi.org/10.48550/arxiv.2609.09878"
         },
         {
-          "observation": "ShiJianBench calibrates its simulator against aggregate behaviour from 7,199 users and finds that response quality and long-horizon effectiveness diverge.",
-          "source": "https://doi.org/10.48550/arxiv.2608.01204"
+          "observation": "Third-party ratings of conversational recommender dialogues show a strong halo effect, and socially grounded quality dimensions are unreliable.",
+          "source": "https://doi.org/10.1145/3774935.3806172"
         },
         {
-          "observation": "LLM judges show only moderate alignment with 400 expert ratings.",
-          "source": "https://doi.org/10.1145/3773078.3831800"
-        },
-        {
-          "observation": "MusiCRS provides 477 real Reddit conversations linked to tracks.",
-          "source": "https://doi.org/10.1109/icassp55912.2026.11462411"
+          "observation": "New on 2026-12-07: RAR uses RL driven by LLM feedback to update its retriever and is evaluated only on offline benchmarks.",
+          "source": "https://doi.org/10.48550/arxiv.2604.04457"
         }
       ],
-      "llm_reasoning": "If decision outcomes are missing even from real logs, every proxy in this topic (simulators, judges, synthetic data) is unvalidated against what users actually do. Linking outcomes to logs is a prerequisite for meaningful evaluation.",
-      "uncertainty": "The audit covers 67 episodes from one proprietary database. Industry conversational deployments may go unpublished. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Simulators, judges and synthetic data are all proxies for user decisions, and none in the index has been validated against decisions. Linking logs to outcomes has to come before meaningful evaluation.",
+      "uncertainty": "The purchase-log audit covers only 67 episodes. Industry conversational deployments may go unpublished. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "conversational recommendation outcome",
@@ -253,18 +256,19 @@
           "real conversations"
         ],
         "matched_titles": [
+          "A LLM-based Controllable, Scalable, Human-Involved User Simulator Framework for Conversational Recommender Systems",
+          "Retrieval Augmented Conversational Recommendation with Reinforcement Learning",
           "Purchase Advice and Observable Buyer Responses in Real AI Conversations",
-          "ShiJianBench: From Dialogue to Decision for Long-Horizon Evaluation of Investment Advisors",
+          "Can Third-Party Annotators Reliably Evaluate Conversational Recommender Systems?",
           "LLM-as-a-Judge for Evaluating System Responses in Conversational Music Recommendation",
           "MusiCRS: Benchmarking Audio-Centric Conversational Recommendation",
-          "RecSys Challenge 2026: Conversational Music Recommendation",
-          "Can Third-Party Annotators Reliably Evaluate Conversational Recommender Systems?"
+          "ShiJianBench: From Dialogue to Decision for Long-Horizon Evaluation of Investment Advisors"
         ],
-        "interpretation": "These entries show proxy evaluation and a gap in outcome data. They do not show any proxy predicting real decisions."
+        "interpretation": "These entries show proxy evaluations and missing outcome data. They do not show any proxy predicting real decisions."
       },
       "research_questions": [
-        "Do system rankings on the synthetic RecSys Challenge 2026 data correlate with rankings on MusiCRS at a Spearman correlation of at least 0.6?",
-        "When assistant logs are joined to transactions, does an LLM judge's personalization score predict purchase at an AUC above 0.6?"
+        "Do conversational recommender rankings from CSHI-simulated users correlate with rankings on the real MusiCRS conversations at a Spearman correlation of at least 0.6?",
+        "When assistant logs are joined to transactions, does an LLM judge's personalization score predict purchase with an AUC above 0.6?"
       ],
       "scout_queries": [
         "conversational recommender online evaluation purchase outcome logs",
@@ -281,106 +285,99 @@
     },
     {
       "rank": 5,
-      "title": "Personalized-LLM methods multiply on offline text-generation benchmarks; profiles reach production only through user_profiling systems",
-      "gap_type": "translation_gap",
-      "priority_score": 64,
+      "title": "Preference post-training (DPO, GRPO) for LLM recommenders: offline fixes for popularity bias and unreachable targets, none tested online on item generation",
+      "gap_type": "evidence_gap",
+      "priority_score": 66,
       "confidence": "medium",
-      "scope": "Compare token-weighted training (PerCE), per-user parameters (OPPU, Profile-to-PEFT), memory (PersMem, MATE) and text profiles on real-dialogue memory updating and on cost-normalised online recommendation outcomes, broken down by user activity level.",
-      "why_missing": "New 2026-12-06 entries (PerCE, PersonalLLM, PUMA) are evaluated on LongLaMP, simulated users or counselling benchmarks. Only 3 of 11 user_profiling entries are tagged online, and all three use LLM-derived interests or profiles as features for a recommender rather than a personalized LLM.",
+      "scope": "Compare the hint-conditioned (HCGRec) and difficulty-aware (DASO) rollout fixes, and SPRec-style self-play debiasing, under shared benchmarks that report exposure concentration. Then test against SFT online at matched latency.",
+      "why_missing": "Several independent papers diagnose post-training failures and fix them offline. The one online RL entry trains news query generation, not item or SID generation.",
       "evidence": [
         {
-          "observation": "3 of 11 user_profiling entries (LIBER, eBay interest graphs, cross-domain news interests) are tagged at layer 2 or 3. None of the 42 conversational entries is.",
-          "source": "data/dashboard.json"
+          "observation": "New on 2026-12-07: SPRec reports that DPO pushes recommendations toward a few items and counters this with self-play. Offline.",
+          "source": "https://doi.org/10.1145/3696410.3714524"
         },
         {
-          "observation": "New on 2026-12-06: PerCE reports average gains of more than 10% on LongLaMP from token-level personalization weighting. Offline.",
-          "source": "https://doi.org/10.48550/arxiv.2603.06595"
+          "observation": "DASO finds the target missing from early beam candidates for many prompts and improves 11 of 12 metrics over MiniOneRec-style GRPO. Offline.",
+          "source": "https://doi.org/10.48550/arxiv.2608.20611"
         },
         {
-          "observation": "New on 2026-12-06: PersonalLLM simulates diverse users from reward models rather than real people.",
-          "source": "https://doi.org/10.48550/arxiv.2409.20296"
+          "observation": "HCGRec cuts the share of zero-advantage samples from over 70% to below 20%. Offline.",
+          "source": "https://doi.org/10.1145/3799682.3840842"
         },
         {
-          "observation": "AlpsBench, built from real dialogue, finds that memory updating hits a performance ceiling.",
-          "source": "https://doi.org/10.1145/3805712.3808634"
+          "observation": "A GRPO-trained interest-query generator for news reports gains in online A/B tests.",
+          "source": "https://doi.org/10.48550/arxiv.2602.15005"
         },
         {
-          "observation": "A production-data study asks when costly LLM profiles beat aggregate embeddings. It is tagged offline.",
-          "source": "https://doi.org/10.48550/arxiv.2609.27183"
+          "observation": "GR2 reports that its RL reranker games the reward by preserving item order.",
+          "source": "https://doi.org/10.48550/arxiv.2602.07774"
         }
       ],
-      "llm_reasoning": "Personalization research on text generation and profile-based recommendation draws on overlapping user signals, but they are evaluated on disjoint benchmarks. Without a common evaluation, it is unclear which mechanism, if any, belongs in production.",
-      "uncertainty": "LaMP-style gains may transfer, and the full texts may report costs. The classifier's split between user_profiling and conversational_personalization may be noisy. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Competing offline fixes for bias and sparse reward now exist side by side, which makes a head-to-head comparison and a single online test practical.",
+      "uncertainty": "The full texts of REG4Rec or OneRec-Think may include online RL ablations. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
-          "personalized LLM",
-          "per-user PEFT",
-          "user memory update",
-          "LLM user profile production"
+          "GRPO",
+          "DPO bias",
+          "zero advantage",
+          "reward hacking"
         ],
         "matched_titles": [
-          "Rethinking Personalization in Large Language Models at the Token Level",
-          "PersonalLLM: Tailoring LLMs to Individual Preferences",
-          "Democratizing Large Language Models via Personalized Parameter-Efficient Fine-tuning",
-          "AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment",
-          "When LLM-Based User Profiling Adds Value in Production Streaming Recommendation",
-          "LIBER: Lifelong User Behavior Modeling Based on Large Language Models",
-          "Know You Before You Speak: User-State Modeling for LLM Personalization in Multi-Turn Conversation"
+          "SPRec: Self-Play to Debias LLM-based Recommendation",
+          "Difficulty-Aware Semantic-ID Optimization for Generative Recommendation",
+          "Learning from Unreachable Rewards: Hint-Conditioned Reinforcement Learning for Generative Recommendation",
+          "Learning User Interests via Reasoning and Distillation for Cross-Domain News Recommendation",
+          "GR2: Generative Reasoning Re-ranker",
+          "REG4Rec: Reasoning-Enhanced Generative Model for Large-Scale Recommendation Systems"
         ],
-        "interpretation": "These entries show many designs, weak memory updating, and a few profile-based deployments. They do not show a head-to-head comparison on recommendation outcomes or cost."
+        "interpretation": "These entries show recurring failures and offline fixes. They do not show preference post-training beating SFT online for item generation."
       },
       "research_questions": [
-        "On AlpsBench's updating task, does Profile-to-PEFT beat retrieval-based memory by at least 5 points?",
-        "Online, do LLM text profiles beat mean-pooled embedding profiles for users with fewer than 10 interactions at equal serving cost?"
+        "On shared benchmarks, does DASO beat HCGRec on both NDCG@10 and the share of zero-advantage groups?",
+        "Does GRPO post-training raise the Gini coefficient of item exposure relative to SFT, as SPRec reports for DPO?",
+        "At equal p99 latency, does a GRPO-trained SID recommender beat its SFT checkpoint in an online test?"
       ],
       "scout_queries": [
-        "personalized LLM recommendation online evaluation user profile cost",
-        "per-user adapter versus memory personalization benchmark"
+        "GRPO DPO generative recommendation popularity bias online A/B",
+        "reinforcement learning semantic ID recommender SFT comparison online"
       ],
       "related_topics": [
-        "user_profiling",
-        "conversational_personalization"
+        "generative_recsys"
       ],
       "related_layers": [
         1,
-        2,
-        3
+        2
       ]
     },
     {
       "rank": 6,
       "title": "LLM-agent shilling attacks and LLM auditing defences are still evaluated separately",
       "gap_type": "field_gap",
-      "priority_score": 52,
+      "priority_score": 48,
       "confidence": "low",
-      "scope": "Test LLM semantic auditing against adaptive, coordinated LLM-agent shilling campaigns and against item-side generated self-promotion such as TriRec's.",
-      "why_missing": "No new entries since the last review. The index still has two agentic attacks and one LLM detector, and no entry tests them against each other.",
+      "scope": "Test LLM semantic auditing against adaptive, coordinated agent shilling campaigns and against item-generated self-promotion text.",
+      "why_missing": "No new entries on this topic since the last review. The index still has two agentic attacks and one LLM detector, and no entry tests them against each other.",
       "evidence": [
         {
           "observation": "AGAS coordinates role-switching agents that weaken representative detectors. Offline.",
           "source": "https://doi.org/10.48550/arxiv.2609.09551"
         },
         {
-          "observation": "SemanticShield's auditor is tested on six attack strategies plus unseen ones. Its abstract does not mention agentic attacks.",
+          "observation": "SemanticShield is tested on six attack strategies plus unseen ones. Its abstract does not mention agentic attacks.",
           "source": "https://doi.org/10.1109/icassp55912.2026.11463212"
-        },
-        {
-          "observation": "AgentAttack has no abstract or layer stored.",
-          "source": "https://doi.org/10.1016/j.eswa.2026.131163"
         },
         {
           "observation": "TriRec lets items generate self-promotion text. Restricting claims to verifiable attributes cuts strong exaggeration to 0.5% and 2.0% on two datasets.",
           "source": "https://doi.org/10.48550/arxiv.2603.10673"
         }
       ],
-      "llm_reasoning": "Pitting attack against defence is a cheap, concrete experiment. Generated item-side text widens the surface that auditing must cover.",
-      "uncertainty": "Relevant security work may sit among the 40 entries omitted as out of scope. AgentAttack's scope is unknown. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Pitting attack against defence is a cheap, concrete experiment, and item-generated text widens the surface that auditing must cover.",
+      "uncertainty": "Relevant security work may sit among the 49 entries omitted as out of scope. AgentAttack has no abstract stored. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "shilling attack",
           "LLM detector",
-          "agentic attack",
-          "item self-promotion"
+          "agentic attack"
         ],
         "matched_titles": [
           "AgentAttack : LLM agents for multi-strategy shilling attacks in recommenders",
@@ -391,7 +388,7 @@
         "interpretation": "These entries show attacks and a defence developed separately. They do not show the defence tested against agentic attacks."
       },
       "research_questions": [
-        "Does SemanticShield detect AGAS-generated profiles with AUC above 0.8?",
+        "Does SemanticShield detect AGAS-generated profiles with an AUC above 0.8?",
         "Does AGAS's Coordinator lower SemanticShield's recall by more than 20 points within five strategy updates?"
       ],
       "scout_queries": [
