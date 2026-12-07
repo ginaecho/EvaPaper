@@ -66,10 +66,30 @@ class ScoutPublishingTests(unittest.TestCase):
 
     def test_discovery_does_not_checkpoint_unpublished_candidates(self):
         papers = [{"title": f"Paper {i}", "url": f"https://example.org/{i}"} for i in range(35)]
-        with patch.object(daily_scout, "load_seen_papers", return_value=set()), patch.object(daily_scout, "save_seen_papers") as save, patch.object(daily_scout, "discover_from_query", return_value={"seeds": [], "candidates": papers}):
+        with patch.object(daily_scout, "load_seen_papers", return_value=set()), patch.object(daily_scout, "save_seen_papers") as save, patch.object(daily_scout, "discover_from_query", return_value={"seeds": [], "candidates": papers}), patch.object(daily_scout, "discover_recent", return_value={"candidates": []}):
             report = daily_scout.run_daily_scout(topics=["test"])
         save.assert_not_called()
         self.assertEqual(len(report["top_papers"]), 30)
+
+    def test_new_papers_get_reserved_places_ahead_of_higher_scoring_ones(self):
+        established = [{"title": f"Cited {i}", "url": f"https://example.org/c{i}", "score": 9.0} for i in range(40)]
+        recent = [
+            {"title": f"Recent {i}", "url": f"https://example.org/r{i}", "score": 1.0, "abstract": "x"}
+            for i in range(15)
+        ] + [{"title": "Cited 0", "url": "https://arxiv.org/abs/2601.00001", "score": 1.0}]
+        with patch.object(daily_scout, "load_seen_papers", return_value={"https://example.org/r0"}), \
+                patch.object(daily_scout, "known_titles", return_value={"recent 1"}), \
+                patch.object(daily_scout, "_is_relevant_paper", return_value=True), \
+                patch.object(daily_scout, "discover_from_query", return_value={"seeds": [], "candidates": established}), \
+                patch.object(daily_scout, "discover_recent", return_value={"candidates": recent}):
+            report = daily_scout.run_daily_scout(topics=["test"])
+        titles = [paper["title"] for paper in report["top_papers"]]
+        self.assertEqual(len(titles), daily_scout.DAILY_LIMIT)
+        self.assertEqual(len(set(titles)), len(titles))
+        self.assertEqual(titles[:daily_scout.FRESH_SLOTS], [f"Recent {i}" for i in range(2, 12)])
+        self.assertEqual(report["fresh_papers"], daily_scout.FRESH_SLOTS)
+        self.assertNotIn("Recent 0", titles)   # seen on an earlier day
+        self.assertNotIn("Recent 1", titles)   # already in the scout log
 
     def test_failed_integration_does_not_advance_seen_state(self):
         report = {"errors": [], "total_seeds": 1, "top_papers": [{"title": "New"}]}

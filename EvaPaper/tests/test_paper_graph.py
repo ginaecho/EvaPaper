@@ -38,3 +38,40 @@ class PaperGraphTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RecentSearchTests(unittest.TestCase):
+    def test_strict_arxiv_syntax_requires_every_word(self):
+        from paper_graph import ArxivClient
+        self.assertEqual(
+            ArxivClient._strict_syntax("personalized LLM agents for user history"),
+            "all:personalized AND all:llm AND all:agents AND all:user AND all:history",
+        )
+
+    def test_recent_search_keeps_only_the_window_and_merges_both_indexes(self):
+        from datetime import date
+        from paper_graph import discover_recent
+        openalex_work = {
+            "id": "https://openalex.org/W1", "display_name": "A New Paper", "publication_year": 2026,
+            "cited_by_count": 0, "doi": "https://doi.org/10.48550/arxiv.2611.00001",
+        }
+        arxiv_new = {"paperId": "arXiv:2611.00001v1", "title": "A new paper", "year": 2026, "published": "2026-11-20",
+                     "url": "http://arxiv.org/abs/2611.00001v1", "citationCount": 0}
+        arxiv_other = {**arxiv_new, "paperId": "arXiv:2611.00002v1", "title": "Another new paper",
+                       "url": "http://arxiv.org/abs/2611.00002v1"}
+        arxiv_old = {**arxiv_new, "paperId": "arXiv:2601.00003v1", "title": "An old paper", "published": "2026-01-05"}
+        with patch("paper_graph.OpenAlexClient.search_works", return_value=[openalex_work]) as search, \
+                patch("paper_graph.ArxivClient.search_papers", return_value=[arxiv_new, arxiv_other, arxiv_old]) as arxiv:
+            result = discover_recent("new paper", days=45, today=date(2026, 12, 7))
+        self.assertEqual(search.call_args.kwargs["from_date"], "2026-10-23")
+        self.assertTrue(arxiv.call_args.kwargs["strict"])
+        self.assertEqual([c["title"] for c in result["candidates"]], ["A New Paper", "Another new paper"])
+        self.assertEqual(result["candidates"][0]["matched_edges"], ["recent_search"])
+
+    def test_recent_search_survives_an_index_that_is_down(self):
+        from paper_graph import discover_recent
+        with patch("paper_graph.OpenAlexClient.search_works", side_effect=RuntimeError("down")), \
+                patch("paper_graph.ArxivClient.search_papers", return_value=[]):
+            result = discover_recent("anything")
+        self.assertEqual(result["candidates"], [])
+        self.assertTrue(any("openalex recent search failed" in error for error in result["provider_errors"]))

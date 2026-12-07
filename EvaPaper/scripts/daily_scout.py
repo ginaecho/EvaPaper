@@ -26,7 +26,7 @@ from urllib.parse import urlparse
 # Ensure scripts/ is on the path for sibling imports
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from paper_graph import discover_from_query  # noqa: E402  (supports include_semantic_scholar=True)
+from paper_graph import discover_from_query, discover_recent  # noqa: E402
 from site_config import AXIS, SITE  # noqa: E402
 from workspace_config import DEFAULT_WORKSPACE  # noqa: E402
 
@@ -35,6 +35,31 @@ DEFAULT_TOPICS = list(SITE["scout"]["queries"])
 
 SCOUT_REPORT_DIR = DEFAULT_WORKSPACE.root / "data" / "daily_scouts"
 SEEN_PAPERS_FILE = DEFAULT_WORKSPACE.root / "data" / "seen_papers.json"
+
+# How many papers one run publishes, and how many of those places are kept for
+# papers from the last few weeks. Without reserved places a new paper, which
+# has no citations yet, never outranks the established ones.
+DAILY_LIMIT = 30
+FRESH_SLOTS = 10
+FRESH_DAYS = 45
+
+
+def _title_key(title: str) -> str:
+    import re
+    return " ".join(re.sub(r"\s*\(arXiv:[^)]+\)", "", title).lower().split())
+
+
+def known_titles() -> set:
+    """Titles already in the scout log, so a paper is not published twice when
+    two indexes list it under different addresses."""
+    import re
+    log = DEFAULT_WORKSPACE.scout_log
+    if not log.exists():
+        return set()
+    return {
+        _title_key(title)
+        for title in re.findall(r"^\d+\.\s+\*\*(.+?)\*\*", log.read_text(encoding="utf-8"), re.MULTILINE)
+    }
 
 
 def load_seen_papers() -> set:
@@ -67,6 +92,8 @@ def run_daily_scout(
     all_candidates = []
     all_seeds = []
     errors = []
+    fresh_by_topic = []
+    known = known_titles()
 
     print(f"[scout] Daily Scout - {datetime.now().strftime('%Y-%m-%d %H:%M')}")
     print(f"[scout] Scouting {len(topics)} topics (from_year={from_year}, semantic_scholar={include_semantic_scholar})")
@@ -105,11 +132,40 @@ def run_daily_scout(
             errors.append(err_msg)
             print(f"   WARNING: {e}")
 
+        # Newest papers on the topic, which the citation search above cannot reach.
+        try:
+            recent = discover_recent(topic, days=FRESH_DAYS)
+            fresh = [
+                c for c in recent.get("candidates", [])
+                if (c.get("url") or c.get("title", "")) not in seen
+                and _title_key(c.get("title", "")) not in known
+                and _is_relevant_paper(c)
+            ]
+            fresh_by_topic.append(fresh)
+            print(f"   Recent ({FRESH_DAYS} days): {len(recent.get('candidates', []))} | New and relevant: {len(fresh)}")
+            for pe in recent.get("provider_errors", []):
+                errors.append(f"{topic}: {pe}")
+        except Exception as e:
+            errors.append(f"{topic}: recent search {type(e).__name__}: {e}")
+            print(f"   WARNING: recent search failed: {e}")
+
     # Deduplicate across topics by title similarity
-    unique_candidates = _deduplicate_by_title(all_candidates)
+    unique_candidates = _deduplicate_by_title(
+        [c for c in all_candidates if _title_key(c.get("title", "")) not in known]
+    )
 
     # Sort by score descending
     unique_candidates.sort(key=lambda x: x.get("score", 0), reverse=True)
+
+    # Take the newest papers topic by topic in turn, so one topic cannot use
+    # every reserved place, then fill the rest of the run by score.
+    fresh_picks = []
+    for position in range(max((len(fresh) for fresh in fresh_by_topic), default=0)):
+        for fresh in fresh_by_topic:
+            if position < len(fresh):
+                fresh_picks.append(fresh[position])
+    fresh_picks = _deduplicate_by_title(fresh_picks)[:FRESH_SLOTS]
+    top_papers = _deduplicate_by_title([*fresh_picks, *unique_candidates])[:DAILY_LIMIT]
 
     report = {
         "date": datetime.now().isoformat(),
@@ -118,7 +174,8 @@ def run_daily_scout(
         "total_candidates_raw": len(all_candidates),
         "total_candidates_unique": len(unique_candidates),
         "errors": errors,
-        "top_papers": unique_candidates[:30],  # Keep top 30
+        "fresh_papers": len(fresh_picks),
+        "top_papers": top_papers,
     }
 
     return report

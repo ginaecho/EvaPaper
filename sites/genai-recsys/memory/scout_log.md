@@ -11,6 +11,12 @@
 
 
 
+## 2026-12-07 Paper added by the curator
+Status: **SEED PAPERS** (1 paper chosen by the site's curator)
+
+### New Papers (Found: 20261207)
+1. **HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories** (arXiv:2611.29062) — Added by the site's curator. Personalized LLM agents rely on an agent harness, the memory and control code that connects user history to downstream decisions. Instead of one shared memory workflow for all users or costly per-user harness optimization, HyperHarness learns a shared history-to-harness generator that writes executable, user-specific retrieval and answer-guidance code directly from a user's history. URL: https://arxiv.org/abs/2611.29062
+
 ## 2026-12-07 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

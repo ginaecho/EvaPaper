@@ -22,6 +22,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
+from datetime import date, timedelta
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 from urllib.error import HTTPError, URLError
 
@@ -150,9 +151,13 @@ class OpenAlexClient:
             query["mailto"] = self.mailto
         return f"{OPENALEX_BASE}{path}?{urllib.parse.urlencode(query, doseq=True)}"
 
-    def search_works(self, query: str, per_page: int = 10, from_year: Optional[int] = None) -> List[dict]:
+    def search_works(
+        self, query: str, per_page: int = 10, from_year: Optional[int] = None, from_date: Optional[str] = None,
+    ) -> List[dict]:
         filters = []
-        if from_year is not None:
+        if from_date is not None:
+            filters.append(f"from_publication_date:{from_date}")
+        elif from_year is not None:
             filters.append(f"from_publication_date:{from_year}-01-01")
         params = {
             "search": query,
@@ -235,9 +240,11 @@ class SemanticScholarClient:
 
 
 class ArxivClient:
-    def search_papers(self, query: str, limit: int = 10, from_year: Optional[int] = None) -> List[dict]:
+    def search_papers(
+        self, query: str, limit: int = 10, from_year: Optional[int] = None, strict: bool = False,
+    ) -> List[dict]:
         params = {
-            "search_query": self._query_syntax(query),
+            "search_query": self._strict_syntax(query) if strict else self._query_syntax(query),
             "start": "0",
             "max_results": str(limit),
             "sortBy": "submittedDate",
@@ -267,6 +274,16 @@ class ArxivClient:
         return " OR ".join(dict.fromkeys(clauses[:8])) or "all:agent"
 
     @staticmethod
+    def _strict_syntax(query: str) -> str:
+        """Every word of the query must appear. Used when results are sorted by
+        date, where the loose syntax above would return any recent paper that
+        shares two words with the query."""
+        stop = {"and", "for", "the", "with", "from", "into", "using", "based"}
+        tokens = [token.lower() for token in re.findall(r"[A-Za-z0-9][A-Za-z0-9-]{2,}", query)]
+        tokens = list(dict.fromkeys(token for token in tokens if token not in stop))
+        return " AND ".join(f"all:{token}" for token in tokens) or "all:agent"
+
+    @staticmethod
     def _entry_to_paper(entry: ET.Element, ns: dict) -> dict:
         def text(path: str) -> str:
             node = entry.find(path, ns)
@@ -281,6 +298,7 @@ class ArxivClient:
             "paperId": f"arXiv:{arxiv_id}",
             "title": text("atom:title"),
             "year": year,
+            "published": published[:10],
             "abstract": text("atom:summary"),
             "citationCount": 0,
             "url": url,
@@ -502,6 +520,44 @@ def discover_from_query(
         "query": query,
         "seeds": [node.__dict__ for node in seeds],
         "candidates": [node.__dict__ for node in ranked],
+        "provider_errors": provider_errors,
+    }
+
+
+def discover_recent(
+    query: str, days: int = 45, limit: int = 8, today: Optional[date] = None,
+) -> Dict[str, object]:
+    """The newest papers that match a query, found by text search alone.
+
+    ``discover_from_query`` reaches papers through citation links from a few
+    well-established seeds, so a paper published last week, which nothing cites
+    yet, is out of its reach. This looks only at the last ``days`` days: the
+    best text matches in OpenAlex, and the latest arXiv submissions that
+    contain every word of the query.
+    """
+    since = ((today or date.today()) - timedelta(days=days)).isoformat()
+    provider_errors: List[str] = []
+    found: List[PaperNode] = []
+    try:
+        for work in OpenAlexClient().search_works(query, per_page=limit, from_date=since):
+            found.append(openalex_to_node(work, "openalex", 1, "recent_search"))
+    except Exception as exc:
+        provider_errors.append(f"openalex recent search failed: {type(exc).__name__}: {exc}")
+    try:
+        for work in ArxivClient().search_papers(query, limit=limit, strict=True):
+            if (work.get("published") or "9999") >= since:
+                found.append(arxiv_to_node(work, 1, "recent_search"))
+    except Exception as exc:
+        provider_errors.append(f"arxiv recent search failed: {type(exc).__name__}: {exc}")
+    candidates: Dict[str, PaperNode] = {}
+    for node in found:
+        key = " ".join(node.title.lower().split())
+        if key and key not in candidates:
+            node.score = compute_score(node)
+            candidates[key] = node
+    return {
+        "query": query,
+        "candidates": [node.__dict__ for node in candidates.values()],
         "provider_errors": provider_errors,
     }
 
