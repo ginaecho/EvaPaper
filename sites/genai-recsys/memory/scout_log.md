@@ -11,6 +11,39 @@
 
 
 
+
+## 2026-12-08 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261208)
+1. **AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction** — 2026. Score=7.29, Citations=192. URL: https://doi.org/10.1177/00811750261506352 — **Level unassigned**
+2. **Generative Pseudo-Labeling for Pre-Ranking with Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840123 — **Level unassigned**
+3. **PinGER: Token-Efficient Generative Retrieval with Semantic IDs** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2610.33435 — **Level unassigned**
+4. **AutoRSE: Evaluating LLM Agents as Recommendation Engineers for Self-Evolving Recommender Systems** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.37228 — **Level unassigned**
+5. **Recommendation-as-Experience: A Framework for Context-Sensitive Adaptation in Conversational Recommender Systems** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3838803 — **Level unassigned**
+6. **Personalized Ranking on Cascading Behavior Graphs for Accurate Multi-Behavior Recommendation** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.1145/3821531 — **Level unassigned**
+7. **From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.00832 — **Level unassigned**
+8. **PSCRec: Preference-Conditioned Semantic Calibration for LLM-Enhanced Graph Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840930 — **Level unassigned**
+9. **The Value of Personalization in Large Language Model Responses** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.37536 — **Level unassigned**
+10. **Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching** — 2026. Score=6.59, Citations=38. URL: https://doi.org/10.1145/3862591 — **Level unassigned**
+11. **Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning** — 2026. Score=7.64, Citations=433. URL: https://doi.org/10.18653/v1/2026.acl-long.583 — **Level unassigned**
+12. **ReAct: Synergizing Reasoning and Acting in Language Models** — 2023. Score=7.08, Citations=15323. URL: https://doi.org/10.48550/arxiv.2210.03629 — **Level unassigned**
+13. **A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents** — 2026. Score=7.00, Citations=99. URL: https://doi.org/10.48550/arxiv.2602.06052 — **Level unassigned**
+14. **EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning** — 2026. Score=7.00, Citations=98. URL: https://doi.org/10.18653/v1/2026.acl-long.2125 — **Level unassigned**
+15. **Agent Harness for Large Language Model Agents: A Survey** — 2026. Score=6.94, Citations=87. URL: https://doi.org/10.20944/preprints202604.0428.v3 — **Level unassigned**
+16. **Lightweight LLM Agent Memory with Small Language Models** — 2026. Score=6.79, Citations=60. URL: https://doi.org/10.18653/v1/2026.acl-long.588 — **Level unassigned**
+17. **Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents** — 2026. Score=6.61, Citations=40. URL: https://doi.org/10.18653/v1/2026.acl-long.1150 — **Level unassigned**
+18. **Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents** — 2026. Score=6.59, Citations=38. URL: https://doi.org/10.48550/arxiv.2605.22166 — **Level unassigned**
+19. **ZARA: Training-Free Motion Time-Series Reasoning via Evidence-Grounded LLM Agents** — 2026. Score=6.57, Citations=36. URL: https://doi.org/10.18653/v1/2026.acl-long.684 — **Level unassigned**
+20. **Zep: A Temporal Knowledge Graph Architecture for Agent Memory** — 2025. Score=6.55, Citations=713. URL: https://doi.org/10.48550/arxiv.2501.13956 — **Level unassigned**
+21. **MemoHarness: Agent Harnesses That Learn from Experience** — 2026. Score=6.54, Citations=34. URL: https://doi.org/10.48550/arxiv.2607.14159 — **Level unassigned**
+22. **Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents** — 2026. Score=6.52, Citations=32. URL: https://doi.org/10.18653/v1/2026.findings-acl.1496 — **Level unassigned**
+23. **HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.48550/arxiv.2609.01437 — **Level unassigned**
+24. **MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.48550/arxiv.2604.04853 — **Level unassigned**
+25. **Multi-User Large Language Model Agents** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2604.08567 — **Level unassigned**
+26. **A Survey of Context Engineering for Large Language Models** — 2025. Score=6.32, Citations=412. URL: https://doi.org/10.48550/arxiv.2507.13334 — **Level unassigned**
+27. **AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.48550/arxiv.2603.16496 — **Level unassigned**
+
 ## 2026-12-07 Paper added by the curator
 Status: **SEED PAPERS** (1 paper chosen by the site's curator)
 

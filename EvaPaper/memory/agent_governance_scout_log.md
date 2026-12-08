@@ -17,6 +17,39 @@
 
 
 
+
+## 2026-12-08 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261208)
+1. **SudoBench: A Contextual Authorization Benchmark for LLM Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2611.35886 — **Layer 1 (Runtime-Level)**
+2. **MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.01700 — **Layer 2 (Behavioral-Level)**
+3. **Security Risks and Governance Framework for Intelligent Agents in Transportation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2991/978-94-6239-830-6_19 — **Layer 2 (Behavioral-Level)**
+4. **A Hierarchical Statistical Framework for Evaluating Agent Reliability** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.19614 — **Layer 1 (Runtime-Level)**
+5. **Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2611.09113 — **Layer 1 (Runtime-Level)**
+6. **DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.34852 — **Layer 2 (Behavioral-Level)**
+7. **Stance Entropy and Judge Evaluation in Multi-Agent Debates** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.39096 — **Layer 2 (Behavioral-Level)**
+8. **SWE-Recreation: Benchmarking Coding Agents for Software Recreation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.26311 — **Layer 2 (Behavioral-Level)**
+9. **Intelligent Orchestration for Automated Attack Surface Management: A Comprehensive Survey of AI Agents, Adaptive Security Assessment, and Vulnerability Discovery** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.55041/ijcope.v2i11.118 — **Layer 2 (Behavioral-Level)**
+10. **AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.25582 — **Layer 2 (Behavioral-Level)**
+11. **Agent A/B: Automated and Scalable A/B Testing on Live Websites with Interactive LLM Agents** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.1145/3772363.3799039 — **Layer 2 (Behavioral-Level)**
+12. **Monte Carlo Tree Search for Table-to-Multimodal Report Generation** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2608.04071 — **Layer 2 (Behavioral-Level)**
+13. **DocArena: Turning Raw Documents into Controllable Training Environments for Document Search Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2606.26122 — **Layer 2 (Behavioral-Level)**
+14. **AgentJudgeBench: A Multi-Difficulty Benchmark for Evaluating LLM Judges on Agentic Tool-Calling** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.18653/2026.emnlp-main.659 — **Layer 2 (Behavioral-Level)**
+15. **Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and Synthesis for SLMs** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2509.24107 — **Layer 2 (Behavioral-Level)**
+16. **RepoProbe: Benchmarking Architecture-Aware Repository Comprehension with Checklists** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3832783.3837452 — **Layer 2 (Behavioral-Level)**
+17. **ClassEval-Pro: A Cross-Domain Benchmark for Class-Level Code Generation** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3805760.3814925 — **Layer 2 (Behavioral-Level)**
+18. **AttnCompress: Dynamic Attention-Guided Trajectory Compression for Software Engineering Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3832149 — **Layer 0 (Spec-Level)**
+19. **The Oracle’s Gambit: A Game-Theoretic Framework for Responsible AI Release** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1007/978-3-032-40367-4_22 — **Layer unassigned**
+20. **CyberChainBench: Can AI Agents Secure Smart Contracts Against Real-World On-Chain Vulnerabilities?** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.18653/2026.findings-emnlp.1343 — **Layer 2 (Behavioral-Level)**
+21. **Deep Research: A Survey of Autonomous Research Agents** — 2025. Score=5.73, Citations=107. URL: https://doi.org/10.48550/arxiv.2508.12752 — **Layer 1 (Runtime-Level)**
+22. **Self-Consistency Improves Chain of Thought Reasoning in Language Models** — 2023. Score=5.72, Citations=10432. URL: https://doi.org/10.48550/arxiv.2203.11171 — **Layer 2 (Behavioral-Level)**
+23. **The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.2139/ssrn.7186738 — **Layer 1 (Runtime-Level)**
+24. **Retrieved But Not Reliable: A Survey on Attacks, and Defenses in Retrieval-Augmented Generation** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.18653/2026.findings-emnlp.1269 — **Layer 2 (Behavioral-Level)**
+25. **Enterprise Agentic AI Lifecycle Governance: A Control-Driven Framework from Design to Decommissioning** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.63282/3050-9262.ijaidsml-v7i2p103 — **Layer 1 (Runtime-Level)**
+26. **Vibe Coding: An experiment with test-driven development** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1007/s10664-026-10950-z — **Layer 0 (Spec-Level)**
+27. **BRIDGE: Selective Boundary Repair with Dependency Graph Evidence in Multi-Agent Systems** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2610.17805 — **Layer 1 (Runtime-Level)**
+
 ## 2026-12-07 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

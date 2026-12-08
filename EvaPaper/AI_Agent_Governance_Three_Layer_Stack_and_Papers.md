@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 08, 2026** — 27 newly surfaced papers](#december-08-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 07, 2026** — 29 newly surfaced papers](#december-07-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 05, 2026** — 30 newly surfaced papers](#december-05-2026-scout-addendum-30-newly-surfaced-papers)
@@ -33,6 +34,89 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 08, 2026 scout addendum: 27 newly surfaced papers
+
+1. **SudoBench: A Contextual Authorization Benchmark for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.35886)
+   - 2 citations | Layer 1 (Runtime-Level)
+
+2. **MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.01700)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+3. **Security Risks and Governance Framework for Intelligent Agents in Transportation** (2026) — [DOI](https://doi.org/10.2991/978-94-6239-830-6_19)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+4. **A Hierarchical Statistical Framework for Evaluating Agent Reliability** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.19614)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+5. **Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.09113)
+   - 2 citations | Layer 1 (Runtime-Level)
+
+6. **DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.34852)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **Stance Entropy and Judge Evaluation in Multi-Agent Debates** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.39096)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+8. **SWE-Recreation: Benchmarking Coding Agents for Software Recreation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.26311)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+9. **Intelligent Orchestration for Automated Attack Surface Management: A Comprehensive Survey of AI Agents, Adaptive Security Assessment, and Vulnerability Discovery** (2026) — [DOI](https://doi.org/10.55041/ijcope.v2i11.118)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+10. **AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.25582)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+11. **Agent A/B: Automated and Scalable A/B Testing on Live Websites with Interactive LLM Agents** (2026) — [DOI](https://doi.org/10.1145/3772363.3799039)
+   - 14 citations | Layer 2 (Behavioral-Level)
+
+12. **Monte Carlo Tree Search for Table-to-Multimodal Report Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.04071)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+13. **DocArena: Turning Raw Documents into Controllable Training Environments for Document Search Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.26122)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+14. **AgentJudgeBench: A Multi-Difficulty Benchmark for Evaluating LLM Judges on Agentic Tool-Calling** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.659)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+15. **Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and Synthesis for SLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.24107)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+16. **RepoProbe: Benchmarking Architecture-Aware Repository Comprehension with Checklists** (2026) — [DOI](https://doi.org/10.1145/3832783.3837452)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+17. **ClassEval-Pro: A Cross-Domain Benchmark for Class-Level Code Generation** (2026) — [DOI](https://doi.org/10.1145/3805760.3814925)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+18. **AttnCompress: Dynamic Attention-Guided Trajectory Compression for Software Engineering Agents** (2026) — [DOI](https://doi.org/10.1145/3832149)
+   - 5 citations | Layer 0 (Spec-Level)
+
+19. **The Oracle’s Gambit: A Game-Theoretic Framework for Responsible AI Release** (2026) — [DOI](https://doi.org/10.1007/978-3-032-40367-4_22)
+   - 5 citations | Layer unassigned
+
+20. **CyberChainBench: Can AI Agents Secure Smart Contracts Against Real-World On-Chain Vulnerabilities?** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1343)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+21. **Deep Research: A Survey of Autonomous Research Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.12752)
+   - 107 citations | Layer 1 (Runtime-Level)
+
+22. **Self-Consistency Improves Chain of Thought Reasoning in Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2203.11171)
+   - 10432 citations | Layer 2 (Behavioral-Level)
+
+23. **The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents** (2026) — [DOI](https://doi.org/10.2139/ssrn.7186738)
+   - 4 citations | Layer 1 (Runtime-Level)
+
+24. **Retrieved But Not Reliable: A Survey on Attacks, and Defenses in Retrieval-Augmented Generation** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1269)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+25. **Enterprise Agentic AI Lifecycle Governance: A Control-Driven Framework from Design to Decommissioning** (2026) — [DOI](https://doi.org/10.63282/3050-9262.ijaidsml-v7i2p103)
+   - 4 citations | Layer 1 (Runtime-Level)
+
+26. **Vibe Coding: An experiment with test-driven development** (2026) — [DOI](https://doi.org/10.1007/s10664-026-10950-z)
+   - 4 citations | Layer 0 (Spec-Level)
+
+27. **BRIDGE: Selective Boundary Repair with Dependency Graph Evidence in Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.17805)
+   - 4 citations | Layer 1 (Runtime-Level)
 
 ### December 07, 2026 scout addendum: 29 newly surfaced papers
 

@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 08, 2026** — 27 newly surfaced papers](#december-08-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 07, 2026** — 29 newly surfaced papers](#december-07-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 05, 2026** — 29 newly surfaced papers](#december-05-2026-scout-addendum-29-newly-surfaced-papers)
@@ -14,6 +15,89 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 08, 2026 scout addendum: 27 newly surfaced papers
+
+1. **AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction** (2026) — [DOI](https://doi.org/10.1177/00811750261506352)
+   - 192 citations | Level unassigned
+
+2. **Generative Pseudo-Labeling for Pre-Ranking with Large Language Models** (2026) — [DOI](https://doi.org/10.1145/3799682.3840123)
+   - 0 citations | Level unassigned
+
+3. **PinGER: Token-Efficient Generative Retrieval with Semantic IDs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.33435)
+   - 2 citations | Level unassigned
+
+4. **AutoRSE: Evaluating LLM Agents as Recommendation Engineers for Self-Evolving Recommender Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.37228)
+   - 0 citations | Level unassigned
+
+5. **Recommendation-as-Experience: A Framework for Context-Sensitive Adaptation in Conversational Recommender Systems** (2026) — [DOI](https://doi.org/10.1145/3838803)
+   - 1 citations | Level unassigned
+
+6. **Personalized Ranking on Cascading Behavior Graphs for Accurate Multi-Behavior Recommendation** (2026) — [DOI](https://doi.org/10.1145/3821531)
+   - 3 citations | Level unassigned
+
+7. **From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.00832)
+   - 0 citations | Level unassigned
+
+8. **PSCRec: Preference-Conditioned Semantic Calibration for LLM-Enhanced Graph Recommendation** (2026) — [DOI](https://doi.org/10.1145/3799682.3840930)
+   - 0 citations | Level unassigned
+
+9. **The Value of Personalization in Large Language Model Responses** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.37536)
+   - 0 citations | Level unassigned
+
+10. **Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching** (2026) — [DOI](https://doi.org/10.1145/3862591)
+   - 38 citations | Level unassigned
+
+11. **Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.583)
+   - 433 citations | Level unassigned
+
+12. **ReAct: Synergizing Reasoning and Acting in Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2210.03629)
+   - 15323 citations | Level unassigned
+
+13. **A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.06052)
+   - 99 citations | Level unassigned
+
+14. **EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.2125)
+   - 98 citations | Level unassigned
+
+15. **Agent Harness for Large Language Model Agents: A Survey** (2026) — [DOI](https://doi.org/10.20944/preprints202604.0428.v3)
+   - 87 citations | Level unassigned
+
+16. **Lightweight LLM Agent Memory with Small Language Models** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.588)
+   - 60 citations | Level unassigned
+
+17. **Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1150)
+   - 40 citations | Level unassigned
+
+18. **Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.22166)
+   - 38 citations | Level unassigned
+
+19. **ZARA: Training-Free Motion Time-Series Reasoning via Evidence-Grounded LLM Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.684)
+   - 36 citations | Level unassigned
+
+20. **Zep: A Temporal Knowledge Graph Architecture for Agent Memory** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.13956)
+   - 713 citations | Level unassigned
+
+21. **MemoHarness: Agent Harnesses That Learn from Experience** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.14159)
+   - 34 citations | Level unassigned
+
+22. **Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1496)
+   - 32 citations | Level unassigned
+
+23. **HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.01437)
+   - 25 citations | Level unassigned
+
+24. **MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.04853)
+   - 23 citations | Level unassigned
+
+25. **Multi-User Large Language Model Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.08567)
+   - 22 citations | Level unassigned
+
+26. **A Survey of Context Engineering for Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.13334)
+   - 412 citations | Level unassigned
+
+27. **AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.16496)
+   - 19 citations | Level unassigned
 
 ### December 07, 2026 scout addendum: 29 newly surfaced papers
 

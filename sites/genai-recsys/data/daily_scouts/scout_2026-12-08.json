@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-08T03:11:07.952314",
+  "topics_searched": 11,
+  "total_seeds": 55,
+  "total_candidates_raw": 789,
+  "total_candidates_unique": 777,
+  "errors": [
+    "personalized LLM agents user history: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "W4377009982",
+      "title": "AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction",
+      "year": 2026,
+      "url": "https://doi.org/10.1177/00811750261506352",
+      "abstract": "Nationally representative surveys track public opinion, yet they ask only a limited set of questions each year, limiting their potential to capture historical changes. To fill this gap, the authors develop a large language model (LLM)–based framework for predicting missing responses in repeated cross-sectional surveys by incorporating embeddings for questions, respondents, and survey periods. The authors introduce two new applications of LLMs to survey research: retrodiction (predicting year-level missing opinions) and unasked opinion prediction (predicting entirely missing opinions). Using data from the 1972 to 2021 General Social Surveys (GSSs), the LLM-based models perform strongly in retrodicting masked GSS opinions through cross-validation and public opinions measured by other organizations in years when the GSS did not ask these questions. These capabilities make it possible to recover missing trends and pinpoint when public attitudes changed, such as the rising support for same-sex marriage. However, performance remains modest for unasked opinion prediction. The authors show when their models outperform established benchmarks, examine which opinions and respondents are more predictable, and evaluate whether their approach reduces LLMs’ tendency to homogenize predicted responses. This study demonstrates that LLMs and surveys can mutually enhance each other: LLMs broaden survey potential, and surveys calibrate LLMs for simulating human opinions.",
+      "citation_count": 192,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Survey Methodology and Nonresponse",
+        "Survey Sampling and Estimation Techniques",
+        "Computational and Text Analysis Methods"
+      ],
+      "score": 7.286
+    },
+    {
+      "paper_id": "W7131392094",
+      "title": "Generative Pseudo-Labeling for Pre-Ranking with Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3840123",
+      "abstract": "Pre-ranking is a critical stage in industrial recommendation systems, tasked with efficiently scoring thousands of recalled items for downstream ranking. A key challenge is the train-serving discrepancy: pre-ranking models are trained only on exposed interactions, yet must score all recalled candidates -- including unexposed items -- during online serving. This mismatch not only induces severe sample selection bias but also degrades generalization, especially for long-tail content. Existing debiasing approaches typically rely on heuristics (e.g., negative sampling) or distillation from biased rankers, which either mislabel plausible unexposed items as negatives or propagate exposure bias into pseudo-labels. In this work, we propose Generative Pseudo-Labeling (GPL), a framework that leverages large language models (LLMs) to generate unbiased, content-aware pseudo-labels for unexposed items, explicitly aligning the training distribution with the online serving space. By offline generating user-specific interest anchors and matching them with candidates in a frozen semantic space, GPL provides high-quality supervision without adding online latency. Deployed in a large-scale production system, GPL improves click-through rate by 3.07%, while significantly enhancing recommendation diversity and long-tail item discovery.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7223974298",
+      "title": "PinGER: Token-Efficient Generative Retrieval with Semantic IDs",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.33435",
+      "abstract": "Generative retrieval replaces nearest-neighbor search with token-by-token decoding of an item's semantic ID (SID). But existing SID-based methods primarily use L levels of tokens sequentially to represent each item in the input history. As a result, a fixed context window holds L times fewer items than it would with one embedding per item. We present PinGER, a generative retriever deployed at Pinterest that retains SID outputs while making input histories compact, built on three ideas. (1) An asymmetric attention mask over interleaved SID and dense tokens lets later items attend only to the dense ones, so the model is supervised at every SID position in training yet serves one token per item while computing the same function. (2) Generation is controllable through goal-conditioned outputs, reinforcement learning, and a prefix-diversity penalty, which together steer retrieval toward surface-specific goals and diverse candidates. (3) A serving stack built for efficient wide-beam generation is paired with decoding constrained to valid identifiers and candidate resolution from a host-local index. Deployed in Related Pins, PinGER lifts saves of fresh Pins by 3.60% and overall saves by 0.62%, while reducing the surface's end-to-end latency by 0.7% and eliminating the cost of the nearest-neighbor search it replaces.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Recommender Systems and Techniques",
+        "Topic Modeling"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7224108623",
+      "title": "AutoRSE: Evaluating LLM Agents as Recommendation Engineers for Self-Evolving Recommender Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.37228",
+      "abstract": "Recommender Systems Engineer Agents (RSE-Agents), which use LLM-based agents to autonomously improve recommendation algorithms, are emerging as a promising paradigm. However, their capabilities and limitations remain poorly understood due to the lack of a unified, standardized evaluation framework and systematic trajectory-level analysis. To address this gap, we introduce AutoRSE, an evaluation framework spanning six representative industrial-grade recommendation tasks, and conduct a large-scale empirical study of three frontier LLMs across three widely used agent harnesses. Our results show that RSE-Agents consistently enhance the performance of backbones on five of the six tasks, with an average relative improvement of 16.1%, indicating that they can already autonomously improve recommendation performance. However, trajectory-level analysis also reveals that current RSE-Agents function primarily as engineering optimizers rather than algorithmic improvers: their gains are largely driven by hyperparameter tuning, training strategies, and model ensembling, while genuine algorithmic innovations are rare. Since the largest gains in recommender systems often stem from algorithmic advances, this behavior underscores a fundamental limitation of current RSE-Agents. To probe this limitation, we perform idea-injection experiments and show that agents equipped with innovative ideas from frontier research or human experts achieve substantially larger improvements than those relying on self-generated ideas. These results suggest that idea generation is a central bottleneck of current RSE-Agents, highlights a key direction for the future recommendation system research. Our implementation is publicly available on GitHub: https://github.com/Ray-Tiann/AutoRSE.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7202213063",
+      "title": "Recommendation-as-Experience: A Framework for Context-Sensitive Adaptation in Conversational Recommender Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3838803",
+      "abstract": "Modern conversational recommender systems excel at technical optimisation but often fail to operationalise the latent experiential dimensions that govern human decision-making. Current architectures predominantly prioritise recommendation accuracy, frequently neglecting the nuanced, context-sensitive behaviours required for meaningful interaction. We introduce Recommendation-as-Experience (RAE), a framework designed to bridge this gap by encoding experiential objectives as adaptive state variables. Through a multi-domain study (N = 168), we employ Bayesian hierarchical ordinal regression to quantify the interplay between three primary interactional pillars: educative (justification and transparency), explorative (discovery and serendipity), and affective (social and emotional resonance). Our findings demonstrate that domain-specific profiles and perceived item value function as systematic modulators of these priorities. Notably, we identify a strong preference for user autonomy within the tested apparel e-commerce context, suggesting that interactional agency is an important component of the conversational experience, though further cross-domain validation is required for higher-stakes scenarios. Drawing on these empirical insights, the RAE framework formalises the mapping of contextual and individual signals onto structured state representations. These representations drive experience-aligned dialogue policies through retrieval diversification, heuristic constraints, or controllable Large Language Model generation. RAE framework provides a principled approach for balancing predictive precision with high-fidelity experiential quality.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "AI in Service Interactions",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.301
+    },
+    {
+      "paper_id": "W4407696149",
+      "title": "Personalized Ranking on Cascading Behavior Graphs for Accurate Multi-Behavior Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3821531",
+      "abstract": "Multi-behavior recommendation aims to predict the items a user is likely to purchase by analyzing user–item interactions across diverse behaviors. Existing approaches are generally categorized into representation learning (RL) and graph ranking (GR). RL methods generate user and item embeddings in a global manner using graph neural networks and multi-behavioral signals. However, their performance heavily relies on the expressiveness of the learned embeddings, which is often limited by over-smoothing and bias toward frequent interactions. In contrast, GR methods compute user-specific ranking scores over the user–item graph in a query-dependent manner, enabling more direct and fine-grained personalization. Despite this potential, GR has been predominantly studied in single-behavior settings and remains underexplored for multi-behavior recommendation. In this article, we propose CascadingRank, a novel personalized GR method for multi-behavior recommendation. To achieve better personalization, we first construct a cascading behavior graph that captures the cascading sequence of user behaviors (e.g., viewing, adding to cart, and purchasing). We then compute personalized ranking scores in a staged manner along this graph, where each stage is conditioned on scores of preceding behaviors and query preferences. The model captures behavior-specific influence through cascading stages in GR, yielding more accurate recommendations. To the best of our knowledge, this is the first work to systematically investigate GR as a principled solution for multi-behavior recommendation. Extensive experiments on three real-world datasets show that CascadingRank outperforms state-of-the-art methods, achieving up to 9.56% and 7.16% improvements in HR@10 and NDCG@10, respectively.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7242183703",
+      "title": "From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.00832",
+      "abstract": "Portrait photography is ubiquitous and has become an integral part of everyday life for recording moments and expressing emotions. Professional photographers can easily determine where to stand and how to pose by analyzing the shooting subject and environment, which is difficult for ordinary people. Recent advances in Multimodal Large Language Models (MLLMs) have demonstrated their potential for photography guidance. However, the extent to which advanced MLLMs lag behind professional photographers in portrait photography remains underexplored. To address the above challenges, we first contribute PortraitBench, a comprehensive benchmark for evaluating the capabilities of MLLMs in portrait photography Understanding and Recommendation. Specifically, PortraitBench-U assesses the capability of photographer-oriented visual understanding using question answering, including pose, orientation, lateral displacement, and depth. PortraitBench-R measures the capability of shooting recommendation through hierarchical comparisons with photographer-captured portraits across different levels of shooting difficulty. Based on PortraitBench, we further propose PortraitGuide, a unified understand-then-recommend framework that delivers both concrete textual suggestions and intuitive visual reference for portrait photography. A conditional tokenization mechanism is designed to identify aesthetic issues by considering subject physique and scene geometry, based on which a multi-objective generation scheme is proposed to derive posing and positioning recommendations. PortraitBench reveals the limitations of state-of-the-art MLLMs in portrait photography. Extensive experiments and comparisons also demonstrate the superiority of the proposed PortraitGuide.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Generative Adversarial Networks and Image Synthesis",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225128307",
+      "title": "PSCRec: Preference-Conditioned Semantic Calibration for LLM-Enhanced Graph Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3840930",
+      "abstract": "Graph Neural Networks (GNNs) have become a dominant paradigm in recommender systems by modeling collaborative signals over user--item interaction graphs. Recent LLM-enhanced recommenders seek to complement such structural signals with semantic knowledge from Large Language Models (LLMs). However, most existing methods implicitly follow a direct semantic fusion paradigm, where LLM-derived representations are treated as reliable semantic features and directly fused with collaborative representations. We argue that this paradigm is incomplete: LLM semantics are informative, but not directly trustworthy for recommendation. Through controlled diagnostic analyses, we identify two failure modes of raw LLM semantics: Unreliable Semantic Signals, where representations are sensitive to task-irrelevant textual noise, and Semantic--Behavioral Misalignment, where semantic proximity does not necessarily imply behavioral relevance. To address these issues, we propose PSCRec, a model-agnostic framework for preference-conditioned semantic calibration in LLM-enhanced graph recommendation. PSCRec progressively transforms noisy LLM-derived priors into behavior-consistent semantic evidence by structuring semantic profiles, grounding them in dynamic user preferences, filtering unreliable semantic associations, purifying residual semantic redundancy, and aligning calibrated semantic representations with collaborative signals. Extensive experiments on three benchmark datasets show that PSCRec consistently improves multiple graph-based backbones and outperforms representative LLM-enhanced recommendation methods. Further ablation, robustness, semantic--behavioral calibration, and efficiency analyses demonstrate the effectiveness and practical feasibility of the proposed calibration framework.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Advanced Graph Neural Networks",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7241630255",
+      "title": "The Value of Personalization in Large Language Model Responses",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.37536",
+      "abstract": "We measure the benefits of matching large language model (LLM) responses to users and prompts. To do so, we estimate user preferences and use them to evaluate routing strategies. Against always serving the single model with the highest average utility, a router using both the prompt and the user's preferences attains a 65% predicted win rate, versus 54% for a router using the prompt alone, so most of the gain comes from knowing the user. These routers choose among already-generated responses; picking a model before generation performs worse, since it requires predicting each model's response. Steering the baseline model by stating a user's preferences in its prompt performs about as well as personalized routing, and combining routing with steering performs even better. The router that knows the user achieves these gains while selecting models with lower average benchmark scores. Because users have heterogeneous preferences over responses, routing across diverse models creates value that benchmark rankings miss.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Recommender Systems and Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W4406482986",
+      "title": "Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3862591",
+      "abstract": "Traditional similarity-based schema matching methods fail to resolve semantic ambiguities and conflicts in complex, domain-specific mappings due to a lack of commonsense and domain-specific knowledge. In parallel, large language models (LLMs) without sufficient background knowledge tend to hallucinate, further complicating schema matching. To overcome these limitations, we introduce KG-RAG4SM, a Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching. This method integrates novel retrieval mechanisms, including LLM-based, vector-based, graph traversal-based, and hybrid techniques with advanced reranking schemes to extract the most relevant subgraphs from large external KGs. Our approach achieves superior results without requiring re-training, as evidenced by improvements of 39.79% in precision and 30.56% in F1 score over LLM-based state-of-the-art (SOTA) methods (e.g., Jellyfish-8B) on the MIMIC dataset, and enhancements of 69.20% in precision and 21.99% in F1 score over pre-trained language model (PLM)-based SOTA methods (e.g., SMAT) on the Synthea dataset. Additionally, KG-RAG4SM scales effectively across KGs from commonsense KGs to domain-specific ones, while its instruction-tuning knowledge exclusion component ensures truthful performance in end-to-end schema matching tasks despite the suboptimal relevance of KG context. Our empirical analysis and case studies from real-world scenarios show that the hallucination problem in LLMs for schema matching is well mitigated by our solution.",
+      "citation_count": 38,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Topic Modeling",
+        "Model-Driven Software Engineering Techniques"
+      ],
+      "score": 6.591
+    },
+    {
+      "paper_id": "W7166853358",
+      "title": "Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.583",
+      "abstract": "Large Language Models (LLMs) have demonstrated impressive capabilities across a wide range of NLP tasks, but they remain fundamentally stateless, constrained by limited context windows that hinder long-horizon reasoning. Recent efforts to address this limitation often augment LLMs with an external memory bank, yet most existing pipelines are static and heuristic-driven, lacking a learned mechanism for deciding what to store, update, or retrieve. We present Memory-R1, a reinforcement learning (RL) framework that equips LLMs with the ability to actively manage and utilize external memory through two specialized agents: a Memory Manager that learns structured operations, including ADD, UPDATE, DELETE, and NOOP; and an Answer Agent that pre-selects and reasons over relevant entries. Both agents are fine-tuned with outcome-driven RL (PPO and GRPO), enabling adaptive memory management with minimal supervision. With only 152 training QA pairs, Memory-R1 outperforms strong baselines and generalizes across diverse question types, three benchmarks (LoCoMo, MSC, LongMemEval), and multiple model scales (3B–14B).",
+      "citation_count": 433,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4417097813"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 7.637
+    },
+    {
+      "paper_id": "W4304195432",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2210.03629",
+      "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io",
+      "citation_count": 15323,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7203717294",
+        "references:W4417097813"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 7.085
+    },
+    {
+      "paper_id": "W7128404576",
+      "title": "A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.06052",
+      "abstract": "Research in artificial intelligence is shifting from model innovations and benchmark scores towards problem definition and rigorous real-world evaluation. As the field enters the \"second half,\" the central challenge becomes real utility in long-horizon, dynamic, and user-dependent settings such as agentic coding, deep research, and computer use, where LLM-based agents face context explosion beyond fixed context windows and must continuously accumulate, manage, and selectively reuse information across extended interactions. Memory, with hundreds of papers released in 2025, therefore emerges as the critical solution to fill this utility gap. Beyond passive storage, memory is increasingly the substrate through which agents self-evolve: short-term memory gates which experiences are perceived and abstracted during execution, while long-term memory consolidates them into reusable knowledge and skills, forming the loop through which agents improve from their own experience. In this survey, we provide a unified view of foundation agent memory along three dimensions: memory substrate (internal parametric state and external retrieval-augmented stores), cognitive mechanism (sensory, working, episodic, semantic, and procedural), and memory subject (user-centric personalization and agent-centric experience). We then analyze how memory is operated under single- and multi-agent topologies and highlight learning policies over memory operations, showing how memory management itself is becoming a trainable capability spanning reinforcement-learned context curation, experience consolidation at decision time, and the emerging ecosystem of portable, shareable agent skills. Finally, we review evaluation benchmarks and metrics for memory utility, and outline open challenges and future directions.",
+      "citation_count": 99,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417097813"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications",
+        "Psychiatry, Mental Health, Neuroscience"
+      ],
+      "score": 7.0
+    },
+    {
+      "paper_id": "W7166886617",
+      "title": "EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.2125",
+      "abstract": "Large Language Models (LLMs) are increasingly deployed as long-term interactive agents, yet their limited context windows make it difficult to sustain coherent behavior over extended interactions. Existing memory systems for LLMs often store isolated records and retrieve fragments, limiting their ability to consolidate evolving experience and resolve conflicts. We introduce EverMemOS, a self-organizing memory operating system that implements an engram-inspired lifecycle for computational memory. First, Episodic Trace Formation converts dialogue streams into MemCells that capture episodic traces, atomic facts, and time-bounded foresight. Second, Semantic Consolidation organizes MemCells into thematic MemScenes, distilling stable semantic structures and updating user profiles. Finally, Reconstructive Recollection performs MemScene-guided agentic retrieval to compose the necessary and sufficient context for downstream reasoning. Experiments on LoCoMo, LongMemEval, and PersonaMem-v2 show that EverMemOS significantly outperforms state-of-the-art methods on memory-augmented reasoning tasks.",
+      "citation_count": 98,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203717294"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI-based Problem Solving and Planning",
+        "Topic Modeling"
+      ],
+      "score": 6.996
+    },
+    {
+      "paper_id": "W7160120919",
+      "title": "Agent Harness for Large Language Model Agents: A Survey",
+      "year": 2026,
+      "url": "https://doi.org/10.20944/preprints202604.0428.v3",
+      "abstract": "Nowadays, the reliability of large language model (LLM) agents in production environments is increasingly determined not by the underlying model but by the agent harness that encapsulates it. As tasks grow longer and more complex, recent studies demonstrate order-of-magnitude reliability gains achieved through harness redesign alone, with the underlying model held fixed. However, existing literature typically focuses on individual components of harness such as memory, planning, and tool use in isolation. In this paper, we are the first to conduct a systematic survey on the LLM agent harness, based on a comprehensive review of over hundred papers, technical reports, and industry blogs. Specifically, the core works of this paper is presented below: (1) A formal definition of the agent harness as a six-component tuple H = (E,T,C,S,L,V), i.e., execution loop, tool registry, context manager, state store, lifecycle hooks, and evaluation interface. (2) A historical tracing the evolution of the harness concept from software testing and reinforcement learning environments to modern LLM agent systems, identifying a unifying architectural pattern: enabling a controllable, observable, verifiable runtime environment for unpredictable execution agents. (3) An empirically grounded taxonomy of 23 representative systems, classified via a six-component completeness matrix that enables direct cross-framework comparison, and reveal systems mature enough for real-world production deployment consistently exhibit a complete implementation of all six architectural components. (4) A systematic analysis of nine cross-cutting technical challenges spanning sandboxing, evaluation, protocol standardization, and compute economics, including an empirical comparison of tool-level and agent-level interoperability protocols and an assessment of ultra-long-context model implications. (5) A proposal of key future research directions where harness-layer infrastructure remains significantly underdeveloped relative to advances in component capabilities. The latest version of this paper is available at: https://github.com/Gloriaameng/Awesome-Agent-Harness",
+      "citation_count": 87,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7239414935"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "AI-based Problem Solving and Planning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.944
+    },
+    {
+      "paper_id": "W4416235282",
+      "title": "A comprehensive survey of AI agents in healthcare",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.jbi.2026.105045",
+      "abstract": "OBJECTIVE: This survey aims to systematically map the rapidly evolving landscape of AI agents in healthcare. It addresses the critical need to adapt general-purpose agentic frameworks characterized by autonomy, planning, and tool use to the high-stakes, safety-critical constraints of medical decision-making and patient care. METHODS: We conducted a comprehensive review of over 200 recent studies, synthesizing literature from major academic databases. We developed a holistic taxonomy that traces the full lifecycle of healthcare agents, analyzing perception modalities, core technical architectures, and evaluation protocols specific to autonomous systems. RESULTS: The review presents a quantitative landscape analysis showing exponential growth in the field. We structure the domain into three pillars: (1) Perception of multi-modal clinical data (e.g., EHR, imaging, genomics); (2) Agent Capabilities, including tool use, reasoning, memory, and multi-agent collaboration; and (3) an Application Ecosystem organized by stakeholder roles (clinicians, patients, researchers, and administrators). Additionally, we categorize evaluation frameworks, and discuss the deployment readiness of current systems across technical, evidentiary, and governance dimensions. Finally, we identify challenges for advancing healthcare agents from controlled evaluation toward real-world clinical integration. A continuously updated repository of related papers is available at https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare. CONCLUSION: AI agents offer significant potential to enhance healthcare through autonomous reasoning and workflow integration. However, current research remains largely concentrated in benchmark and controlled evaluation settings, and the translation into clinical practice will require advances in reliability, privacy protection, governance, and operational integration.",
+      "citation_count": 66,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417097813"
+      ],
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Technology and Human Factors in Education and Health",
+        "Machine Learning in Healthcare"
+      ],
+      "score": 6.826
+    },
+    {
+      "paper_id": "W7166829819",
+      "title": "Lightweight LLM Agent Memory with Small Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.588",
+      "abstract": "Although LLM agents can leverage tools for complex tasks, they still need memory to maintain cross-turn consistency and accumulate reusable information in long-horizon interactions. However, retrieval-based external memory systems incur low online overhead but suffer from unstable accuracy due to limited query construction and candidate filtering. In contrast, many systems use repeated large-model calls for online memory operations, improving accuracy but accumulating latency over long interactions. We propose LightMem, a lightweight memory system for better agent memory driven by Small Language Models (SLMs). LightMem modularizes memory retrieval, writing, and long-term consolidation, and separates online processing from offline consolidation to enable efficient memory invocation under bounded compute. We organize memory into short-term memory (STM) for immediate conversational context, mid-term memory (MTM) for reusable interaction summaries, and long-term memory (LTM) for consolidated knowledge, and uses user identifiers to support independent retrieval and incremental maintenance in multi-user settings. Online, LightMem operates under a fixed retrieval budget and selects memories via a two-stage procedure: vector-based coarse retrieval followed by semantic consistency re-ranking. Offline, it abstracts reusable interaction evidence and incrementally integrates it into LTM. Experiments show consistent gains across model scales, with an average F1 improvement of about 2.5 over A-MEM on LoCoMo, while achieving higher efficiency and low median latency (83 ms for retrieval and 581 ms end-to-end).",
+      "citation_count": 60,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4417097813"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Speech and dialogue systems"
+      ],
+      "score": 6.785
+    },
+    {
+      "paper_id": "W4406755521",
+      "title": "UI-TARS: Pioneering Automated GUI Interaction with Native Agents",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2501.12326",
+      "abstract": "This paper introduces UI-TARS, a native GUI agent model that solely perceives the screenshots as input and performs human-like interactions (e.g., keyboard and mouse operations). Unlike prevailing agent frameworks that depend on heavily wrapped commercial models (e.g., GPT-4o) with expert-crafted prompts and workflows, UI-TARS is an end-to-end model that outperforms these sophisticated frameworks. Experiments demonstrate its superior performance: UI-TARS achieves SOTA performance in 10+ GUI agent benchmarks evaluating perception, grounding, and GUI task execution. Notably, in the OSWorld benchmark, UI-TARS achieves scores of 24.6 with 50 steps and 22.7 with 15 steps, outperforming Claude (22.0 and 14.9 respectively). In AndroidWorld, UI-TARS achieves 46.6, surpassing GPT-4o (34.5). UI-TARS incorporates several key innovations: (1) Enhanced Perception: leveraging a large-scale dataset of GUI screenshots for context-aware understanding of UI elements and precise captioning; (2) Unified Action Modeling, which standardizes actions into a unified space across platforms and achieves precise grounding and interaction through large-scale action traces; (3) System-2 Reasoning, which incorporates deliberate reasoning into multi-step decision making, involving multiple reasoning patterns such as task decomposition, reflection thinking, milestone recognition, etc. (4) Iterative Training with Reflective Online Traces, which addresses the data bottleneck by automatically collecting, filtering, and reflectively refining new interaction traces on hundreds of virtual machines. Through iterative training and reflection tuning, UI-TARS continuously learns from its mistakes and adapts to unforeseen situations with minimal human intervention. We also analyze the evolution path of GUI agents to guide the further development of this domain.",
+      "citation_count": 1002,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7203717294"
+      ],
+      "topics": [
+        "Software Testing and Debugging Techniques",
+        "Robotic Process Automation Applications",
+        "Web Data Mining and Analysis"
+      ],
+      "score": 6.701
+    },
+    {
+      "paper_id": "W7212220037",
+      "title": "The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.11873",
+      "abstract": "Recursive self-improvement (RSI) enables AI systems to turn experience and feedback into persistent changes that improve both their capabilities and the process of future improvement. We first use the Headroom-Closed Index (HCI) to reveal the problems of existing LLMs, then introduce the RSI concept and its development roadmap: from improvement-execution autonomy, improvement-strategy autonomy, experience-acquisition autonomy, and environment-adaptation autonomy, to recursive meta-improvement. Next we examine RSI across scenarios (e.g., scientific discovery, embodied intelligence, software engineering), highlighting their distinct requirements and development speeds. Drawing on diverse industry practices and preliminary empirical evidence, we connect RSI research with practical systems and identify key challenges to achieving genuine RSI.",
+      "citation_count": 43,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417097813"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Psychiatry, Mental Health, Neuroscience",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 6.643
+    },
+    {
+      "paper_id": "W7166864798",
+      "title": "Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1150",
+      "abstract": "Long-term conversational memory is a core capability for LLM-baseddialogue systems, yet existing benchmarks and evaluation protocolsprimarily focus on surface-level factual recall. In realistic interactions, appropriate responses often depend onimplicit constraints such as user state, goals, or values that are notexplicitly queried later. To evaluate this setting, we introduce LoCoMo-Plus , a benchmarkfor assessing cognitive memory under cue–trigger semantic disconnect,where models must retain and apply latent constraints across longconversational contexts. We further show that conventional string-matching metrics and explicittask-type prompting are misaligned with such scenarios, and propose aunified evaluation framework based on constraint consistency. Experiments across diverse backbone models, retrieval-based methods, andmemory systems demonstrate that cognitive memory remains challenging andreveals failures not captured by existing benchmarks. Our code and evaluation framework are publicly available at https://github.com/xjtuleeyf/Locomo-Plus.",
+      "citation_count": 40,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4417097813"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI in Service Interactions",
+        "Topic Modeling"
+      ],
+      "score": 6.613
+    },
+    {
+      "paper_id": "W7162086324",
+      "title": "Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.22166",
+      "abstract": "LLM agents are shaped not only by their language models, but also by the runtime harness that mediates observation, tool use, action execution, feedback interpretation, and trajectory control. While existing agent adaptation methods mainly update model parameters, many failures in deterministic, rule-governed domains stem from mismatches at the model--environment interface. We propose Life-Harness, a lifecycle-aware runtime harness that improves frozen LLM agents without changing model weights or evaluation environments. Life-Harness evolves from training trajectories by converting recurring interaction failures into reusable interventions across environment contracts, procedural skills, action realization, and trajectory regulation, and remains fixed for evaluation on unseen tasks. We evaluate Life-Harness across eight environments from AgentBench, $τ$-bench, $τ^2$-bench, and AppWorld using 18 open-weight backbones, and further test three frontier models on seven environments. With Qwen3-4B-Instruct, Life-Harness exceeds Meta-Harness and AHE by 28.7 and 7.5 percentage points in mean accuracy across the seven shared environments, respectively, while using 8.5\\% and 68.4\\% fewer optimization tokens. The evolved harnesses also benefit GPT 5.5, Opus 4.8, and Gemini 3.1 Pro, yielding an average accuracy gain of 3.5 percentage points. Code is available at https://github.com/Tianshi-Xu/Life-Harness.",
+      "citation_count": 38,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7239414935"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.591
+    },
+    {
+      "paper_id": "W7166849875",
+      "title": "ZARA: Training-Free Motion Time-Series Reasoning via Evidence-Grounded LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.684",
+      "abstract": "Motion sensor time-series are central to Human Activity Recognition (HAR), yet conventional approaches are constrained to fixed activity sets and typically require costly parameter retraining to adapt to new behaviors. While Large Language Models (LLMs) offer promising open-set reasoning capabilities, applying them directly to numerical time-series often leads to hallucinations and weak grounding. To address this challenge, we propose ZARA (Zero-training Activity Reasoning Agents), a knowledge- and retrieval-augmented agentic framework for motion time-series reasoning in a training-free inference setting. Rather than relying on black-box projections, ZARA distills reference data into a statistically grounded textual knowledge base that transforms implicit signal patterns into verifiable natural-language priors. Guided by retrieved evidence, ZARA iteratively selects discriminative cues and performs grounded reasoning over candidate activities. Extensive experiments on eight benchmarks show that ZARA generalizes robustly to unseen subjects and across datasets, demonstrating strong transferability across heterogeneous sensor domains. These results mark a step toward trustworthy, plug-and-play motion understanding beyond dataset-specific artifacts. Our code is available at https://github.com/zechenli03/ZARA.",
+      "citation_count": 36,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417097813"
+      ],
+      "topics": [
+        "Context-Aware Activity Recognition Systems",
+        "Time Series Analysis and Forecasting",
+        "Human Pose and Action Recognition"
+      ],
+      "score": 6.568
+    },
+    {
+      "paper_id": "W4406840428",
+      "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2501.13956",
+      "abstract": "We introduce Zep, a novel memory layer service for AI agents that outperforms the current state-of-the-art system, MemGPT, in the Deep Memory Retrieval (DMR) benchmark. Additionally, Zep excels in more comprehensive and challenging evaluations than DMR that better reflect real-world enterprise use cases. While existing retrieval-augmented generation (RAG) frameworks for large language model (LLM)-based agents are limited to static document retrieval, enterprise applications demand dynamic knowledge integration from diverse sources including ongoing conversations and business data. Zep addresses this fundamental limitation through its core component Graphiti -- a temporally-aware knowledge graph engine that dynamically synthesizes both unstructured conversational data and structured business data while maintaining historical relationships. In the DMR benchmark, which the MemGPT team established as their primary evaluation metric, Zep demonstrates superior performance (94.8% vs 93.4%). Beyond DMR, Zep's capabilities are further validated through the more challenging LongMemEval benchmark, which better reflects enterprise use cases through complex temporal reasoning tasks. In this evaluation, Zep achieves substantial results with accuracy improvements of up to 18.5% while simultaneously reducing response latency by 90% compared to baseline implementations. These results are particularly pronounced in enterprise-critical tasks such as cross-session information synthesis and long-term context maintenance, demonstrating Zep's effectiveness for deployment in real-world applications.",
+      "citation_count": 713,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7203717294"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 6.554
+    },
+    {
+      "paper_id": "W7169541667",
+      "title": "MemoHarness: Agent Harnesses That Learn from Experience",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.14159",
+      "abstract": "An agent harness is the external control layer that turns a base LLM into an executable agent by managing context, tools, orchestration, memory, decoding, and output handling. While harness design strongly affects agent behavior, most automatic improvement methods optimize narrower artifacts such as prompts, pipelines, or workflows, and deployed agents usually reuse a single global harness for all cases. We introduce MemoHarness, an adaptive harness optimization framework that learns from its own executions. MemoHarness decomposes the harness into six editable control dimensions, stores per-case diagnoses and distilled global patterns in a dual-layer experience bank, and adapts the learned harness to each test case using retrieved experience without test-time labels, feedback, or additional search. In our evaluation across shell-agent, code-generation, and analytical-reasoning benchmarks, MemoHarness improves over the fixed harnesses we compare against and shows selective transfer to unseen suites and base models. Its additional context can also remain cost-competitive when much of the retrieved experience is cacheable. These results provide evidence that execution experience is a practical substrate for building agent harnesses that are more adaptive than a single static configuration, while leaving broader claims about statistical robustness and component attribution to future work.",
+      "citation_count": 34,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7239414935"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.544
+    },
+    {
+      "paper_id": "W7166838137",
+      "title": "Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.1496",
+      "abstract": "Memory enables Large Language Model (LLM) agents to perceive, store, and use information from past dialogues, which is essential for personalization. However, existing methods fail to properly model the temporal dimension of memory in two aspects: 1) Temporal inaccuracy: memories are organized by dialogue time rather than their actual occurrence time; 2) Temporal fragmentation: existing methods focus on point-wise memory, losing durative information that captures persistent states and evolving patterns. To address these limitations, we propose Temporal Semantic Memory (TSM), a memory framework that models semantic time for point-wise memory and supports the construction and utilization of durative memory. During memory construction, it first builds a semantic timeline rather than a dialogue one. Then, it consolidates temporally continuous and semantically related information into a durative memory. During memory utilization, it incorporates the query’s temporal intent on the semantic timeline, enabling the retrieval of temporally appropriate durative memories and providing time-valid, duration-consistent context to support response generation. Experiments on LongMemEval and LoCoMo show that TSM consistently outperforms existing methods and achieves up to 12.2% absolute improvement in accuracy, demonstrating the effectiveness of the proposed method.",
+      "citation_count": 32,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4417097813"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.519
+    },
+    {
+      "paper_id": "W7206192636",
+      "title": "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.01437",
+      "abstract": "As agents move from research prototypes to deployed tools, their capability increasingly depends on model-external execution infrastructure, commonly termed the agent harness. Changing this harness while holding model weights fixed can substantially alter task performance. Current agent evaluations typically report downstream performance under a chosen harness, leaving a model's ability to develop the harness itself comparatively underexplored. We introduce HarnessDev, a benchmark that shifts the unit of evaluation from task outputs to runnable infrastructure. HarnessDev covers two stages. In Creation, the agent starts from a minimal seed and a small number of cases, then builds a complete execution system. In Evolution, it starts from its own created harness and iteratively revises it using downstream execution feedback, with the goal of improving benchmark performance. We then evaluate each constructed harness on capability (task success on held-out benchmarks) and efficiency (execution-token cost). The reported Creation results cover six creator LLMs, four domains, and five downstream benchmarks totaling 2,207 unique downstream instances, with hidden evaluation tasks withheld from development. We find that generated harnesses remain substantially behind mature human-engineered references on code and on search and research, while matching or exceeding the selected references on writing and machine-learning experimentation, with large variation in execution cost. Evolution produces some performance gains, but they are unstable and transfer only partially to held-out tasks. Experiments with a fixed runtime model further show that the gains depend strongly on the model executing the harness, indicating limited transfer across models.",
+      "citation_count": 25,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7239414935"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications",
+        "Topic Modeling"
+      ],
+      "score": 6.415
+    },
+    {
+      "paper_id": "W7151378852",
+      "title": "MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.04853",
+      "abstract": "Large Language Model (LLM) agents require persistent memory to maintain personalization, factual continuity, and long-horizon reasoning, yet standard context-window and retrieval-augmented generation (RAG) pipelines degrade over multi-session interactions. We present MemMachine, an open-source memory system that integrates short-term, long-term episodic, and profile memory within a ground-truth-preserving architecture that stores entire conversational episodes and reduces lossy LLM-based extraction. MemMachine uses contextualized retrieval that expands nucleus matches with surrounding context, improving recall when relevant evidence spans multiple dialogue turns. Across benchmarks, MemMachine achieves strong accuracy-efficiency tradeoffs: on LoCoMo it reaches 0.9169 using gpt4.1-mini; on LongMemEvalS (ICLR 2025), a six-dimension ablation yields 93.0 percent accuracy, with retrieval-stage optimizations -- retrieval depth tuning (+4.2 percent), context formatting (+2.0 percent), search prompt design (+1.8 percent), and query bias correction (+1.4 percent) -- outperforming ingestion-stage gains such as sentence chunking (+0.8 percent). GPT-5-mini exceeds GPT-5 by 2.6 percent when paired with optimized prompts, making it the most cost-efficient setup. Compared to Mem0, MemMachine uses roughly 80 percent fewer input tokens under matched conditions. A companion Retrieval Agent adaptively routes queries among direct retrieval, parallel decomposition, or iterative chain-of-query strategies, achieving 93.2 percent on HotpotQA-hard and 92.6 percent on WikiMultiHop under randomized-noise conditions. These results show that preserving episodic ground truth while layering adaptive retrieval yields robust, efficient long-term memory for personalized LLM agents.",
+      "citation_count": 23,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203717294"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Speech and dialogue systems"
+      ],
+      "score": 6.38
+    },
+    {
+      "paper_id": "W7154150650",
+      "title": "Multi-User Large Language Model Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.08567",
+      "abstract": "Large language models (LLMs) and LLM-based agents are increasingly deployed as assistants in planning and decision making, yet most existing systems are implicitly optimized for a single-principal interaction paradigm, in which the model is designed to satisfy the objectives of one dominant user whose instructions are treated as the sole source of authority and utility. However, as they are integrated into team workflows and organizational tools, they are increasingly required to serve multiple users simultaneously, each with distinct roles, preferences, and authority levels, leading to multi-user, multi-principal settings with unavoidable conflicts, information asymmetry, and privacy constraints. In this work, we present the first systematic study of multi-user LLM agents. We begin by formalizing multi-user interaction with LLM agents as a multi-principal decision problem, where a single agent must account for multiple users with potentially conflicting interests and associated challenges. We then introduce a unified multi-user interaction protocol and design three targeted stress-testing scenarios to evaluate current LLMs' capabilities in instruction following, privacy preservation, and coordination. Our results reveal systematic gaps: frontier LLMs frequently fail to maintain stable prioritization under conflicting user objectives, exhibit increasing privacy violations over multi-turn interactions, and suffer from efficiency bottlenecks when coordination requires iterative information gathering.",
+      "citation_count": 22,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4409720566"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Multi-Agent Systems and Negotiation",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 6.362
+    },
+    {
+      "paper_id": "W4417423726",
+      "title": "A Survey of Context Engineering for Large Language Models",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2507.13334",
+      "abstract": "The performance of Large Language Models (LLMs) is fundamentally determined by the contextual information provided during inference. This survey introduces Context Engineering, a formal discipline that transcends simple prompt design to encompass the systematic optimization of information payloads for LLMs. We present a comprehensive taxonomy decomposing Context Engineering into its foundational components and the sophisticated implementations that integrate them into intelligent systems. We first examine the foundational components: context retrieval and generation, context processing and context management. We then explore how these components are architecturally integrated to create sophisticated system implementations: retrieval-augmented generation (RAG), memory systems and tool-integrated reasoning, and multi-agent systems. Through this systematic analysis of over 1400 research papers, our survey not only establishes a technical roadmap for the field but also reveals a critical research gap: a fundamental asymmetry exists between model capabilities. While current models, augmented by advanced context engineering, demonstrate remarkable proficiency in understanding complex contexts, they exhibit pronounced limitations in generating equally sophisticated, long-form outputs. Addressing this gap is a defining priority for future research. Ultimately, this survey provides a unified framework for both researchers and engineers advancing context-aware AI.",
+      "citation_count": 412,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417097813"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.316
+    },
+    {
+      "paper_id": "W7138888486",
+      "title": "AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.16496",
+      "abstract": "Large language model (LLM) agents increasingly rely on external memory to support long-horizon interaction, personalized assistance, and multi-step reasoning. However, existing memory systems still face three core challenges: they often rely too heavily on semantic similarity, which can miss evidence crucial for user-centric understanding; they frequently store related experiences as isolated fragments, weakening temporal and causal coherence; and they typically use static memory granularities that do not adapt well to the requirements of different questions. We propose AdaMem, an adaptive user-centric memory framework for long-horizon dialogue agents. AdaMem organizes dialogue history into working, episodic, persona, and graph memories, enabling the system to preserve recent context, structured long-term experiences, stable user traits, and relation-aware connections within a unified framework. At inference time, AdaMem first resolves the target participant, then builds a question-conditioned retrieval route that combines semantic retrieval with relation-aware graph expansion only when needed, and finally produces the answer through a role-specialized pipeline for evidence synthesis and response generation. We evaluate AdaMem on the LoCoMo and PERSONAMEM benchmarks for long-horizon reasoning and user modeling. Experimental results show that AdaMem achieves state-of-the-art performance on both benchmarks. The code will be released upon acceptance.",
+      "citation_count": 19,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203717294"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.301
+    }
+  ]
+}

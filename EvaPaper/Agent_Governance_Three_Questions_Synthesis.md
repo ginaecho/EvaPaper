@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 08, 2026** — Scout Update: 27 papers](#december-08-2026-scout-update)
 - [**December 07, 2026** — Scout Update: 29 papers](#december-07-2026-scout-update)
 - [**December 06, 2026** — Scout Update: 28 papers](#december-06-2026-scout-update)
 - [**December 05, 2026** — Scout Update: 30 papers](#december-05-2026-scout-update)
@@ -71,6 +72,54 @@
 
 
 ---
+
+
+---
+
+## December 08, 2026 Scout Update
+
+New papers discovered: **27** across governance layers.
+
+### Layer 0 (Spec-Level) (2 papers)
+
+- **AttnCompress: Dynamic Attention-Guided Trajectory Compression for Software Engineering Agents** (2026) — [DOI](https://doi.org/10.1145/3832149)
+- **Vibe Coding: An experiment with test-driven development** (2026) — [DOI](https://doi.org/10.1007/s10664-026-10950-z)
+
+### Layer 1 (Runtime-Level) (7 papers)
+
+- **SudoBench: A Contextual Authorization Benchmark for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.35886)
+- **A Hierarchical Statistical Framework for Evaluating Agent Reliability** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.19614)
+- **Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.09113)
+- **Deep Research: A Survey of Autonomous Research Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.12752)
+- **The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents** (2026) — [DOI](https://doi.org/10.2139/ssrn.7186738)
+- **Enterprise Agentic AI Lifecycle Governance: A Control-Driven Framework from Design to Decommissioning** (2026) — [DOI](https://doi.org/10.63282/3050-9262.ijaidsml-v7i2p103)
+- **BRIDGE: Selective Boundary Repair with Dependency Graph Evidence in Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.17805)
+
+### Layer 2 (Behavioral-Level) (17 papers)
+
+- **MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.01700)
+- **Security Risks and Governance Framework for Intelligent Agents in Transportation** (2026) — [DOI](https://doi.org/10.2991/978-94-6239-830-6_19)
+- **DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.34852)
+- **Stance Entropy and Judge Evaluation in Multi-Agent Debates** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.39096)
+- **SWE-Recreation: Benchmarking Coding Agents for Software Recreation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.26311)
+- **Intelligent Orchestration for Automated Attack Surface Management: A Comprehensive Survey of AI Agents, Adaptive Security Assessment, and Vulnerability Discovery** (2026) — [DOI](https://doi.org/10.55041/ijcope.v2i11.118)
+- **AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.25582)
+- **Agent A/B: Automated and Scalable A/B Testing on Live Websites with Interactive LLM Agents** (2026) — [DOI](https://doi.org/10.1145/3772363.3799039)
+- **Monte Carlo Tree Search for Table-to-Multimodal Report Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.04071)
+- **DocArena: Turning Raw Documents into Controllable Training Environments for Document Search Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.26122)
+- **AgentJudgeBench: A Multi-Difficulty Benchmark for Evaluating LLM Judges on Agentic Tool-Calling** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.659)
+- **Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and Synthesis for SLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.24107)
+- **RepoProbe: Benchmarking Architecture-Aware Repository Comprehension with Checklists** (2026) — [DOI](https://doi.org/10.1145/3832783.3837452)
+- **ClassEval-Pro: A Cross-Domain Benchmark for Class-Level Code Generation** (2026) — [DOI](https://doi.org/10.1145/3805760.3814925)
+- **CyberChainBench: Can AI Agents Secure Smart Contracts Against Real-World On-Chain Vulnerabilities?** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1343)
+- **Self-Consistency Improves Chain of Thought Reasoning in Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2203.11171)
+- **Retrieved But Not Reliable: A Survey on Attacks, and Defenses in Retrieval-Augmented Generation** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1269)
+
+### Layer unassigned (1 papers)
+
+- **The Oracle’s Gambit: A Game-Theoretic Framework for Responsible AI Release** (2026) — [DOI](https://doi.org/10.1007/978-3-032-40367-4_22)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 07, 2026 Scout Update
 

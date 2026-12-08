@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 08, 2026** — 29 newly surfaced papers](#december-08-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 07, 2026** — 27 newly surfaced papers](#december-07-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 05, 2026** — 29 newly surfaced papers](#december-05-2026-scout-addendum-29-newly-surfaced-papers)
@@ -13,6 +14,95 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 08, 2026 scout addendum: 29 newly surfaced papers
+
+1. **A Review of Schema Representation and Compression Techniques in Large Language Models** (2026) — [DOI](https://doi.org/10.70267/cai.v3n6.261276)
+   - 0 citations | Level unassigned
+
+2. **In-Model Context Compression with Agentic Soft Tokens for Long-Horizon LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.41291)
+   - 0 citations | Level unassigned
+
+3. **RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.39925)
+   - 0 citations | Level unassigned
+
+4. **Agent Memory as Recommendation: Recommender-System Design for Long-Term Memory of LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.34673)
+   - 0 citations | Level unassigned
+
+5. **eLife Assessment: A complementary learning system for continual episodic memory in large language models** (2026) — [DOI](https://doi.org/10.7554/elife.112891.1.sa3)
+   - 0 citations | Level unassigned
+
+6. **Context Is Not State: A SymMem Framework for Governed Memory-State Dynamics in Long-Context Language Models** (2026) — [DOI](https://doi.org/10.5281/zenodo.24576947)
+   - 1 citations | Level unassigned
+
+7. **Query-Guided RoPE Modulation for Lost-in-the-Middle Mitigation in Long-Context LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.09554)
+   - 0 citations | Level unassigned
+
+8. **Benchmarking Long-Horizon Agent Context Compaction with CompactionBench** (2026) — [DOI](https://doi.org/10.20944/preprints202611.0780.v1)
+   - 1 citations | Level unassigned
+
+9. **The Silent Cost of Conversation History in LLM Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.20071)
+   - 0 citations | Level unassigned
+
+10. **Compression of Emotion in Language Model Representations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.08683)
+   - 0 citations | Level unassigned
+
+11. **Efficient Streaming Language Models with Attention Sinks** (2024) — [DOI](https://doi.org/10.48550/arxiv.2309.17453)
+   - 3123 citations | Level unassigned
+
+12. **Fix the Structural Bottleneck: Context Compression via Explicit Information Transmission** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.03784)
+   - 3 citations | Level unassigned
+
+13. **COMI: Coarse-to-fine Context Compression via Marginal Information Gain** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.01719)
+   - 15 citations | Level unassigned
+
+14. **SAM: State-Adaptive Memory for Long-Horizon Reasoning Agent** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.24468)
+   - 15 citations | Level unassigned
+
+15. **Compositional Steering of Large Language Models with Steering Tokens** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1435)
+   - 11 citations | Level unassigned
+
+16. **End-to-End Context Compression at Scale** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.09659)
+   - 10 citations | Level unassigned
+
+17. **When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.01619)
+   - 9 citations | Level unassigned
+
+18. **Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.18052)
+   - 8 citations | Level unassigned
+
+19. **Retain or Consolidate? Budget-Dependent Operator Selection for Language Agent Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.17545)
+   - 8 citations | Level unassigned
+
+20. **Hippocampo-neocortical interaction as compressive retrieval-augmented generation** (2026) — [DOI](https://doi.org/10.1038/s41467-026-74357-6)
+   - 8 citations | Level unassigned
+
+21. **VERA: Identifying and Leveraging Visual Evidence Retrieval Heads in Long-Context Understanding** (2026) — [DOI](https://doi.org/10.24963/ijcai.2026/81)
+   - 8 citations | Level unassigned
+
+22. **GoLongRL: Capability-Oriented Long Context Reinforcement Learning with Multitask Alignment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.19577)
+   - 8 citations | Level unassigned
+
+23. **MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.131)
+   - 169 citations | Level unassigned
+
+24. **Agent KB: Leveraging Cross-Domain Experience for Agentic Problem Solving** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.06229)
+   - 161 citations | Level unassigned
+
+25. **Prompt Compression for Large Language Models: A Survey** (2025) — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.368)
+   - 160 citations | Level unassigned
+
+26. **MagicPIG: LSH Sampling for Efficient LLM Generation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.16179)
+   - 159 citations | Level unassigned
+
+27. **CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.26779)
+   - 7 citations | Level unassigned
+
+28. **Mitigating Provenance-Role Collapse in Long-Term Agents via Typed Memory Representation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.25869)
+   - 7 citations | Level unassigned
+
+29. **TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.41216)
+   - 7 citations | Level unassigned
 
 ### December 07, 2026 scout addendum: 27 newly surfaced papers
 
