@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-09T00:17:22.222455",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 293,
+  "total_candidates_unique": 293,
+  "errors": [
+    "prompt compression large language models: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "prompt compression large language models: semantic scholar search failed: HTTPError: HTTP Error 429: ",
+    "context compression LLM: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "context compression LLM: semantic scholar search failed: HTTPError: HTTP Error 429: ",
+    "KV cache compression: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "long-term memory LLM agents: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "long-term memory LLM agents: semantic scholar search failed: HTTPError: HTTP Error 429: ",
+    "long-term memory LLM agents: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "episodic memory language models: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "episodic memory language models: semantic scholar search failed: HTTPError: HTTP Error 429: ",
+    "episodic memory language models: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "long-context benchmark evaluation: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "long-context benchmark evaluation: semantic scholar search failed: HTTPError: HTTP Error 429: ",
+    "long-context benchmark evaluation: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "conversation history summarization LLM: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "conversation history summarization LLM: semantic scholar search failed: HTTPError: HTTP Error 429: "
+  ],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "W7247804250",
+      "title": "Advanced Prompt Engineering Strategies for Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1002/9781394467686.ch4",
+      "abstract": "Large Language Models (LLMs) have become transformative technology, recently allowing breakthroughs in text generation, reasoning, and multimodal understanding. The efficiency of LLMs largely depends on prompt design and optimization, also called prompt engineering, even though they are not without capability. Overall, this chapter gives an in-depth discussion of modern prompt engineering techniques that are intended to increase LLM performance in a variety of applications. We start by looking at underlying architectures, training paradigms, and fine-tuning procedures, which affect prompt behavior. This is followed by a more detailed discussion of some of the available prompting techniques (that is, the basics and the advanced prompting techniques such as zero-shot, few-shot, chain-of-thought, modular, and dynamic prompting). Priori treatment on optimization techniques like prompt tuning, prefix tuning, and context compression to enhance efficiency and accuracy is given special consideration. The methodologies of evaluation are discussed, which incorporate the human and automated metrics and include benchmark datasets such as MMLU, BIG-bench, and HELM. Prompt engineering is applied in some areas interesting case studies are presented in healthcare, finance, education, and autonomous AI agents. Ethical concerns, such as bias reduction, security, and opposition to timely resistance, are evaluated as well. The chapter has ended with future research directions where more emphasis has been laid on the integration of prominent engineering with knowledge graphs, symbolic reasoning, and adaptive continual learning. Combining cutting-edge research and commercially viable frameworks, the chapter offers not only a theoretical perspective, but practical techniques that can guide a successful approach to using prompt engineering as a precision tool, which can optimize LLM behavior in real-world, complex situations on which researchers and practitioners may base their future work.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7157148718",
+      "title": "From Similarity to Structure: Training-free LLM Context Compression with Hybrid Graph Priors",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.23277",
+      "abstract": "Long-context large language models remain computationally expensive to run and often fail to reliably process very long inputs, which makes context compression an important component of many systems. Existing compression approaches typically rely on trained compressors, dense retrieval-style selection, or heuristic trimming, and they often struggle to jointly preserve task relevance, topic coverage, and cross-sentence coherence under a strict token budget. To address this, we propose a training-free and model-agnostic compression framework that selects a compact set of sentences guided by structural graph priors. Our method constructs a sparse hybrid sentence graph that combines mutual k-NN semantic edges with short-range sequential edges, extracts a topic skeleton via clustering, and ranks sentences using an interpretable score that integrates task relevance, cluster representativeness, bridge centrality, and a cycle coverage cue. A budgeted greedy selection with redundancy suppression then produces a readable compressed context in original order. Experimental results on four datasets show that our approach is competitive with strong extractive and abstractive baselines, demonstrating larger gains on long-document benchmarks.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.301
+    },
+    {
+      "paper_id": "arXiv:2612.11620v1",
+      "title": "What Learned KV-Cache Compensation Actually Repairs",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.11620v1",
+      "abstract": "Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value. Training-free compensations help little, and the learned ones we designed help only if all compressed layers are calibrated together against the full model's predictions; fitted layer by layer, they give no gain. We ask what such a calibration repairs. Our compensation, CalKV, corrects the discarded tokens' mean key and value with two small networks. Given another document's statistics instead of its own, it keeps 82-92% of its gain, and an adapter of the same size that sees no statistics matches it on both models we tested. What joint calibration repairs is therefore mostly a systematic shift that does not depend on the discarded content, which explains why a recurrent state that stores 65 times more does no better; the document's own statistics add a small, significant part, larger on Qwen3-8B than on Qwen3-0.6B and no larger on Qwen3-14B. The repair is cheap and applies broadly. On Qwen3-8B, without re-tuning, CalKV lowers the loss on tokens that depend on long context by 0.26 nats for RazorAttention at 25% of the cache, a gain that replicates on a fresh held-out set registered in advance and reaches 0.32 nats at 32K tokens, adds 1.2-1.8 points on RULER for RazorAttention and CAKE, improves KVzip, the strongest selector we tested, and carries over to Llama-3.1-8B and Llama-3.2-1B.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.10557v1",
+      "title": "Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.10557v1",
+      "abstract": "Long-term memory enables large language model (LLM) agents to retain user preferences and personalize assistance across interactions. However, a preference supported by historical dialogue may remain valid while requiring different treatment as the recipient, task, or goal changes. Preference retrieval therefore needs to account for both historical evidence and the conditions under which a preference should guide the current response. This study examines how explicitly representing these conditions can improve contextual preference selection. We introduce a framework for contextual preference applicability built around four dimensions: setting, topic, target, and goal. The framework connects historical context mapping, current-context identification, and preference-use planning through a shared representation. It specifies how preferences can be applied, restricted, omitted, or resolved through clarification, providing an explicit interface between memory retrieval and response generation. We evaluate contextual preference selection on 756 CUPID instances using an adapted protocol, comparing raw memory, evidence-based preference retrieval, scene-guided preference retrieval, and raw memory augmented with current-context identification. Scene-guided retrieval achieves the highest precision and F1 among the four configurations: 60.24% and 56.78%, respectively, improving over raw memory by 20.62 and 7.59 percentage points. It also achieves the lowest cross-context mismatch rate, 3.97%, in LLM-based diagnostics. Current-context identification alone improves preference inference, while scene-guided selection provides a stronger gain in precision and F1. These results demonstrate the value of scene-guided preference selection for contextually relevant retrieval. The accompanying reduction in recall identifies a central design trade-off between contextual selectivity and preference coverage.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.11103v1",
+      "title": "RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.11103v1",
+      "abstract": "Robot-use agents (RUAs) built on large language models solve diverse manipulation tasks without task-specific training, but remain too slow for practical deployment: a single episode often takes tens of minutes, with roughly 80% of total time spent in single-stream token decoding. Optimizing the agent harness alone cannot deliver deployable speed without dedicated low-latency serving. We therefore co-design both the accelerator and the agent harness around this memory-bandwidth bottleneck. On the chip side, we design RUAcc-3D, a realizable 3D-stacked accelerator placing DRAM directly above 128 cores (64 TB/s), paired with co-designed kernels that sustain over 96% of 3D DRAM bandwidth in decode and up to 67.8% whole-chip Tensor MFU in prefill; in architectural simulation, it decodes one stream at about 3,300 tokens per second across contexts up to 640K tokens and retains 85% of its decode speed at one third of its compute-clock frequency. Because decode still dominates on RUAcc-3D, we pair it with a general, stateless tool layer that computes geometry from public observations, refuses unsafe or unreachable actions before execution, and stabilizes low-level motion inside the executor. Evaluated on open-weight DeepSeek-V4.1-Flash, the tool layer raises RoboDojo leaderboard success rate from 11.1% to 29.4% while cutting decode tokens per success by 65%. Combined with RUAcc-3D, inference time per successful task drops on RoboDojo from about 160 minutes on the official API to about 8 minutes on RUAcc-3D and under 3 minutes with the tool layer (56.4x total speedup), and on LIBERO-Pro from about 11 minutes to under half a minute (22.2x total speedup).",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225294631",
+      "title": "Pipelining the Memory Hierarchy for Ultra-Long-Context Language Model Training",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3860945.3860946",
+      "abstract": "Long-context language models are attractive because they can read whole documents, code repositories, conversations, and scientific sequences. However, a long inference window is not the same as a model that was trained to use millions of tokens reliably. Direct long-context training is blocked by temporary memory spikes from activations, attention buffers, communication workspaces, and the final loss computation, even when model parameters and optimizer states are already sharded. Our proposed method, Fully Pipelined Distributed Transformer (FPDT), treats the long sequence problem as a memory-hierarchy scheduling problem. It chunks each sequence before distributed attention, stages inactive query/ key/value tensors in host memory and uses double buffers to overlap transfers with attention computation. FPDT democratizes long sequence training, making it accessible on mobile and commodity hardware, such as high-end local machines. In our evaluation, FPDT trains contexts up to 16x longer than prior sequence-parallel baselines on the same hardware. It reaches a 2M-token context for an 8B model on four A100-80GB GPUs, and a 4M-token context for 8B Llama 3 on eight A100-80GB GPUs while sustaining 55.7% Model FLOPs Utilization (MFU) [1].",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Parallel Computing and Optimization Techniques",
+        "Topic Modeling",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7242413898",
+      "title": "LIMA-QA: Mitigating lost-in-the-middle for robust biomedical question answering",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.eij.2026.101089",
+      "abstract": "Biomedical Question Answering (BQA) aims to extract or generate accurate answers from biomedical texts and constitutes a central research topic in information retrieval and natural language processing. As the most authoritative benchmark for BQA, BioASQ Task B requires systems to answer factoid , list , and yes/no questions based on multiple retrieved text snippets. However, concatenating multiple snippets often results in long-context inputs containing thousands of tokens, in which critical evidence is frequently located in the middle regions of individual snippets. This setting exacerbates the lost-in-the-middle (LITM) phenomenon in Large Language Models (LLMs), severely impairing their ability to capture salient evidence. Existing mitigation strategies mainly rely on parameter fine-tuning or modifications to attention mechanisms, which may introduce the risk of catastrophic forgetting. To address this limitation, we propose a novel parameter-free framework, termed the Lost-In-the-Middle Aware QA framework (LIMA-QA). The framework mitigates the LITM issue by restructuring multi-snippet inputs and adaptively managing the context via micro-batch inference, thereby maintaining high accessibility of salient evidence during the reasoning process. LIMA-QA is applicable to all three exact-answer question types in BioASQ. Extensive experiments on the BioASQ 7b, 8b, 11b, and 12b datasets demonstrate strong performance on yes/no questions and competitive results on factoid and list questions. In addition, qualitative case studies reveal how batch-level reasoning and structured aggregation contribute to more stable and interpretable decision-making in evidence-distributed, long-context scenarios, providing further insight into the effectiveness of the proposed framework.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Biomedical Text Mining and Ontologies",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.09833v1",
+      "title": "CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.09833v1",
+      "abstract": "Achieving cross-domain generalization without sacrificing real-time efficiency remains a formidable challenge in vision-language tracking (VLT). The core bottleneck lies in reconciling open-world semantic understanding with high-frequency visual localization. To overcome this, we present CatchAnything, an asynchronous framework coupling continuous local tracking with sparse, memory-guided MLLM grounding. Such asynchronous collaboration introduces two challenges: maintaining instance continuity and temporal continuity. To address instance continuity, a Hierarchical Memory Bank preserves diverse long-term appearances and reliable short-term observations. Our Context-Aware Memory Encoder (CAME) utilizes memory identity information to compress historical evidence into only 48 memory tokens. To maintain temporal continuity, an asynchronous catch-up mechanism utilizes the instant memory within the memory bank to propagate delayed predictions to the current frame. Extensive evaluations across seven benchmarks demonstrate that CatchAnything establishes a state-of-the-art trade-off between tracking accuracy and real-time efficiency, alongside robust zero-shot generalization.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CV"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7223655346",
+      "title": "Why LLMs Refuse to Summarize More in Long Contexts?",
+      "year": 2026,
+      "url": "https://doi.org/10.21203/rs.3.rs-11639533/v1",
+      "abstract": "Long-horizon agents routinely exceed their context windows. A common form of context compaction that reduces a long interaction history to a smaller representation is to summarize the history and continue from the summary. This summarization loses information, and this loss is a common source of agent failures: forgotten details are rediscovered at extra cost or silently dropped. The natural repair is to ask for a longer summary, so we investigate whether that option actually works. Does summary length grow with input length? Across eleven models spanning coder, general-purpose, and reasoning families, summary length grows far more slowly than the input, so at 100k tokens, less than one percent of the input survives on both long documents and real agent trajectories. Furthermore, prompt-level directives do not close this gap: explicit length directives raise output only modestly, and the summary length plateaus far below the requested amount, however the request is phrased. To test whether training data can move this ceiling, we lightly fine-tune two models on summaries that differ only in length. The resulting output length shifts dramatically in either direction, tracking the finetuning summary length, even under a prompt that never mentions length. Consequently, this paper shows that summary length grows strongly sublinearly with input size, is only weakly responsive to length directives in the prompt, and is strongly responsive to fine-tuning, suggesting that training data, rather than the prompt, is the effective lever.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7247812058",
+      "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.08622",
+      "abstract": "Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token importance. Through controlled experiments, we identify two failure modes that violate this assumption. First, attention scores are strongly biased toward tokens favored by position or local structure. Second, tokens in the same phrase are not treated equally, which causes phrase fragmentation. Further analysis reveals substantial query-agnostic attention variation associated with position and intrinsic token properties. Based on these observations, we propose \\textbf{D}ebiased \\textbf{A}ttention-based \\textbf{P}rompt \\textbf{C}ompression (\\textbf{DAPC}), a training-free framework that addresses both failure modes. The first component, Contrast-based Attention Debiasing (CAD), constructs a task-agnostic negative query to suppress shared background attention and emphasize task-relevant signal. The second component, Anchor2Span (A2S), treats high-scoring tokens as approximate phrase boundaries and expands them into candidate spans, lifting the extraction granularity from individual tokens to coherent phrases. Together, CAD and A2S mitigate attention bias and the associated phrase fragmentation. Experiments on LongBench, InfiniteBench, and DenseNeedle demonstrate consistent improvements over attention-based compression. Further analyses and ablations validate our bias diagnosis and both design choices. Our code and appendix are available at https://github.com/xiaoloongmeng/DAPC",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7223001506",
+      "title": "MemT-1.0: Towards Memory-Native Evolution",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.26825",
+      "abstract": "Memory-native evolution requires making memory an intrinsic capability of foundation models, enabling them to continuously accumulate and utilize information. To this end, we introduce MemT-1.0, a new architecture of memory foundation models that internalize memory as part of model computation. Building on Metis, MemT-1.0 employs Gated DeltaNet-2 with a stable token-level memory update mechanism within each turn. We further introduce Mixture-of-Storage to scale native memory capacity. Following a deliberate backbone preparation, we develop a two-stage training pipeline consisting of continued pre-training and post-training, supported by 34B tokens of training data and efficient training and inference infrastructure. We release a model family comprising MemT-1.0-Nano, MemT-1.0-Flash, and MemT-1.0-Pro, and conduct a comprehensive evaluation of memory and general capabilities. The results show that they outperform the parametric memory baselines on average and remain competitive with retrieval-augmented methods, while largely preserving general capabilities. At a history length of 128K tokens, MemT-1.0-Nano achieves approximately $1.86\\times$ end-to-end inference speedup and a $66\\times$ reduction in persistent storage relative to full context KV cache. By internalizing retrieved procedural experience, MemT-1.0 improves task success on agentic tasks, providing a practical step toward memory-native evolution.",
+      "citation_count": 7,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7213595079"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.903
+    },
+    {
+      "paper_id": "W7221019415",
+      "title": "ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.07792",
+      "abstract": "Large language model agents are increasingly deployed to perform complex tasks in real-world environments. However, the knowledge required for correct behavior in these environments is often implicit, undisclosed, and subject to change over time. Recent continual-learning harnesses seek to address this challenge by enabling agents to improve from serving experience. Yet the effectiveness and limitations of these methods are not yet well characterized. Existing benchmarks provide only partial coverage: some explicitly provide the target knowledge, others assume a static environment, and those that support continual adaptation remain limited in scale and knowledge diversity. To enable systematic evaluation, we formalize an evolving-environment streaming dataset (EESD), in which agents must infer, apply, and revise latent environment knowledge from interaction and outcome feedback as hidden policies evolve, and introduce ServeLearnBench, spanning retail support, banking, and sales-pitch generation with 53 environment windows and 7,718 tasks. We evaluate five learning harnesses (RAG, Mem0, SkillOpt, Continual Harness, and Prime) across six models (GPT-5.6 Terra, Opus 5, Kimi K3, GLM-5.3, DeepSeek V4.1 Flash, and GLM-5.3 Flash), covering 28 model-harness pairs and 252 learning runs. Our evaluation reveals three main findings: a substantial gap remains between task capability and learning from experience; continual adaptation is costly and can degrade already-correct behavior; and insufficient exploration emerges as a key bottleneck to effective adaptation. Overall, ServeLearnBench provides a controlled testbed for diagnosing these limitations and tracking progress toward agents that continually and reliably improve through serving experience.",
+      "citation_count": 7,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7213595079"
+      ],
+      "topics": [
+        "Domain Adaptation and Few-Shot Learning",
+        "Data Stream Mining Techniques",
+        "Topic Modeling"
+      ],
+      "score": 5.903
+    },
+    {
+      "paper_id": "W7220365872",
+      "title": "The Surprising Effectiveness of Shared Memory in Looped Transformers",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.02383",
+      "abstract": "Looped Transformers apply the same layers several times per token, adding compute to improve quality without more parameters. Each recursion, however, writes its own key-value cache, so memory still grows with compute. Inference-time techniques can shrink this cache at a cost in quality. We pretrain looped language models to share memory: only the first recursion writes a cache, and later recursions read it while keeping a short window of their own. Surprisingly, we find that sharing memory does not cost quality and instead improves it. At 150M-1B parameters, our Looped Prediction Transformer (LPT) and its hybrid variant set a new quality-memory frontier for looped models: with five recursions, the hybrid lowers validation perplexity on FineWeb-Edu by 1.12-1.82 relative to a same-size standard Transformer while using 76-79% less context memory. Through an extensive analysis, we investigate why memory sharing helps. Shared and local memory develop different representations, and later recursions attend mostly to the shared memory, which also acts as a gradient highway to the first recursion.",
+      "citation_count": 7,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7213595079"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.903
+    },
+    {
+      "paper_id": "W7135185364",
+      "title": "LongFlow: Efficient KV Cache Compression for Reasoning Models",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.emnlp-main.112",
+      "abstract": "Recent reasoning models such as OpenAI-o1 and DeepSeek-R1 have shown strong performance on complex tasks including mathematical reasoning and code generation. However, this performance gain comes with substantially longer output sequences, leading to significantly increased deployment costs. In particular, long outputs require large KV caches, resulting in high memory consumption and severe bandwidth pressure during attention computation. Most existing KV cache optimization methods are designed for long-input, short output scenarios and are ineffective for the long-output setting of reasoning models. Moreover, importance estimation in prior work is computationally expensive and becomes prohibitive when continuous re-evaluation is required during long generation. To address these challenges, we propose LongFlow, a KV cache compression method with an efficient importance estimation metric derived from an intermediate result of attention computation using only the current query. This design introduces negligible computational overhead and requires no auxiliary storage. We further develop a custom kernel that fuses FlashAttention, importance estimation, and token eviction into a single optimized operator, improving system-level efficiency. Experiments show that LongFlow achieves up to an 11.8x throughput improvement with 80% KV cache compression with minimal impact on model accuracy.",
+      "citation_count": 7,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415110306"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.903
+    },
+    {
+      "paper_id": "W4378505261",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2305.16291",
+      "abstract": "We introduce Voyager, the first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores the world, acquires diverse skills, and makes novel discoveries without human intervention. Voyager consists of three key components: 1) an automatic curriculum that maximizes exploration, 2) an ever-growing skill library of executable code for storing and retrieving complex behaviors, and 3) a new iterative prompting mechanism that incorporates environment feedback, execution errors, and self-verification for program improvement. Voyager interacts with GPT-4 via blackbox queries, which bypasses the need for model parameter fine-tuning. The skills developed by Voyager are temporally extended, interpretable, and compositional, which compounds the agent's abilities rapidly and alleviates catastrophic forgetting. Empirically, Voyager shows strong in-context lifelong learning capability and exhibits exceptional proficiency in playing Minecraft. It obtains 3.3x more unique items, travels 2.3x longer distances, and unlocks key tech tree milestones up to 15.3x faster than prior SOTA. Voyager is able to utilize the learned skill library in a new Minecraft world to solve novel tasks from scratch, while other techniques struggle to generalize. We open-source our full codebase and prompts at https://voyager.minedojo.org/.",
+      "citation_count": 4536,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7166825829"
+      ],
+      "topics": [
+        "Reinforcement Learning in Robotics",
+        "Artificial Intelligence in Games",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 5.857
+    },
+    {
+      "paper_id": "W7214156449",
+      "title": "DeltaS: Reading the Gated Linear Attention State for KV Cache Eviction in Streaming Video",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.27470",
+      "abstract": "Recent video-language models increasingly adopt hybrid architectures that interleave linear and full attention layers for efficient long-context processing. While the recurrent state of linear attention remains fixed in size, the KV cache of full attention continues to grow with the video stream, making eviction necessary under a bounded memory budget. The key challenge in streaming is that eviction must occur before the question arrives, so what to retain has to be decided without the question. Existing eviction methods derive token scores from the KV cache itself, using position, attention, or key-value representations, and attention-based scores further require proxy queries or extra computation. Hybrid backbones offer another source of signal. In gated-delta linear attention, the recurrent state is updated by the residual between each input and what can already be retrieved from the state, so its change over a chunk of frames reflects how much new information the chunk brings. We propose DeltaS, a query-agnostic, training-free method that retains video chunks inducing larger normalized state change, or state drift. In a controlled comparison with the budget and retention policy held fixed, state drift outperforms position-, attention-, and key-value-based signals. With a signal costing only 1.9% of the forward pass, DeltaS surpasses the strongest query-agnostic bounded-memory baseline by 2.1 points on average across six long-video benchmarks and by 5.6 points on the longest benchmark. These results suggest that the two memories of hybrid architectures can work cooperatively. Code is available at https://github.com/MaumAI-Company/DeltaS.",
+      "citation_count": 6,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414804970"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Visual Attention and Saliency Detection",
+        "Topic Modeling"
+      ],
+      "score": 5.845
+    },
+    {
+      "paper_id": "W7161157900",
+      "title": "Many-Shot CoT-ICL: Making In-Context Learning Truly Learn",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.13511",
+      "abstract": "While many-shot ICL achieves remarkable performance, prior studies of its scaling behavior have mainly focused on non-reasoning tasks. In this work, we study many-shot ICL on reasoning tasks, with a particular focus on many-shot chain-of-thought in-context learning (CoT-ICL). Analyzing across non-reasoning and reasoning tasks and across non-reasoning and reasoning-oriented LLMs, we identify several distinctive properties of many-shot CoT-ICL. We further interpret these findings by viewing many-shot CoT-ICL as in-context test-time learning rather than scaled pattern matching, and suggest two principles: (i) demonstrations should be easy for the target model to understand, and (ii) they should be ordered to support a smooth conceptual progression. Guided by the principle, we propose Curvilinear Demonstration Selection (CDS), a simple ordering method that yields up to a 5.42 percentage-point gain on a math task with 64 demonstrations. Overall, our results reframe the long context window from a retrieval buffer into a structured curriculum for in-context test-time learning.",
+      "citation_count": 6,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412944508"
+      ],
+      "topics": [
+        "Domain Adaptation and Few-Shot Learning",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.845
+    },
+    {
+      "paper_id": "W7160945705",
+      "title": "When Does Value-Aware KV Eviction Help? A Fixed-Contract Diagnostic for Non-Monotone Cache Compression",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.08234",
+      "abstract": "Long-context LLM inference is bottlenecked by the memory and bandwidth cost of reading large KV caches during decoding. KV compression reduces this cost by keeping only part of the cache, but task accuracy alone does not identify why a selector succeeds or fails. A selector can fail at three steps: it may miss the evidence future decoding needs, give high scores to tokens that do not affect the output, or break related evidence when fitting scores into a small cache. We introduce a fixed-contract diagnostic that holds the selector's setup fixed and changes one decision slot at a time. For value ranking, the probe combines a block's attention mass with the estimated output change from removing it. On LongBench across three models and two budgets, the probe is positive on 72.6% of positive-margin cells and 32.4% of nonpositive-margin cells. NeedleBench M-RT at 32k and a RULER 8k check probe support closure under branched retrieval, and a 264-cell sign evaluation separates support recovery and output-value ranking from leverage effects near the boundary. The resulting order is to recover decode-side evidence, rank its output value, and preserve coupled evidence during projection.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414804970"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W4387800173",
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2310.11511",
+      "abstract": "Despite their remarkable capabilities, large language models (LLMs) often produce responses containing factual inaccuracies due to their sole reliance on the parametric knowledge they encapsulate. Retrieval-Augmented Generation (RAG), an ad hoc approach that augments LMs with retrieval of relevant knowledge, decreases such issues. However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can lead to unhelpful response generation. We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (Self-RAG) that enhances an LM's quality and factuality through retrieval and self-reflection. Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens. Generating reflection tokens makes the LM controllable during the inference phase, enabling it to tailor its behavior to diverse task requirements. Experiments show that Self-RAG (7B and 13B parameters) significantly outperforms state-of-the-art LLMs and retrieval-augmented models on a diverse set of tasks. Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+      "citation_count": 3682,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7166825829"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.766
+    },
+    {
+      "paper_id": "W4401203431",
+      "title": "ThinK: Thinner Key Cache by Query-Driven Pruning",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2407.21018",
+      "abstract": "Large Language Models (LLMs) have revolutionized the field of natural language processing, achieving unprecedented performance across a variety of applications. However, their increased computational and memory demands present significant challenges, especially when handling long sequences. This paper focuses on the long-context scenario, addressing the inefficiencies in KV cache memory consumption during inference. Unlike existing approaches that optimize the memory based on the sequence length, we identify substantial redundancy in the channel dimension of the KV cache, as indicated by an uneven magnitude distribution and a low-rank structure in the attention weights. In response, we propose ThinK, a novel query-dependent KV cache pruning method designed to minimize attention weight loss while selectively pruning the least significant channels. Our approach not only maintains or enhances model accuracy but also achieves a reduction in KV cache memory costs by over 20% compared with vanilla KV cache eviction and quantization methods. For instance, ThinK integrated with KIVI can achieve a 2.8x reduction in peak memory usage while maintaining nearly the same quality, enabling up to a 5x increase in batch size when using a single GPU. Extensive evaluations on the LLaMA and Mistral models across various long-sequence datasets verified the efficiency of ThinK, establishing a new baseline algorithm for efficient LLM deployment without compromising performance. Our code has been made available at https://github.com/SalesforceAIResearch/ThinK.",
+      "citation_count": 103,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4414804970"
+      ],
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.717
+    },
+    {
+      "paper_id": "W7221171401",
+      "title": "RaReCache: Bridging the Gap in Cross-Model KV Cache Reuse via Rank disagreement-based Selective Recomputation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.11358",
+      "abstract": "Cross-model KV-cache reuse remains a key challenge in modern LLM serving. Coding agents and multi-model systems increasingly route a shared context across models: a user may switch models mid-session, or a cascade may escalate a difficult query. Because KV caches contain model-specific representations, each switch typically forces the receiving model to prefill the entire context from scratch. Recent work shows that closed-form linear maps can translate KV caches between models in the same family, but transfer accuracy degrades as the model-size gap widens. In this paper, we establish that these transfer failures are concentrated in a small subset of information-dense tokens. To bridge this gap, we introduce RaReCache, a framework that enables a large target model to decode accurately from a cache prefilled by a much smaller source via selective recomputation. RaReCache identifies these critical positions using a novel rank disagreement metric, scoring each token by the energy of its mapped KV in output directions weakly supported by the calibration data. Across two model families and five benchmarks, on a 23x parameter gap (Qwen3-0.6B to 14B) recomputing just 30% of positions retains 95-99% of the target accuracy, whereas on a 8.8x gap (Llama3-8B to 70B), recomputing 40% retains 96.5% of the target accuracy. RaReCache largely removes sensitivity to source-model size, and achieves up to a 3.04x prefill speedup. For online serving, it handles 1.8x the request throughput of target prefill on a single GPU, and at the target's saturation load, reduces median and 99th-percentile time-to-first-token (TTFT) by 5.0x and 6.4x respectively, with a 30% recompute budget. RaReCache establishes an efficient serving paradigm where small models prefill on behalf of massive targets, enabling large models to recompute only critical tokens, drastically reducing prefill latency.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7213595079"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7138798841",
+      "title": "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/aaai.v40i25.39187",
+      "abstract": "Large language models performing chain-of-thought (CoT) reasoning generate extensive intermediate sequences that consume substantial memory through key-value (KV) cache storage. Unlike conventional text generation, reasoning sequences exhibit unique characteristics, including repetitive logic patterns and low information density, making existing KV cache compression methods suboptimal. We propose DesireKV, a novel compression framework that first constructs a two-dimensional coordinate system based on attention-derived importance and outlier-based quantization sensitivity. It then applies a dedicated protection mechanism for tokens critical to the reasoning process itself. Our approach makes differentiated compression decisions: retaining important and sensitive tokens, quantizing important but insensitive tokens, and evicting unimportant tokens. Through comprehensive evaluation on reasoning benchmarks, we demonstrate that DesireKV achieves up to 2.93× throughput improvement while maintaining nearly 99% of original reasoning accuracy.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415110306"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7164145279",
+      "title": "Prompt Governance? On Governing Technologies Governed by Natural Language",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805689.3806763",
+      "abstract": "Generative artificial intelligence (GenAI) is increasingly operated by natural language instructions (prompts). Across the pipeline, stakeholders designate various forms of natural language instructions, e.g., end-user guidelines, developer specifications, or system prompts, as prompt governance instruments. These textual artifacts are intended to shape model behaviour by specifying constraints, priorities, and compliance rules. Policymakers and regulators have thus begun to treat system-level instructions (system prompts) as accessible prompt-based GenAI intervention points, assuming they function (directly or indirectly) as behavioural controls. Yet whether these instructions operate reliably, consistently, and predictably enough across contexts and adversarial settings to support such governance frameworks remains under-explored. Towards this, we systematically evaluate (i) how researchers discuss and treat system-level instructions in the existing literature, focusing on large language models (LLMs) as they isolate language effects, (ii) how policymakers position system-level instructions as governance objects, incorporating analysis of two recent policy frameworks (Executive Order 14319 ‘Preventing Woke AI in the Federal Government’ (US), and the General-Purpose AI Code of Practice (EU)), and (iii) whether misalignments between these perspectives warrant closer inspection regarding the viability of governing AI through natural language. We identify a fragmented literature advancing varying and contradictory claims about what goals system-level instructions can achieve, which we distil into a typology of claims. Further, we show how divergent claims complicate policy approaches that treat system-level instructions as stable, interpretable control mechanisms. We argue that given such misalignments, careful consideration must be given to prompt governance approaches. Our findings have broad implications, extending from the immediate LLM policy context to the use of natural language as a control mechanism in technical systems more generally.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414804970"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Digitalization, Law, and Regulation",
+        "Explainable Artificial Intelligence (XAI)"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7166850384",
+      "title": "HqeKV: Towards Hybrid Quantization and Eviction for KV Cache in Long-Context LLM Inference",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.201",
+      "abstract": "The autoregressive inference in large language models requires repeated computation across transformer layers. While caching intermediate key-value (KV) pairs eliminates redundancy, it introduces severe memory overhead, particularly in long-context settings. Most existing cache compression methods operate solely on either quantization or eviction, based on importance estimation of cached data. However, they are limited by coarse compression choices and inaccurate importance assessment, leading to suboptimal inference quality. To address this, we propose HqeKV, a hybrid compression framework built on both quantization and eviction, offering finer-grained compression options that adapt smoothly to the varying importance of cached KV pairs. An integrated optimizer automatically selects the best compression action for each cached element, maximizing quality while insulating end-users from tedious low-level tuning details. We further design a joint K–V importance metric to provide more accurate importance assessment results so that the optimizer can make smarter decisions. Additionally, HqeKV supports flexible conversion policies across multiple quantization precision levels, to further reduce quality degradation. Extensive experiments show that HqeKV improves output quality under the same memory constraints, outperforming state-of-the-art alternatives. Code is available at https://github.com/skywclouds/HqeKV.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7167257601"
+      ],
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W4415318376",
+      "title": "When Thoughts Meet Facts: Reusable Reasoning for Long-Context LMs",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.81",
+      "abstract": "Recent Long-Context Language Models (LCLMs) can process hundreds of thousands of tokens in a single prompt, enabling new opportunities for knowledge-intensive multi-hop reasoning by integrating large sets of retrieved documents or, in some cases, directly all necessary information. However, simply feeding more documents into the context window fails to capture how evidence should be connected. We address this gap with thought templates, reusable reasoning patterns derived from prior problem solving that structure how evidence is combined and guide multi-hop inference alongside factual documents. To keep these templates effective, we propose an update strategy that iteratively refines templates derived from training data through natural-language feedback. Across diverse benchmarks and LCLM families, our approach delivers consistent gains over strong baselines in both retrieval-based and retrieval-free settings. Furthermore, we show that optimized templates can be distilled into relatively smaller open-source models, demonstrating its broad applicability. We refer to our framework as Thought Template Augmented LCLMs (ToTAL).",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412944508"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7127903874",
+      "title": "CoPE: Clipped RoPE as A Scalable Free Lunch for Long Context LLMs",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.05258",
+      "abstract": "Rotary Positional Embedding (RoPE) is a key component of context scaling in Large Language Models (LLMs). While various methods have been proposed to adapt RoPE to longer contexts, their guiding principles generally fall into two categories: (1) out-of-distribution (OOD) mitigation, which scales RoPE frequencies to accommodate unseen positions, and (2) Semantic Modeling, which posits that the attention scores computed with RoPE should always prioritize semantically similar tokens. In this work, we unify these seemingly distinct objectives through a minimalist intervention, namely CoPE: soft clipping lowfrequency components of RoPE. CoPE not only eliminates OOD outliers and refines semantic signals, but also prevents spectral leakage caused by hard clipping. Extensive experiments demonstrate that simply applying our soft clipping strategy to RoPE yields significant performance gains that scale up to 256k context length, validating our theoretical analysis and establishing CoPE as a new state-of-the-art for length generalization. Our code, data, and models are available at https://github.com/hrlics/CoPE.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7225634265"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W4417012919",
+      "title": "Monet: Reasoning in Latent Visual Space Beyond Images and Language",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2511.21395",
+      "abstract": "\"Thinking with images\" has emerged as an effective paradigm for advancing visual reasoning, extending beyond text-only chains of thought by injecting visual evidence into intermediate reasoning steps. However, existing methods fall short of human-like abstract visual thinking, as their flexibility is fundamentally limited by external tools. In this work, we introduce Monet, a training framework that enables multimodal large language models (MLLMs) to reason directly within the latent visual space by generating continuous embeddings that function as intermediate visual thoughts. We identify two core challenges in training MLLMs for latent visual reasoning: high computational cost in latent-vision alignment and insufficient supervision over latent embeddings, and address them with a three-stage distillation-based supervised fine-tuning (SFT) pipeline. We further reveal a limitation of applying GRPO to latent reasoning: it primarily enhances text-based reasoning rather than latent reasoning. To overcome this, we propose VLPO (Visual-latent Policy Optimization), a reinforcement learning method that explicitly incorporates latent embeddings into policy gradient updates. To support SFT, we construct Monet-SFT-125K, a high-quality text-image interleaved CoT dataset containing 125K real-world, chart, OCR, and geometry CoTs. Our model, Monet-7B, shows consistent gains across real-world perception and reasoning benchmarks and exhibits strong out-of-distribution generalization on challenging abstract visual reasoning tasks. We also empirically analyze the role of each training component and discuss our early unsuccessful attempts, providing insights for future developments in visual latent reasoning. Our model, data, and code are available at https://github.com/NOVAglow646/Monet.",
+      "citation_count": 92,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4404347231"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Topic Modeling"
+      ],
+      "score": 5.668
+    },
+    {
+      "paper_id": "W4405434119",
+      "title": "SCBench: A KV Cache-Centric Analysis of Long-Context Methods",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2412.10319",
+      "abstract": "Long-context LLMs have enabled numerous downstream applications but also introduced significant challenges related to computational and memory efficiency. To address these challenges, optimizations for long-context inference have been developed, centered around the KV cache. However, existing benchmarks often evaluate in single-request, neglecting the full lifecycle of the KV cache in real-world use. This oversight is particularly critical, as KV cache reuse has become widely adopted in LLMs inference frameworks, such as vLLM and SGLang, as well as by LLM providers, including OpenAI, Microsoft, Google, and Anthropic. To address this gap, we introduce SCBench(SharedContextBench), a comprehensive benchmark for evaluating long-context methods from a KV cachecentric perspective: 1) KV cache generation, 2) KV cache compression, 3) KV cache retrieval, 4) KV cache loading. Specifically, SCBench uses test examples with shared context, ranging 12 tasks with two shared context modes, covering four categories of long-context capabilities: string retrieval, semantic retrieval, global information, and multi-task. With it, we provide an extensive KV cache-centric analysis of eight categories long-context solutions, including Gated Linear RNNs, Mamba-Attention hybrids, and efficient methods such as sparse attention, KV cache dropping, quantization, retrieval, loading, and prompt compression. The evaluation is conducted on 8 long-context LLMs. Our findings show that sub-O(n) memory methods suffer in multi-turn scenarios, while sparse encoding with O(n) memory and sub-O(n^2) pre-filling computation perform robustly. Dynamic sparsity yields more expressive KV caches than static patterns, and layer-level sparsity in hybrid architectures reduces memory usage with strong performance. Additionally, we identify attention distribution shift issues in long-generation scenarios. https://aka.ms/SCBench.",
+      "citation_count": 89,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4403885223"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.654
+    },
+    {
+      "paper_id": "W4393157213",
+      "title": "MedAlign: A Clinician-Generated Dataset for Instruction Following with Electronic Medical Records",
+      "year": 2024,
+      "url": "https://doi.org/10.1609/aaai.v38i20.30205",
+      "abstract": "The ability of large language models (LLMs) to follow natural language instructions with human-level fluency suggests many opportunities in healthcare to reduce administrative burden and improve quality of care. However, evaluating LLMs on realistic text generation tasks for healthcare remains challenging. Existing question answering datasets for electronic health record (EHR) data fail to capture the complexity of information needs and documentation burdens experienced by clinicians. To address these challenges, we introduce MedAlign, a benchmark dataset of 983 natural language instructions for EHR data. MedAlign is curated by 15 clinicians (7 specialities), includes clinician-written reference responses for 303 instructions, and provides 276 longitudinal EHRs for grounding instruction-response pairs. We used MedAlign to evaluate 6 general domain LLMs, having clinicians rank the accuracy and quality of each LLM response. We found high error rates, ranging from 35% (GPT-4) to 68% (MPT-7B-Instruct), and 8.3% drop in accuracy moving from 32k to 2k context lengths for GPT-4. Finally, we report correlations between clinician rankings and automated natural language generation metrics as a way to rank LLMs without human review. MedAlign is provided under a research data use agreement to enable LLM evaluations on tasks aligned with clinician needs and preferences.",
+      "citation_count": 176,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7204100443",
+        "related:W7204100443"
+      ],
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Machine Learning in Healthcare",
+        "Topic Modeling"
+      ],
+      "score": 5.648
+    },
+    {
+      "paper_id": "W4406604156",
+      "title": "ComplexFuncBench: Exploring Multi-Step and Constrained Function Calling under Long-Context Scenario",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2501.10132",
+      "abstract": "Enhancing large language models (LLMs) with real-time APIs can help generate more accurate and up-to-date responses. However, evaluating the function calling abilities of LLMs in real-world scenarios remains under-explored due to the complexity of data collection and evaluation. In this work, we introduce ComplexFuncBench, a benchmark for complex function calling across five real-world scenarios. Compared to existing benchmarks, ComplexFuncBench encompasses multi-step and constrained function calling, which requires long-parameter filing, parameter value reasoning, and 128k long context. Additionally, we propose an automatic framework, ComplexEval, for quantitatively evaluating complex function calling tasks. Through comprehensive experiments, we demonstrate the deficiencies of state-of-the-art LLMs in function calling and suggest future directions for optimizing these capabilities. The data and code are available at \\url{https://github.com/THUDM/ComplexFuncBench}.",
+      "citation_count": 84,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4417092559"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.629
+    }
+  ]
+}

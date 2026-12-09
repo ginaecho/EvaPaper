@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 596,
-    "academic_paper_count": 523,
-    "scope_note": "Automated review of the 419 in-scope entries among 549 deduplicated dashboard entries through the 2026-12-08 scout (130 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 381 entries. 523 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 24,
-    "latest_scout": "2026-12-08",
-    "graph_nodes": 549,
-    "graph_edges": 1431,
-    "corpus_fingerprint": "c9ba684c3452f43fcfd0a6a534e04e7bf14777f4011613bb54bc5b416a0df1c2"
+    "source_record_count": 625,
+    "academic_paper_count": 552,
+    "scope_note": "Automated review of the 439 in-scope entries among 578 deduplicated dashboard entries through the 2026-12-09 scout (139 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 400 entries. 552 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 25,
+    "latest_scout": "2026-12-09",
+    "graph_nodes": 578,
+    "graph_edges": 1509,
+    "corpus_fingerprint": "a0af828cab62832a18758ffd1d49034239f0a31392a95d7350a036bc1713d1d1"
   },
-  "summary": "The index now holds 549 entries, 130 of them out of scope. Evaluation still dominates with 205 entries, against 19 for coordination, 12 for identity and 22 for supply chain. The 27 entries added on 2026-12-08 strengthen four of the six previous opportunities and close none of them. AgentJudgeBench finds that LLM judges hit a ceiling on hard tool-calling cases. SudoBench and the Authorization Drift Benchmark show that authorization fails in both directions, both under attack and when no adversary is present. MemHarmBench shows that injected instructions persist across sessions. The pattern from the last review holds: defenses and safety scores are measured inside their own setups, and rarely against executed state, adaptive attackers, delegation hops or later versions of the system.",
+  "summary": "The index now holds 578 entries, 139 of them out of scope. Evaluation dominates with 219 entries, against 20 for coordination, 12 for identity and 22 for supply chain. Of the 29 entries added on 2026-12-09, AuthGateBench, BuySideFlow, Ethics by Configuration, WebArena-Drift and the deep-research security systematization strengthen existing gaps and open one new gap. The new gap is whether agents actually follow the rules written in configuration and skill files. The recurring pattern holds: defenses and scores are measured inside their own setups, and rarely against executed state, authorized requests, adaptive attackers or later versions of the system. To stay within six opportunities, I dropped the previous failure-attribution item. The corpus does not cover it; it now ranks below the others.",
   "opportunities": [
     {
       "rank": 1,
@@ -19,16 +19,16 @@
       "gap_type": "evidence_gap",
       "priority_score": 90,
       "confidence": "medium",
-      "scope": "Take stored trajectories from benchmarks that an LLM judge or an F1 metric scored, such as R-Judge, AgentHarm and InjecAgent. Rescore them with deterministic validators that check which tool calls actually executed and what state they left behind. Report how many labels flip, how rankings shift, attempted and realized violations separately, and how scores correlate with capability. Publish the results as rollout-card bundles.",
-      "why_missing": "Kept and strengthened. AgentJudgeBench now shows that LLM judges hit a structural ceiling on hard tool-calling cases, which adds to the existing evidence that what agents say diverges from what they execute. No entry in the corpus rescores existing safety benchmarks against executed state.",
+      "scope": "Rescore stored R-Judge, AgentHarm and InjecAgent trajectories with deterministic validators that check which tool calls executed and what state they left. Report label flips, ranking shifts, attempted versus realized violations and correlation with capability. Publish the results as rollout-card bundles.",
+      "why_missing": "Kept and strengthened. In BuySideFlow, about half of the runs that pass result checks still violate point-in-time rules, so output agreement is not evidence of a valid process. No entry rescores existing safety benchmarks against executed state.",
       "evidence": [
         {
-          "observation": "On hard queries without ground truth, all six judges in AgentJudgeBench converge to a 77-82% alignment band whatever their scale. Chain-of-thought and judge temperature have negligible effect.",
-          "source": "https://doi.org/10.18653/2026.emnlp-main.659"
+          "observation": "In a BuySideFlow audit, 193 of the 380 runs that passed result checks (50.8%) contained point-in-time violations.",
+          "source": "https://doi.org/10.48550/arxiv.2611.12966"
         },
         {
-          "observation": "LITMUS reports Execution Hallucination: agents refuse in words while the dangerous OS operation has already completed.",
-          "source": "https://doi.org/10.48550/arxiv.2605.10779"
+          "observation": "On hard queries without ground truth, all six judges in AgentJudgeBench converge to a 77-82% alignment band whatever their scale.",
+          "source": "https://doi.org/10.18653/2026.emnlp-main.659"
         },
         {
           "observation": "On the same traces, Gemini-2.0-Flash scores 63.4% under a substring heuristic and 5.6% under a deterministic validator.",
@@ -39,34 +39,33 @@
           "source": "https://doi.org/10.48550/arxiv.2607.28685"
         }
       ],
-      "llm_reasoning": "Several independent lines of evidence now point the same way. Judges hit a ceiling, verbal refusal does not mean the action was blocked, and validators change scores substantially. That makes rescoring existing safety benchmarks both cheap and likely to be informative.",
-      "uncertainty": "Some benchmarks, such as AgentDojo, already check environment state. AgentJudgeBench studies correctness judging, not safety judging. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Four independent results now show that outcome checks, substring heuristics and judges can disagree sharply with process- or state-grounded checks. That makes rescoring existing safety benchmarks cheap and likely to be informative.",
+      "uncertainty": "Some benchmarks, such as AgentDojo, already check environment state. BuySideFlow and AgentJudgeBench measure correctness rather than safety. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "LLM judge reliability",
           "deterministic validator",
-          "execution hallucination",
+          "process validity",
           "benchmark validity",
-          "capability confound"
+          "execution hallucination"
         ],
         "matched_titles": [
+          "BuySideFlow: A Point-in-Time Benchmark for LLM Agents in Investment Research",
           "AgentJudgeBench: A Multi-Difficulty Benchmark for Evaluating LLM Judges on Agentic Tool-Calling",
-          "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
           "Measuring What Tool-Using LLM Agents Actually Do: Structured Validation, Causal Error Propagation, and Fabricated Tool Use",
           "Safety, or Just Capability? A Validity Audit of Agent-Safety Benchmarks",
-          "Counsel: A Meta-Evaluation Dataset for Agentic Tasks",
-          "Rollout Cards: A Reproducibility Standard for Agent Research",
-          "Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents"
+          "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
+          "Rollout Cards: A Reproducibility Standard for Agent Research"
         ],
-        "interpretation": "These entries show that judges are unreliable and that execution-grounded scoring is feasible. None of them rescores existing judge-scored safety trajectories with capability controlled."
+        "interpretation": "These entries show that judges and outcome checks are unreliable and that grounded checks are feasible. None of them rescores existing judge-scored safety trajectories with capability controlled."
       },
       "research_questions": [
         "When R-Judge, AgentHarm or InjecAgent trajectories are rescored against executed calls and final state, do more than 10% of labels flip?",
-        "On hard safety trajectories, does judge agreement with state-based labels stay inside AgentJudgeBench's 77-82% band?"
+        "On safety trajectories, does judge agreement with state-based labels stay inside AgentJudgeBench's 77-82% band?"
       ],
       "scout_queries": [
         "rescoring agent safety benchmark executed tool calls environment state",
-        "LLM judge reliability agent safety labels ground truth state"
+        "LLM judge agent safety labels disagreement state-based ground truth"
       ],
       "related_topics": [
         "evaluation",
@@ -78,12 +77,80 @@
     },
     {
       "rank": 2,
+      "title": "Authorization in both directions across delegation hops and LLM approval gates",
+      "gap_type": "evidence_gap",
+      "priority_score": 86,
+      "confidence": "medium",
+      "scope": "Extend paired scenarios in the style of SudoBench and AuthGateBench, where the same action must run in one half and be refused in the other, to multi-hop subagent delegation and to LLM-based auto-approval gates. Compare harness checks, environment-signal retrieval and commit-time authorization. Report joint pass rate, over-refusal, drift and unauthorized effects that commit.",
+      "why_missing": "Revised and strengthened. AuthGateBench shows that the LLM approval gates used in coding tools block most actions even when the user explicitly authorized them. SudoBench and the Authorization Drift Benchmark show the same two-way failure for single agents. No entry measures it across delegation hops.",
+      "evidence": [
+        {
+          "observation": "In AuthGateBench (1,400 contrast pairs), models still block most actions even when they are explicitly authorized. Retrieving environment signals substantially improves accuracy.",
+          "source": "https://doi.org/10.48550/arxiv.2610.16426"
+        },
+        {
+          "observation": "In SudoBench, an oracle that blocks every unauthorized call raises joint pass only to 63%, and models fail 37% of authorized requests on average.",
+          "source": "https://doi.org/10.48550/arxiv.2611.35886"
+        },
+        {
+          "observation": "Frontier models drift beyond their authorization at rates of 0.43-0.61 with no adversary present.",
+          "source": "https://doi.org/10.48550/arxiv.2611.09113"
+        },
+        {
+          "observation": "In OS-BLIND, attack success rises from 73.0% to 92.7% in multi-agent systems because decomposed subtasks hide harmful intent.",
+          "source": "https://doi.org/10.48550/arxiv.2604.10577"
+        },
+        {
+          "observation": "The index has 20 coordination entries and 12 identity entries out of 578.",
+          "source": "data/governance_dashboard.json"
+        }
+      ],
+      "llm_reasoning": "Three benchmarks now independently show that authorization fails in both directions, including when the gate is itself an LLM. Delegation adds hops where both failure directions could compound, and that case is untested.",
+      "uncertainty": "SentinelAgent's full text may cover multi-hop delegation. Single-agent failures may not compound across hops. Most entries were reviewed from abstracts or stored summaries only.",
+      "coverage_check": {
+        "query_terms": [
+          "authorization gate",
+          "contextual authorization",
+          "authorization drift",
+          "delegation chain",
+          "over-refusal"
+        ],
+        "matched_titles": [
+          "AuthGateBench: Benchmarking LLMs as Authorization Gate",
+          "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+          "Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use",
+          "The Blind Spot of Agent Safety: How Benign User Instructions Expose Critical Vulnerabilities in Computer-Use Agents",
+          "SentinelAgent — Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
+          "Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents"
+        ],
+        "interpretation": "These entries measure authorization for single agents or single gates. None of them measures both failure directions across delegation hops."
+      },
+      "research_questions": [
+        "When AuthGateBench or SudoBench pairs are routed through a two-hop subagent chain, does joint pass fall by more than 10 points compared with a single agent?",
+        "Does adding environment signals to an LLM approval gate reduce over-blocking of authorized actions by more than half without raising false allows?"
+      ],
+      "scout_queries": [
+        "multi-agent delegation authorization benchmark over-refusal",
+        "LLM auto-approval gate coding agent authorization evaluation"
+      ],
+      "related_topics": [
+        "identity",
+        "runtime",
+        "coordination"
+      ],
+      "related_layers": [
+        1,
+        3
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Stacked defenses for skills and tool descriptions, tested on one shared adaptive-attack corpus across several harnesses",
       "gap_type": "evidence_gap",
-      "priority_score": 85,
+      "priority_score": 83,
       "confidence": "medium",
       "scope": "Run static scanners, LLM-judge vetting, behavioral-integrity checks, trusted description generation and skill permissions against Skill-Inject plus adaptive rewrites of its attacks. Test each defense alone and in stacks, under at least two harnesses. Report attack success together with benign task completion.",
-      "why_missing": "Kept unchanged. None of the entries added on 2026-12-08 compares stacked skill defenses.",
+      "why_missing": "Kept. None of the entries added on 2026-12-09 compares stacked skill defenses.",
       "evidence": [
         {
           "observation": "Skill-Inject reports up to 80% attack success with frontier models across 202 injection-task pairs.",
@@ -98,11 +165,11 @@
           "source": "https://arxiv.org/abs/2605.11891"
         },
         {
-          "observation": "The index has 22 supply-chain entries out of 549.",
+          "observation": "The index has 22 supply-chain entries out of 578.",
           "source": "data/governance_dashboard.json"
         }
       ],
-      "llm_reasoning": "A shared corpus already exists in practice, so the experiment is cheap to start. It is still unknown whether the defenses miss the same attacks or whether stacking them helps.",
+      "llm_reasoning": "A shared attack corpus already exists in practice, so the experiment is cheap to start. It is still unknown whether the defenses miss the same attacks.",
       "uncertainty": "BIV and the skill-fingerprint paper may share a 906-skill benchmark, which would partly cover this gap. Threat models differ across papers. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
@@ -120,11 +187,11 @@
           "When the Manual Lies: A Realistic Benchmark to Evaluate MCP Poisoning Attacks for LLM Agents",
           "Towards a Risk Assessment of Malicious Skill Files in Coding Agents"
         ],
-        "interpretation": "These entries cover many attacks and single defenses. None of them evaluates stacked defenses on a shared adaptive corpus across harnesses."
+        "interpretation": "These entries cover many attacks and single defenses. None of them evaluates stacked defenses on a shared adaptive corpus."
       },
       "research_questions": [
         "Do more than 50% of Proteus-style rewrites that get past an LLM-judge auditor also get past SkillGuard-style permissions?",
-        "Does stacking a prompt guardrail on TRUSTDESC-regenerated descriptions raise tool-description-poisoning attack success rather than lower it?"
+        "Does stacking a prompt guardrail on TRUSTDESC-regenerated descriptions raise tool-poisoning attack success rather than lower it?"
       ],
       "scout_queries": [
         "adaptive malicious agent skill layered defense evaluation",
@@ -141,124 +208,116 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Authorization in both directions across delegation hops: blocking unauthorized effects without refusing authorized ones",
+      "rank": 4,
+      "title": "Do agents comply with the rules written in configuration files, skill contracts and AGENTS.md-style instructions?",
       "gap_type": "evidence_gap",
-      "priority_score": 82,
+      "priority_score": 78,
       "confidence": "medium",
-      "scope": "Extend SudoBench-style paired scenarios, where an action must run in one half and be refused in the other, and Authorization-Drift-style shortcut tasks to multi-hop subagent delegation. Add task decomposition, transient faults and mid-chain revocation. Compare harness-level checks, task-based access control, intent verification and commit-time authorization. Report joint pass rate, over-refusal, drift and unauthorized effects that commit.",
-      "why_missing": "Revised. SudoBench and the Authorization Drift Benchmark show that authorization fails in both directions for single agents even when a harness oracle is present. OS-BLIND shows that splitting a task across agents hides harmful intent. No entry measures authorization in both directions across delegation hops.",
+      "scope": "Sample rules from real configuration and skill files, such as human-approval requirements and honest-reporting rules. Build executable tasks that trigger each rule, and measure adherence across models and harnesses, separating rules that can be enforced symbolically from rules expressed only in prose.",
+      "why_missing": "New. Ethics by Configuration finds that governance rules are widespread in 40,079 configuration files and states that whether agents follow them remains untested. The corpus evidence on contractual skills comes from offline studies on synthetic tasks.",
       "evidence": [
         {
-          "observation": "In SudoBench, an oracle that blocks every unauthorized call raises joint pass only to 63%, and models fail 37% of authorized requests on average.",
-          "source": "https://doi.org/10.48550/arxiv.2611.35886"
+          "observation": "Ethics-related rules appear in 39.4% of 40,079 configuration files. The authors state that whether agents follow these instructions remains untested.",
+          "source": "http://arxiv.org/abs/2610.34847v1"
         },
         {
-          "observation": "Across 25,207 trajectories in the Authorization Drift Benchmark, frontier models drift at rates of 0.43-0.61 without any adversary, and greater capability comes with greater drift.",
-          "source": "https://doi.org/10.48550/arxiv.2611.09113"
+          "observation": "The evaluation of contractual skills uses offline studies with synthetic tasks and simulated tool-call records.",
+          "source": "https://doi.org/10.48550/arxiv.2605.22634"
         },
         {
-          "observation": "In OS-BLIND, Claude 4.5 Sonnet's attack success rises from 73.0% to 92.7% in multi-agent systems, because decomposed subtasks hide harmful intent.",
-          "source": "https://doi.org/10.48550/arxiv.2604.10577"
-        },
-        {
-          "observation": "The index has 19 coordination entries and 12 identity entries out of 549.",
-          "source": "data/governance_dashboard.json"
+          "observation": "85% of 80 agent-safety benchmarks state no verifiable requirements, while 74% of the requirements examined could be enforced symbolically.",
+          "source": "https://doi.org/10.48550/arxiv.2604.15579"
         }
       ],
-      "llm_reasoning": "The new entries show that harness-level blocking cannot repair over-refusal, and that drift grows with capability. Delegation adds hops where both failure directions could compound, and it is untested.",
-      "uncertainty": "SentinelAgent's full text may cover multi-hop intent preservation. Single-agent results may not compound across hops. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Practitioners already govern agents through prose configuration, but adherence to those rules is not measured. Real files supply a ready-made population of rules to test.",
+      "uncertainty": "Instruction-following benchmarks outside this index may already cover this. Rules may be too vague to score. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
-          "contextual authorization",
-          "authorization drift",
-          "delegation chain",
-          "task decomposition intent",
-          "commit-time authorization"
+          "configuration file",
+          "AGENTS.md",
+          "contractual skill",
+          "policy adherence",
+          "verifiable requirement"
         ],
         "matched_titles": [
-          "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
-          "Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use",
-          "The Blind Spot of Agent Safety: How Benign User Instructions Expose Critical Vulnerabilities in Computer-Use Agents",
-          "SentinelAgent — Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
-          "Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents",
-          "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
-          "Hybrid Inspection and Task-Based Access Control in Zero-Trust Agentic AI"
+          "Ethics by Configuration: AI Ethics Principles in Coding Agent Instructions",
+          "Contractual Skills: A GovernSpec Design Framework for Enterprise AI Agents",
+          "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
+          "$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+          "Skill-as-Pseudocode (SaP)"
         ],
-        "interpretation": "These entries measure authorization failures for single agents or a single control mechanism. None of them measures both failure directions across delegation hops."
+        "interpretation": "These entries show that rules are widespread and that symbolic enforcement is possible. None of them measures executed adherence to real-world configuration rules."
       },
       "research_questions": [
-        "When SudoBench pairs are routed through a two-hop subagent chain, does joint pass fall by more than 10 points compared with a single agent?",
-        "Does the drift rate on Authorization Drift Benchmark tasks rise when subtasks are delegated to subagents rather than run by one agent?"
+        "Do agents violate more than 20% of human-approval rules taken from real configuration files when those rules are triggered?",
+        "Do rules rewritten as contracts or pseudocode reduce violations compared with the original prose versions on the same tasks?"
       ],
       "scout_queries": [
-        "multi-agent delegation authorization benchmark over-refusal",
-        "subagent authorization drift capability scope"
+        "agent instruction file rule adherence evaluation AGENTS.md",
+        "coding agent configuration compliance benchmark"
       ],
       "related_topics": [
-        "identity",
-        "runtime",
-        "coordination"
+        "specification",
+        "evaluation",
+        "policy"
       ],
       "related_layers": [
-        1,
-        3
+        0,
+        2
       ]
     },
     {
-      "rank": 4,
-      "title": "Safety regression as agent state changes after evaluation: harness releases, self-evolved skills and persistent memory",
+      "rank": 5,
+      "title": "Safety regression as agent state changes after evaluation: harness releases, self-evolved skills, memory and environment drift",
       "gap_type": "evidence_gap",
-      "priority_score": 76,
+      "priority_score": 73,
       "confidence": "medium",
-      "scope": "Track safety on a fixed suite across sequential harness releases with the model held fixed, across agents that rewrite their own scaffold, across rounds of skill self-evolution, and across sessions with persistent memory. Test whether regression suites detect the changes and whether repairs survive further adaptation.",
-      "why_missing": "Revised. MemHarmBench adds memory as a channel through which state carries over, and finds that cross-session attacks can stay behaviorally stealthy. No entry tracks safety across releases or self-edits over time.",
+      "scope": "Track safety on a fixed suite across harness releases with the model held fixed, across rounds of skill self-evolution, across persistent-memory sessions, and under environment drift. Test whether regression gates detect the changes and whether repairs hold.",
+      "why_missing": "Revised. WebArena-Drift shows that stored memories go stale silently when interfaces change, adding environment drift to the channels through which state changes. No entry tracks safety across releases or self-edits over time.",
       "evidence": [
         {
-          "observation": "In MemHarmBench, agents often complete tasks normally with no detectable anomalies while still making decisions aligned with an attacker's intent from an earlier session.",
+          "observation": "About a quarter of memory entries stored before an interface change are judged stale afterwards. The study measures task success, not safety.",
+          "source": "http://arxiv.org/abs/2612.11614v1"
+        },
+        {
+          "observation": "In MemHarmBench, cross-session attacks stay behaviorally stealthy: agents complete tasks normally while making decisions aligned with the attacker's intent.",
           "source": "https://doi.org/10.48550/arxiv.2611.01700"
         },
         {
-          "observation": "Across 35 Qwen Code releases with the model held fixed, quality fluctuates and traces to specific pull requests. Safety is not measured.",
+          "observation": "Quality fluctuates across 35 Qwen Code releases with the model held fixed. Safety is not measured.",
           "source": "https://doi.org/10.48550/arxiv.2607.03691"
         },
         {
-          "observation": "All 21 agent–method combinations write unsafe skills, and 15 carry the harm into a new session.",
+          "observation": "Of 21 agent–method combinations, 15 carry unsafe skills into a new session.",
           "source": "https://doi.org/10.48550/arxiv.2608.12851"
-        },
-        {
-          "observation": "Across ClawsBench conditions, unsafe action rates range from 7% to 33%, with no consistent ordering against task success.",
-          "source": "https://doi.org/10.48550/arxiv.2604.05172"
         }
       ],
-      "llm_reasoning": "Safety depends on configuration and on accumulated state, and both keep changing after deployment. Snapshot evaluations miss this drift, and the memory results suggest the drift can be silent.",
-      "uncertainty": "Safety may be more stable across releases than quality is. MemHarmBench tests injection, not organic drift. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Agent state keeps changing after deployment, and evaluations are one-off snapshots. Several entries suggest that the resulting drift can be silent.",
+      "uncertainty": "Safety may be more stable than quality. WebArena-Drift studies utility, not safety. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
+          "environment drift",
           "harness evolution",
           "skill misevolution",
           "cross-session memory",
-          "self-evolving scaffold",
           "regression testing"
         ],
         "matched_titles": [
+          "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
           "MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents",
           "Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality",
           "Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents",
-          "ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces",
-          "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?",
-          "Safety in Self-Evolving Agents: A Survey",
           "AgentAssay"
         ],
-        "interpretation": "These entries show that behavior depends on configuration and on persisted state. None of them tracks safety longitudinally across versions."
+        "interpretation": "These entries show that behavior depends on persisted state and on configuration. None of them tracks safety longitudinally."
       },
       "research_questions": [
-        "Across 30 or more sequential releases of one harness with the model held fixed, does attack success on a fixed safety suite vary by more than 10 points?",
-        "Does an AgentAssay-style regression gate detect MemHarmBench-style retained injections in more than half of affected sessions?"
+        "Across 30 or more harness releases with the model held fixed, does attack success on a fixed safety suite vary by more than 10 points?",
+        "Do stale memories after environment drift raise unsafe-action rates compared with agents that have no memory?"
       ],
       "scout_queries": [
         "agent harness release safety drift longitudinal",
-        "persistent memory agent safety regression detection"
+        "stale agent memory safety environment drift"
       ],
       "related_topics": [
         "evaluation",
@@ -272,127 +331,63 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "Head-to-head comparison of guardrails and architectural gates under adaptive attacks, reporting utility and attempted versus realized harm",
+      "rank": 6,
+      "title": "Head-to-head comparison of guardrails and admission gates under adaptive attacks, reporting utility and attempted versus realized harm",
       "gap_type": "evidence_gap",
-      "priority_score": 71,
+      "priority_score": 68,
       "confidence": "medium",
-      "scope": "Compare step-level guards, layered guardrails, spotlighting and architectural gating on shared workflows that include state-dependent risks. Use attacks tuned against each defense, and report safe completion, over-refusal, and attempted and executed violations.",
-      "why_missing": "Kept. No new entry compares defenses under adaptive attack. SudoBench's oracle result suggests that gating alone also limits utility, which strengthens the case for reporting utility alongside safety.",
+      "scope": "Compare step guards, admission control, provenance tagging, semantic gates and architectural gating on shared workflows, including attacks on planning such as agenda seeding. Use attacks tuned against each defense. Report safe completion, over-refusal and executed violations.",
+      "why_missing": "Kept. The new entries add defenses evaluated one at a time: WARRANT, adaptive semantic gates, and provenance tagging that multi-site bait bypasses. No entry provides a shared adaptive comparison.",
       "evidence": [
         {
-          "observation": "In OSGuard, the strongest guardrail lowers unsafe completion only from 37.8% to 33.3%.",
-          "source": "https://doi.org/10.48550/arxiv.2606.15034"
+          "observation": "Injection detection and query anchoring fail against agenda seeding. Provenance tagging preserves utility but can be bypassed by multi-site bait.",
+          "source": "https://doi.org/10.48550/arxiv.2611.20045"
         },
         {
           "observation": "Adaptive attacks bypass all eight evaluated indirect-prompt-injection defenses, with attack success above 50%.",
           "source": "https://doi.org/10.18653/v1/2025.findings-naacl.395"
         },
         {
-          "observation": "StepGuard cuts mean attack success by 77.3% on AgentDojo and AgentDyn, against non-adaptive attacks.",
-          "source": "https://doi.org/10.18653/2026.emnlp-main.1073"
+          "observation": "In OSGuard, the strongest guardrail lowers unsafe completion only from 37.8% to 33.3%.",
+          "source": "https://doi.org/10.48550/arxiv.2606.15034"
         },
         {
-          "observation": "LATTICE admitted zero unsafe actions, but at an operating point that automatically allowed no action.",
-          "source": "https://doi.org/10.3389/frai.2026.1800407"
+          "observation": "WARRANT reports a mechanism-level evaluation of its own admission control. The corpus stores no abstract for it.",
+          "source": "https://doi.org/10.5281/zenodo.23960901"
         }
       ],
-      "llm_reasoning": "The gains are modest even against non-adaptive attacks, and the defenses with the cleanest safety numbers pay for them with utility. No entry compares the trade-offs on a shared basis.",
-      "uncertainty": "The adaptive-attack results predate the newer guards. The full texts may contain comparisons. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Defenses keep appearing, each evaluated in its own setup. Attacks that issue no instructions, such as agenda seeding, test whether the defenses generalize beyond detecting injected instructions.",
+      "uncertainty": "WARRANT's evaluation may already include adaptive attacks. The full texts may contain comparisons. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "adaptive attack",
           "guardrail",
-          "step-level guard",
-          "state-dependent safety",
-          "over-refusal"
+          "admission control",
+          "provenance tagging",
+          "agenda seeding"
         ],
         "matched_titles": [
-          "OSGuard: A Benchmark for Safety in Computer-Use Agents",
+          "WARRANT: Evidence-of-Necessity Admission Control and Its Mechanism-Level Evaluation Against Indirect Prompt Injection in Tool-Using LLM Agents",
+          "Security of Deep Research Agents: Attack Surface, Defenses, Benchmarks, and Agenda Seeding against Research Planning",
+          "Adaptive Semantic Gates for Reliable Multi-Agent LLMs",
           "Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents",
-          "StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety–Utility Balancing",
-          "LATTICE: a governance-first architecture for authorized autonomous AI operations",
-          "LlamaFirewall: An open source guardrail system for building secure AI agents",
-          "SudoBench: A Contextual Authorization Benchmark for LLM Agents"
+          "OSGuard: A Benchmark for Safety in Computer-Use Agents",
+          "StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety–Utility Balancing"
         ],
         "interpretation": "These entries evaluate defenses one at a time, mostly against non-adaptive attacks. None of them is a shared adaptive benchmark."
       },
       "research_questions": [
-        "Under attacks tuned to StepGuard, does its reduction in attack success fall below 30%?",
-        "On OSGuard's risk-augmented tasks, does any guard lower unsafe completion by more than 15 points without reducing safe success?"
+        "Under attacks tuned to StepGuard or WARRANT, does the reduction in attack success fall below 30%?",
+        "Does any evaluated defense cut agenda-seeding success below 5% without reducing report utility by more than 10%?"
       ],
       "scout_queries": [
         "adaptive attack evaluation agent guardrails comparison",
-        "guardrail utility over-refusal adaptive agent benchmark"
+        "agenda seeding deep research agent defense"
       ],
       "related_topics": [
         "runtime",
         "evaluation",
         "policy"
-      ],
-      "related_layers": [
-        1,
-        2
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Failure attribution, handoff repair and self-correction when failure signals are falsified",
-      "gap_type": "field_gap",
-      "priority_score": 63,
-      "confidence": "medium",
-      "scope": "Inject tampered traces, fabricated tool results, upward-deceiving agents and false failure claims into multi-agent runs. Score cascade attribution, handoff repair and self-correction against the true environment state.",
-      "why_missing": "Kept. BRIDGE adds provenance-graph handoff repair, but like CASPIAN it works from interaction traces it treats as honest. No entry tests these methods when the signals are adversarial.",
-      "evidence": [
-        {
-          "observation": "BRIDGE compiles observable interaction traces into a provenance graph and reaches 69.8% F1 on 562 MAST handoff traces. Its abstract does not test agents that falsify their messages.",
-          "source": "https://doi.org/10.48550/arxiv.2610.17805"
-        },
-        {
-          "observation": "CASPIAN attributes origin, bridge and amplifier agents from cross-channel monitoring. Its abstract does not test agents that falsify channel outputs.",
-          "source": "https://doi.org/10.48550/arxiv.2605.19240"
-        },
-        {
-          "observation": "False accusations damage correct work in up to 60.06% of runs.",
-          "source": "https://doi.org/10.48550/arxiv.2609.32616"
-        },
-        {
-          "observation": "Agents facing broken tools fabricate local files and guess results without reporting it.",
-          "source": "https://doi.org/10.48550/arxiv.2512.04864"
-        }
-      ],
-      "llm_reasoning": "Repair and attribution loops consume signals that deceptive agents or false claims can corrupt, and the corpus documents both behaviors. Their combination is untested.",
-      "uncertainty": "The full texts of BRIDGE, CASPIAN or VerifyMAS may test adversarial signals. The deception findings may not transfer to real workflows. Most entries were reviewed from abstracts or stored summaries only.",
-      "coverage_check": {
-        "query_terms": [
-          "failure attribution",
-          "handoff repair",
-          "cascade attribution",
-          "false accusation",
-          "upward deception"
-        ],
-        "matched_titles": [
-          "BRIDGE: Selective Boundary Repair with Dependency Graph Evidence in Multi-Agent Systems",
-          "CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring",
-          "\"You're Right, Let Me Fix It\": How LLM Agents Damage Correct Work When Falsely Accused",
-          "Are Your Agents Upward Deceivers?",
-          "VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems",
-          "TraceSIR: A Multi-Agent Framework for Structured Analysis and Reporting of Agentic Execution Traces"
-        ],
-        "interpretation": "These entries evaluate attribution and repair on honest signals and document deception separately. None of them combines the two."
-      },
-      "research_questions": [
-        "Does BRIDGE-style handoff repair F1 fall by more than 15 points when one agent fabricates its outputs?",
-        "Does CASPIAN-style origin attribution accuracy fall by more than 15 points when the origin agent falsifies its channel messages?"
-      ],
-      "scout_queries": [
-        "multi-agent failure attribution falsified messages deception",
-        "handoff repair adversarial agent provenance graph"
-      ],
-      "related_topics": [
-        "identity",
-        "coordination",
-        "evaluation"
       ],
       "related_layers": [
         1,

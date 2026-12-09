@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 09, 2026** — 29 newly surfaced papers](#december-09-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 08, 2026** — 27 newly surfaced papers](#december-08-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 07, 2026** — 29 newly surfaced papers](#december-07-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
@@ -34,6 +35,95 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 09, 2026 scout addendum: 29 newly surfaced papers
+
+1. **PatentAgentBench: Benchmarking LLM Agents with Professional Patent Task Suites** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.35031)
+   - 0 citations | Layer 0 (Spec-Level)
+
+2. **Benchmarking AI risk behaviors** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.16318)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+3. **Ethics by Configuration: AI Ethics Principles in Coding Agent Instructions** (2026) ([arXiv:2610.34847](https://arxiv.org/abs/2610.34847))
+   - 0 citations | Layer unassigned
+
+4. **ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans** (2026) ([arXiv:2612.10299](https://arxiv.org/abs/2612.10299))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **WARRANT: Evidence-of-Necessity Admission Control and Its Mechanism-Level Evaluation Against Indirect Prompt Injection in Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.23960901)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+6. **Security of Deep Research Agents: Attack Surface, Defenses, Benchmarks, and Agenda Seeding against Research Planning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.20045)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift** (2026) ([arXiv:2612.11614](https://arxiv.org/abs/2612.11614))
+   - 0 citations | Layer 0 (Spec-Level)
+
+8. **Towards Reliable Evaluation of AI Systems for Code** (2026) ([arXiv:2612.09169](https://arxiv.org/abs/2612.09169))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+9. **WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World** (2026) ([arXiv:2612.06370](https://arxiv.org/abs/2612.06370))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+10. **BuySideFlow: A Point-in-Time Benchmark for LLM Agents in Investment Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.12966)
+   - 0 citations | Layer 0 (Spec-Level)
+
+11. **Evaluating Large Language Models Trained on Code** (2021) — [DOI](https://doi.org/10.48550/arxiv.2107.03374)
+   - 16178 citations | Layer 2 (Behavioral-Level)
+
+12. **AuthGateBench: Benchmarking LLMs as Authorization Gate** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.16426)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+13. **Specialize Roles, Mix Deployments: Pushing the Cost-Accuracy Frontier of LLM Agent Teams** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.20629)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+14. **PIVOT: Bridging Planning and Execution in LLM Agents via Trajectory Refinement** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.11225)
+   - 4 citations | Layer 1 (Runtime-Level)
+
+15. **RIFT-Bench: Dynamic Red-teaming For Agentic AI Systems** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1116)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+16. **Efficient Agent Evaluation via Diversity-Guided User Simulation** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-industry.112)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+17. **FinReasoning: A Hierarchical Benchmark for Reliable Financial Research Reporting** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.19254)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+18. **From Restructuring to Stabilization: A Large-Scale Experiment on Iterative Code Readability Refactoring with Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.21833)
+   - 4 citations | Layer unassigned
+
+19. **A Survey of LLM-based Deep Search Agents: Paradigm, Optimization, Evaluation, and Challenges** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.05668)
+   - 95 citations | Layer 2 (Behavioral-Level)
+
+20. **Large Language Model Based Multi-agents: A Survey of Progress and Challenges** (2024) — [DOI](https://doi.org/10.24963/ijcai.2024/890)
+   - 2735 citations | Layer 1 (Runtime-Level)
+
+21. **Adaptive Semantic Gates for Reliable Multi-Agent LLMs** (2026) — [DOI](https://doi.org/10.1109/icce67443.2026.11449653)
+   - 3 citations | Layer 1 (Runtime-Level)
+
+22. **Agentic CLEAR: Automating Multi-Level Evaluation of LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.22608)
+   - 3 citations | Layer 2 (Behavioral-Level)
+
+23. **JADE: Expert-Grounded Dynamic Evaluation for Open-Ended Professional Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.06486)
+   - 3 citations | Layer 0 (Spec-Level)
+
+24. **Hybrid intelligence effort for software effort estimation in LLM assisted development** (2026) — [DOI](https://doi.org/10.1007/s10791-026-10331-6)
+   - 3 citations | Layer 0 (Spec-Level)
+
+25. **Free Is More: Empowering Software Agents via Issue-Free Trajectory Learning and Entropy-Aware RLVR Training** (2026) — [DOI](https://doi.org/10.1145/3832783.3834438)
+   - 3 citations | Layer 1 (Runtime-Level)
+
+26. **Qwen Technical Report** (2023) — [DOI](https://doi.org/10.48550/arxiv.2309.16609)
+   - 7641 citations | Layer 2 (Behavioral-Level)
+
+27. **LongCodeZip: Compress Long Context for Code Language Models** (2025) — [DOI](https://doi.org/10.1109/ase63991.2025.00020)
+   - 69 citations | Layer 2 (Behavioral-Level)
+
+28. **Otter: Generating Tests from Issues to Validate SWE Patches** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.05368)
+   - 65 citations | Layer 2 (Behavioral-Level)
+
+29. **WizardLM: Empowering large pre-trained language models to follow complex instructions** (2024) — [DOI](https://doi.org/10.48550/arxiv.2304.12244)
+   - 1988 citations | Layer 2 (Behavioral-Level)
 
 ### December 08, 2026 scout addendum: 27 newly surfaced papers
 

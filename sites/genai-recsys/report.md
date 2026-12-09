@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 09, 2026** — 29 newly surfaced papers](#december-09-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 08, 2026** — 27 newly surfaced papers](#december-08-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 07, 2026** — 29 newly surfaced papers](#december-07-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
@@ -15,6 +16,95 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 09, 2026 scout addendum: 29 newly surfaced papers
+
+1. **Agentic Software Issue Resolution with Large Language Models: A Survey** (2026) — [DOI](https://doi.org/10.1145/3849702)
+   - 30 citations | Level unassigned
+
+2. **PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News** (2026) ([arXiv:2612.10880](https://arxiv.org/abs/2612.10880))
+   - 0 citations | Level unassigned
+
+3. **REGER: Modeling inter-item Relations with Semantic IDs for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.37584)
+   - 0 citations | Level unassigned
+
+4. **Agent Memory as Recommendation: Recommender-System Design for Long-Term Memory of LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.34673)
+   - 0 citations | Level unassigned
+
+5. **Label-Free Detection of Structural Bias in LLM-Based Recommender Systems via Randomized Paraphrasing: The Case of Verbosity** (2026) ([arXiv:2611.18878](https://arxiv.org/abs/2611.18878))
+   - 0 citations | Level unassigned
+
+6. **A Robust Hybrid Collaborative Filtering Framework with Bayesian Ranking for Personalized Recommendation** (2026) — [DOI](https://doi.org/10.14445/22315381/ijett-v74i11p137)
+   - 0 citations | Level unassigned
+
+7. **Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation** (2026) ([arXiv:2612.10396](https://arxiv.org/abs/2612.10396))
+   - 0 citations | Level unassigned
+
+8. **Beyond Static Profiles: Intent-Aware Behavioural Control for LLM-based Recommendation Simulation** (2026) — [DOI](https://doi.org/10.1145/3799682.3840925)
+   - 0 citations | Level unassigned
+
+9. **Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact** (2026) ([arXiv:2612.11487](https://arxiv.org/abs/2612.11487))
+   - 0 citations | Level unassigned
+
+10. **Toward Relationally Grounded Educational Recommendation with Knowledge Graph-Augmented RAG** (2026) — [Link](https://hal.science/hal-05795420v1)
+   - 0 citations | Level unassigned
+
+11. **Envisioning Recommendations on an LLM-Based Agent Platform** (2025) — [DOI](https://doi.org/10.1145/3699952)
+   - 47 citations | Level unassigned
+
+12. **Personalization of Large Language Models: A Survey** (2025) — [DOI](https://doi.org/10.48550/arxiv.2411.00027)
+   - 360 citations | Level unassigned
+
+13. **HarnessOpt-Bench: Evaluating LLMs at Harness Optimization** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.06301)
+   - 17 citations | Level unassigned
+
+14. **Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.08466)
+   - 17 citations | Level unassigned
+
+15. **RecTemp: Temporal Reasoning in Recommendation Systems** (2026) — [DOI](https://doi.org/10.1145/3773078.3831724)
+   - 0 citations | Level unassigned
+
+16. **When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1260)
+   - 13 citations | Level unassigned
+
+17. **MemORAI: Memory Organization and Retrieval via Adaptive Graph Intelligence for LLM Conversational Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1408)
+   - 13 citations | Level unassigned
+
+18. **Collaborative Document Editing with Multiple Users and AI Agents** (2026) — [DOI](https://doi.org/10.1145/3772318.3790648)
+   - 12 citations | Level unassigned
+
+19. **UQABench: Evaluating User Embedding for Prompting LLMs in Personalized Question Answering** (2025) — [DOI](https://doi.org/10.1145/3711896.3737385)
+   - 15 citations | Level unassigned
+
+20. **On Generative Agents in Recommendation** (2024) — [DOI](https://doi.org/10.1145/3626772.3657844)
+   - 453 citations | Level unassigned
+
+21. **Temporal-Aware User Behaviour Simulation with Large Language Models for Recommender Systems** (2025) — [DOI](https://doi.org/10.1145/3746252.3760878)
+   - 13 citations | Level unassigned
+
+22. **Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.25535)
+   - 7 citations | Level unassigned
+
+23. **Voyager: An Open-Ended Embodied Agent with Large Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2305.16291)
+   - 4536 citations | Level unassigned
+
+24. **AFA: Identity-Aware Memory for Preventing Persona Confusion in Multi-User Dialogue** (2026) — [DOI](https://doi.org/10.1145/3776574.3831190)
+   - 6 citations | Level unassigned
+
+25. **HAS-Bench: Evaluating LLM-Based Human-Agent Systems under Configurable Human Participation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.04329)
+   - 6 citations | Level unassigned
+
+26. **Harness Evolution as Learning: Approximation, Generalization, and Optimization Limits of Self-Improving Personal Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.36892)
+   - 5 citations | Level unassigned
+
+27. **Between Knowledge and Care: A Mixed-Methods Evaluation of Generative AI for T2DM Self-Management from Patient and Physician Perspectives** (2026) — [DOI](https://doi.org/10.1145/3829807.3829833)
+   - 5 citations | Level unassigned
+
+28. **LLM-based In-situ Thought Exchanges for Critical Paper Reading** (2026) — [DOI](https://doi.org/10.1145/3742413.3789069)
+   - 5 citations | Level unassigned
+
+29. **Cognitive Bridge: AI-Generated Boundary Objects for Cross-Functional Collaboration** (2026) — [DOI](https://doi.org/10.1145/3772318.3791399)
+   - 4 citations | Level unassigned
 
 ### December 08, 2026 scout addendum: 27 newly surfaced papers
 

@@ -12,6 +12,41 @@
 
 
 
+
+## 2026-12-09 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261209)
+1. **Agentic Software Issue Resolution with Large Language Models: A Survey** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.1145/3849702 — **Level unassigned**
+2. **PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News** (arXiv:2612.10880) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.10880v1 — **Level unassigned**
+3. **REGER: Modeling inter-item Relations with Semantic IDs for Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.37584 — **Level unassigned**
+4. **Agent Memory as Recommendation: Recommender-System Design for Long-Term Memory of LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.34673 — **Level unassigned**
+5. **Label-Free Detection of Structural Bias in LLM-Based Recommender Systems via Randomized Paraphrasing: The Case of Verbosity** (arXiv:2611.18878) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.18878v1 — **Level unassigned**
+6. **A Robust Hybrid Collaborative Filtering Framework with Bayesian Ranking for Personalized Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.14445/22315381/ijett-v74i11p137 — **Level unassigned**
+7. **Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation** (arXiv:2612.10396) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.10396v1 — **Level unassigned**
+8. **Beyond Static Profiles: Intent-Aware Behavioural Control for LLM-based Recommendation Simulation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840925 — **Level unassigned**
+9. **Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact** (arXiv:2612.11487) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.11487v1 — **Level unassigned**
+10. **Toward Relationally Grounded Educational Recommendation with Knowledge Graph-Augmented RAG** — 2026. Score=5.00, Citations=0. URL: https://hal.science/hal-05795420v1 — **Level unassigned**
+11. **Envisioning Recommendations on an LLM-Based Agent Platform** — 2025. Score=7.78, Citations=47. URL: https://doi.org/10.1145/3699952 — **Level unassigned**
+12. **Personalization of Large Language Models: A Survey** — 2025. Score=6.26, Citations=360. URL: https://doi.org/10.48550/arxiv.2411.00027 — **Level unassigned**
+13. **HarnessOpt-Bench: Evaluating LLMs at Harness Optimization** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.48550/arxiv.2608.06301 — **Level unassigned**
+14. **Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.48550/arxiv.2608.08466 — **Level unassigned**
+15. **RecTemp: Temporal Reasoning in Recommendation Systems** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.1145/3773078.3831724 — **Level unassigned**
+16. **When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.18653/v1/2026.acl-long.1260 — **Level unassigned**
+17. **MemORAI: Memory Organization and Retrieval via Adaptive Graph Intelligence for LLM Conversational Agents** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.18653/v1/2026.findings-acl.1408 — **Level unassigned**
+18. **Collaborative Document Editing with Multiple Users and AI Agents** — 2026. Score=6.11, Citations=12. URL: https://doi.org/10.1145/3772318.3790648 — **Level unassigned**
+19. **UQABench: Evaluating User Embedding for Prompting LLMs in Personalized Question Answering** — 2025. Score=6.10, Citations=15. URL: https://doi.org/10.1145/3711896.3737385 — **Level unassigned**
+20. **On Generative Agents in Recommendation** — 2024. Score=6.06, Citations=453. URL: https://doi.org/10.1145/3626772.3657844 — **Level unassigned**
+21. **Temporal-Aware User Behaviour Simulation with Large Language Models for Recommender Systems** — 2025. Score=6.05, Citations=13. URL: https://doi.org/10.1145/3746252.3760878 — **Level unassigned**
+22. **Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2605.25535 — **Level unassigned**
+23. **Voyager: An Open-Ended Embodied Agent with Large Language Models** — 2024. Score=5.86, Citations=4536. URL: https://doi.org/10.48550/arxiv.2305.16291 — **Level unassigned**
+24. **AFA: Identity-Aware Memory for Preventing Persona Confusion in Multi-User Dialogue** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.1145/3776574.3831190 — **Level unassigned**
+25. **HAS-Bench: Evaluating LLM-Based Human-Agent Systems under Configurable Human Participation** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2607.04329 — **Level unassigned**
+26. **Harness Evolution as Learning: Approximation, Generalization, and Optimization Limits of Self-Improving Personal Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2609.36892 — **Level unassigned**
+27. **Between Knowledge and Care: A Mixed-Methods Evaluation of Generative AI for T2DM Self-Management from Patient and Physician Perspectives** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3829807.3829833 — **Level unassigned**
+28. **LLM-based In-situ Thought Exchanges for Critical Paper Reading** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3742413.3789069 — **Level unassigned**
+29. **Cognitive Bridge: AI-Generated Boundary Objects for Cross-Functional Collaboration** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1145/3772318.3791399 — **Level unassigned**
+
 ## 2026-12-08 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 

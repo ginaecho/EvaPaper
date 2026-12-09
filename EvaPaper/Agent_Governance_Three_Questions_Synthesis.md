@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 09, 2026** — Scout Update: 29 papers](#december-09-2026-scout-update)
 - [**December 08, 2026** — Scout Update: 27 papers](#december-08-2026-scout-update)
 - [**December 07, 2026** — Scout Update: 29 papers](#december-07-2026-scout-update)
 - [**December 06, 2026** — Scout Update: 28 papers](#december-06-2026-scout-update)
@@ -75,6 +76,56 @@
 
 
 ---
+
+
+---
+
+## December 09, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (5 papers)
+
+- **PatentAgentBench: Benchmarking LLM Agents with Professional Patent Task Suites** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.35031)
+- **When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift** (2026) — [arXiv:2612.11614](https://arxiv.org/abs/2612.11614)
+- **BuySideFlow: A Point-in-Time Benchmark for LLM Agents in Investment Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.12966)
+- **JADE: Expert-Grounded Dynamic Evaluation for Open-Ended Professional Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.06486)
+- **Hybrid intelligence effort for software effort estimation in LLM assisted development** (2026) — [DOI](https://doi.org/10.1007/s10791-026-10331-6)
+
+### Layer 1 (Runtime-Level) (4 papers)
+
+- **PIVOT: Bridging Planning and Execution in LLM Agents via Trajectory Refinement** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.11225)
+- **Large Language Model Based Multi-agents: A Survey of Progress and Challenges** (2024) — [DOI](https://doi.org/10.24963/ijcai.2024/890)
+- **Adaptive Semantic Gates for Reliable Multi-Agent LLMs** (2026) — [DOI](https://doi.org/10.1109/icce67443.2026.11449653)
+- **Free Is More: Empowering Software Agents via Issue-Free Trajectory Learning and Entropy-Aware RLVR Training** (2026) — [DOI](https://doi.org/10.1145/3832783.3834438)
+
+### Layer 2 (Behavioral-Level) (18 papers)
+
+- **Benchmarking AI risk behaviors** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.16318)
+- **ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans** (2026) — [arXiv:2612.10299](https://arxiv.org/abs/2612.10299)
+- **WARRANT: Evidence-of-Necessity Admission Control and Its Mechanism-Level Evaluation Against Indirect Prompt Injection in Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.23960901)
+- **Security of Deep Research Agents: Attack Surface, Defenses, Benchmarks, and Agenda Seeding against Research Planning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.20045)
+- **Towards Reliable Evaluation of AI Systems for Code** (2026) — [arXiv:2612.09169](https://arxiv.org/abs/2612.09169)
+- **WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World** (2026) — [arXiv:2612.06370](https://arxiv.org/abs/2612.06370)
+- **Evaluating Large Language Models Trained on Code** (2021) — [DOI](https://doi.org/10.48550/arxiv.2107.03374)
+- **AuthGateBench: Benchmarking LLMs as Authorization Gate** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.16426)
+- **Specialize Roles, Mix Deployments: Pushing the Cost-Accuracy Frontier of LLM Agent Teams** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.20629)
+- **RIFT-Bench: Dynamic Red-teaming For Agentic AI Systems** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1116)
+- **Efficient Agent Evaluation via Diversity-Guided User Simulation** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-industry.112)
+- **FinReasoning: A Hierarchical Benchmark for Reliable Financial Research Reporting** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.19254)
+- **A Survey of LLM-based Deep Search Agents: Paradigm, Optimization, Evaluation, and Challenges** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.05668)
+- **Agentic CLEAR: Automating Multi-Level Evaluation of LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.22608)
+- **Qwen Technical Report** (2023) — [DOI](https://doi.org/10.48550/arxiv.2309.16609)
+- **LongCodeZip: Compress Long Context for Code Language Models** (2025) — [DOI](https://doi.org/10.1109/ase63991.2025.00020)
+- **Otter: Generating Tests from Issues to Validate SWE Patches** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.05368)
+- **WizardLM: Empowering large pre-trained language models to follow complex instructions** (2024) — [DOI](https://doi.org/10.48550/arxiv.2304.12244)
+
+### Layer unassigned (2 papers)
+
+- **Ethics by Configuration: AI Ethics Principles in Coding Agent Instructions** (2026) — [arXiv:2610.34847](https://arxiv.org/abs/2610.34847)
+- **From Restructuring to Stabilization: A Large-Scale Experiment on Iterative Code Readability Refactoring with Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.21833)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 08, 2026 Scout Update
 

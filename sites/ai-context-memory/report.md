@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 09, 2026** — 30 newly surfaced papers](#december-09-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 08, 2026** — 29 newly surfaced papers](#december-08-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 07, 2026** — 27 newly surfaced papers](#december-07-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 06, 2026** — 28 newly surfaced papers](#december-06-2026-scout-addendum-28-newly-surfaced-papers)
@@ -14,6 +15,98 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 09, 2026 scout addendum: 30 newly surfaced papers
+
+1. **Advanced Prompt Engineering Strategies for Large Language Models** (2026) — [DOI](https://doi.org/10.1002/9781394467686.ch4)
+   - 0 citations | Level unassigned
+
+2. **From Similarity to Structure: Training-free LLM Context Compression with Hybrid Graph Priors** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.23277)
+   - 1 citations | Level unassigned
+
+3. **What Learned KV-Cache Compensation Actually Repairs** (2026) ([arXiv:2612.11620](https://arxiv.org/abs/2612.11620))
+   - 0 citations | Level unassigned
+
+4. **Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents** (2026) ([arXiv:2612.10557](https://arxiv.org/abs/2612.10557))
+   - 0 citations | Level unassigned
+
+5. **RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design** (2026) ([arXiv:2612.11103](https://arxiv.org/abs/2612.11103))
+   - 0 citations | Level unassigned
+
+6. **Pipelining the Memory Hierarchy for Ultra-Long-Context Language Model Training** (2026) — [DOI](https://doi.org/10.1145/3860945.3860946)
+   - 0 citations | Level unassigned
+
+7. **LIMA-QA: Mitigating lost-in-the-middle for robust biomedical question answering** (2026) — [DOI](https://doi.org/10.1016/j.eij.2026.101089)
+   - 0 citations | Level unassigned
+
+8. **CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking** (2026) ([arXiv:2612.09833](https://arxiv.org/abs/2612.09833))
+   - 0 citations | Level unassigned
+
+9. **Why LLMs Refuse to Summarize More in Long Contexts?** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-11639533/v1)
+   - 0 citations | Level unassigned
+
+10. **DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference** (2026) ([arXiv:2612.08622](https://arxiv.org/abs/2612.08622))
+   - 0 citations | Level unassigned
+
+11. **MemT-1.0: Towards Memory-Native Evolution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.26825)
+   - 7 citations | Level unassigned
+
+12. **ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.07792)
+   - 7 citations | Level unassigned
+
+13. **The Surprising Effectiveness of Shared Memory in Looped Transformers** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.02383)
+   - 7 citations | Level unassigned
+
+14. **LongFlow: Efficient KV Cache Compression for Reasoning Models** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.112)
+   - 7 citations | Level unassigned
+
+15. **Voyager: An Open-Ended Embodied Agent with Large Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2305.16291)
+   - 4536 citations | Level unassigned
+
+16. **DeltaS: Reading the Gated Linear Attention State for KV Cache Eviction in Streaming Video** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.27470)
+   - 6 citations | Level unassigned
+
+17. **Many-Shot CoT-ICL: Making In-Context Learning Truly Learn** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.13511)
+   - 6 citations | Level unassigned
+
+18. **When Does Value-Aware KV Eviction Help? A Fixed-Contract Diagnostic for Non-Monotone Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.08234)
+   - 5 citations | Level unassigned
+
+19. **Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.11511)
+   - 3682 citations | Level unassigned
+
+20. **ThinK: Thinner Key Cache by Query-Driven Pruning** (2025) — [DOI](https://doi.org/10.48550/arxiv.2407.21018)
+   - 103 citations | Level unassigned
+
+21. **RaReCache: Bridging the Gap in Cross-Model KV Cache Reuse via Rank disagreement-based Selective Recomputation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.11358)
+   - 4 citations | Level unassigned
+
+22. **DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i25.39187)
+   - 4 citations | Level unassigned
+
+23. **Prompt Governance? On Governing Technologies Governed by Natural Language** (2026) — [DOI](https://doi.org/10.1145/3805689.3806763)
+   - 4 citations | Level unassigned
+
+24. **HqeKV: Towards Hybrid Quantization and Eviction for KV Cache in Long-Context LLM Inference** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.201)
+   - 4 citations | Level unassigned
+
+25. **When Thoughts Meet Facts: Reusable Reasoning for Long-Context LMs** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.81)
+   - 4 citations | Level unassigned
+
+26. **CoPE: Clipped RoPE as A Scalable Free Lunch for Long Context LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.05258)
+   - 4 citations | Level unassigned
+
+27. **Monet: Reasoning in Latent Visual Space Beyond Images and Language** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.21395)
+   - 92 citations | Level unassigned
+
+28. **SCBench: A KV Cache-Centric Analysis of Long-Context Methods** (2025) — [DOI](https://doi.org/10.48550/arxiv.2412.10319)
+   - 89 citations | Level unassigned
+
+29. **MedAlign: A Clinician-Generated Dataset for Instruction Following with Electronic Medical Records** (2024) — [DOI](https://doi.org/10.1609/aaai.v38i20.30205)
+   - 176 citations | Level unassigned
+
+30. **ComplexFuncBench: Exploring Multi-Step and Constrained Function Calling under Long-Context Scenario** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.10132)
+   - 84 citations | Level unassigned
 
 ### December 08, 2026 scout addendum: 29 newly surfaced papers
 

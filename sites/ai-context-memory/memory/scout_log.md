@@ -10,6 +10,42 @@
 
 
 
+
+## 2026-12-09 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261209)
+1. **Advanced Prompt Engineering Strategies for Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1002/9781394467686.ch4 — **Level unassigned**
+2. **From Similarity to Structure: Training-free LLM Context Compression with Hybrid Graph Priors** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2604.23277 — **Level unassigned**
+3. **What Learned KV-Cache Compensation Actually Repairs** (arXiv:2612.11620) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.11620v1 — **Level unassigned**
+4. **Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents** (arXiv:2612.10557) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.10557v1 — **Level unassigned**
+5. **RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design** (arXiv:2612.11103) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.11103v1 — **Level unassigned**
+6. **Pipelining the Memory Hierarchy for Ultra-Long-Context Language Model Training** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3860945.3860946 — **Level unassigned**
+7. **LIMA-QA: Mitigating lost-in-the-middle for robust biomedical question answering** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.eij.2026.101089 — **Level unassigned**
+8. **CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking** (arXiv:2612.09833) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.09833v1 — **Level unassigned**
+9. **Why LLMs Refuse to Summarize More in Long Contexts?** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-11639533/v1 — **Level unassigned**
+10. **DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference** (arXiv:2612.08622) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.08622 — **Level unassigned**
+11. **MemT-1.0: Towards Memory-Native Evolution** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2610.26825 — **Level unassigned**
+12. **ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2610.07792 — **Level unassigned**
+13. **The Surprising Effectiveness of Shared Memory in Looped Transformers** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2610.02383 — **Level unassigned**
+14. **LongFlow: Efficient KV Cache Compression for Reasoning Models** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.18653/2026.emnlp-main.112 — **Level unassigned**
+15. **Voyager: An Open-Ended Embodied Agent with Large Language Models** — 2024. Score=5.86, Citations=4536. URL: https://doi.org/10.48550/arxiv.2305.16291 — **Level unassigned**
+16. **DeltaS: Reading the Gated Linear Attention State for KV Cache Eviction in Streaming Video** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2609.27470 — **Level unassigned**
+17. **Many-Shot CoT-ICL: Making In-Context Learning Truly Learn** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2605.13511 — **Level unassigned**
+18. **When Does Value-Aware KV Eviction Help? A Fixed-Contract Diagnostic for Non-Monotone Cache Compression** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2605.08234 — **Level unassigned**
+19. **Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection** — 2024. Score=5.77, Citations=3682. URL: https://doi.org/10.48550/arxiv.2310.11511 — **Level unassigned**
+20. **ThinK: Thinner Key Cache by Query-Driven Pruning** — 2025. Score=5.72, Citations=103. URL: https://doi.org/10.48550/arxiv.2407.21018 — **Level unassigned**
+21. **RaReCache: Bridging the Gap in Cross-Model KV Cache Reuse via Rank disagreement-based Selective Recomputation** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2610.11358 — **Level unassigned**
+22. **DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1609/aaai.v40i25.39187 — **Level unassigned**
+23. **Prompt Governance? On Governing Technologies Governed by Natural Language** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1145/3805689.3806763 — **Level unassigned**
+24. **HqeKV: Towards Hybrid Quantization and Eviction for KV Cache in Long-Context LLM Inference** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.18653/v1/2026.findings-acl.201 — **Level unassigned**
+25. **When Thoughts Meet Facts: Reusable Reasoning for Long-Context LMs** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.18653/v1/2026.findings-acl.81 — **Level unassigned**
+26. **CoPE: Clipped RoPE as A Scalable Free Lunch for Long Context LLMs** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2602.05258 — **Level unassigned**
+27. **Monet: Reasoning in Latent Visual Space Beyond Images and Language** — 2025. Score=5.67, Citations=92. URL: https://doi.org/10.48550/arxiv.2511.21395 — **Level unassigned**
+28. **SCBench: A KV Cache-Centric Analysis of Long-Context Methods** — 2025. Score=5.65, Citations=89. URL: https://doi.org/10.48550/arxiv.2412.10319 — **Level unassigned**
+29. **MedAlign: A Clinician-Generated Dataset for Instruction Following with Electronic Medical Records** — 2024. Score=5.65, Citations=176. URL: https://doi.org/10.1609/aaai.v38i20.30205 — **Level unassigned**
+30. **ComplexFuncBench: Exploring Multi-Step and Constrained Function Calling under Long-Context Scenario** — 2025. Score=5.63, Citations=84. URL: https://doi.org/10.48550/arxiv.2501.10132 — **Level unassigned**
+
 ## 2026-12-08 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 
