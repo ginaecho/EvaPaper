@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 10, 2026** — 27 newly surfaced papers](#december-10-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 09, 2026** — 29 newly surfaced papers](#december-09-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 08, 2026** — 27 newly surfaced papers](#december-08-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 07, 2026** — 29 newly surfaced papers](#december-07-2026-scout-addendum-29-newly-surfaced-papers)
@@ -16,6 +17,89 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 10, 2026 scout addendum: 27 newly surfaced papers
+
+1. **A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency** (2026) — [DOI](https://doi.org/10.1145/3803798)
+   - 59 citations | Level unassigned
+
+2. **MISTRec: Masked Item-Slot Token Modeling for LLM-based Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3799682.3841145)
+   - 0 citations | Level unassigned
+
+3. **Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.01572)
+   - 0 citations | Level unassigned
+
+4. **Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.29613)
+   - 0 citations | Level unassigned
+
+5. **Large Language Models for Course Recommendation on Mooc Platforms: A Review** (2026) — [DOI](https://doi.org/10.63090/ijitrs/3139.3209.0039)
+   - 0 citations | Level unassigned
+
+6. **Toward Efficient Multimodal Recommendation: From Content Understanding to Personalized Generation** (2026) — [DOI](https://doi.org/10.1145/3840749.3843740)
+   - 0 citations | Level unassigned
+
+7. **Correctness and Completeness of a Multimodal Large Language Model in the Diagnosis and Treatment Recommendations for Proximal Femoral Fractures** (2026) — [DOI](https://doi.org/10.3390/medicina62112106)
+   - 0 citations | Level unassigned
+
+8. **Federated user behavior modeling for privacy-preserving LLM recommendation** (2026) — [DOI](https://doi.org/10.1016/j.eswa.2026.135114)
+   - 0 citations | Level unassigned
+
+9. **Think-to-Personalize: Unifying Reasoning and Retrieval for User-Centric Personalized Dense Retrieval** (2026) — [DOI](https://doi.org/10.1145/3799682.3840844)
+   - 4 citations | Level unassigned
+
+10. **Hybrid Retrieval for Retrieval-Augmented Generation using Vector and Graph Databases** (2026) — [DOI](https://doi.org/10.5281/zenodo.24130055)
+   - 0 citations | Level unassigned
+
+11. **PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.06688)
+   - 136 citations | Level unassigned
+
+12. **AlphaFree: Recommendation Free from Users, IDs, and GNNs** (2026) — [DOI](https://doi.org/10.1145/3774904.3792355)
+   - 4 citations | Level unassigned
+
+13. **AtomMem: Building Simple and Effective Memory System for LLM Agents via Atomic Facts** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.2387)
+   - 4 citations | Level unassigned
+
+14. **Differential Harm Propensity in Personalized LLM Agents: The Curious Case of Mental Health Disclosure** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.16734)
+   - 4 citations | Level unassigned
+
+15. **PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.927)
+   - 85 citations | Level unassigned
+
+16. **Position is Power: System Prompts as a Mechanism of Bias in Large Language Models (LLMs)** (2025) — [DOI](https://doi.org/10.1145/3715275.3732038)
+   - 82 citations | Level unassigned
+
+17. **FalseReject: A Resource for Improving Contextual Safety and Mitigating Over-Refusals in LLMs via Structured Reasoning** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.08054)
+   - 82 citations | Level unassigned
+
+18. **A Survey on Personalized Alignment—The Missing Piece for Large Language Models in Real-World Applications** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.277)
+   - 80 citations | Level unassigned
+
+19. **LaRec: Unleashing LLM-based Latent Reasoning for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.24617)
+   - 3 citations | Level unassigned
+
+20. **HarnessFlow: MCTS-Guided Harness Optimization for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.06254)
+   - 3 citations | Level unassigned
+
+21. **HippoCamp: Benchmarking Contextual Agents on Personal Computers** (2026) — [DOI](https://doi.org/10.1007/978-3-032-37016-7_6)
+   - 3 citations | Level unassigned
+
+22. **Training Proactive and Personalized LLM Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.02208)
+   - 69 citations | Level unassigned
+
+23. **Explainable Recommendation: A Survey and New Perspectives** (2020) — [DOI](https://doi.org/10.1561/1500000066)
+   - 1490 citations | Level unassigned
+
+24. **Learning Vector-Quantized Item Representation for Transferable Sequential Recommenders** (2023) — [DOI](https://doi.org/10.1145/3543507.3583434)
+   - 396 citations | Level unassigned
+
+25. **OmniRouter: Budget and Performance Controllable Multi-LLM Routing** (2025) — [DOI](https://doi.org/10.1145/3787470.3787480)
+   - 60 citations | Level unassigned
+
+26. **Exploring the Impact of Large Language Models on Recommender Systems: An Extensive Review** (2025) — [DOI](https://doi.org/10.1109/bigdata66926.2025.11401642)
+   - 59 citations | Level unassigned
+
+27. **Score-Based Generative Diffusion Models for Social Recommendations** (2025) — [DOI](https://doi.org/10.1109/tkde.2025.3600103)
+   - 59 citations | Level unassigned
 
 ### December 09, 2026 scout addendum: 29 newly surfaced papers
 

@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 10, 2026** — 30 newly surfaced papers](#december-10-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 09, 2026** — 30 newly surfaced papers](#december-09-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 08, 2026** — 29 newly surfaced papers](#december-08-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 07, 2026** — 27 newly surfaced papers](#december-07-2026-scout-addendum-27-newly-surfaced-papers)
@@ -15,6 +16,98 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 10, 2026 scout addendum: 30 newly surfaced papers
+
+1. **A Conditional Mutual Information Analysis of Response Variety in Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.03836)
+   - 0 citations | Level unassigned
+
+2. **Recoverable Context Compression for Long-Horizon LLM Agents** (2026) ([arXiv:2612.12493](https://arxiv.org/abs/2612.12493))
+   - 0 citations | Level unassigned
+
+3. **EviCastKV: Query-Conditioned Multimodal KV Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.36649)
+   - 0 citations | Level unassigned
+
+4. **Immune Memory: Contradiction Filtering at Write Time for Long-Term LLM Agents** (2026) — [DOI](https://doi.org/10.24108/preprints-3116872)
+   - 2 citations | Level unassigned
+
+5. **Reviewer #3 (Public review): A complementary learning system for continual episodic memory in large language models** (2026) — [DOI](https://doi.org/10.7554/elife.112891.1.sa0)
+   - 0 citations | Level unassigned
+
+6. **ASCENT: Scale-complementary external state for frozen long-context language models** (2026) — [DOI](https://doi.org/10.1016/j.array.2026.101399)
+   - 0 citations | Level unassigned
+
+7. **Make Position Uninformative: Exchangeable Self-Distillation Flattens the Lost-in-the-Middle Curve** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.28638)
+   - 0 citations | Level unassigned
+
+8. **GraphNIAH: A Benchmark for Long-Context Reasoning over Real-World Graphs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.41704)
+   - 0 citations | Level unassigned
+
+9. **Assessment of LLM-Based Simulated Virtual Patients in Clinical Simulations of Conversations** (2026) — [Link](https://ceur-ws.org/Vol-4306/paper8.pdf)
+   - 1 citations | Level unassigned
+
+10. **Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.13016)
+   - 405 citations | Level unassigned
+
+11. **LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding** (2024) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.172)
+   - 2307 citations | Level unassigned
+
+12. **ETHIC: Evaluating Large Language Models on Long-Context Tasks with High Information Coverage** (2025) — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.283)
+   - 25 citations | Level unassigned
+
+13. **RULER: What's the Real Context Size of Your Long-Context Language Models?** (2024) — [DOI](https://doi.org/10.48550/arxiv.2404.06654)
+   - 1994 citations | Level unassigned
+
+14. **Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey** (2026) — [DOI](https://doi.org/10.1007/s11704-026-51590-2)
+   - 29 citations | Level unassigned
+
+15. **PathMem: Toward Cognition-Aligned Memory Transformation for Pathology MLLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.09943)
+   - 8 citations | Level unassigned
+
+16. **UNIQUE: Universal Top-k Sparse Attention for Training-free Inference and Sparsity-aware Training** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.1774)
+   - 8 citations | Level unassigned
+
+17. **LKV: End-to-End Learning of Head-wise Budgets and Token Selection for LLM KV Cache Eviction** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.1183)
+   - 7 citations | Level unassigned
+
+18. **OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.18829)
+   - 7 citations | Level unassigned
+
+19. **AMA: Adaptive Memory via Multi-Agent Collaboration** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.152)
+   - 7 citations | Level unassigned
+
+20. **Simulating Human Memory with Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.25680)
+   - 7 citations | Level unassigned
+
+21. **Steering at the Source: Style Modulation Heads for Robust Persona Control** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.13249)
+   - 7 citations | Level unassigned
+
+22. **Where to Steer: Input-Dependent Layer Selection for Steering Improves LLM Alignment** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.1790)
+   - 7 citations | Level unassigned
+
+23. **The Efficiency Frontier: A Unified Framework for Cost–Performance Optimization in LLM Context Management** (2026) — [DOI](https://doi.org/10.1109/lmiat70705.2026.11682707)
+   - 7 citations | Level unassigned
+
+24. **Quantized Keys Steal Attention: Bias Correction for KV-Cache Compression in Video Diffusion** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.26266)
+   - 7 citations | Level unassigned
+
+25. **ReAct: Synergizing Reasoning and Acting in Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2210.03629)
+   - 15447 citations | Level unassigned
+
+26. **A Survey of Multimodal Retrieval-Augmented Generation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.08748)
+   - 141 citations | Level unassigned
+
+27. **LongCite: Enabling LLMs to Generate Fine-grained Citations in Long-Context QA** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.264)
+   - 141 citations | Level unassigned
+
+28. **When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.29875)
+   - 6 citations | Level unassigned
+
+29. **The Workload-Router-Pool Architecture for LLM Inference Optimization: A Vision Paper from the vLLM Semantic Router Project** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.21354)
+   - 6 citations | Level unassigned
+
+30. **LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level Consolidation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.12990)
+   - 6 citations | Level unassigned
 
 ### December 09, 2026 scout addendum: 30 newly surfaced papers
 

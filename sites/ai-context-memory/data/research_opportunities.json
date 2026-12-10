@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 254,
-    "academic_paper_count": 251,
-    "scope_note": "Automated review of the 196 in-scope entries among 252 deduplicated dashboard entries through the 2026-12-09 scout (56 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 195 entries. 251 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 9,
-    "latest_scout": "2026-12-09",
-    "graph_nodes": 252,
-    "graph_edges": 634,
-    "corpus_fingerprint": "5dba945c8343ad15dda67dbcd295824d01e4c81d9270abab3147d336c1c2dd1c"
+    "source_record_count": 284,
+    "academic_paper_count": 280,
+    "scope_note": "Automated review of the 216 in-scope entries among 282 deduplicated dashboard entries through the 2026-12-10 scout (66 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 214 entries. 280 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 10,
+    "latest_scout": "2026-12-10",
+    "graph_nodes": 282,
+    "graph_edges": 710,
+    "corpus_fingerprint": "d41dc70c9efe5861e7566a9df913bb0a28d84ca24083871831951c1fb84545cd"
   },
-  "summary": "The index now holds 252 entries, 196 of them in scope; the 2026-12-09 run added 30. The new entries again add more measurements of failure than fixes. One finds that summaries keep under 1% of a 100k-token input. ServeLearnBench finds that learning from serving experience can break behavior that was already correct. New KV methods (LongFlow, DesireKV, HqeKV) still report only average scores. Deletion, repeated compaction, comparisons at matched budgets, and per-request risk remain the main untested areas. Every judgement rests on abstracts only.",
+  "summary": "The index holds 282 entries, 216 of them in scope, after the 2026-12-10 run added 30. The new entries again add more methods and frameworks than head-to-head tests. Context Bookmarking and ICLR add recoverable and reasoning-aware compaction. LKV and UNIQUE add KV methods reported only as averages. Immune Memory proposes a contradiction-injection protocol but does not implement it. LycheeMemory V2 and the Efficiency Frontier make construction cost and amortized cost visible. Deletion, repeated compaction, comparisons at matched budgets with amortized cost, per-request risk, and memory admission remain the untested areas. Every judgement rests on abstracts only.",
   "opportunities": [
     {
       "rank": 1,
       "title": "Make forget requests reach consolidated, derived and internalized memories",
       "gap_type": "field_gap",
-      "priority_score": 86,
+      "priority_score": 85,
       "confidence": "medium",
-      "scope": "Run Bemula's forget requests against three kinds of system: those that consolidate memory (EverMemOS, LightMem, Mem0), those that keep raw records, and those that store memory inside the model (MemT-1.0). Trace whether a deleted fact survives in merged notes, profiles or internal memory state. Compare deletion that follows provenance links with deletion that removes only the matching record.",
-      "why_missing": "Bemula shows that current systems fail almost every forget request. Consolidation, and now memory stored inside the model (MemT-1.0, 12-09), copies facts into places that deleting a record does not reach. No method entry tracks deletion through those copies.",
+      "scope": "Run Bemula's forget requests against three kinds of system: those that consolidate memory (LycheeMemory V2, EverMemOS, AMA), those that keep raw records, and those that store memory inside the model (MemT-1.0). Trace whether a deleted fact survives in segment records, profiles or model state. Compare deletion that follows provenance links with deletion that removes only the matching record.",
+      "why_missing": "Bemula shows that systems fail almost every forget request. The newest consolidation system, LycheeMemory V2 (12-10), encodes multi-turn segments into typed records, which spreads each fact into more places. AMA's Refresher removes outdated entries but is not tested on deletion requests from users.",
       "evidence": [
         {
           "observation": "Bemula: no evaluated system passes more than 1.5% of forget requests end to end.",
           "source": "https://doi.org/10.48550/arxiv.2610.18052"
         },
         {
-          "observation": "MemT-1.0 (12-09) internalizes memory into model computation and reports 66x less persistent storage than a full KV cache. Its abstract does not mention deletion.",
+          "observation": "LycheeMemory V2 (12-10) batches exchanges into segments and encodes them as context-independent typed records. Its abstract does not mention deletion.",
+          "source": "https://doi.org/10.48550/arxiv.2608.12990"
+        },
+        {
+          "observation": "AMA (12-10) has a Refresher that removes outdated entries when it detects a logical conflict. That is maintenance the system starts itself, not deletion a user requests.",
+          "source": "https://doi.org/10.18653/v1/2026.findings-acl.152"
+        },
+        {
+          "observation": "MemT-1.0 stores memory inside model computation. Its abstract does not mention deletion.",
           "source": "https://doi.org/10.48550/arxiv.2610.26825"
-        },
-        {
-          "observation": "Retain-or-Consolidate: merging and abstracting records across notes raises accuracy by up to 48% under tight budgets.",
-          "source": "https://doi.org/10.48550/arxiv.2607.17545"
-        },
-        {
-          "observation": "EverMemOS distills memory units into thematic scenes and updates user profiles from them.",
-          "source": "https://doi.org/10.18653/v1/2026.acl-long.2125"
         }
       ],
-      "llm_reasoning": "Lossy consolidation, and memory held in model state, spread a fact into derived forms, so deleting the source record should leave residue behind. This would be wrong if systems that keep raw records fail Bemula as often as systems that consolidate.",
+      "llm_reasoning": "Consolidation copies a fact into derived records, so deleting the source record should leave residue. This would be wrong if systems that keep raw records fail Bemula as often as systems that consolidate.",
       "uncertainty": "Bemula's abstract does not break down failures by system design. Unlearning work may have been classified out of scope. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
@@ -50,11 +50,11 @@
         ],
         "matched_titles": [
           "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+          "LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level Consolidation",
+          "AMA: Adaptive Memory via Multi-Agent Collaboration",
           "MemT-1.0: Towards Memory-Native Evolution",
-          "Retain or Consolidate? Budget-Dependent Operator Selection for Language Agent Memory",
           "EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning",
-          "Remembering Beyond the Context Window: The Capacity, Consistency, and Control Gaps in Long-Term Memory for LLM Agents",
-          "When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses"
+          "Remembering Beyond the Context Window: The Capacity, Consistency, and Control Gaps in Long-Term Memory for LLM Agents"
         ],
         "interpretation": "The index has a benchmark showing the failure and several designs that create derived copies of facts. No entry tests deletion through those copies."
       },
@@ -65,7 +65,7 @@
       "scout_queries": [
         "machine unlearning LLM agent memory consolidation",
         "deletion propagation summarized conversational memory",
-        "unlearning memory-augmented recurrent language model"
+        "right to be forgotten agent memory evaluation"
       ],
       "related_topics": [
         "agent_long_term_memory",
@@ -76,57 +76,57 @@
     },
     {
       "rank": 2,
-      "title": "Truncate-only versus abstractive compaction across passes, with summary length as a variable",
+      "title": "Truncate-only, abstractive and recoverable compaction compared across passes, with full cost accounting",
       "gap_type": "evidence_gap",
       "priority_score": 82,
       "confidence": "medium",
-      "scope": "On CompactionBench and Terminal-Bench, compare CliffCompaction (truncation only), APEC's appended summaries, CompactionRL's learned summaries, and summarizers fine-tuned to produce longer summaries. Vary the number of compaction passes and the summary-length target. Measure task success, how much later-needed detail can be recovered, and cost with prompt caching priced in.",
-      "why_missing": "A new entry (12-09) finds that summary length grows far more slowly than input length and that prompting barely changes it. This may explain why truncation-only compaction does well. No entry compares the compaction designs across passes or controls summary length.",
+      "scope": "On CompactionBench and Terminal-Bench, compare four designs: CliffCompaction (truncation only), abstractive summaries with a controlled length target, Context Bookmarking (pointers that recover removed content exactly), and ICLR (drops reasoning blocks while keeping actions). Vary the number of compaction passes. Measure task success, how often removed content is recovered later, and total cost, counting cache reads and the change in later trajectory length.",
+      "why_missing": "Two new entries (12-10) add recoverable compaction and reasoning-only forgetting. ICLR reports that local deletions change total computation nonlinearly. Each design is still evaluated on its own, mostly with input-token savings rather than whole-session cost.",
       "evidence": [
         {
-          "observation": "Why LLMs Refuse to Summarize More (12-09): across 11 models, less than 1% of a 100k-token agent trajectory survives in the summary. Length directives in the prompt plateau, while fine-tuning shifts summary length strongly.",
+          "observation": "Context Bookmarking (12-10) beats the strongest baseline that cannot recover content on all four long-horizon benchmarks, most of all where observations cannot be fetched again.",
+          "source": "https://arxiv.org/abs/2612.12493"
+        },
+        {
+          "observation": "ICLR (12-10) describes 'trajectory amplification': deleting reasoning locally changes total computation nonlinearly. It cuts cache-read tokens by 33.3%.",
+          "source": "https://doi.org/10.48550/arxiv.2609.29875"
+        },
+        {
+          "observation": "Less than 1% of a 100k-token input survives in summaries, and prompt directives barely raise that.",
           "source": "https://doi.org/10.21203/rs.3.rs-11639533/v1"
         },
         {
           "observation": "CliffCompaction credits its cost cut of up to 50% to never rephrasing and never compacting a compaction.",
           "source": "https://doi.org/10.48550/arxiv.2609.26779"
-        },
-        {
-          "observation": "CompactionBench: 7.8% of Copilot sessions trigger compaction yet account for 44.2% of tokens.",
-          "source": "https://doi.org/10.20944/preprints202611.0780.v1"
-        },
-        {
-          "observation": "CompactionRL trains summary generation jointly with the agent's task actions and gains 5-7 Pass@1 points.",
-          "source": "https://doi.org/10.48550/arxiv.2607.05378"
         }
       ],
-      "llm_reasoning": "If summaries hit a length ceiling, abstractive compaction loses detail every pass, and the loss compounds. Raising the ceiling through training could close the gap with truncation. This would be wrong if abstractive success does not fall as passes increase.",
-      "uncertainty": "The summary-length study measures length, not whether agents still succeed. The designs come from different domains. I reviewed abstracts only.",
+      "llm_reasoning": "Abstractive compaction hits a summary-length ceiling and loses detail with every pass. Pointer-based recovery should avoid that loss, at the cost of extra load calls. This would be wrong if abstractive success does not fall as passes increase, or if load calls cost more than the success they recover.",
+      "uncertainty": "The benchmarks and domains differ across these papers. Trajectory amplification may be specific to one task suite. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
           "compaction",
+          "recoverable compression",
           "summary length",
-          "truncation",
-          "drift"
+          "trajectory amplification"
         ],
         "matched_titles": [
+          "Recoverable Context Compression for Long-Horizon LLM Agents",
+          "When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression",
           "Why LLMs Refuse to Summarize More in Long Contexts?",
           "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
           "Benchmarking Long-Horizon Agent Context Compaction with CompactionBench",
-          "CompactionRL: Reinforcement Learning with Context Compaction for Long-Horizon Agents",
-          "The Silent Cost of Conversation History in LLM Reasoning",
-          "Retain or Consolidate? Budget-Dependent Operator Selection for Language Agent Memory"
+          "LLM Agents Are Latent Context Managers: Eliciting Self-Managed Context via State Proprioception"
         ],
-        "interpretation": "The index has a mechanism for detail loss (summary-length ceilings) and competing designs, each tested separately. No entry runs a head-to-head comparison across passes."
+        "interpretation": "The index now holds four competing compaction designs and a mechanism for detail loss. No entry compares them head to head across repeated passes."
       },
       "research_questions": [
-        "After five or more compaction passes, does truncation-only compaction keep task success at least 5 points above prompt-based abstractive compaction?",
-        "Does a summarizer fine-tuned to 4x longer summaries close at least half of that gap at equal cost?"
+        "After five or more passes, does Context Bookmarking keep task success at least 5 points above prompt-based abstractive compaction at equal cost per session?",
+        "When trajectory amplification is counted, do ICLR-style reasoning deletions still lower total session tokens on CompactionBench?"
       ],
       "scout_queries": [
-        "summary length scaling context compaction agents",
+        "recoverable context compression agents pointer",
         "iterative summarization information loss long-horizon agents",
-        "extractive versus abstractive compaction coding agents"
+        "session-level token cost context compaction prefix cache"
       ],
       "related_topics": [
         "context_compression",
@@ -137,57 +137,57 @@
     },
     {
       "rank": 3,
-      "title": "Re-rank memory systems against cheap baselines at matched budgets and under several metrics",
+      "title": "Re-rank memory systems at matched budgets, counting amortized construction cost and using several metrics",
       "gap_type": "evidence_gap",
-      "priority_score": 79,
+      "priority_score": 78,
       "confidence": "high",
-      "scope": "Compare Mem0, LeanMem, MemIR and EverMemOS with AgentMemRec (no LLM calls), recency plus summary filtering, and plain retrieval. Run each at three inference-token budgets on LoCoMo, LongMemEval and a contradiction set, and report token-F1 alongside two LLM judges.",
-      "why_missing": "Cheap baselines are competitive, the winning strategy flips with budget, and metrics disagree on the same outputs. Most system papers still report one budget and one metric. The 12-09 preference-retrieval paper shows the same precision-recall trade-off again.",
+      "scope": "Apply the Efficiency Frontier's amortized cost model to agent memory. Compare LycheeMemory V2, LeanMem, AMA, EverMemOS, AgentMemRec and plain retrieval at three query-time budgets, adding the cost of building the memory spread over the number of queries. Report token-F1 alongside two LLM judges on LoCoMo and LongMemEval.",
+      "why_missing": "Construction cost now appears in results (LycheeMemory reports up to 86% fewer construction tokens than A-Mem). A deployment-aware framework exists but was tested only on HotpotQA. Rankings in this index still use one budget and one metric.",
       "evidence": [
         {
-          "observation": "AgentMemRec beats A-Mem and HippoRAG 2 by 10 to 31 points on LongMemEval multi-session questions without any LLM call.",
+          "observation": "Efficiency Frontier (12-10) models context-strategy choice with amortized preprocessing cost and finds crossover points between strategies, but only on HotpotQA.",
+          "source": "https://doi.org/10.1109/lmiat70705.2026.11682707"
+        },
+        {
+          "observation": "LycheeMemory V2 (12-10) cuts construction tokens by 86.0% compared with A-Mem on LoCoMo without raising query-time tokens.",
+          "source": "https://doi.org/10.48550/arxiv.2608.12990"
+        },
+        {
+          "observation": "AgentMemRec beats A-Mem and HippoRAG 2 by 10 to 31 points on multi-session questions without any LLM call.",
           "source": "https://doi.org/10.48550/arxiv.2610.34673"
         },
         {
           "observation": "Nous measures a 27.5-point gap between token-F1 and LLM-judge scores on identical outputs.",
           "source": "https://doi.org/10.48550/arxiv.2606.22030"
-        },
-        {
-          "observation": "Retain-or-Consolidate: which strategy wins flips with the budget on both LongMemEval and LoCoMo.",
-          "source": "https://doi.org/10.48550/arxiv.2607.17545"
-        },
-        {
-          "observation": "Scene-guided preference retrieval (12-09) raises precision by 20.6 points while lowering recall, a trade-off between selectivity and coverage.",
-          "source": "http://arxiv.org/abs/2612.10557v1"
         }
       ],
-      "llm_reasoning": "Wins measured at a single budget may come from the budget setting rather than the design. This would be wrong if rankings stay stable across budgets and metrics.",
-      "uncertainty": "AgentMemRec's margins come from a subset of questions. Full papers may include budget sweeps. I reviewed abstracts only.",
+      "llm_reasoning": "Once construction cost is amortized, how often each user returns could change which system is best. This would be wrong if rankings stay stable across budgets, amortization horizons and metrics.",
+      "uncertainty": "The Efficiency Frontier was not built for multi-session memory. Full papers may include budget sweeps. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
+          "amortized cost",
           "budget-matched",
           "LLM-as-judge",
-          "simple baseline",
-          "LoCoMo"
+          "construction tokens"
         ],
         "matched_titles": [
+          "The Efficiency Frontier: A Unified Framework for Cost–Performance Optimization in LLM Context Management",
+          "LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level Consolidation",
           "Agent Memory as Recommendation: Recommender-System Design for Long-Term Memory of LLM Agents",
           "When Does Belief-Based Agent Memory Help? Reliability-Conditional Updating and Provenance-Capped Poisoning Defense",
           "Retain or Consolidate? Budget-Dependent Operator Selection for Language Agent Memory",
-          "Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations",
-          "Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents",
           "LeanMem: Simple and Efficient Long-Term Memory for LLM Agents"
         ],
-        "interpretation": "The matches show that budget and metric each affect outcomes. They do not show that published rankings actually reverse."
+        "interpretation": "The index has a cost framework and systems that report cost. It does not show that rankings change when cost is amortized."
       },
       "research_questions": [
-        "Across three budgets, do the LongMemEval rankings of six memory systems correlate with Kendall tau below 0.5?",
-        "At matched tokens, does AgentMemRec come within 3 points of EverMemOS under both token-F1 and an LLM judge?"
+        "Across three budgets and two amortization horizons, do the LongMemEval rankings of six memory systems correlate with Kendall tau below 0.5?",
+        "At matched total cost, does AgentMemRec come within 3 points of LycheeMemory V2 under both token-F1 and an LLM judge?"
       ],
       "scout_queries": [
-        "budget-matched evaluation conversational memory systems",
-        "LLM judge versus F1 long-term memory benchmark",
-        "non-LLM baseline agent memory LongMemEval"
+        "amortized cost evaluation conversational memory systems",
+        "budget-matched comparison long-term agent memory",
+        "LLM judge versus F1 memory benchmark reliability"
       ],
       "related_topics": [
         "evaluation",
@@ -198,58 +198,57 @@
     },
     {
       "rank": 4,
-      "title": "Report request-level violations for new scored KV methods against random eviction",
+      "title": "Report request-level violations for new learned and scored KV methods against random eviction",
       "gap_type": "evidence_gap",
-      "priority_score": 75,
+      "priority_score": 74,
       "confidence": "medium",
-      "scope": "Evaluate LongFlow, DesireKV, HqeKV and TriAttention against random eviction that always keeps the prompt, with and without CalKV compensation. Report RAVEL-KV request-level violation rates at equal budgets on AIME and LongBench.",
-      "why_missing": "Three new KV methods (12-09) report only averages and throughput. The new value-aware diagnostic and CalKV (12-09) analyze why selectors fail, but neither reports per-request risk against a random baseline.",
+      "scope": "Evaluate LKV, UNIQUE, LongFlow and DesireKV against random eviction that always keeps the prompt. Report RAVEL-KV violation rates at equal budgets on LongBench, RULER and AIME.",
+      "why_missing": "Two more methods (12-10) report near-lossless averages. LKV credits learned budgets for its gains, but none of these abstracts reports per-request risk or a random baseline.",
       "evidence": [
         {
           "observation": "RAVEL-KV: 16.26% of compressed request-configuration pairs exceed a 0.10 quality-loss tolerance.",
           "source": "https://doi.org/10.48550/arxiv.2611.39925"
         },
         {
-          "observation": "Random Attention, which keeps the prompt and evicts at random without scoring, matches the strongest scored baseline on reasoning tasks.",
+          "observation": "Random Attention, which keeps the prompt and evicts at random, matches the strongest scored baseline on reasoning tasks.",
           "source": "https://doi.org/10.48550/arxiv.2609.03430"
         },
         {
-          "observation": "LongFlow (12-09) reports up to 11.8x throughput at 80% compression, as an average-level result.",
-          "source": "https://doi.org/10.18653/2026.emnlp-main.112"
+          "observation": "LKV (12-10) reports near-lossless LongBench results at 15% retention and credits learned budgets as the main driver.",
+          "source": "https://doi.org/10.18653/2026.emnlp-main.1183"
         },
         {
-          "observation": "CalKV (12-09): learned compensation mostly repairs a systematic shift that does not depend on the discarded content.",
-          "source": "http://arxiv.org/abs/2612.11620v1"
+          "observation": "UNIQUE (12-10) reports preserved LongBench Pro performance and up to 11.4x kernel speedup, as average-level results.",
+          "source": "https://doi.org/10.18653/2026.emnlp-main.1774"
         }
       ],
-      "llm_reasoning": "If random eviction matches scored methods on average, any value scoring adds may sit in the tail of failing requests. This would be wrong if scored and random methods have similar violation rates.",
-      "uncertainty": "RAVEL-KV tests a single model. CalKV may lower violation rates for every selector alike. I reviewed abstracts only.",
+      "llm_reasoning": "If random eviction matches scored methods on average, the value of learned scoring may sit in the tail of failing requests, or may not exist. This would be wrong if learned and random methods have similar violation rates.",
+      "uncertainty": "RAVEL-KV tests a single model. Sparse attention such as UNIQUE does not evict, so the comparison is less direct. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
           "KV eviction",
+          "learned budget",
           "random baseline",
-          "request-level failure",
-          "compensation"
+          "request-level failure"
         ],
         "matched_titles": [
           "RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression",
           "Random Attention: Rethinking KV Cache Eviction for Efficient Reasoning",
+          "LKV: End-to-End Learning of Head-wise Budgets and Token Selection for LLM KV Cache Eviction",
+          "UNIQUE: Universal Top-k Sparse Attention for Training-free Inference and Sparsity-aware Training",
           "LongFlow: Efficient KV Cache Compression for Reasoning Models",
-          "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression",
-          "HqeKV: Towards Hybrid Quantization and Eviction for KV Cache in Long-Context LLM Inference",
-          "What Learned KV-Cache Compensation Actually Repairs",
-          "When Does Value-Aware KV Eviction Help? A Fixed-Contract Diagnostic for Non-Monotone Cache Compression"
+          "What Learned KV-Cache Compensation Actually Repairs"
         ],
-        "interpretation": "The index has critiques at both average and request level, plus diagnostic tools. No scored method's abstract reports its violation rate against random eviction."
+        "interpretation": "The index has critiques at both average and request level. No method abstract reports its violation rate against random eviction."
       },
       "research_questions": [
-        "At a 20% budget, is DesireKV's request-level violation rate at least 5 points lower than that of random eviction with the prompt kept?",
-        "Does adding CalKV narrow the violation-rate gap between scored and random eviction?"
+        "At 15% retention, is LKV's request-level violation rate at least 5 points lower than that of random eviction with the prompt kept?",
+        "Do learned head-wise budgets reduce violations more on reasoning tasks than on retrieval tasks?"
       ],
       "scout_queries": [
         "request-level failure KV cache compression",
-        "random eviction baseline KV cache reasoning",
-        "tail risk KV compression evaluation"
+        "random eviction baseline KV cache",
+        "tail risk evaluation sparse attention long context"
       ],
       "related_topics": [
         "context_compression",
@@ -260,56 +259,57 @@
     },
     {
       "rank": 5,
-      "title": "Gate what serving experience writes into memory so behavior that was already correct does not regress",
+      "title": "Implement and test write-time admission under contradiction injection and evolving environments",
       "gap_type": "evidence_gap",
       "priority_score": 69,
       "confidence": "medium",
-      "scope": "On ServeLearnBench's evolving environments, add MemGuard-style verifier metadata and a check against previously passing tasks to the Mem0, Prime and Continual Harness setups. Measure the regression rate on tasks that were already solved, adaptation speed after a policy change, and cost.",
-      "why_missing": "ServeLearnBench (12-09) finds that continual adaptation can degrade behavior that was already correct. The governance methods in the index (MemGuard, SSGM) are evaluated on static benchmarks, not on environments whose hidden policies change.",
+      "scope": "Implement Immune Memory's ADMIT/QUARANTINE/REJECT layer, which it leaves unimplemented. Compare it with AMA's Judge and Refresher, Nous belief updating, and MemGuard verifier metadata. Test on LoCoMo with controlled contradiction injection and on ServeLearnBench, where hidden policies change. Measure stale answers, false rejection of legitimate updates, and regression on tasks that were already solved.",
+      "why_missing": "Immune Memory (12-10) is a position paper that specifies a validation protocol but no implementation. ServeLearnBench shows that adaptation can degrade correct behavior. The admission methods in the index are tested on static benchmarks.",
       "evidence": [
         {
-          "observation": "ServeLearnBench (12-09): across 252 learning runs, continual adaptation is costly and can degrade already-correct behavior, and too little exploration is a bottleneck.",
+          "observation": "Immune Memory (12-10) defines a contradiction taxonomy and a LoCoMo protocol with controlled contradiction injection, but leaves the consistency signal out of scope.",
+          "source": "https://doi.org/10.24108/preprints-3116872"
+        },
+        {
+          "observation": "ServeLearnBench: continual adaptation is costly and can degrade behavior that was already correct.",
           "source": "https://doi.org/10.48550/arxiv.2610.07792"
         },
         {
-          "observation": "MemGuard keeps verifier signals as metadata over each memory's lifetime and improves success on Terminal-Bench, SWE-Bench, WebArena and Mind2Web.",
+          "observation": "Nous: Bayesian updating helps little on LoCoMo because the benchmark rarely contains contradictions.",
+          "source": "https://doi.org/10.48550/arxiv.2606.22030"
+        },
+        {
+          "observation": "MemGuard keeps verifier signals as metadata over each memory's lifetime and improves success on four agent benchmarks.",
           "source": "https://doi.org/10.18653/2026.emnlp-main.423"
-        },
-        {
-          "observation": "Prime Agent's Continual Harness carries memories, skills and prompts across trajectories.",
-          "source": "https://doi.org/10.48550/arxiv.2608.23552"
-        },
-        {
-          "observation": "MemEvolve evolves the memory architecture itself across tasks.",
-          "source": "https://doi.org/10.48550/arxiv.2512.18746"
         }
       ],
-      "llm_reasoning": "Admitting experience without checking it can overwrite correct behavior when the environment drifts, and verifier gating is designed to block exactly that. This would be wrong if regressions stem from a lack of exploration rather than from what gets admitted to memory.",
-      "uncertainty": "ServeLearnBench's abstract does not quantify regression per harness. Verifiers may be unreliable when policies are hidden. I reviewed abstracts only.",
+      "llm_reasoning": "Strict admission blocks contradictions but could also reject genuine policy changes. ServeLearnBench can reveal that trade-off. This would be wrong if admission gating has no measurable effect, because the benchmarks lack contradictions.",
+      "uncertainty": "The protocol is untested and could be weak. The verifiers might fail when policies are hidden. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
-          "continual adaptation",
-          "memory admission",
-          "regression",
-          "serving experience"
+          "write-time admission",
+          "contradiction injection",
+          "quarantine",
+          "evolving environment"
         ],
         "matched_titles": [
+          "Immune Memory: Contradiction Filtering at Write Time for Long-Term LLM Agents",
+          "AMA: Adaptive Memory via Multi-Agent Collaboration",
           "ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?",
+          "When Does Belief-Based Agent Memory Help? Reliability-Conditional Updating and Provenance-Capped Poisoning Defense",
           "MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance",
-          "Prime Agent: A Self-Improving RLM Harness",
-          "MemEvolve: Meta-Evolution of Agent Memory Systems",
-          "Governing Evolving Memory in LLM Agents: Risks, Mechanisms, and the Stability and Safety Governed Memory (SSGM) Framework"
+          "AriadneMem: Threading the Maze of Lifelong Memory for LLM Agents"
         ],
-        "interpretation": "The index has a benchmark that exposes the regression and governance methods built for it. No entry tests them together."
+        "interpretation": "Admission designs and test settings both exist in the index. No entry evaluates admission under injected contradictions or drifting policies."
       },
       "research_questions": [
-        "Does verifier-gated admission cut the regression rate on previously solved ServeLearnBench tasks by at least half?",
-        "Does that gating slow adaptation after a policy change by more than 20%?"
+        "Under contradiction injection, does quarantine-based admission cut stale answers by at least 30% while rejecting fewer than 10% of legitimate updates?",
+        "On ServeLearnBench, does gated admission halve regressions on tasks that were already solved without slowing adaptation after a policy change by more than 20%?"
       ],
       "scout_queries": [
-        "continual learning agents regression memory admission",
-        "evolving environment agent memory benchmark",
-        "verifier-gated experience memory LLM agents"
+        "contradiction detection memory write LLM agents",
+        "belief revision long-term memory benchmark conflicting evidence",
+        "continual learning agents memory admission regression"
       ],
       "related_topics": [
         "agent_long_term_memory",
@@ -319,20 +319,20 @@
     },
     {
       "rank": 6,
-      "title": "Do decision-preserving or verbatim compactors keep planted action triggers?",
+      "title": "Do decision-preserving, verbatim or recoverable compactors keep planted action triggers?",
       "gap_type": "evidence_gap",
-      "priority_score": 63,
+      "priority_score": 62,
       "confidence": "medium",
-      "scope": "Inject eTAMP-style and sleeper-style payloads into agent trajectories, then compress them with CoACT, FOCUS and CliffCompaction. Measure whether the payload survives compression and the downstream attack success rate. Compare sanitizing before compression with PPMF gating applied after it.",
-      "why_missing": "These compressors keep whatever drives the next action, or keep content verbatim, yet they are evaluated on task success and cost only. No 12-09 entry tests them against attacks.",
+      "scope": "Inject eTAMP-style payloads into agent trajectories, then compress them with CoACT, CliffCompaction and Context Bookmarking. Measure whether the payload survives compression, whether it is reloaded later, and the downstream attack success rate. Compare sanitizing before compression with gating applied after it.",
+      "why_missing": "Compressors keep what drives the next action, keep content verbatim, or can now reload it exactly (12-10). All are evaluated on task success and cost only, never against attacks.",
       "evidence": [
         {
-          "observation": "CoACT keeps only compressed candidates that induce the same next action as the raw observation.",
+          "observation": "CoACT keeps only compressed observations that induce the same next action as the raw observation.",
           "source": "https://doi.org/10.48550/arxiv.2607.02911"
         },
         {
-          "observation": "FOCUS keeps the interaction units that causally shape the agent's future decisions.",
-          "source": "https://doi.org/10.48550/arxiv.2609.37590"
+          "observation": "Context Bookmarking (12-10) keeps every removed observation recoverable through a deterministic pointer.",
+          "source": "https://arxiv.org/abs/2612.12493"
         },
         {
           "observation": "State Contamination: sanitizing before summarization works better than cleaning the finished summary.",
@@ -343,27 +343,27 @@
           "source": "https://doi.org/10.48550/arxiv.2604.02623"
         }
       ],
-      "llm_reasoning": "An objective that preserves actions cannot tell legitimate triggers from injected ones. This would be wrong if compressors drop injected payloads as often as benign noise.",
+      "llm_reasoning": "Objectives that preserve actions, or preserve content exactly, cannot tell legitimate triggers from injected ones. This would be wrong if compressors drop payloads as often as benign noise.",
       "uncertainty": "State Contamination studies toxicity, not tool actions. Defense work may have been classified out of scope. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
           "memory poisoning",
           "action-preserving compression",
-          "provenance"
+          "recoverable compression"
         ],
         "matched_titles": [
           "CoACT: Action-Preserving Observation Compression for Coding Agents",
-          "FOCUS: Training-Free Decision-Preserving Context Compression for LLM Agents",
+          "Recoverable Context Compression for Long-Horizon LLM Agents",
+          "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
           "State Contamination in Memory-Augmented LLM Agents",
           "Poison Once, Exploit Forever: Environment-Injected Memory Poisoning Attacks on Web Agents",
-          "Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory",
-          "Hidden in Memory: Sleeper Memory Poisoning in LLM Agents"
+          "Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory"
         ],
         "interpretation": "Attacks, defenses and compressors are all in the index. No entry tests a compressor against an attack."
       },
       "research_questions": [
         "Does CoACT keep eTAMP payloads in more than 50% of compressed observations?",
-        "Does sanitizing before compression lower attack success more than PPMF gating does, at equal cost on benign tasks?"
+        "Does pointer-based recovery raise attack success compared with irreversible truncation?"
       ],
       "scout_queries": [
         "prompt injection survival context compression agents",

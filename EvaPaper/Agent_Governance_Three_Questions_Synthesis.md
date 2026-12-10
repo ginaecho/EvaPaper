@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 10, 2026** — Scout Update: 27 papers](#december-10-2026-scout-update)
 - [**December 09, 2026** — Scout Update: 29 papers](#december-09-2026-scout-update)
 - [**December 08, 2026** — Scout Update: 27 papers](#december-08-2026-scout-update)
 - [**December 07, 2026** — Scout Update: 29 papers](#december-07-2026-scout-update)
@@ -79,6 +80,54 @@
 
 
 ---
+
+
+---
+
+## December 10, 2026 Scout Update
+
+New papers discovered: **27** across governance layers.
+
+### Layer 0 (Spec-Level) (4 papers)
+
+- **Agent-Judge-Framework: A Reliability-Oriented Framework for Automated Evaluation of Tool-Using Autonomous Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.23907822)
+- **EconSecBench: Benchmarking the Economic Security of LLM Agents** (2026) — [arXiv:2612.12320](https://arxiv.org/abs/2612.12320)
+- **Formal Semantics for Agentic Tool Protocols: A Process Calculus Approach** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.24747)
+- **Taint-Style Vulnerability Detection and Confirmation for Node.js Packages Using LLM Agent Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.20179)
+
+### Layer 1 (Runtime-Level) (5 papers)
+
+- **EPSBench: Benchmarking LLM Agents for Earnings Forecasting** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.38293)
+- **GuardRail: Runtime Action Authorization and Behavioral Safety for Agentic AI Systems** (2026) — [DOI](https://doi.org/10.5281/zenodo.24466954)
+- **Evaluating More with Less: Black-Box Test Selection for AI Agents** (2026) — [arXiv:2611.34617](https://arxiv.org/abs/2611.34617)
+- **From Thinker to Society: Security in Hierarchical Autonomy Evolution of AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.07496)
+- **CyberForge: Verified Vulnerability Injection at Repository Level for Cybersecurity Agent Training** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.06471)
+
+### Layer 2 (Behavioral-Level) (16 papers)
+
+- **Governance As Strategy, Not Checklist: Why Agentic Governance Must Rise with Autonomy. A Feedback Submission on the Model AI Governance Framework for Agentic AI (V1.5)** (2026) — [DOI](https://doi.org/10.2139/ssrn.7683918)
+- **CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.33242)
+- **OrbiBot V1: A Mecanum Mobile Robot with Microcontroller-Level Real-Time Control, a ROS 2 Navigation Stack, and a Tool-Using LLM Agent - Design and Bench Evaluation** (2026) — [DOI](https://doi.org/10.5281/zenodo.23696693)
+- **DR Tulu 2: Scaling Simulated Environments for Deep Research Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.02821)
+- **Autonomous Multi-Agentic AI Pentester** (2026) — [DOI](https://doi.org/10.5281/zenodo.24829060)
+- **Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey** (2026) — [DOI](https://doi.org/10.1007/s11704-026-51590-2)
+- **MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research** (2025) — [DOI](https://doi.org/10.52202/085713-3945)
+- **Tool-Calling LLM Agents Under Realistic MCP Faults: Scale Does Not Purchase Fault Tolerance** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.32555)
+- **DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation** (2023) — [DOI](https://doi.org/10.48550/arxiv.2211.11501)
+- **Agent Safety Is Action Alignment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.28739)
+- **ViDR: Grounding Multimodal Deep Research Reports in Source Visual Evidence** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.13034)
+- **To Defend Against Cyber Attacks, We Must Teach AI Agents to Hack** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.02595)
+- **Safety at Scale: A Comprehensive Survey of Large Model and Agent Safety** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.05206)
+- **BountyBench: Dollar Impact of AI Agent Attackers and Defenders on Real-World Cybersecurity Systems** (2025) — [DOI](https://doi.org/10.52202/085713-5725)
+- **Generative Agents: Interactive Simulacra of Human Behavior** (2023) — [DOI](https://doi.org/10.1145/3586183.3606763)
+- **Automated Red Teaming with GOAT: the Generative Offensive Agent Tester** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.01606)
+
+### Layer unassigned (2 papers)
+
+- **ITER: Interaction-Aware Retrieval for Agentic Search** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.27912)
+- **A Comparative Survey of Security Risks in AI Systems: From LLMs to AI Agents and Embodied Agents** (2026) — [DOI](https://doi.org/10.1145/3837083)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 09, 2026 Scout Update
 

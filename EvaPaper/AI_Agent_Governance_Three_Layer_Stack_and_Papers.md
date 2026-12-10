@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 10, 2026** — 27 newly surfaced papers](#december-10-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 09, 2026** — 29 newly surfaced papers](#december-09-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 08, 2026** — 27 newly surfaced papers](#december-08-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 07, 2026** — 29 newly surfaced papers](#december-07-2026-scout-addendum-29-newly-surfaced-papers)
@@ -35,6 +36,89 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 10, 2026 scout addendum: 27 newly surfaced papers
+
+1. **EPSBench: Benchmarking LLM Agents for Earnings Forecasting** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.38293)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+2. **GuardRail: Runtime Action Authorization and Behavioral Safety for Agentic AI Systems** (2026) — [DOI](https://doi.org/10.5281/zenodo.24466954)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+3. **Governance As Strategy, Not Checklist: Why Agentic Governance Must Rise with Autonomy. A Feedback Submission on the Model AI Governance Framework for Agentic AI (V1.5)** (2026) — [DOI](https://doi.org/10.2139/ssrn.7683918)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+4. **CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.33242)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **OrbiBot V1: A Mecanum Mobile Robot with Microcontroller-Level Real-Time Control, a ROS 2 Navigation Stack, and a Tool-Using LLM Agent - Design and Bench Evaluation** (2026) — [DOI](https://doi.org/10.5281/zenodo.23696693)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+6. **DR Tulu 2: Scaling Simulated Environments for Deep Research Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.02821)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **Agent-Judge-Framework: A Reliability-Oriented Framework for Automated Evaluation of Tool-Using Autonomous Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.23907822)
+   - 1 citations | Layer 0 (Spec-Level)
+
+8. **Evaluating More with Less: Black-Box Test Selection for AI Agents** (2026) ([arXiv:2611.34617](https://arxiv.org/abs/2611.34617))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+9. **Autonomous Multi-Agentic AI Pentester** (2026) — [DOI](https://doi.org/10.5281/zenodo.24829060)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+10. **EconSecBench: Benchmarking the Economic Security of LLM Agents** (2026) ([arXiv:2612.12320](https://arxiv.org/abs/2612.12320))
+   - 0 citations | Layer 0 (Spec-Level)
+
+11. **Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey** (2026) — [DOI](https://doi.org/10.1007/s11704-026-51590-2)
+   - 29 citations | Layer 2 (Behavioral-Level)
+
+12. **MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research** (2025) — [DOI](https://doi.org/10.52202/085713-3945)
+   - 119 citations | Layer 2 (Behavioral-Level)
+
+13. **Tool-Calling LLM Agents Under Realistic MCP Faults: Scale Does Not Purchase Fault Tolerance** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.32555)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+14. **DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation** (2023) — [DOI](https://doi.org/10.48550/arxiv.2211.11501)
+   - 634 citations | Layer 2 (Behavioral-Level)
+
+15. **Agent Safety Is Action Alignment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.28739)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+16. **Formal Semantics for Agentic Tool Protocols: A Process Calculus Approach** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.24747)
+   - 4 citations | Layer 0 (Spec-Level)
+
+17. **ViDR: Grounding Multimodal Deep Research Reports in Source Visual Evidence** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.13034)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+18. **ITER: Interaction-Aware Retrieval for Agentic Search** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.27912)
+   - 4 citations | Layer unassigned
+
+19. **Taint-Style Vulnerability Detection and Confirmation for Node.js Packages Using LLM Agent Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.20179)
+   - 4 citations | Layer 0 (Spec-Level)
+
+20. **From Thinker to Society: Security in Hierarchical Autonomy Evolution of AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.07496)
+   - 4 citations | Layer 1 (Runtime-Level)
+
+21. **A Comparative Survey of Security Risks in AI Systems: From LLMs to AI Agents and Embodied Agents** (2026) — [DOI](https://doi.org/10.1145/3837083)
+   - 4 citations | Layer unassigned
+
+22. **To Defend Against Cyber Attacks, We Must Teach AI Agents to Hack** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.02595)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+23. **CyberForge: Verified Vulnerability Injection at Repository Level for Cybersecurity Agent Training** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.06471)
+   - 4 citations | Layer 1 (Runtime-Level)
+
+24. **Safety at Scale: A Comprehensive Survey of Large Model and Agent Safety** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.05206)
+   - 98 citations | Layer 2 (Behavioral-Level)
+
+25. **BountyBench: Dollar Impact of AI Agent Attackers and Defenders on Real-World Cybersecurity Systems** (2025) — [DOI](https://doi.org/10.52202/085713-5725)
+   - 98 citations | Layer 2 (Behavioral-Level)
+
+26. **Generative Agents: Interactive Simulacra of Human Behavior** (2023) — [DOI](https://doi.org/10.1145/3586183.3606763)
+   - 9020 citations | Layer 2 (Behavioral-Level)
+
+27. **Automated Red Teaming with GOAT: the Generative Offensive Agent Tester** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.01606)
+   - 87 citations | Layer 2 (Behavioral-Level)
 
 ### December 09, 2026 scout addendum: 29 newly surfaced papers
 

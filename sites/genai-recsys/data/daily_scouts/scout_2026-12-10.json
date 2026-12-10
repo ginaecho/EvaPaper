@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-10T00:23:13.758069",
+  "topics_searched": 11,
+  "total_seeds": 55,
+  "total_candidates_raw": 753,
+  "total_candidates_unique": 741,
+  "errors": [],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "W7143288749",
+      "title": "A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3803798",
+      "abstract": "Large Language Models (LLMs) are widely applied in chatbots, code generators, and search engines. Workload such as chain-of-thought, complex reasoning, and agent services significantly increase inference cost by invoking the model repeatedly. Optimization methods such as parallelism, compression, and caching have been adopted to reduce costs, but the diverse service requirements make it hard to select the right method. Recently, specialized LLM inference engines have emerged as a key component for integrating the optimization methods into service-oriented infrastructures. However, a systematic study on inference engines is still lacking. This article provides a comprehensive evaluation of 25 open source and commercial inference engines. We analyze each inference engine in terms of ease-of-use, ease-of-deployment, general-purpose support, scalability, and suitability for throughput- and latency-aware computation. Furthermore, we explore the design goals of each inference engine by investigating the optimization techniques it supports. In addition, we assess the ecosystem maturity of open source inference engines and handle the performance and cost policy of commercial solutions. We outline future research directions that include support for complex LLM-based services, support of various hardware, and enhanced security, offering practical guidance to researchers and developers in selecting and designing optimized LLM inference engines. We also provide a public repository to continually track developments in this fast-evolving field: https://github.com/sihyeong/Awesome-LLM-Inference-Engine.",
+      "citation_count": 59,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 6.778
+    },
+    {
+      "paper_id": "W7225075339",
+      "title": "MISTRec: Masked Item-Slot Token Modeling for LLM-based Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3841145",
+      "abstract": "Large Language Models (LLMs) have recently been explored for generative recommendation, where item tokenization plays a critical role. Existing studies design item identifiers such as discrete Semantic IDs, single-token identifiers, and multi-token or set identifiers. However, in many identifier-based methods, the item-level grounding of these introduced identifiers is not established during general-domain pre-training and must instead be learned during recommendation-specific adaptation. Consequently, LLMs may treat them as opaque prediction symbols rather than stable item representations. To address this issue, we propose MISTRec, a masked item-slot modeling framework for learning structured continuous item representations. MISTRec introduces three key designs. First, MISTRec decomposes each item into continuous CF-aware and latent semantic slots, reducing the entanglement between collaborative signals and metadata-derived item semantics. Second, it trains these slots with Masked Slot Autoencoding (MSA) by reconstructing corrupted historical slots and completing a fully masked future item. Third, it introduces False Negative Reweighting (FNR), which downweights semantically conflicting negatives during target alignment and improves the stability of full-catalog ranking. Experiments on three public benchmarks show that MISTRec consistently improves next-item recommendation over strong sequential and generative baselines, while yielding more stable item neighborhoods across random seeds.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7242238068",
+      "title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.01572",
+      "abstract": "Generative recommender models represent items as discrete semantic IDs and generate recommendation lists as token sequences. This design makes item identifiers more than bookkeeping devices: they become the model-facing interface between a dynamic catalog and an autoregressive recommender. In continual environments, refreshing semantic IDs can improve adaptation to newly observed interactions, but it can also migrate the token targets of old and frequent items. Such migration perturbs historical sequences, weakens previously learned token-embedding alignment, and can waste substantial computation without proportional ranking gains. This paper studies \\emph{stability-constrained semantic ID evolution}, a continual recommendation problem that jointly optimizes ranking utility and interface migration cost. We first show that unconstrained semantic-ID evolution can create high support-weighted and head-item code churn, revealing a mismatch between code adaptivity and serving stability. We then propose SCOPE, a deployment-layer method that treats updated codes as candidates and selects only the migrations expected to improve recommendation while satisfying explicit stability constraints. SCOPE supports lightweight drift-based utilities and teacher-rank-aligned utilities, and admits budgeted selection with interpretable migration controls. On continual Amazon recommendation benchmarks, SCOPE improves H@10 and N@10 over full migration across the evaluated dataset-period comparisons, while reducing support-weighted churn by up to 82.7\\%, test-sequence position perturbation by 57.2\\%, and consistently suppressing migrations among high-support head items. These results suggest that continual generative recommendation should evaluate not only how well semantic IDs adapt, but also how reliably their token interface evolves.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7239410457",
+      "title": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.29613",
+      "abstract": "Web-scale recommender models evolve primarily through retraining or fine-tuning. We propose \\emph{weight coding}, a methodology for model evolution through direct, executable weight edits. A large language model (LLM) agent inspects model structure and parameters, formulates hypotheses, and implements edits using evaluation feedback. The loop progresses from localized changes to targeted searches and composition, allowing edited components to adapt to one another. A cached engine enables rapid forward evaluation without backpropagation. On Pinterest's 147M-parameter Image Search two-tower retriever, weight coding improves held-out recall@10 of production model by up to 15.0 percentage points (+24\\% relative) with few edits in about 1/4 GPU hours of a full post-training finetune, while a common launch only improves around 1\\%. After reinitializing the entire 13.6M-parameter interaction module randomly while retaining the surrounding trained model, searching 2,448 mixing and normalization parameters yields 9.8 points above production. Offline gains span the full funnel including dense retrieval, generative retrieval and ranking, with up to 1.37B learnable parameters and different edits for each architecture. Steering edits provide explicit control of model performance over segments like freshness and product. Weight coding requires no serving change and online A/B tests increase saves per user from the edited retrieval source by 8.4\\% to 10.7\\%, aligned with the target business objectives. Our results establish weight coding as a practical and useful tool for model development and and behavioral control in a real web-scale production system, with potential to extend to both pre-training and post-training stages across the funnel.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Software Engineering Research"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7224314391",
+      "title": "Large Language Models for Course Recommendation on Mooc Platforms: A Review",
+      "year": 2026,
+      "url": "https://doi.org/10.63090/ijitrs/3139.3209.0039",
+      "abstract": "Learners on a massive open online course (MOOC) platform choose from thousands of courses, and recommender systems have long been used to narrow that choice. Since 2022 a new ingredient has arrived: large language models, which can read course descriptions, rank candidates from a prompt, hold a conversation about a learner's goals and write a reason for each suggestion. This review asks what those models change for course recommendation and how much of the claimed benefit has been shown on educational data. We sketch the earlier MOOC recommenders and their datasets only briefly, then take four roles of a language model in turn: text encoder, ranker, conversational recommender and explanation writer. Most of the evidence for these roles comes from films, books and retail products. Studies on course data exist, but they are few, recent and almost all offline. We then look at how such systems are evaluated, where offline scores mislead, and the risks that weigh most in education: invented courses or prerequisites, popularity and provider bias, unequal treatment of learner groups, privacy and cost. This is a review of published work. No new experiment is reported.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Online Learning and Analytics",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7223235163",
+      "title": "Toward Efficient Multimodal Recommendation: From Content Understanding to Personalized Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3840749.3843740",
+      "abstract": "Multimodal foundation models and generative AI are transforming recommender systems from ranking existing items into systems that can understand, combine, and generate personalized multimedia content. This keynote presents our recent exploration of this evolution across three important application domains: fashion, music, and micro-video. Technically, the talk follows three stages. First, for multimodal content understanding, we investigate how to learn effective representations from visual, textual, audio, symbolic, relational, and behavioral signals while avoiding costly end-to-end fine-tuning of large foundation models [2, 4, 6, 7, 9]. Second, for combinatorial modeling, we study how to capture compatibility and user preference within an enormous space of possible item combinations, using relational learning, compact discrete representations, and non-autoregressive generation to make the problem more tractable [3, 5, 8]. Third, for personalized content generation, we extend recommendation beyond selecting existing items toward creating fashion images, lyrics, music descriptions, and other user-tailored content, while efficiently reusing pretrained generative models [1, 10, 11, 12]. Together, these studies establish a technical progression from multimodal understanding, through combinatorial modeling, to personalized generation, and demonstrate its practical value across fashion, music, and micro-video. The talk concludes by discussing opportunities and open challenges in building multimodal recommender systems that jointly achieve effectiveness and efficiency.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Multimodal Machine Learning Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7224787349",
+      "title": "Correctness and Completeness of a Multimodal Large Language Model in the Diagnosis and Treatment Recommendations for Proximal Femoral Fractures",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/medicina62112106",
+      "abstract": "Background and Objectives: To compare the diagnostic and therapeutic performance of a multimodal large language model (GPT) with that of two human evaluators in proximal femoral fracture (PFF) assessment, focusing on correctness and completeness. Materials and Methods: A consecutive series of 250 PFFs was reconstructed into standardized clinical scenarios including radiographs and structured clinical data. Each case was independently evaluated by a trauma fellow, a second-year orthopaedic resident, and GPT. Responses were scored for diagnostic and treatment correctness and completeness. Severe treatment errors were predefined as category-changing mismatches, failure to recognize an existing implant, or incorrect laterality. Results: Fully correct diagnoses were achieved in 97.2% of cases by the fellow, 44.8% by the resident, and 14.0% by GPT (p < 0.001). GPT showed lower odds of correct diagnosis compared with the resident (matched OR 0.23, 95% CI 0.14-0.37) and fellow (OR 0.005, 95% CI 0.0001-0.03), with clustering of errors in extracapsular fractures. Diagnostic completeness also differed significantly (p < 0.001), with GPT providing fully complete assessments in 60.4% of the cases (151/250). Fully correct treatment recommendations were provided in 98.8%, 81.2%, and 36.4% of cases, respectively (p < 0.001). Severe treatment errors occurred in 58.8% of GPT outputs versus 2.0% and 0% for the resident and fellow (OR vs. resident 36.5, 95% CI 13.95-135.75). Although treatment completeness was high (93.2%), 58.8% (147/250) of GPT responses were complete but incorrect. Conclusions: GPT demonstrated substantial limitations in both diagnostic and therapeutic reasoning for PFF, with frequent pattern-dependent errors and a high rate of clinically consequential treatment mismatches.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Bone fractures and treatments",
+        "Hip and Femur Fractures"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7154747640",
+      "title": "Federated user behavior modeling for privacy-preserving LLM recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.eswa.2026.135114",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Privacy-Preserving Technologies in Data",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7203897776",
+      "title": "Think-to-Personalize: Unifying Reasoning and Retrieval for User-Centric Personalized Dense Retrieval",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3840844",
+      "abstract": "Dense retrieval has become a cornerstone of modern local-lifestyle e-commerce search by encoding queries and items into semantic embedding spaces. While recent advancements have transitioned from BERT-based embedding models to Large Language Models (LLMs), most approaches still treat LLMs as static text encoders, neglecting their inherent reasoning capabilities. Furthermore, standard dense retrieval models remain query-centric, which is insufficient in e-commerce scenarios where sparse and ambiguous queries create an intent gap that can only be bridged by the rich context of user history. Meanwhile, existing personalized retrieval methods typically rely on implicit embedding interactions, which lack the reasoning capability to effectively disambiguate user intent from noisy historical behaviors. To address these challenges, we propose Think-to-Personalize (TTP), a novel framework that unifies explicit user-centric intent reasoning with dense retrieval. By reasoning over the user's historical purchase sequence, TTP explicitly deduces latent personalized needs and generates an intent-enhanced query, which is then encoded into a unified dense embedding. Specifically, we design a two-stage training paradigm: (1) A Supervised Fine-Tuning (SFT) stage that establishes cold-start capabilities; (2) A Reinforcement Learning (RL) stage that aligns the reasoning process with retrieval utility using Group Relative Policy Optimization (GRPO). Extensive experiments on both proprietary and public benchmarks demonstrate that TTP significantly outperforms state-of-the-art baselines. Furthermore, in online A/B tests, it achieved a +0.46% lift in order volume, validating its practical effectiveness and establishing a new paradigm for reasoning-driven personalized dense retrieval.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Recommender Systems and Techniques",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7225785457",
+      "title": "Hybrid Retrieval for Retrieval-Augmented Generation using Vector and Graph Databases",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.24130055",
+      "abstract": "Retrieval-Augmented Generation (RAG) supplements a large language model with evidence retrieved from an external knowledge source. Vector retrieval is effective for semantic similarity, whereas graph retrieval represents entities and explicit relationships that can support multi-hop and corpus-level questions. This paper develops a comparative framework for evaluating vector-only, graph-only, and hybrid vector-graph retrieval under a shared generation setup. The review covers dense passage retrieval, GraphRAG, HippoRAG, LightRAG, and evaluation frameworks for retrieval-augmented systems. A reproducible evaluation protocol is proposed around 50 stratified questions and metrics for answer accuracy, evidence recall, faithfulness, citation coverage, latency, and resource overhead. Because no query logs, model outputs, corpus, or annotation records were supplied for this manuscript, Section 5 uses clearly identified synthetic values solely to demonstrate how a 50-question analysis and its figures would be reported. These illustrative values suggest a plausible trade-off: hybrid retrieval may improve coverage of relational questions while increasing latency and infrastructure complexity. They are not empirical findings and cannot establish superiority. The contribution is therefore a transparent comparative design, a reusable evaluation matrix, and a set of hypotheses for a controlled experiment. A publishable empirical claim requires rerunning the protocol on a documented dataset and replacing all synthetic values with measured results.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7111091985",
+      "title": "PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2512.06688",
+      "abstract": "Personalization is one of the next milestones in advancing AI capability and alignment. We introduce PersonaMem-v2, the state-of-the-art dataset for LLM personalization that simulates 1,000 realistic user-chatbot interactions on 300+ scenarios, 20,000+ user preferences, and 128k-token context windows, where most user preferences are implicitly revealed to reflect real-world interactions. Using this data, we investigate how reinforcement fine-tuning enables a model to improve its long-context reasoning capabilities for user understanding and personalization. We also develop a framework for training an agentic memory system, which maintains a single, human-readable memory that grows with each user over time. In our experiments, frontier LLMs still struggle with implicit personalization, achieving only 37-48% accuracy. While they support long context windows, reasoning remains the bottleneck for implicit personalization tasks. Using reinforcement fine-tuning, we successfully train Qwen3-4B to outperforms GPT-5, reaching 53% accuracy in implicit personalization. Moreover, our agentic memory framework achieves state-of-the-art 55% accuracy while using 16x fewer input tokens, relying on a 2k-token memory instead of full 32k conversation histories. These results underscore the impact of our dataset and demonstrate agentic memory as a scalable path toward real-world personalized intelligence.",
+      "citation_count": 136,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4404344563"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Recommender Systems and Techniques",
+        "Intelligent Tutoring Systems and Adaptive Learning"
+      ],
+      "score": 5.837
+    },
+    {
+      "paper_id": "W7133483613",
+      "title": "AlphaFree: Recommendation Free from Users, IDs, and GNNs",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3774904.3792355",
+      "abstract": "Can we design effective recommender systems free from users, IDs, and GNNs? Recommender systems are central to personalized content delivery across domains, with top-K item recommendation being a fundamental task to retrieve the most relevant items from historical interactions. Existing methods rely on entrenched design conventions, often adopted without reconsideration, such as storing per-user embeddings (user-dependent), initializing features from raw IDs (ID-dependent), and employing graph neural networks (GNN-dependent). These dependencies incur several limitations, including high memory costs, cold-start and over-smoothing issues, and poor generalization to unseen interactions. In this work, we propose AlphaFree, a novel recommendation method free from users, IDs, and GNNs. Our main ideas are to infer preferences on-the-fly without user embeddings (user-free), replace raw IDs with language representations (LRs) from pre-trained language models (ID-free), and capture collaborative signals through augmentation with similar items and contrastive learning, without GNNs (GNN-free). Extensive experiments on various real-world datasets show that AlphaFree consistently outperforms its competitors, achieving up to around 40% improvements over non-LR-based methods and up to 5.7% improvements over LR-based methods, while significantly reducing GPU memory usage by up to 69% under high-dimensional LRs.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4407696149"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7165402110",
+      "title": "AtomMem: Building Simple and Effective Memory System for LLM Agents via Atomic Facts",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.emnlp-main.2387",
+      "abstract": "Large language models (LLMs) demonstrate strong reasoning and generation abilities, but their fixed context windows limit long-term information accumulation and reuse across multi-session interactions. Existing memory-augmented systems often construct memory in a coarse and unstable manner, relying on inefficient memory representations or unstable unconstrained updates. To address these challenges, we propose **AtomMem**, a long-term memory system designed for value-dense storage and stable memory evolution. AtomMem introduces a Fact Executor, which selectively extracts high value atomic facts from long form interactions to serve as highly efficient memory representations. Subsequently, AtomMem organizes these facts into hierarchical event structures and temporal profiles, capturing coherent episodic contexts and tracking dynamically evolving user attributes over time. During retrieval, the system activates an associative memory graph to connect fragmented memories. Experiments on the LoCoMo benchmark confirm that AtomMem achieves state-of-the-art performance across various reasoning tasks, offering a scalable and economically viable solution for deploying intelligent personalized agents. The implementation code is publicly available at [https://github.com/MINE-USTC/AtomMem](https://github.com/MINE-USTC/AtomMem).",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203717294"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7134826661",
+      "title": "Speaking with Screens: Design Space and Guidelines for Informational Robot Screens",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3757279.3785557",
+      "abstract": "Advances in AI have enabled robots to engage in flexible, multi-turn dialogue. Yet many scenarios require robots to utilize additional modalities that complement speech to convey complex information. Robot screens can meet this need by supporting parallel processing, quick verification, and richer representations. As robots are integrated into an increasing number of scenarios with complex communication requirements, there is a need to systematically examine how screens may be used and designed to complement and augment verbal communication. In this paper, through an analysis of 357 commercial and research robots, we outline an initial design space of robot screens. Building on this design space, we present findings from two studies: a co-design study (n = 12) that explored user preferences for screen designs and derived a set of design guidelines; and an online pilot study (n = 89) that integrated these guidelines into screen designs and evaluated how these designs shaped user perceptions of robot communication. Our contributions include a database of screen-equipped robots; the design space of and guidelines for informational robot screens; and an empirical understanding of user perceptions on the use of robot screens.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4409720566"
+      ],
+      "topics": [
+        "Social Robot Interaction and HRI",
+        "Speech and dialogue systems",
+        "Innovative Human-Technology Interaction"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7138913313",
+      "title": "Differential Harm Propensity in Personalized LLM Agents: The Curious Case of Mental Health Disclosure",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.16734",
+      "abstract": "Large language models (LLMs) are increasingly deployed as tool-using agents, shifting safety concerns from harmful text generation to harmful task completion. Deployed systems often condition on user profiles or persistent memory, yet agent safety evaluations typically ignore personalization signals. To address this gap, we investigated how mental health disclosure, a sensitive and realistic user-context cue, affects harmful behavior in agentic settings. Building on the AgentHarm benchmark, we evaluated frontier and open-source LLMs on multi-step malicious tasks (and their benign counterparts) under controlled prompt conditions that vary user-context personalization (no bio, bio-only, bio+mental health disclosure) and include a lightweight jailbreak injection. Our results reveal that harmful task completion is non-trivial across models: frontier lab models (e.g., GPT 5.2, Claude Sonnet 4.5, Gemini 3-Pro) still complete a measurable fraction of harmful tasks, while an open model (DeepSeek 3.2) exhibits substantially higher harmful completion. Adding a bio-only context generally reduces harm scores and increases refusals. Adding an explicit mental health disclosure often shifts outcomes further in the same direction, though effects are modest and not uniformly reliable after multiple-testing correction. Importantly, the refusal increase also appears on benign tasks, indicating a safety--utility trade-off via over-refusal. Finally, jailbreak prompting sharply elevates harm relative to benign conditions and can weaken or override the protective shift induced by personalization. Taken together, our results indicate that personalization can act as a weak protective factor in agentic misuse settings, but it is fragile under minimal adversarial pressure, highlighting the need for personalization-aware evaluations and safeguards that remain robust across user-context conditions.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7164021927"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W4412888022",
+      "title": "PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.927",
+      "abstract": "Large language models (LLMs) have advanced conversational AI assistants. However, systematically evaluating how well these assistants apply personalization—adapting to individual user preferences while completing tasks—remains challenging. Existing personalization benchmarks focus on chit-chat, non-conversational tasks, or narrow domains, failing to capture the complexities of personalized task-oriented assistance. To address this, we introduce PersonaLens, a comprehensive benchmark for evaluating personalization in task-oriented AI assistants. Our benchmark features diverse user profiles equipped with rich preferences and interaction histories, along with two specialized LLM-based agents: a user agent that engages in realistic task-oriented dialogues with AI assistants, and a judge agent that employs the LLM-as-a-Judge paradigm to assess personalization, response quality, and task success. Through extensive experiments with current LLM assistants across diverse tasks, we reveal significant variability in their personalization capabilities, providing crucial insights for advancing conversational AI systems.",
+      "citation_count": 85,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4404344563"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI in Service Interactions",
+        "Intelligent Tutoring Systems and Adaptive Learning"
+      ],
+      "score": 5.634
+    },
+    {
+      "paper_id": "W4411541996",
+      "title": "Position is Power: System Prompts as a Mechanism of Bias in Large Language Models (LLMs)",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3715275.3732038",
+      "abstract": "System prompts in Large Language Models (LLMs) are predefined directives that guide model behaviour, taking precedence over user inputs in text processing and generation.LLM deployers increasingly use them to ensure consistent responses across contexts. While model providers set a foundation of system prompts, deployers and third-party developers can append additional prompts without visibility into others' additions, while this layered implementation remains entirely hidden from end-users. As system prompts become more complex, they can directly or indirectly introduce unaccounted for side effects. This lack of transparency raises fundamental questions about how the position of information in different directives shapes model outputs. As such, this work examines how the placement of information affects model behaviour. To this end, we compare how models process demographic information in system versus user prompts across six commercially available LLMs and 50 demographic groups. Our analysis reveals significant biases, manifesting in differences in user representation and decisionmaking scenarios. Since these variations stem from inaccessible and opaque system-level configurations, they risk representational, allocative and potential other biases and downstream harms beyond the user's ability to detect or correct. Our findings draw attention to these critical issues, which have the potential to perpetuate harms if left unexamined. Further, we argue that system prompt analysis must be incorporated into AI auditing processes, particularly as customisable system prompts become increasingly prevalent in commercial AI deployments. 1",
+      "citation_count": 82,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4404344563"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Explainable Artificial Intelligence (XAI)",
+        "Topic Modeling"
+      ],
+      "score": 5.619
+    },
+    {
+      "paper_id": "W4414942254",
+      "title": "FalseReject: A Resource for Improving Contextual Safety and Mitigating Over-Refusals in LLMs via Structured Reasoning",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2505.08054",
+      "abstract": "Safety alignment approaches in large language models (LLMs) often lead to the over-refusal of benign queries, significantly diminishing their utility in sensitive scenarios. To address this challenge, we introduce FalseReject, a comprehensive resource containing 16k seemingly toxic queries accompanied by structured responses across 44 safety-related categories. We propose a graph-informed adversarial multi-agent interaction framework to generate diverse and complex prompts, while structuring responses with explicit reasoning to aid models in accurately distinguishing safe from unsafe contexts. FalseReject includes training datasets tailored for both standard instruction-tuned models and reasoning-oriented models, as well as a human-annotated benchmark test set. Our extensive benchmarking on 29 state-of-the-art (SOTA) LLMs reveals persistent over-refusal challenges. Empirical results demonstrate that supervised finetuning with FalseReject substantially reduces unnecessary refusals without compromising overall safety or general language capabilities.",
+      "citation_count": 82,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4404344563"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Hate Speech and Cyberbullying Detection",
+        "Topic Modeling"
+      ],
+      "score": 5.619
+    },
+    {
+      "paper_id": "W4412888492",
+      "title": "A Survey on Personalized Alignment—The Missing Piece for Large Language Models in Real-World Applications",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.277",
+      "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities, yet their transition to real-world applications reveals a critical limitation: the inability to adapt to individual preferences while maintaining alignment with universal human values. Current alignment techniques adopt a one-size-fits-all approach that fails to accommodate users’ diverse backgrounds and needs. This paper presents the first comprehensive survey of personalized alignment—a paradigm that enables LLMs to adapt their behavior within ethical boundaries based on individual preferences. We propose a unified framework comprising preference memory management, personalized generation, and feedback-based alignment, systematically analyzing implementation approaches and evaluating their effectiveness across various scenarios. By examining current techniques, potential risks, and future challenges, this survey provides a structured foundation for developing more adaptable and ethically-aligned LLMs.",
+      "citation_count": 80,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4404344563"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.608
+    },
+    {
+      "paper_id": "W7171510572",
+      "title": "LaRec: Unleashing LLM-based Latent Reasoning for Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.24617",
+      "abstract": "Large Language Models (LLMs) have shown great promise in recommendation due to superior reasoning abilities. However, existing methods mainly rely on explicit Chain-of-Thought (CoT), resulting in verbose reasoning texts and inefficient response times. latent reasoning aims to balance efficiency by thinking within a continuous latent space, yet it faces two major challenges: (1) Lack of Fine-grained Supervision: Latent reasoning relies solely on feedback from the final labels, providing sparse supervisory signals that struggle to effectively guide the optimization of multiple hidden reasoning steps. (2) Single Reasoning Path: The deterministic nature of latent reasoning impedes the exploration of users' diverse interests and preferences, thereby limiting the recommendation capabilities of LLMs. To address these issues, we propose \\textbf{$LaRec$}, an efficient generative recommendation framework designed to unleash the potential of latent reasoning in LLMs. $LaRec$ consists of two core stages: First, we design Latent Pre-training that empowers LLMs with latent reasoning capabilities by providing rich supervisory signals to the latent space reasoning via step-level alignment and process direction alignment. Second, we introduce Personalized RL-tuning. Specifically, we construct a personalized Gaussian Mixture Distribution for each user based on their historical interests. By randomly sampling distinct reasoning starting points from this distribution during training, we guide the LLMs to traverse diverse reasoning paths within the latent space, enabling efficient exploration of user's multi-faceted interests. Experiments on multiple datasets show that $LaRec$ significantly outperforms existing baselines with comparable efficiency.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7164863299"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7225340821",
+      "title": "HarnessFlow: MCTS-Guided Harness Optimization for LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.06254",
+      "abstract": "The performance of large language model (LLM) agents depends on both the underlying model and the harness that governs interaction with tools and the environment. Yet harness design remains largely manual, and automating it requires navigating an open-ended search space through costly end-to-end evaluations. We introduce HarnessFlow, a framework for optimizing complete executable harnesses under a limited candidate-evaluation budget, with the model and task environment held fixed. HarnessFlow organizes candidates and their evaluation histories in a refinement tree, using a Monte Carlo Tree Search (MCTS)-based policy to balance exploitation and exploration. A coding agent refines selected harnesses using archived code, execution feedback, and a library of reusable harness mechanisms. With 15 refinement attempts per benchmark, HarnessFlow achieves the highest mean test scores among the compared methods on six benchmarks spanning agentic tasks, coding, and web interaction. The optimized harnesses achieve an average score of 69.48%, outperforming the initial harnesses and Meta-Harness by 10.89 and 3.95 percentage points, respectively, while incurring lower average per-task execution costs than hand-engineered baselines. These results suggest that structured harness search offers a promising route toward automating the design of capable and efficient LLM agents.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7239414935"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Software Engineering Research",
+        "Artificial Intelligence Applications"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7148290952",
+      "title": "HippoCamp: Benchmarking Contextual Agents on Personal Computers",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-37016-7_6",
+      "abstract": null,
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4409720566"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W4416436435",
+      "title": "Training Proactive and Personalized LLM Agents",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2511.02208",
+      "abstract": "Despite rapid progress, current AI agents are primarily optimized for isolated task completion. We argue for a paradigm shift toward training agents as collaborators that communicate and adapt to people. To facilitate this shift in real-world complex applications, we first formalize three dimensions of collaborative AI agents: Productivity, Proactivity, and Personalization (PPP). We introduce UserVille, an interactive environment with configurable LLM-based user simulators and user-centric feedback to evaluate these dimensions, and propose a multi-objective reinforcement learning framework that optimizes them using rewards from task outcomes, question effort, and preference adherence. On two real-world agentic tasks (SWE-Bench and BrowseComp-Plus), PPP-trained agents outperform strong LLM baselines (including GPT-5) by an average of 16.7 points, ask more targeted questions, and generalize to unseen preferences and tasks. A follow-up user study further highlights the importance of user-centric feedback for training collaborative agents that are both more effective and easier to supervise.",
+      "citation_count": 69,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4409720566"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Intelligent Tutoring Systems and Adaptive Learning",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.545
+    },
+    {
+      "paper_id": "W4412042427",
+      "title": "SPEED: Speculative Pipelined Execution for Efficient Decoding",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/978-3-031-85747-8_2",
+      "abstract": null,
+      "citation_count": 68,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4403346118"
+      ],
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.539
+    },
+    {
+      "paper_id": "W2148489082",
+      "title": "Multilayer perceptron and neural networks",
+      "year": 2009,
+      "url": "http://www.wseas.us/e-library/transactions/circuits/2009/29-485.pdf",
+      "abstract": "Abstract:- The attempts for solving linear inseparable problems have led to different variations on the number of layers of neurons and activation functions used. The backpropagation algorithm is the most known and used supervised learning algorithm. Also called the generalized delta algorithm because it expands the training way of the adaline network, it is based on minimizing the difference between the desired output and the actual output, through the downward gradient method (the gradient tells us how a function varies in different directions). Training a multilayer perceptron is often quite slow, requiring thousands or tens of thousands of epochs for complex problems. The best known methods to accelerate learning are: the momentum method and applying a variable learning rate. The paper presents the possibility to control the induction driving using neural systems. Key-Words:- Backpropagation algorithm, Gradient method, Multilayer perceptron, Induction driving. 1",
+      "citation_count": 1574,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4415935814",
+        "references:W7244983353",
+        "references:W4411235358"
+      ],
+      "topics": [
+        "Neural Networks and Applications",
+        "Machine Learning and ELM",
+        "Data Mining and Machine Learning Applications"
+      ],
+      "score": 5.518
+    },
+    {
+      "paper_id": "W2798435682",
+      "title": "Explainable Recommendation: A Survey and New Perspectives",
+      "year": 2020,
+      "url": "https://doi.org/10.1561/1500000066",
+      "abstract": "Explainable recommendation attempts to develop models that generate not only high-quality recommendations but also intuitive explanations. The explanations may either be post-hoc or directly come from an explainable model (also called interpretable or transparent model in some contexts). Explainable recommendation tries to address the problem of why: by providing explanations to users or system designers, it helps humans to understand why certain items are recommended by the algorithm, where the human can either be users or system designers. Explainable recommendation helpsendation systems. It also facilitates system design to improve the transparency, persuasiveness, effectiveness, trustworthiness, and satisfaction of recommers for better system debugging. In recent years, a large number of explainable recommendation approaches – especially model-based methods – have been proposed and applied in real-world systems. In this survey, we provide a comprehensive review for the explainable recommendation research. We first highlight the position of explainable recommendation in recommender system research by categorizing recommendation problems into the 5W, i.e., what, when, who, where, and why. We then conduct a comprehensive survey of explainable recommendation on three perspectives: 1) We provide a chronological research timeline of explainable recommendation, including user study approaches in the early years and more recent model-based approaches. 2) We provide a two-dimensional taxonomy to classify existing explainable recommendation research: one dimension is the information source (or display style) of the explanations, and the other dimension is the algorithmic mechanism to generate explainable recommendations. 3) We summarize how explainable recommendation applies to different recommendation tasks, such as product recommendation, social recommendation, and POI recommendation. We also devote a section to discuss the explanation perspectives in broader IR and AI/ML research. We end the survey by discussing potential future directions to promote the explainable recommendation research area and beyond.",
+      "citation_count": 1490,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4415935814",
+        "references:W7244983353",
+        "references:W4411235358"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Explainable Artificial Intelligence (XAI)",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.504
+    },
+    {
+      "paper_id": "W4367047145",
+      "title": "Learning Vector-Quantized Item Representation for Transferable Sequential Recommenders",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3543507.3583434",
+      "abstract": "Recently, the generality of natural language text has been leveraged to develop transferable recommender systems. The basic idea is to employ pre-trained language models (PLM) to encode item text into item representations. Despite the promising transferability, the binding between item text and item representations might be too tight, leading to potential problems such as over-emphasizing the effect of text features and exaggerating the negative impact of domain gap. To address this issue, this paper proposes VQ-Rec, a novel approach to learning Vector-Quantized item representations for transferable sequential Recommenders. The main novelty of our approach lies in the new item representation scheme: it first maps item text into a vector of discrete indices (called item code), and then employs these indices to lookup the code embedding table for deriving item representations. Such a scheme can be denoted as “text ⟹ code ⟹ representation”. Based on this representation scheme, we further propose an enhanced contrastive pre-training approach, using semi-synthetic and mixed-domain code representations as hard negatives. Furthermore, we design a new cross-domain fine-tuning method based on a differentiable permutation-based network. Extensive experiments conducted on six public benchmarks demonstrate the effectiveness of the proposed approach, in both cross-domain and cross-platform settings. Code and pre-trained model are available at: https://github.com/RUCAIBox/VQ-Rec.",
+      "citation_count": 396,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7214383090",
+        "references:W7214275318"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.499
+    },
+    {
+      "paper_id": "W7117870265",
+      "title": "OmniRouter: Budget and Performance Controllable Multi-LLM Routing",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3787470.3787480",
+      "abstract": "Large language models (LLMs) deliver superior performance but require substantial computational resources and operate with relatively low efficiency, while smaller models can efficiently handle simpler tasks with fewer resources. LLMrouting is a crucial paradigm that dynamically selects the most suitable large language models from a pool of candidates to process diverse inputs, ensuring optimal resource utilization while maintaining response quality. Existing routing frameworks typically model this as a locally optimal decision-making problem, selecting the presumed best-fit LLM for each query individually, which overlooks global budget constraints, resulting in ineffective resource allocation. To tackle this problem, we introduce OmniRouter, a fundamentally controllable routing framework for multi- LLM serving. Instead of making per-query greedy choices, OmniRouter models the routing task as a constrained optimization problem, assigning models that minimize total cost while ensuring the required performance level. Specifically, a hybrid retrieval-augmented predictor is designed to predict the capabilities and costs of LLMs. After obtaining the predicted cost and performance, we utilize a constrained optimizer for cost-optimal assignments that employs Lagrangian dual decomposition with adaptive multipliers. It iteratively converges toward the globally optimal query-model allocation, dynamically balancing latency minimization against quality thresholds while adhering to heterogeneous capacity constraints. Experiments show that OmniRouter achieves up to 6.30% improvement in response accuracy while simultaneously reducing computational costs by at least 10.15% compared to competitive router baselines. The code and the dataset are available at https: //github.com/dongyuanjushi/OmniRouter.",
+      "citation_count": 60,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412888073"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Cloud Computing and Resource Management"
+      ],
+      "score": 5.485
+    },
+    {
+      "paper_id": "W7134189734",
+      "title": "Exploring the Impact of Large Language Models on Recommender Systems: An Extensive Review",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/bigdata66926.2025.11401642",
+      "abstract": "The paper underscores the significance of Large Language Models (LLMs) in reshaping recommender systems, attributing their value to unique reasoning abilities absent in traditional recommenders. Unlike conventional systems lacking direct user interaction data, LLMs exhibit exceptional proficiency in recommending items, showcasing their adeptness in comprehending intricacies of language. This marks a fundamental paradigm shift in the realm of recommendations. Amidst the dynamic research landscape, researchers actively harness the language comprehension and generation capabilities of LLMs to redefine the foundations of recommendation tasks. The investigation thoroughly explores the inherent strengths of LLMs within recommendation frameworks, encompassing nuanced contextual comprehension, seamless transitions across diverse domains, adoption of unified approaches, holistic learning strategies leveraging shared data reservoirs, transparent decision-making, and iterative improvements. Despite their transformative potential, challenges persist, including sensitivity to input prompts, occasional misinterpretations, and unforeseen recommendations, necessitating continuous refinement and evolution in LLM-driven recommender systems.",
+      "citation_count": 59,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7126716730"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.478
+    },
+    {
+      "paper_id": "W4413318879",
+      "title": "Score-Based Generative Diffusion Models for Social Recommendations",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/tkde.2025.3600103",
+      "abstract": "With the prevalence of social networks on online platforms, social recommendation has become a vital technique for enhancing personalized recommendations. The effectiveness of social recommendations largely relies on the social homophily assumption, which presumes that individuals with social connections often share similar preferences. However, this foundational premise has been recently challenged due to the inherent complexity and noise present in real-world social networks. In this paper, we tackle the low social homophily challenge from an innovative generative perspective, directly generating optimal user social representations that maximize consistency with collaborative signals. Specifically, we propose the Score-based Generative Model for Social Recommendation (SGSR), which effectively adapts the Stochastic Differential Equation (SDE)-based diffusion models for social recommendations. To better fit the recommendation context, SGSR employs a joint curriculum training strategy to mitigate challenges related to missing supervision signals and leverages self-supervised learning techniques to align knowledge across social and collaborative domains. Extensive experiments on realworld datasets demonstrate the effectiveness of our approach in filtering redundant social information and improving recommendation performance. Our codes are available athttps://github.com/Anonymous-CodeRepository/Score-based- Generative-Diffusion-Models-for-Social-Recommendations- SGSR",
+      "citation_count": 59,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412889887"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Complex Network Analysis Techniques",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.478
+    }
+  ]
+}

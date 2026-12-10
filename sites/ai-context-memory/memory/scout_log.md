@@ -11,6 +11,42 @@
 
 
 
+
+## 2026-12-10 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261210)
+1. **A Conditional Mutual Information Analysis of Response Variety in Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.03836 — **Level unassigned**
+2. **Recoverable Context Compression for Long-Horizon LLM Agents** (arXiv:2612.12493) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.12493 — **Level unassigned**
+3. **EviCastKV: Query-Conditioned Multimodal KV Cache Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.36649 — **Level unassigned**
+4. **Immune Memory: Contradiction Filtering at Write Time for Long-Term LLM Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.24108/preprints-3116872 — **Level unassigned**
+5. **Reviewer #3 (Public review): A complementary learning system for continual episodic memory in large language models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.7554/elife.112891.1.sa0 — **Level unassigned**
+6. **ASCENT: Scale-complementary external state for frozen long-context language models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.array.2026.101399 — **Level unassigned**
+7. **Make Position Uninformative: Exchangeable Self-Distillation Flattens the Lost-in-the-Middle Curve** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.28638 — **Level unassigned**
+8. **GraphNIAH: A Benchmark for Long-Context Reasoning over Real-World Graphs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.41704 — **Level unassigned**
+9. **Assessment of LLM-Based Simulated Virtual Patients in Clinical Simulations of Conversations** — 2026. Score=5.30, Citations=1. URL: https://ceur-ws.org/Vol-4306/paper8.pdf — **Level unassigned**
+10. **Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe** — 2026. Score=7.61, Citations=405. URL: https://doi.org/10.48550/arxiv.2604.13016 — **Level unassigned**
+11. **LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding** — 2024. Score=10.36, Citations=2307. URL: https://doi.org/10.18653/v1/2024.acl-long.172 — **Level unassigned**
+12. **ETHIC: Evaluating Large Language Models on Long-Context Tasks with High Information Coverage** — 2025. Score=7.51, Citations=25. URL: https://doi.org/10.18653/v1/2025.naacl-long.283 — **Level unassigned**
+13. **RULER: What's the Real Context Size of Your Long-Context Language Models?** — 2024. Score=6.70, Citations=1994. URL: https://doi.org/10.48550/arxiv.2404.06654 — **Level unassigned**
+14. **Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey** — 2026. Score=6.48, Citations=29. URL: https://doi.org/10.1007/s11704-026-51590-2 — **Level unassigned**
+15. **PathMem: Toward Cognition-Aligned Memory Transformation for Pathology MLLMs** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.48550/arxiv.2603.09943 — **Level unassigned**
+16. **UNIQUE: Universal Top-k Sparse Attention for Training-free Inference and Sparsity-aware Training** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.18653/2026.emnlp-main.1774 — **Level unassigned**
+17. **LKV: End-to-End Learning of Head-wise Budgets and Token Selection for LLM KV Cache Eviction** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.18653/2026.emnlp-main.1183 — **Level unassigned**
+18. **OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2610.18829 — **Level unassigned**
+19. **AMA: Adaptive Memory via Multi-Agent Collaboration** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.18653/v1/2026.findings-acl.152 — **Level unassigned**
+20. **Simulating Human Memory with Language Models** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2605.25680 — **Level unassigned**
+21. **Steering at the Source: Style Modulation Heads for Robust Persona Control** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2603.13249 — **Level unassigned**
+22. **Where to Steer: Input-Dependent Layer Selection for Steering Improves LLM Alignment** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.18653/2026.emnlp-main.1790 — **Level unassigned**
+23. **The Efficiency Frontier: A Unified Framework for Cost–Performance Optimization in LLM Context Management** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.1109/lmiat70705.2026.11682707 — **Level unassigned**
+24. **Quantized Keys Steal Attention: Bias Correction for KV-Cache Compression in Video Diffusion** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2605.26266 — **Level unassigned**
+25. **ReAct: Synergizing Reasoning and Acting in Language Models** — 2023. Score=5.89, Citations=15447. URL: https://doi.org/10.48550/arxiv.2210.03629 — **Level unassigned**
+26. **A Survey of Multimodal Retrieval-Augmented Generation** — 2025. Score=5.85, Citations=141. URL: https://doi.org/10.48550/arxiv.2504.08748 — **Level unassigned**
+27. **LongCite: Enabling LLMs to Generate Fine-grained Citations in Long-Context QA** — 2025. Score=5.85, Citations=141. URL: https://doi.org/10.18653/v1/2025.findings-acl.264 — **Level unassigned**
+28. **When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2609.29875 — **Level unassigned**
+29. **The Workload-Router-Pool Architecture for LLM Inference Optimization: A Vision Paper from the vLLM Semantic Router Project** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2603.21354 — **Level unassigned**
+30. **LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level Consolidation** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2608.12990 — **Level unassigned**
+
 ## 2026-12-09 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 
