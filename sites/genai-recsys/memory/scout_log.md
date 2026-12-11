@@ -14,6 +14,40 @@
 
 
 
+
+## 2026-12-11 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261211)
+1. **A Survey on Personalized Large Language Models** — 2026. Score=7.25, Citations=177. URL: https://doi.org/10.1145/3872265 — **Level unassigned**
+2. **Leveraging Language Models for Music Recommendation with Bayesian Residual Quantization** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3839844 — **Level unassigned**
+3. **Efficient Generative Retrieval for E-commerce Search with Semantic Cluster IDs and Expert-Guided RL** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.1145/3799682.3840110 — **Level unassigned**
+4. **AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.25582 — **Level unassigned**
+5. **On Mitigating Data Sparsity in Conversational Recommender Systems** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3799682.3840679 — **Level unassigned**
+6. **Personalization and recency in retrospective music recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-11743861/v1 — **Level unassigned**
+7. **Applications of Multimodal Large Language Models in Wound Assessment and Management: A Scoping Review** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.17605/osf.io/v2t8m — **Level unassigned**
+8. **LiteUP4Rec: Efficient User Profiling from LLM-Derived Semantic Supervision** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840665 — **Level unassigned**
+9. **Knowledge graph-guided personalized interaction recommendation in intelligent cockpits based on large language models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1038/s41598-026-81787-1 — **Level unassigned**
+10. **ClinIQ: An AI-Based Clinical Decision Support System using Multi-Agent Reasoning, Retrieval-Augmented Generation, and Knowledge Graphs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.23794575 — **Level unassigned**
+11. **When the User Is Not Always Human: Recommender Systems in the Agentic Era** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.5281/zenodo.19326472 — **Level unassigned**
+12. **AgentRecommender: LLM Agents Enable Customizable Recommender Systems on the User Side** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.31166 — **Level unassigned**
+13. **User-Controlled Intent Layers for LLM-Mediated Personalization: A Research Agenda for Recommender Systems** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.1145/3773078.3831743 — **Level unassigned**
+14. **Personal-Agent Mediated Recommendation with Cross-Platform User History** — 2026. Score=6.20, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.07588 — **Level unassigned**
+15. **Distribution-Aware End-to-End Embedding for Streaming Numerical Features in Click-Through Rate Prediction** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.1145/3770855.3818111 — **Level unassigned**
+16. **LLM Agents Enable User-Governed Personalization Beyond Platform Boundaries** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2605.09794 — **Level unassigned**
+17. **LLM4Rec: A Comprehensive Survey on the Integration of Large Language Models in Recommender Systems—Approaches, Applications and Challenges** — 2025. Score=5.48, Citations=59. URL: https://doi.org/10.3390/fi17060252 — **Level unassigned**
+18. **PRISM: Purified Representation and Integrated Semantic Modeling for Generative Sequential Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2601.16556 — **Level unassigned**
+19. **Breaking the Information Silo: Semantic Personas for Cross-Domain Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.01783 — **Level unassigned**
+20. **CLARE: A Category-Aware RAG-Based Framework for Recommending Learning Objects in Education and Professional Training** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1007/978-981-95-7394-3_6 — **Level unassigned**
+21. **Recent Advancements in Course Recommendation Systems in the Era of Large Language Models (2022–2025)** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1109/access.2026.3681211 — **Level unassigned**
+22. **Reinforced Preference Optimization for Reasoning-Augmented Recommendations** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2605.21967 — **Level unassigned**
+23. **Memorization in LLM-Based Generative Recommendation: Observations, Implications, and Improved Training** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.17276 — **Level unassigned**
+24. **Preserving Item Semantics for Free: Rethinking Token Initialization in LLM-Based Generative Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2608.07816 — **Level unassigned**
+25. **Rethinking Item Tokenization in Generative Recommenders: From Fixed Atoms to Semantic Subwords** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1145/3799682.3840979 — **Level unassigned**
+26. **Drift-Aware Incremental Token Adaptation with Collaborative Semantics for Generative Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1145/3805712.3809645 — **Level unassigned**
+27. **The User Asks, Platforms Compete: How Agentic Recommendation Markets Take Shape** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2607.25253 — **Level unassigned**
+28. **Mitigating multimodal hallucinations through visual attention tracing and origin-point regeneration** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1038/s41598-026-52390-1 — **Level unassigned**
+
 ## 2026-12-10 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 

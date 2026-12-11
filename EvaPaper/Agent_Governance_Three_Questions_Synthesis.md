@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 11, 2026** — Scout Update: 29 papers](#december-11-2026-scout-update)
 - [**December 10, 2026** — Scout Update: 27 papers](#december-10-2026-scout-update)
 - [**December 09, 2026** — Scout Update: 29 papers](#december-09-2026-scout-update)
 - [**December 08, 2026** — Scout Update: 27 papers](#december-08-2026-scout-update)
@@ -83,6 +84,56 @@
 
 
 ---
+
+
+---
+
+## December 11, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (4 papers)
+
+- **Enterprise Agent Identity Governance Framework (EAIGF): A Policy-Mediated Identity and Access Governance Model for Autonomous Digital Workforce Systems** (2026) — [DOI](https://doi.org/10.55640/ijctisn-v03i10-03)
+- **MULTI-AGENT SYSTEMS ENGINEERING** (2026) — [DOI](https://doi.org/10.5281/zenodo.24368307)
+- **Evaluating Tool Selection and Execution Reliability in LLM-Based Agents: A Survey** (2026) — [DOI](https://doi.org/10.51584/ijrias.2026.11110079)
+- **FinToolSyn: A forward synthesis Framework for Financial Tool-Use Dialogue Data with Dynamic Tool Retrieval** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.24051)
+
+### Layer 1 (Runtime-Level) (3 papers)
+
+- **Harnessing Agent Skills: Architectural Patterns and a Reference Architecture for Skill-Mediated LLM Agents** (2026) — [DOI](https://doi.org/10.2139/ssrn.6871959)
+- **Budget-Aware Tool Use Enables Effective Agent Scaling** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.17006)
+- **CivBench: A Long-Horizon Benchmark for Tool-Mediated Agents in Civilization VI** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.02459)
+
+### Layer 2 (Behavioral-Level) (20 papers)
+
+- **TradeWar: A Benchmark for Execution-Grounded Trade Negotiation with Adaptive LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.42004)
+- **AI Safety for Trading Agents: Critical Problems for Market-Deployed Language Models** (2026) — [DOI](https://doi.org/10.2139/ssrn.7742238)
+- **Seer: Guiding Small Deep-Research Agents with Shared Decision Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.26423)
+- **Does the Judge See What the Evaluation Requires? Input Assurance for LLM Agent Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.02676)
+- **SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.20218)
+- **AIHPRA: Evidence-Led Multi-Agent Assessment for Web Application Security** (2026) — [DOI](https://doi.org/10.5281/zenodo.23770195)
+- **AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.07180)
+- **Failure Localization in Multi-Agent Code Generation via Knowledge-Guided and Transferable Reasoning** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i1.36993)
+- **Vulnerability Localization Benchmark: Measuring Agentic Security Analysis at Repository Scale** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.15939)
+- **Limits to scalable evaluation at the frontier: LLM as Judge won't beat twice the data** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.13341)
+- **ComplexFuncBench: Exploring Multi-Step and Constrained Function Calling under Long-Context Scenario** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.10132)
+- **A Review of AI-Driven Automation Technologies: Latest Taxonomies, Existing Challenges, and Future Prospects** (2025) — [DOI](https://doi.org/10.32604/cmc.2025.067857)
+- **Black-Box Red Teaming of Agentic AI: A Taxonomy-Driven Framework for Automated Risk Discovery** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.09647)
+- **DelegationBench: Measuring When AI Agents Should Ask Before Acting** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.05532)
+- **Does Safety Molt? Evaluating LLM Safety in Multi-Agent Social Environments** (2026) — [DOI](https://doi.org/10.1145/3786335.3813173)
+- **A Blind Spot in Alignment: Quantifying Biosecurity Risks in Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.02684)
+- **ToolWeave: Structured Synthesis of Complex Multi-Turn Tool-Calling Dialogues** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.429)
+- **HiEviDR-Bench: A Benchmark for Hierarchical Evidence Aggregation in Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.25151)
+- **Verifying Agents in Rubric-Graded Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.22841)
+- **Context Pruning for Coding Agents via Multi-Rubric Latent Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.15315)
+
+### Layer unassigned (2 papers)
+
+- **Testing Large Language Model Agents on the Use of Biological Tools for Nucleic Acid Synthesis Screening Evasion** (2026) — [DOI](https://doi.org/10.7249/rra4741-2)
+- **Communication-efficient agentic edge intelligence: A survey of federated multi-agent information fusion for LLM-driven edge AI** (2026) — [DOI](https://doi.org/10.1016/j.inffus.2026.104577)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 10, 2026 Scout Update
 

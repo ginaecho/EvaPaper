@@ -20,6 +20,41 @@
 
 
 
+
+## 2026-12-11 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261211)
+1. **TradeWar: A Benchmark for Execution-Grounded Trade Negotiation with Adaptive LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.42004 — **Layer 2 (Behavioral-Level)**
+2. **AI Safety for Trading Agents: Critical Problems for Market-Deployed Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2139/ssrn.7742238 — **Layer 2 (Behavioral-Level)**
+3. **Enterprise Agent Identity Governance Framework (EAIGF): A Policy-Mediated Identity and Access Governance Model for Autonomous Digital Workforce Systems** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.55640/ijctisn-v03i10-03 — **Layer 0 (Spec-Level)**
+4. **MULTI-AGENT SYSTEMS ENGINEERING** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24368307 — **Layer 0 (Spec-Level)**
+5. **Evaluating Tool Selection and Execution Reliability in LLM-Based Agents: A Survey** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.51584/ijrias.2026.11110079 — **Layer 0 (Spec-Level)**
+6. **Seer: Guiding Small Deep-Research Agents with Shared Decision Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.26423 — **Layer 2 (Behavioral-Level)**
+7. **Does the Judge See What the Evaluation Requires? Input Assurance for LLM Agent Evaluation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.02676 — **Layer 2 (Behavioral-Level)**
+8. **SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2611.20218 — **Layer 2 (Behavioral-Level)**
+9. **AIHPRA: Evidence-Led Multi-Agent Assessment for Web Application Security** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.23770195 — **Layer 2 (Behavioral-Level)**
+10. **AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.07180 — **Layer 2 (Behavioral-Level)**
+11. **Failure Localization in Multi-Agent Code Generation via Knowledge-Guided and Transferable Reasoning** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1609/aaai.v40i1.36993 — **Layer 2 (Behavioral-Level)**
+12. **Harnessing Agent Skills: Architectural Patterns and a Reference Architecture for Skill-Mediated LLM Agents** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.2139/ssrn.6871959 — **Layer 1 (Runtime-Level)**
+13. **Testing Large Language Model Agents on the Use of Biological Tools for Nucleic Acid Synthesis Screening Evasion** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.7249/rra4741-2 — **Layer unassigned**
+14. **Communication-efficient agentic edge intelligence: A survey of federated multi-agent information fusion for LLM-driven edge AI** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1016/j.inffus.2026.104577 — **Layer unassigned**
+15. **Vulnerability Localization Benchmark: Measuring Agentic Security Analysis at Repository Scale** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2609.15939 — **Layer 2 (Behavioral-Level)**
+16. **Limits to scalable evaluation at the frontier: LLM as Judge won't beat twice the data** — 2025. Score=5.64, Citations=86. URL: https://doi.org/10.48550/arxiv.2410.13341 — **Layer 2 (Behavioral-Level)**
+17. **ComplexFuncBench: Exploring Multi-Step and Constrained Function Calling under Long-Context Scenario** — 2025. Score=5.63, Citations=85. URL: https://doi.org/10.48550/arxiv.2501.10132 — **Layer 2 (Behavioral-Level)**
+18. **A Review of AI-Driven Automation Technologies: Latest Taxonomies, Existing Challenges, and Future Prospects** — 2025. Score=5.62, Citations=82. URL: https://doi.org/10.32604/cmc.2025.067857 — **Layer 2 (Behavioral-Level)**
+19. **Budget-Aware Tool Use Enables Effective Agent Scaling** — 2025. Score=5.61, Citations=80. URL: https://doi.org/10.48550/arxiv.2511.17006 — **Layer 1 (Runtime-Level)**
+20. **Black-Box Red Teaming of Agentic AI: A Taxonomy-Driven Framework for Automated Risk Discovery** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2609.09647 — **Layer 2 (Behavioral-Level)**
+21. **DelegationBench: Measuring When AI Agents Should Ask Before Acting** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2610.05532 — **Layer 2 (Behavioral-Level)**
+22. **Does Safety Molt? Evaluating LLM Safety in Multi-Agent Social Environments** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.1145/3786335.3813173 — **Layer 2 (Behavioral-Level)**
+23. **A Blind Spot in Alignment: Quantifying Biosecurity Risks in Large Language Models** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2608.02684 — **Layer 2 (Behavioral-Level)**
+24. **ToolWeave: Structured Synthesis of Complex Multi-Turn Tool-Calling Dialogues** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.18653/2026.emnlp-main.429 — **Layer 2 (Behavioral-Level)**
+25. **CivBench: A Long-Horizon Benchmark for Tool-Mediated Agents in Civilization VI** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2609.02459 — **Layer 1 (Runtime-Level)**
+26. **FinToolSyn: A forward synthesis Framework for Financial Tool-Use Dialogue Data with Dynamic Tool Retrieval** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2603.24051 — **Layer 0 (Spec-Level)**
+27. **HiEviDR-Bench: A Benchmark for Hierarchical Evidence Aggregation in Deep Research** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2607.25151 — **Layer 2 (Behavioral-Level)**
+28. **Verifying Agents in Rubric-Graded Environments** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2611.22841 — **Layer 2 (Behavioral-Level)**
+29. **Context Pruning for Coding Agents via Multi-Rubric Latent Reasoning** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2605.15315 — **Layer 2 (Behavioral-Level)**
+
 ## 2026-12-10 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 

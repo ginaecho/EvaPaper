@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 11, 2026** — 28 newly surfaced papers](#december-11-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 10, 2026** — 27 newly surfaced papers](#december-10-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 09, 2026** — 29 newly surfaced papers](#december-09-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 08, 2026** — 27 newly surfaced papers](#december-08-2026-scout-addendum-27-newly-surfaced-papers)
@@ -17,6 +18,92 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 11, 2026 scout addendum: 28 newly surfaced papers
+
+1. **A Survey on Personalized Large Language Models** (2026) — [DOI](https://doi.org/10.1145/3872265)
+   - 177 citations | Level unassigned
+
+2. **Leveraging Language Models for Music Recommendation with Bayesian Residual Quantization** (2026) — [DOI](https://doi.org/10.1145/3799682.3839844)
+   - 0 citations | Level unassigned
+
+3. **Efficient Generative Retrieval for E-commerce Search with Semantic Cluster IDs and Expert-Guided RL** (2026) — [DOI](https://doi.org/10.1145/3799682.3840110)
+   - 10 citations | Level unassigned
+
+4. **AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.25582)
+   - 0 citations | Level unassigned
+
+5. **On Mitigating Data Sparsity in Conversational Recommender Systems** (2026) — [DOI](https://doi.org/10.1145/3799682.3840679)
+   - 1 citations | Level unassigned
+
+6. **Personalization and recency in retrospective music recommendation** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-11743861/v1)
+   - 0 citations | Level unassigned
+
+7. **Applications of Multimodal Large Language Models in Wound Assessment and Management: A Scoping Review** (2026) — [DOI](https://doi.org/10.17605/osf.io/v2t8m)
+   - 0 citations | Level unassigned
+
+8. **LiteUP4Rec: Efficient User Profiling from LLM-Derived Semantic Supervision** (2026) — [DOI](https://doi.org/10.1145/3799682.3840665)
+   - 0 citations | Level unassigned
+
+9. **Knowledge graph-guided personalized interaction recommendation in intelligent cockpits based on large language models** (2026) — [DOI](https://doi.org/10.1038/s41598-026-81787-1)
+   - 0 citations | Level unassigned
+
+10. **ClinIQ: An AI-Based Clinical Decision Support System using Multi-Agent Reasoning, Retrieval-Augmented Generation, and Knowledge Graphs** (2026) — [DOI](https://doi.org/10.5281/zenodo.23794575)
+   - 0 citations | Level unassigned
+
+11. **When the User Is Not Always Human: Recommender Systems in the Agentic Era** (2026) — [DOI](https://doi.org/10.5281/zenodo.19326472)
+   - 0 citations | Level unassigned
+
+12. **AgentRecommender: LLM Agents Enable Customizable Recommender Systems on the User Side** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.31166)
+   - 0 citations | Level unassigned
+
+13. **User-Controlled Intent Layers for LLM-Mediated Personalization: A Research Agenda for Recommender Systems** (2026) — [DOI](https://doi.org/10.1145/3773078.3831743)
+   - 0 citations | Level unassigned
+
+14. **Personal-Agent Mediated Recommendation with Cross-Platform User History** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.07588)
+   - 0 citations | Level unassigned
+
+15. **Distribution-Aware End-to-End Embedding for Streaming Numerical Features in Click-Through Rate Prediction** (2026) — [DOI](https://doi.org/10.1145/3770855.3818111)
+   - 8 citations | Level unassigned
+
+16. **LLM Agents Enable User-Governed Personalization Beyond Platform Boundaries** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.09794)
+   - 4 citations | Level unassigned
+
+17. **LLM4Rec: A Comprehensive Survey on the Integration of Large Language Models in Recommender Systems—Approaches, Applications and Challenges** (2025) — [DOI](https://doi.org/10.3390/fi17060252)
+   - 59 citations | Level unassigned
+
+18. **PRISM: Purified Representation and Integrated Semantic Modeling for Generative Sequential Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.16556)
+   - 2 citations | Level unassigned
+
+19. **Breaking the Information Silo: Semantic Personas for Cross-Domain Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.01783)
+   - 2 citations | Level unassigned
+
+20. **CLARE: A Category-Aware RAG-Based Framework for Recommending Learning Objects in Education and Professional Training** (2026) — [DOI](https://doi.org/10.1007/978-981-95-7394-3_6)
+   - 2 citations | Level unassigned
+
+21. **Recent Advancements in Course Recommendation Systems in the Era of Large Language Models (2022–2025)** (2026) — [DOI](https://doi.org/10.1109/access.2026.3681211)
+   - 2 citations | Level unassigned
+
+22. **Reinforced Preference Optimization for Reasoning-Augmented Recommendations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.21967)
+   - 2 citations | Level unassigned
+
+23. **Memorization in LLM-Based Generative Recommendation: Observations, Implications, and Improved Training** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.17276)
+   - 2 citations | Level unassigned
+
+24. **Preserving Item Semantics for Free: Rethinking Token Initialization in LLM-Based Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.07816)
+   - 2 citations | Level unassigned
+
+25. **Rethinking Item Tokenization in Generative Recommenders: From Fixed Atoms to Semantic Subwords** (2026) — [DOI](https://doi.org/10.1145/3799682.3840979)
+   - 2 citations | Level unassigned
+
+26. **Drift-Aware Incremental Token Adaptation with Collaborative Semantics for Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809645)
+   - 2 citations | Level unassigned
+
+27. **The User Asks, Platforms Compete: How Agentic Recommendation Markets Take Shape** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.25253)
+   - 2 citations | Level unassigned
+
+28. **Mitigating multimodal hallucinations through visual attention tracing and origin-point regeneration** (2026) — [DOI](https://doi.org/10.1038/s41598-026-52390-1)
+   - 2 citations | Level unassigned
 
 ### December 10, 2026 scout addendum: 27 newly surfaced papers
 

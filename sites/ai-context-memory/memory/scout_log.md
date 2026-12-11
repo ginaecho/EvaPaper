@@ -12,6 +12,40 @@
 
 
 
+
+## 2026-12-11 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261211)
+1. **Generative AI Sustainability Empowered by Prompt Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24503123 — **Level unassigned**
+2. **Decision-Aware Memory Cards: Counterfactual-Inspired Context Selection and Compression for Tool-Using LLM Agents** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.1007/978-981-92-8140-4_14 — **Level unassigned**
+3. **AuthorityKV: Preventing Authority Reversals in KV-Cache Compression** (arXiv:2612.14376) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.14376 — **Level unassigned**
+4. **Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24860864 — **Level unassigned**
+5. **Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation** (arXiv:2612.14495) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.14495 — **Level unassigned**
+6. **Equal Predictive Information, Unequal Context Utilization: Evidence Structure in Long-Context Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.07339 — **Level unassigned**
+7. **Measuring and Charging for Retained Context in Long-Context LLM Services** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.66977/xsci.2611.005c — **Level unassigned**
+8. **LEDGER: A Long-Context Benchmark of Corporate Annual Reports for Grounded Financial Retrieval and Extraction** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3799682.3840196 — **Level unassigned**
+9. **Affect-aware human-agent conversations: towards empathic LLM interaction** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/s12652-026-05141-z — **Level unassigned**
+10. **A Survey on Large Language Model-Based Game Agents** — 2026. Score=7.32, Citations=207. URL: https://doi.org/10.1145/3863973 — **Level unassigned**
+11. **HySparse2: Hybrid Sparse Attention with Two-Level KV Sharing** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.48550/arxiv.2609.26368 — **Level unassigned**
+12. **The Story of Your Life: Large Language Models and Personal Memory** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.1007/s13164-026-00831-1 — **Level unassigned**
+13. **PIS: Linking Importance Sampling and Attention Mechanisms for Efficient Prompt Compression** — 2025. Score=5.85, Citations=8. URL: https://doi.org/10.48550/arxiv.2504.16574 — **Level unassigned**
+14. **MemForest: Write-Efficient Agent Memory with Decoupled Extraction and Hierarchical View Maintenance** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2605.23986 — **Level unassigned**
+15. **Llm agent memory: a survey from a unified representation–management perspective** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.18653/2026.aacl-long.169 — **Level unassigned**
+16. **MedLoCoMo: A Long-Context Multi-Session Medical Dialogue Benchmark for Large Language Models** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.13140/rg.2.2.29485.24804 — **Level unassigned**
+17. **What If LLMs Ate Their Words: Causal History Effects in Multi-Turn Interaction** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2609.05882 — **Level unassigned**
+18. **OmniSVG: A Unified Scalable Vector Graphics Generation Model** — 2025. Score=5.80, Citations=124. URL: https://doi.org/10.52202/085713-3791 — **Level unassigned**
+19. **MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval** — 2025. Score=5.79, Citations=121. URL: https://doi.org/10.48550/arxiv.2512.16962 — **Level unassigned**
+20. **TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text** — 2025. Score=5.78, Citations=119. URL: https://doi.org/10.18653/v1/2025.emnlp-main.334 — **Level unassigned**
+21. **Human-Inspired Memory Architecture for LLM Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2605.08538 — **Level unassigned**
+22. **Verifiable Memory: Learning Unified Memory Management with Local and Global Verifiers for Large Language Model Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2608.03137 — **Level unassigned**
+23. **MemForest: Efficient Agent Memory Management via EventTree Partitioning and Progressive Merging** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2609.08273 — **Level unassigned**
+24. **EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2601.03543 — **Level unassigned**
+25. **SPaCe: Unlocking Sample-Efficient Large Language Models Training With Self-Pace Curriculum Learning** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.18653/v1/2026.findings-acl.171 — **Level unassigned**
+26. **Lessons from the Field: An Adaptable Lifecycle Approach to Applied Dialogue Summarization** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.18653/v1/2026.eacl-industry.41 — **Level unassigned**
+27. **Multi-Turn Reasoning When Context Arrives in Pieces: Scalable Sharding and Memory-Augmented RL** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2606.12941 — **Level unassigned**
+28. **500xCompressor: Generalized Prompt Compression for Large Language Models** — 2025. Score=5.75, Citations=111. URL: https://doi.org/10.18653/v1/2025.acl-long.1219 — **Level unassigned**
+
 ## 2026-12-10 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 

@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 11, 2026** — 28 newly surfaced papers](#december-11-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 10, 2026** — 30 newly surfaced papers](#december-10-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 09, 2026** — 30 newly surfaced papers](#december-09-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 08, 2026** — 29 newly surfaced papers](#december-08-2026-scout-addendum-29-newly-surfaced-papers)
@@ -16,6 +17,92 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 11, 2026 scout addendum: 28 newly surfaced papers
+
+1. **Generative AI Sustainability Empowered by Prompt Compression** (2026) — [DOI](https://doi.org/10.5281/zenodo.24503123)
+   - 0 citations | Level unassigned
+
+2. **Decision-Aware Memory Cards: Counterfactual-Inspired Context Selection and Compression for Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.1007/978-981-92-8140-4_14)
+   - 7 citations | Level unassigned
+
+3. **AuthorityKV: Preventing Authority Reversals in KV-Cache Compression** (2026) ([arXiv:2612.14376](https://arxiv.org/abs/2612.14376))
+   - 0 citations | Level unassigned
+
+4. **Memory Poisoning and Persistence Attacks on LLM Agents with Long-Term Memory: A Systematic Review and Open Challenges** (2026) — [DOI](https://doi.org/10.5281/zenodo.24860864)
+   - 0 citations | Level unassigned
+
+5. **Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation** (2026) ([arXiv:2612.14495](https://arxiv.org/abs/2612.14495))
+   - 0 citations | Level unassigned
+
+6. **Equal Predictive Information, Unequal Context Utilization: Evidence Structure in Long-Context Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.07339)
+   - 0 citations | Level unassigned
+
+7. **Measuring and Charging for Retained Context in Long-Context LLM Services** (2026) — [DOI](https://doi.org/10.66977/xsci.2611.005c)
+   - 0 citations | Level unassigned
+
+8. **LEDGER: A Long-Context Benchmark of Corporate Annual Reports for Grounded Financial Retrieval and Extraction** (2026) — [DOI](https://doi.org/10.1145/3799682.3840196)
+   - 5 citations | Level unassigned
+
+9. **Affect-aware human-agent conversations: towards empathic LLM interaction** (2026) — [DOI](https://doi.org/10.1007/s12652-026-05141-z)
+   - 0 citations | Level unassigned
+
+10. **A Survey on Large Language Model-Based Game Agents** (2026) — [DOI](https://doi.org/10.1145/3863973)
+   - 207 citations | Level unassigned
+
+11. **HySparse2: Hybrid Sparse Attention with Two-Level KV Sharing** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.26368)
+   - 8 citations | Level unassigned
+
+12. **The Story of Your Life: Large Language Models and Personal Memory** (2026) — [DOI](https://doi.org/10.1007/s13164-026-00831-1)
+   - 7 citations | Level unassigned
+
+13. **PIS: Linking Importance Sampling and Attention Mechanisms for Efficient Prompt Compression** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.16574)
+   - 8 citations | Level unassigned
+
+14. **MemForest: Write-Efficient Agent Memory with Decoupled Extraction and Hierarchical View Maintenance** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.23986)
+   - 6 citations | Level unassigned
+
+15. **Llm agent memory: a survey from a unified representation–management perspective** (2026) — [DOI](https://doi.org/10.18653/2026.aacl-long.169)
+   - 6 citations | Level unassigned
+
+16. **MedLoCoMo: A Long-Context Multi-Session Medical Dialogue Benchmark for Large Language Models** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.29485.24804)
+   - 6 citations | Level unassigned
+
+17. **What If LLMs Ate Their Words: Causal History Effects in Multi-Turn Interaction** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.05882)
+   - 6 citations | Level unassigned
+
+18. **OmniSVG: A Unified Scalable Vector Graphics Generation Model** (2025) — [DOI](https://doi.org/10.52202/085713-3791)
+   - 124 citations | Level unassigned
+
+19. **MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.16962)
+   - 121 citations | Level unassigned
+
+20. **TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.334)
+   - 119 citations | Level unassigned
+
+21. **Human-Inspired Memory Architecture for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.08538)
+   - 5 citations | Level unassigned
+
+22. **Verifiable Memory: Learning Unified Memory Management with Local and Global Verifiers for Large Language Model Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.03137)
+   - 5 citations | Level unassigned
+
+23. **MemForest: Efficient Agent Memory Management via EventTree Partitioning and Progressive Merging** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.08273)
+   - 5 citations | Level unassigned
+
+24. **EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.03543)
+   - 5 citations | Level unassigned
+
+25. **SPaCe: Unlocking Sample-Efficient Large Language Models Training With Self-Pace Curriculum Learning** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.171)
+   - 5 citations | Level unassigned
+
+26. **Lessons from the Field: An Adaptable Lifecycle Approach to Applied Dialogue Summarization** (2026) — [DOI](https://doi.org/10.18653/v1/2026.eacl-industry.41)
+   - 5 citations | Level unassigned
+
+27. **Multi-Turn Reasoning When Context Arrives in Pieces: Scalable Sharding and Memory-Augmented RL** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.12941)
+   - 5 citations | Level unassigned
+
+28. **500xCompressor: Generalized Prompt Compression for Large Language Models** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1219)
+   - 111 citations | Level unassigned
 
 ### December 10, 2026 scout addendum: 30 newly surfaced papers
 
