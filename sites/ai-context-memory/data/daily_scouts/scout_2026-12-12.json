@@ -1,0 +1,588 @@
+{
+  "date": "2026-12-12T02:43:32.004589",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 423,
+  "total_candidates_unique": 418,
+  "errors": [
+    "prompt compression large language models: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "prompt compression large language models: semantic scholar search failed: HTTPError: HTTP Error 429: ",
+    "prompt compression large language models: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "KV cache compression: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "long-term memory LLM agents: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "episodic memory language models: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "lost in the middle long context: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "long-context benchmark evaluation: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "long-context benchmark evaluation: semantic scholar search failed: HTTPError: HTTP Error 429: ",
+    "conversation history summarization LLM: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "conversation history summarization LLM: semantic scholar search failed: HTTPError: HTTP Error 429: "
+  ],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "arXiv:2612.14279v1",
+      "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.14279v1",
+      "abstract": "Long-context large language models (LLMs) are increasingly used to interact with large document collections, including reports, research papers, and retrieved documents. Yet before generating the first token, a decoder-only LLM must process the full prompt during prefill, making long inputs slow and costly. Existing input-side selectors often score long-context chunks independently despite sparse and dispersed evidence, while key--value (KV) cache pruning operates on target-model states that become available only after the corresponding tokens have been processed. We introduce AtFree, an attention-free input-side selector: it removes low-utility context before prefill without using target-model attention signals, hidden states, or KV-cache contents. The unmodified LLM then processes the retained context with native attention. AtFree first forms a high-recall chunk pool and then composes complementary spans under the remaining budget using a state-dependent ranker trained on evidence-derived oracle preferences. Its offline-trained rankers can be deployed efficiently on CPU servers and reused across model families. Under the shared quality-constrained sweep and a fixed target-model context limit, AtFree is empirically feasible under a 95\\% score-retention criterion relative to Full Prompt in all 17 backbone--dataset pairs and records the largest observed end-to-end time-to-first-token (TTFT) speedup in 15. A disjoint Qwen3-8B calibration/evaluation split reproduces the same task-level pattern, and controlled ablations favor the complete composition policy over Stage 1-only and maximal marginal relevance (MMR)-based selection. Cross-task results suggest that achievable compression depends on evidence locality as well as context length, motivating policies that adapt to each input's evidence structure.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7231961887",
+      "title": "Context-aware prompt encoding compression and sentence-level pooling based LLMs for industrial equipment health status prediction",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.ress.2026.113841",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Machine Fault Diagnosis Techniques",
+        "Reliability and Maintenance Optimization",
+        "Fault Detection and Control Systems"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.16389v1",
+      "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.16389v1",
+      "abstract": "A model that compresses a document's key-value (KV) cache before users ask questions must preserve passages whose relevance is still unknown. In a fixed-width comparison on Gemma-4, rotating keys and values raises attention error on a dense model with separate projections and lowers it on a sparse mixture-of-experts (MoE) model with shared projections. We introduce Trans-KV, a streaming quantizer that retains every global cache position. Blockwise key-value alignment selects the candidate representations, and observed prefix queries guide bit allocation across key channels and value positions without external calibration. At a nominal 384 bytes per token per KV head, Trans-KV reduces geometric-mean full-context attention-output normalized mean-squared error (NMSE) by 64.8% on the dense model and 81.2% on the sparse model relative to a two-bit KIVI-style baseline. For inputs up to 16,384 tokens, the 448-byte configuration meets a prespecified 0.02 non-inferiority margin against bfloat16 (BF16) on scores pooled across six task groups, using the mean paired difference on the dense model and the 10% trimmed mean on the sparse model. At 128K tokens, the two configurations use 19.6%-27.6% of BF16 logical KV storage; the unfused decoder is slower than BF16 on single requests.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.14827v1",
+      "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.14827v1",
+      "abstract": "Mobile applications serve as essential gateways to daily services, making accurate usage prediction critical for enhancing service quality and responsiveness. In this paper, we propose AgentApp, a center-user multi-agent framework that bridges personalized and collective patterns via adaptive collaboration. Specifically, AgentApp employs a collective pattern builder on the cloud center-side to construct a behavioral knowledge base and retrieve shared usage patterns. On the local user-side, a personalized pattern profiler maintains long- and short-term memories of individual habits and intent, an app usage predictor performs context-aware reasoning by adaptively integrating collective and personalized insights, and an adaptive collaboration reflector refines the knowledge base and personalized memories while optimizing agent coordination. Evaluated on two real-world datasets, AgentApp consistently outperforms state-of-the-art baselines, with an average ACC@1 improvement of over 11\\%. Further analyses demonstrate robustness and transferability, confirming that the collective knowledge base is both scalable and reusable.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.17171v1",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.17171v1",
+      "abstract": "Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well. An outcome does not say where the run went wrong, since it arrives only at the end of the episode; nor does a pass say the edit helped, since a rerun may succeed with the original harness or along a path where the edit never activates. We introduce ASSAY, which treats each candidate edit as a hypothesis about what would happen if the harness intervened at a particular execution state. ASSAY organizes trajectories into a prefix tree to identify states where successful and failed runs diverge. It then branches from the same state and conducts paired counterfactual runs with and without the edit. Finally, a sequential test repeats these paired runs on held-out states unseen during proposal generation and keeps the edit only if it still helps. Across WebShop, ScienceWorld, AppWorld, and GAIA2 with Qwen3.8-27B and DeepSeek V4.1-Flash, ASSAY achieves the highest test score among the evolution methods in all eight settings we evaluate, on average 5.6 points above the strongest baseline under the same rollout budget.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7242028870",
+      "title": "ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.39144",
+      "abstract": "Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated. We show that no FP16 backup is needed. Analyzing why 4-bit retrieval fails reveals two root causes: quantization error concentrates along a few dominant key directions, creating strongly correlated score errors, and retrieval heads operate with narrow score margins where modest 4-bit noise flips the winning key. ZenMargin resolves both directly in 4-bit precision. It smooths keys with causal centering and a lightweight Hadamard transform, then splits every KV pair into a primary 4-bit tensor and a residual 4-bit tensor under a shared scale (two-limb NVFP4). During prefill, an online margin gate reads only the primary 4-bit limb for 95-99% of blocks and refines the remaining 1-5% of near-peak blocks natively on FP4 tensor cores; during decoding, ZenMargin-Cache reuses the exact same split layout with zero repacking. Across six open LLMs on a single RTX 5090 (up to 128K context), ZenMargin is simultaneously fast, compact, and faithful. It reaches 867-967 TFLOPS on real activations (4.0-4.4x FlashAttention-2, 1.5-1.6x SageAttention2++, and faster than FlashInfer NVFP4), holds flat throughput across diffuse and code workloads with zero degradation cliff, and speeds up 64K time-to-first-token by up to 1.9x. By cutting KV-cache memory 44% below BF16 while reading mostly the primary 4-bit limb, ZenMargin-Cache lifts 32-layer single-GPU serving throughput 2.1-2.9x over FlashInfer BF16, and outperforms FlashInfer FP8, across both long-input and incremental-flush Long-CoT workloads. Without retraining, it matches BF16 accuracy across full 13-task RULER (up to 67.6K) and LongBench.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2611.39580v1",
+      "title": "Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2611.39580v1",
+      "abstract": "Large Language Models (LLMs) have recently been introduced into graph-based recommendation to enhance the semantic understanding of traditional graph-based recommendation methods, typically by converting graphs into textual sequences. However, such methods still face two major challenges: (1) long input sequences exacerbate the Lost-in-the-Middle'' problem, causing the model to underutilize information in the middle of long contexts, (2) the multi-hop and multi-relational topological dependencies in graphs are linearized into sequential text, leading to semantic flattening and weakening structural modeling capacity. To address these limitations, we propose GTRec, a framework for multimodal LLM (MLLM)-based recommendation. To alleviate semantic flattening, we transform the MITG into a visual modality, which preserves global topology and complex graph dependencies beyond linearized textual sequences. To mitigate the Lost-in-the-Middle'' problem caused by long textual inputs, we introduce Cluster-based Graph Compression (CGC), which clusters semantically similar nodes into compact descriptions while preserving the core semantics of user interests. Finally, we design a multimodal prompt template that integrates visualized MITG and compressed text into MLLMs, enabling joint reasoning across modalities. Experiments on three datasets show that our method achieves state-of-the-art performance, validating its effectiveness in recommendation accuracy.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.IR"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225124192",
+      "title": "Defining Page-Centric Visual Document Retrieval and Evaluating Existing Benchmarks",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.41360",
+      "abstract": "In modern information retrieval (IR), documents are increasingly encountered as structured sequences of visually rich, paginated units, rather than as flat text. Example documents encountered in our daily life include Word files, PDFs, and slide decks. Free text-centric retrieval systems either ignore this structure entirely or destroy it through arbitrary passage chunking. In this paper, we formulate page-centric Visual Document Retrieval (VDR) with pages as the fundamental indexing units and document context available for assessing page relevance. The formulation distinguishes two retrieval granularities, page and document, and three retrieval paradigms: independent-item, evidence-set, and iterative retrieval. We then assess 42 benchmarks using eight criteria covering corpus characteristics, query construction, relevance annotation, and ranking support. Our analysis shows two main findings on current VDR research. First, evaluation remains concentrated on page-level independent-item retrieval, with fewer resources supporting document-level, evidence-set, and iterative settings. Second, queries originating from real user information needs independently of target corpus content and graded relevance judgments are uncommon, while the coverage and verification of relevance judgments vary substantially. Both findings reveal gaps between the capabilities applications require and those existing evaluation protocols can establish. We provide benchmark selection guidance and identify priorities for future benchmark design, emphasizing alignment between task requirements, relevance semantics, and evaluation protocols.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Advanced Image and Video Retrieval Techniques",
+        "Image Retrieval and Classification Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225114540",
+      "title": "Measuring Personal Information Exposure in Mental Health-Related Conversations with LLMs",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.41045",
+      "abstract": "Large language models (LLMs) are increasingly used for informal mental health support, yet the privacy implications of conversational interaction remain poorly understood. Prior LLM privacy research has focused largely on model-side risks such as memorization and adversarial extraction, leaving personal information inferred from ordinary conversation understudied. We introduce a profile-recovery framework that measures personal information exposure by comparing user profiles with attributes inferred from conversation alone. We generate 240 synthetic multi-turn mental health conversations from profiles sampled from a nationally representative health survey and validate them against real counseling transcripts, finding comparable overall disclosure volume. Across 21 attributes, 33-41% of each profile is recoverable, with 76.5% first-inference and 94.3% any-of-3 accuracy. 239 of 240 conversations expose at least one sensitive mental health attribute, and 45.0\\% expose all six. Our findings reveal a gap between disclosure and inferability, motivating HCI approaches to make inference risks legible and support privacy-aware interaction design.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Privacy, Security, and Data Protection",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.14019v1",
+      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.14019v1",
+      "abstract": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns. Minor serialization changes -- such as jsonb key reordering, per-request timestamps or UUIDs at byte zero, shifting sliding windows, lone content-block array flips, or omitted Anthropic cache_control breakpoints -- silently drop prompt-cache hit rates from 75-90% to 0% without raising errors. We present KVBytePack (v0.5.0), a zero-dependency Python SDK, CLI, local dev proxy, and CI action that pinpoints the exact byte offset where multi-turn prompts diverge and applies deterministic fixes before requests reach the model. Together with our built-in 10-turn agent demo, synthetic multi-turn reproductions of six open-source GitHub issues cover all seven taxonomy break codes: kvbytepack fix automatically resolves five issues (lifting hit rates from 0.00%-66.14% to 75.81%-86.88% with zero remaining breaks), while kvbytepack audit flags unfixable sliding-window trimming on the sixth (73.29% observed vs. 79.28% manual chunked compaction ceiling). KVBytePack also includes an optional byte-exact KV-tensor codec (KVZ1) and a serial offload ROI model grounded in paired CPU encode+decode benchmarks: byte-plane splitting with channel transposition lifts median Zstandard-1 compression across 50 Qwen BF16 cells from $1.29\\times$ to $1.60\\times$ ($1.71\\times$ best-of-suite), while 96 Qwen2.5-0.5B BF16 records establish break-even thresholds against bare raw Zstd-1 of 0.054 GB/s (128 tokens) and 0.100 GB/s (512 tokens) when complete-record CPU framing is counted.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7196955186",
+      "title": "KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-5585",
+      "abstract": "Transformer-based large language models (LLMs) cache context as key-value (KV) pairs during inference. As context length grows, KV cache sizes expand, leading to substantial memory overhead and increased attention latency. This paper introduces KVzip, a query-agnostic KV cache eviction method enabling effective reuse of compressed KV caches across diverse queries. KVzip quantifies the importance of a KV pair using the underlying LLM to reconstruct original contexts from cached KV pairs, subsequently evicting pairs with lower importance. Extensive empirical evaluations demonstrate that KVzip reduces KV cache size by $3$-$4\\times$ and FlashAttention decoding latency by approximately $2\\times$, with negligible performance loss in question-answering, retrieval, reasoning, and code comprehension tasks. Evaluations include various models such as LLaMA3.1, Qwen2.5, and Gemma3, with context lengths reaching up to 170K tokens. KVzip significantly outperforms existing query-aware KV eviction methods, which suffer from performance degradation even at a 90% cache budget ratio under multi-query scenarios.",
+      "citation_count": 159,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4414804970",
+        "related:W7168791791"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 7.104
+    },
+    {
+      "paper_id": "W7168388203",
+      "title": "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.12893",
+      "abstract": "Long-term memory has become a foundational capability for LLM-based agents that accompany users across extended, multi-session interactions. Existing benchmarks, however, evaluate such memory almost exclusively through downstream question answering, scoring only the correctness of a final answer. This black-box formulation conflates the heterogeneous causes of memory failure, such as missing the introduction of a relevant fact, binding an operation to the wrong target, or relying on stale values after a correction. As a result, it can credit correct answers despite their reliance on inconsistent or unsafe memory states. In this paper, we argue that, in dynamic long-horizon interactions, memory is not a static collection of facts but a lifecycle of explicit operations, including remembering, forgetting, updating, reflecting, and their compositions. We introduce MemOps, a benchmark that reformulates conversational memory as a sequence of lifecycle operations and represents each memory event with a structured trace specifying its trigger, target, scope, state transition, and supporting evidence. A controllable generation pipeline embeds these operations into long, task-oriented conversations and produces gold operation traces together with six categories of operation-level probes, evaluated under both adjacent-evidence and long-context settings. Across long-context, retrieval-based, parametric and managed-memory systems, MemOps disentangles failure modes that final-answer accuracy alone conceals, revealing that current systems remain far from uniformly reliable. For instance, session-level retrieval outperforms turn-level retrieval, and long-context models remain notably weak at reconstructing ordered memory-state trajectories. These results move long-term memory evaluation from final-answer scoring toward interpretable, operation-level diagnosis.",
+      "citation_count": 17,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417157534"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.255
+    },
+    {
+      "paper_id": "W7106817472",
+      "title": "What does it mean to understand language?",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.tics.2026.11.005",
+      "abstract": null,
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412670334"
+      ],
+      "topics": [
+        "Neurobiology of Language and Bilingualism",
+        "Action Observation and Synchronization",
+        "Categorization, perception, and language"
+      ],
+      "score": 6.23
+    },
+    {
+      "paper_id": "W7138154610",
+      "title": "Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/aaai.v40i39.40557",
+      "abstract": "Large Language Models (LLMs) face fundamental challenges in long-context reasoning: many documents exceed their finite context windows, while performance on texts that do fit degrades with sequence length, necessitating their augmentation with external memory frameworks. Current solutions, which have evolved from retrieval using semantic embeddings to more sophisticated structured knowledge graphs representations for improved sense-making and associativity, are tailored for fact-based retrieval and fail to build the space-time-anchored narrative representations required for tracking entities through episodic events. To bridge this gap, we propose the Generative Semantic Workspace (GSW), a neuro-inspired generative memory framework that builds structured, interpretable representations of evolving situations, enabling LLMs to reason over evolving roles, actions, and spatiotemporal contexts. Our framework comprises an Operator, which maps incoming observations to intermediate semantic structures, and a Reconciler, which integrates these into a persistent workspace that enforces temporal, spatial, and logical coherence. On the Episodic Memory Benchmark (EpBench) comprising corpora ranging from 100k to 1M tokens in length, GSW outperforms existing RAG based baselines by up to 20%. Furthermore, GSW is highly efficient, reducing query-time context tokens by 51% compared to the next most token-efficient baseline, reducing inference time costs considerably. More broadly, GSW offers a concrete blueprint for endowing LLMs with human-like episodic memory, paving the way for more capable agents that can reason over long horizons.",
+      "citation_count": 10,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4406785183"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 6.041
+    },
+    {
+      "paper_id": "W7166834575",
+      "title": "FAMA: Failure-Aware Meta-Agentic Framework for Open-Source LLMs in Interactive Tool Use Environments",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.1716",
+      "abstract": "Large Language Models are being increasingly deployed as the decision-making core of autonomous agents capable of effecting change in external environments. Yet, in conversational benchmarks, which simulate real-world customer-centric issue resolution scenarios, these agents frequently fail due to the cascading effects of incorrect decision-making. These challenges are particularly pronounced for open-source LLMs with smaller parameter sizes, limited context windows, and constrained inference budgets, which contribute to increased error accumulation in agentic settings. To tackle these challenges, we present the **Failure-Aware Meta-Agentic (FAMA)** framework. FAMA operates in two stages: first, it analyzes failure trajectories from baseline agents to identify the most prevalent errors; second, it employs an orchestration mechanism that activates a minimal subset of specialized agents tailored to address these failures by injecting a targeted context for the tool-use agent before the decision-making step. Experiments across open-source LLMs demonstrate performance gains up to **27%** across evaluation modes over standard baselines. These results highlight that targeted curation of context through specialized agents to address common failures is a valuable design principle for building reliable, multi-turn tool-use LLM agents that simulate real-world conversational scenarios.",
+      "citation_count": 9,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417092559"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "score": 6.0
+    },
+    {
+      "paper_id": "W7133222210",
+      "title": "Reflexion: language agents with verbal reinforcement learning",
+      "year": 2023,
+      "url": "https://doi.org/10.52202/075280-0377",
+      "abstract": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning). For example, Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80%. We also conduct ablation and analysis studies using different feedback signals, feedback incorporation methods, and agent types, and provide insights into how they affect performance.",
+      "citation_count": 10682,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7123666335"
+      ],
+      "topics": [
+        "Reinforcement Learning in Robotics",
+        "AI-based Problem Solving and Planning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.729
+    },
+    {
+      "paper_id": "W4414197699",
+      "title": "ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/dac63849.2025.11132479",
+      "abstract": "Large Language Models (LLMs) have been widely deployed in a variety of applications, and the context length is rapidly increasing to handle tasks such as long-document QA and complex logical reasoning. However, long context poses significant challenges for inference efficiency, including high memory costs of key-value (KV) cache and increased latency due to extensive memory accesses. Recent works have proposed compressing KV cache to approximate computation, but these methods either evict tokens permanently, never recalling them for later inference, or recall previous tokens at the granularity of pages divided by textual positions. Both approaches degrade the model accuracy and output quality. To achieve efficient and accurate recallable KV cache compression, we introduce ClusterKV, which recalls tokens at the granularity of semantic clusters. We design and implement efficient algorithms and systems for clustering, selection, indexing and caching. Experiment results show that ClusterKV attains negligible accuracy loss across various tasks with 32 k context lengths, using only a 1 k to 2 k KV cache budget, and achieves up to a $2 \\times$ speedup in latency and a $2.5 \\times$ improvement in decoding throughput. Compared to SoTA recallable KV compression methods, ClusterKV demonstrates higher model accuracy and output quality, while maintaining or exceeding inference efficiency. Our code is available at https://github.com/sjtu-zhao-lab/ClusterKV.",
+      "citation_count": 105,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4407123430"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.725
+    },
+    {
+      "paper_id": "W7166796745",
+      "title": "Benchmarking Choice Consistency in Large Language Models: A Measurement-Theoretic Analysis of Transitivity Axiom",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s42113-026-00342-3",
+      "abstract": "While large language models (LLMs) are increasingly deployed as decision-makers, current evaluation practice emphasizes benchmark accuracy rather than the structural properties that make decisions coherent and interpretable. We introduce a measurement-theoretic framework for evaluating whether the choices of an LLM are transitively rationalizable, focusing on the choice axiom of transitivity of preference. When transitivity is violated over a choice set, alternatives can no longer be coherently ordered as globally better or worse, and a stated preference between one pair constrains nothing about how the model would choose between any others. We apply our framework across 20 distinct LLMs, systematically varying question format, generation temperature, and contextual memory, using classic choice paradigms previously shown to induce intransitive preferences in humans. We find substantial and systematic transitivity violations in many models, although some patterns partially mirror known features of human decision behavior. Testing the transitivity axiom thus offers a principled, complementary foundation for evaluating the consistency of AI decision making beyond benchmark accuracy.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7123666335"
+      ],
+      "topics": [
+        "Decision-Making and Behavioral Economics",
+        "Ethics and Social Impacts of AI",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7214890368",
+      "title": "Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.36322",
+      "abstract": "Chunked KV-cache compression reduces the memory and attention costs of long-context inference by compressing windows of consecutive tokens into fewer cache entries at a fixed stride. Such compression also introduces a new positional coordinate: a token's phase, or its position relative to compression-window boundaries. We uncover a systematic asymmetry in models using such compression: the same information can be easy to retrieve at one phase and difficult at another. We call this periodic variation in retrieval performance phase sensitivity. In large open-weight models with such compression, long-context retrieval accuracy can differ by up to 40 percentage points across phases, revealing periodic weak spots that average benchmark scores can conceal. To investigate this behavior, we pretrain a family of transformers from scratch across multiple KV-compression designs, reproducing phase sensitivity across the variants. Mechanistic analysis using causal interventions in these models reveals phase specialization: different attention components contribute asymmetrically to retrieving information at different source phases. We further analyze idealized retrieval models, showing how gradient flow dynamics may favor sharp phase specialization. Evaluating models with chunked KV-cache compression thus requires measuring across compression phases: high average accuracy can coexist with systematic positional failures.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414804970"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7172347127",
+      "title": "WitCert: Sound Runtime Risk Observability and Gating for KV-Cache Quantization",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.28699",
+      "abstract": "KV-cache quantization is validated today by offline benchmark averages; a deployed system cannot tell whether compression is damaging the request it is serving right now. We give it a provably sound runtime meter -- a \"DTrace for KV quantization\": a per-(layer, head, step) upper bound on the total variation between exact and compressed attention. The meter has two tiers: a deterministic band-norm-witness bound, sound for any cache-preserving black-box quantizer and for any query (adaptive-safe, worst-case Cauchy--Schwarz plus RoPE band-unitarity), and a tighter probabilistic certificate for a controlled subtractively-dithered INT8 quantizer under an explicit request-level failure budget (stated for non-adaptive queries; core theorems machine-checked in Lean 4). Three results. Observability: the meter enters SGLang through an env-guarded patch, and any scheme registered as one tensor function is measured in live serving. Repair: meter-driven gating -- risk-ranked where the witness is saturated, certified where it is informative -- empirically restores the quality floor at benchmark scale, e.g. raw-cast fp8 from 22.8 back to 79.7 on hard RULER tasks with the difference from uncompressed bounded at $[+0.0,+0.8]$ by a paired test. Analysis: aggressive schemes survive on cross-layer error cancellation, not per-step fidelity -- in a 28-layer sweep, no single layer's pollution alone loses anything (0/28) -- and the certified int8 cache serves $1.88\\times$ more KV tokens at the same memory in SGLang. All artifacts, guards, and the Lean development are released at https://github.com/metask-ai/witcert-kv-certificates; every number regenerates from the shipped artifacts by one command.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7167257601"
+      ],
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Numerical Methods and Algorithms",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7165402110",
+      "title": "AtomMem: Building Simple and Effective Memory System for LLM Agents via Atomic Facts",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.emnlp-main.2387",
+      "abstract": "Large language models (LLMs) demonstrate strong reasoning and generation abilities, but their fixed context windows limit long-term information accumulation and reuse across multi-session interactions. Existing memory-augmented systems often construct memory in a coarse and unstable manner, relying on inefficient memory representations or unstable unconstrained updates. To address these challenges, we propose **AtomMem**, a long-term memory system designed for value-dense storage and stable memory evolution. AtomMem introduces a Fact Executor, which selectively extracts high value atomic facts from long form interactions to serve as highly efficient memory representations. Subsequently, AtomMem organizes these facts into hierarchical event structures and temporal profiles, capturing coherent episodic contexts and tracking dynamically evolving user attributes over time. During retrieval, the system activates an associative memory graph to connect fragmented memories. Experiments on the LoCoMo benchmark confirm that AtomMem achieves state-of-the-art performance across various reasoning tasks, offering a scalable and economically viable solution for deploying intelligent personalized agents. The implementation code is publicly available at [https://github.com/MINE-USTC/AtomMem](https://github.com/MINE-USTC/AtomMem).",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4417157534"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7138363530",
+      "title": "ARTEM: Enhancing Large Language Model Agents with Spatial-Temporal Episodic Memory",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/aaai.v40i30.39773",
+      "abstract": "Current large language models (LLMs) exhibit significant deficiencies in episodic memory tasks including encoding, storing, and retrieving specific information from temporally dependent events over a long period of time. Recent approaches to handle memory tasks in LLMs, such as in-context learning, retrieval-augmented generation (RAG), and fine-tuning, may resolve the long-term retention issues, but are still inadequate to handle tasks requiring chronological awareness of the stored information. We introduce Agentic Retrieval with Temporal-Episodic Memory (ARTEM), a hybrid LLM-based agent architecture integrating LLMs with a self-organizing neural network named Spatial-Temporal Episodic Memory (STEM), designed to handle episodic memory tasks. Our approach employs LLMs for event extraction from the inputs to represent temporal, spatial, entitative, and semantic information that may facilitate future retrieval, aside from generating outputs or direct responses. The extracted events can then be encoded vectorially and stored in a fast and stable manner in the episodic memory through an instance-based incremental learning in STEM. STEM supports precise episodes retrieval and helps reduce computational overhead in generating the appropriate responses by LLMs. Evaluation on standardized episodic memory benchmarks across four tasks—partial cue retrieval, epistemic uncertainty detection, recent event identification, and chronological recall—demonstrates superior performance of ARTEM compared to in-context learning, RAG, and fine-tuning in various popular LLMs.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4407423795"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "AI-based Problem Solving and Planning",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7147411308",
+      "title": "Multi-Layered Memory Architectures for LLM Agents: An Experimental Evaluation of Long-Term Context Retention",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.29194",
+      "abstract": "Long-horizon dialogue systems suffer from semanticdrift and unstable memory retention across extended sessions. This paper presents a Multi-Layer Memory Framework that decomposes dialogue history into working, episodic, and semantic layers with adaptive retrieval gating and retention regularization. The architecture controls cross-session drift while maintaining bounded context growth and computational efficiency. Experiments on LOCOMO, LOCCO, and LoCoMo show improved performance, achieving 46.85 Success Rate, 0.618 overall F1 with 0.594 multi-hop F1, and 56.90% six-period retention while reducing false memory rate to 5.1% and context usage to 58.40%. Results confirm enhanced long-term retention and reasoning stability under constrained context budgets.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7123906356"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI-based Problem Solving and Planning",
+        "Topic Modeling"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7208748433",
+      "title": "MemoryLACE: Memory Lifecycle-Aware Consolidation and Evidence Retrieval",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.03201",
+      "abstract": "Long-term LLM agents must preserve information across interactions while distinguishing repeated evidence, historical states, updates, and unresolved contradictions. Existing textual memory systems retrieve semantically relevant memories efficiently but often leave these relationships implicit, whereas richer structured approaches model them through global graphs, hierarchical abstractions, or reflection at greater complexity. We introduce MemoryLACE (MemLACE), a lightweight memory framework that explicitly models the lifecycle of textual evidence through sparse merge, supersession, and contradiction relations while preserving atomic natural-language memories and their provenance. Rather than retrieving memories independently, MemLACE reconstructs relation-aware evidence units that expose current, historical, supporting, and conflicting evidence for downstream reasoning. Across BEAM and StructMemEval, using open-weight and proprietary LLM backbones, MemLACE achieves the highest overall performance in same-backbone comparisons while reducing end-to-end runtime on BEAM by 66.6% relative to Hindsight, the strongest reported reflective-memory baseline. Ablation studies identify lifecycle expansion and temporal awareness as the principal contributors to these gains. Together, the results demonstrate that explicitly modeling the local lifecycle of textual evidence is sufficient to substantially improve long-term memory reasoning without requiring comprehensive knowledge graphs or global reflection.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7123906356"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "AI-based Problem Solving and Planning",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7220687528",
+      "title": "Memadapter: Counterfactual Adaptation Against Memory-induced Sycophancy",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.05162",
+      "abstract": "Long-term memory enables LLM-based agents to retain and reuse information across tasks and sessions, supporting personalization and long-horizon interactions. However, persistent memories can also induce sycophancy, causing agents to over-align with users' historical beliefs even when they are inaccurate, outdated, or inconsistent with objective evidence. Existing mitigation methods assume that memory-induced sycophancy originates from biased or incorrect memories and attempt to reduce this risk by filtering such memories at different stages of the memory pipeline. However, in the real world, objective and correct memories can still induce sycophancy, and the same memory can warrant different influence across different contexts. To this end, we propose MemAdapter, a novel framework that adaptively integrates retrieved memories to support objective and reliable reasoning. Specifically, MemAdapter consists of three components: (i) Counterfactual Induction, which leverages counterfactual reasoning to uncover the potential risk of retrieved memories; (ii) Context-Aware Reflection, which calibrates the inferential influence of each retrieved memory in light of the current task via self-reflection; and (iii) Evidence-Based Reasoning, which grounds the final response in appropriate evidence while preserving the legitimate influence of memory. Extensive experiments on three benchmarks demonstrate that MemAdapter consistently improves memory reliability across diverse scenarios. Our code is available at https://github.com/DEEP-JLU/MemAdapter.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7165844965"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Speech and dialogue systems",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7160637976",
+      "title": "Memory Inception: Latent-Space KV Cache Manipulation for Steering LLMs",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.06225",
+      "abstract": "Steering large language models (LLMs) is usually done by either instruction prompting or activation steering. Prompting often gives strong control, but caches guidance tokens at every layer and can clutter long interactions; activation steering is compact but typically weaker and does not support large structured reminders. We introduce memory inception (MI), a training-free method that steers in latent attention space by inserting text-derived key-value (KV) banks only at selected layers. Rather than materializing reminder content throughout the prompt cache, MI treats steering as selective KV allocation, injecting latent slots only where the model routes to them. On matched personality-steering tasks, MI gives the best overall control--drift trade-off, remaining competitive with prompting while consistently outperforming CAA. On updateable guidance, MI supports mid-conversation behavior shifts without rewriting the visible transcript, achieving the highest post-shift alignment on Qwen3. On structured reasoning, MI outperforms visible prompting on HARDMath and PHYSICS (10/12 subject$\\times$mode cells), serving as proxies for structured reasoning in verifiable domains, while cutting content-matched KV storage by up to 118$\\times$. These results position MI as a powerful steering method when guidance is persistent, structured, or expensive to keep in the visible transcript.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4412887988"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W4402684028",
+      "title": "Found in the middle: Calibrating Positional Attention Bias Improves Long Context Utilization",
+      "year": 2024,
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.890",
+      "abstract": "Large language models (LLMs), even when specifically trained to process long input contexts, struggle to capture relevant information located in the middle of their input. This phenomenon has been known as the lost-in-the-middle problem. In this work, we make three contributions. First, we set out to understand the factors that cause this phenomenon. In doing so, we establish a connection between lost-in-the-middle to LLMs’ intrinsic attention bias: LLMs exhibit an U-shaped attention bias where the tokens at the beginning and at the end of its input receive higher attention, regardless of their relevance. Second, we mitigate this positional bias through a calibration mechanism, found-in-the-middle, that allows the model to attend to contexts faithfully according to their relevance, even though when they are in the middle. Third, we show found-in-the-middle not only achieves better performance in locating relevant information within a long context, but also eventually leads to improved retrieval-augmented generation (RAG) performance across various tasks, outperforming existing methods by up to 10 percentage point. These findings open up future directions in understanding LLM attention bias and its potential consequences.",
+      "citation_count": 198,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7225634265",
+        "related:W7108464593"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W4403577986",
+      "title": "Semantics-Adaptive Activation Intervention for LLMs via Dynamic Steering Vectors",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2410.12299",
+      "abstract": "Large language models (LLMs) have achieved remarkable performance across many tasks, yet aligning them with desired behaviors remains challenging. Activation intervention has emerged as an effective and economical method to modify the behavior of LLMs. Despite considerable interest in this area, current intervention methods exclusively employ a fixed steering vector to modify model activations, lacking adaptability to diverse input semantics. To address this limitation, we propose Semantics-Adaptive Dynamic Intervention (SADI), a novel method that constructs a dynamic steering vector to intervene model activations at inference time. More specifically, SADI utilizes activation differences in contrastive pairs to precisely identify critical elements of an LLM (i.e., attention heads, hidden states, and neurons) for targeted intervention. During inference, SADI dynamically steers model behavior by scaling element-wise activations based on the directions of input semantics. Experimental results show that SADI outperforms established baselines by substantial margins, improving task performance without training. SADI's cost-effectiveness and generalizability across various LLM backbones and tasks highlight its potential as a versatile alignment technique.",
+      "citation_count": 93,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4412887988"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Explainable Artificial Intelligence (XAI)",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "score": 5.673
+    },
+    {
+      "paper_id": "W4387835442",
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3586183.3606763",
+      "abstract": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents: computational software agents that simulate believable human behavior. Generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations; they remember and reflect on days past as they plan the next day. To enable generative agents, we describe an architecture that extends a large language model to store a complete record of the agent’s experiences using natural language, synthesize those memories over time into higher-level reflections, and retrieve them dynamically to plan behavior. We instantiate generative agents to populate an interactive sandbox environment inspired by The Sims, where end users can interact with a small town of twenty-five agents using natural language. In an evaluation, these generative agents produce believable individual and emergent social behaviors. For example, starting with only a single user-specified notion that one agent wants to throw a Valentine’s Day party, the agents autonomously spread invitations to the party over the next two days, make new acquaintances, ask each other out on dates to the party, and coordinate to show up for the party together at the right time. We demonstrate through ablation that the components of our agent architecture—observation, planning, and reflection—each contribute critically to the believability of agent behavior. By fusing large language models with computational interactive agents, this work introduces architectural and interaction patterns for enabling believable simulations of human behavior.",
+      "citation_count": 9017,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7165844965"
+      ],
+      "topics": [
+        "Artificial Intelligence in Games",
+        "Multi-Agent Systems and Negotiation",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.655
+    },
+    {
+      "paper_id": "W4401023556",
+      "title": "Large Language Model Based Multi-agents: A Survey of Progress and Challenges",
+      "year": 2024,
+      "url": "https://doi.org/10.24963/ijcai.2024/890",
+      "abstract": "Large Language Models (LLMs) have achieved remarkable success across a wide array of tasks. Due to their notable capabilities in planning and reasoning, LLMs have been utilized as autonomous agents for the automatic execution of various tasks. Recently, LLM-based agent systems have rapidly evolved from single-agent planning or decision-making to operating as multi-agent systems, enhancing their ability in complex problem-solving and world simulation. To offer an overview of this dynamic field, we present this survey to offer an in-depth discussion on the essential aspects and challenges of LLM-based multi-agent (LLM-MA) systems. Our objective is to provide readers with an in-depth understanding of these key points: the domains and settings where LLM-MA systems operate or simulate; the profiling and communication methods of these agents; and the means by which these agents develop their skills. For those interested in delving into this field, we also summarize the commonly used datasets or benchmarks. To keep researchers updated on the latest studies, we maintain an open-source GitHub repository (github.com/taichengguo/LLM_MultiAgents_Survey_Papers), dedicated to outlining the research of LLM-MA research.",
+      "citation_count": 2739,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4417157534"
+      ],
+      "topics": [
+        "Multi-Agent Systems and Negotiation",
+        "AI-based Problem Solving and Planning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.638
+    }
+  ]
+}

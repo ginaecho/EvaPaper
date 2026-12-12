@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 12, 2026** — 29 newly surfaced papers](#december-12-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 11, 2026** — 28 newly surfaced papers](#december-11-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 10, 2026** — 27 newly surfaced papers](#december-10-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 09, 2026** — 29 newly surfaced papers](#december-09-2026-scout-addendum-29-newly-surfaced-papers)
@@ -18,6 +19,95 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 12, 2026 scout addendum: 29 newly surfaced papers
+
+1. **Multi-Task Deep Recommender Systems: A Survey** (2026) — [DOI](https://doi.org/10.1145/3846376)
+   - 87 citations | Level unassigned
+
+2. **Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing** (2026) ([arXiv:2612.16875](https://arxiv.org/abs/2612.16875))
+   - 0 citations | Level unassigned
+
+3. **Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast** (2026) ([arXiv:2612.14174](https://arxiv.org/abs/2612.14174))
+   - 0 citations | Level unassigned
+
+4. **GrowthHacker: Automated Off-Policy Evaluation Optimization Using Code-Modifying LLM Agents** (2026) — [DOI](https://doi.org/10.1145/3815588)
+   - 1 citations | Level unassigned
+
+5. **Large Language Model–Based Conversational Systems for Health Care Support: Feasibility, Reliability, and Clinical Evaluation** (2026) — [Link](https://discovery.ucl.ac.uk/id/eprint/10231970/)
+   - 0 citations | Level unassigned
+
+6. **Efficient Semantic ORDER BY via Transitivity-Aware LLM Batch Sorting** (2026) ([arXiv:2611.32073](https://arxiv.org/abs/2611.32073))
+   - 0 citations | Level unassigned
+
+7. **Accumulative Modality Tokenization for Multimodal Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3799682.3840848)
+   - 0 citations | Level unassigned
+
+8. **CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation** (2026) ([arXiv:2612.16098](https://arxiv.org/abs/2612.16098))
+   - 0 citations | Level unassigned
+
+9. **Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces** (2026) ([arXiv:2611.34214](https://arxiv.org/abs/2611.34214))
+   - 0 citations | Level unassigned
+
+10. **Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation** (2026) ([arXiv:2612.03416](https://arxiv.org/abs/2612.03416))
+   - 0 citations | Level unassigned
+
+11. **A Survey of Personalization: From RAG to Agent** (2026) — [DOI](https://doi.org/10.1145/3802586)
+   - 70 citations | Level unassigned
+
+12. **FORGE: Forming Semantic Identifiers for Generative Retrieval in Industrial Datasets** (2026) — [DOI](https://doi.org/10.1145/3770855.3817477)
+   - 66 citations | Level unassigned
+
+13. **Recommender Systems Meet Large Language Model Agents: A Survey** (2025) — [DOI](https://doi.org/10.1561/3300000050)
+   - 55 citations | Level unassigned
+
+14. **AMEM4Rec: Leveraging Cross-User Similarity for Memory Evolution in Agentic LLM Recommenders** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.08837)
+   - 14 citations | Level unassigned
+
+15. **MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework** (2024) — [DOI](https://doi.org/10.48550/arxiv.2308.00352)
+   - 4561 citations | Level unassigned
+
+16. **τ-Rec: A Verifiable Benchmark for Agentic Recommender Systems** (2026) — [DOI](https://doi.org/10.1145/3773078.3831847)
+   - 6 citations | Level unassigned
+
+17. **AgentBench: Evaluating LLMs as Agents** (2024) — [DOI](https://doi.org/10.48550/arxiv.2308.03688)
+   - 3220 citations | Level unassigned
+
+18. **Advancing Cyber Incident Timeline Analysis Through Retrieval-Augmented Generation and Large Language Models** (2025) — [DOI](https://doi.org/10.3390/computers14020067)
+   - 82 citations | Level unassigned
+
+19. **Generative Recommendation: A Survey of Models, Systems, and Industrial Advances** (2025) — [DOI](https://doi.org/10.36227/techrxiv.176523089.94266134/v2)
+   - 4 citations | Level unassigned
+
+20. **Understanding user experience for mobile applications: a systematic literature review** (2025) — [DOI](https://doi.org/10.1007/s42452-025-07170-3)
+   - 75 citations | Level unassigned
+
+21. **VeriPlan: Integrating Formal Verification and LLMs into End-User Planning** (2025) — [DOI](https://doi.org/10.1145/3706598.3714113)
+   - 69 citations | Level unassigned
+
+22. **LUMOS: LLM-Driven Contrastive Federated Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1007/978-981-92-0263-8_22)
+   - 2 citations | Level unassigned
+
+23. **Generative Models for Context-Aware Recommender Systems: A Survey** (2026) — [DOI](https://doi.org/10.1145/3816031)
+   - 2 citations | Level unassigned
+
+24. **PaperFlow: Profiling, Recommending, and Adapting Across Daily Paper Streams** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.07454)
+   - 2 citations | Level unassigned
+
+25. **Token-Efficient Long-Term Interest Sketching and Internalized Reasoning for LLM-based Recommendation** (2026) — [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c9b551a2e195a209fc0b280de2f7f781-Abstract-Conference.html)
+   - 2 citations | Level unassigned
+
+26. **Fighting Numerical Hallucinations via Data-centric Compilation for Online Financial QA** (2026) — [DOI](https://doi.org/10.1145/3770855.3818407)
+   - 2 citations | Level unassigned
+
+27. **Substrate Asymmetry in User-Side Memory: A Diagnostic Framework** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.11712)
+   - 2 citations | Level unassigned
+
+28. **Personalizing LLMs with Binary Feedback: A Preference-Calibrated Optimization Framework** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1222)
+   - 2 citations | Level unassigned
+
+29. **PersonaX: A Recommendation Agent-Oriented User Modeling Framework for Long Behavior Sequence** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.300)
+   - 58 citations | Level unassigned
 
 ### December 11, 2026 scout addendum: 28 newly surfaced papers
 

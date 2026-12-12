@@ -21,6 +21,39 @@
 
 
 
+
+## 2026-12-12 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261212)
+1. **IndustrialKnowEval: A Benchmark for Evaluating Multi-Level Industrial Knowledge in LLMs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.20695 — **Layer 2 (Behavioral-Level)**
+2. **VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training** (arXiv:2612.05507) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.05507v1 — **Layer 2 (Behavioral-Level)**
+3. **EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents** (arXiv:2612.16826) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16826v1 — **Layer 1 (Runtime-Level)**
+4. **Evaluating Enterprise Agents From the Traces They Leave** (arXiv:2612.05459) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.05459v1 — **Layer 2 (Behavioral-Level)**
+5. **Agentic LLM-as-a-Judge Evaluation Frameworks for Detection and Correction of Hallucinations and Omissions in LLM-Generated Medical Notes** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.7939/85887 — **Layer 2 (Behavioral-Level)**
+6. **SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.38759 — **Layer 1 (Runtime-Level)**
+7. **SoK: Security Benchmarking for Autonomous AI Agents** (arXiv:2612.06948) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.06948v1 — **Layer 1 (Runtime-Level)**
+8. **HER-Bench: Can Agents Build and Evolve a Research Agent Harness?** (arXiv:2612.09903) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.09903v1 — **Layer 2 (Behavioral-Level)**
+9. **Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space** (arXiv:2612.05484) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.05484v1 — **Layer 2 (Behavioral-Level)**
+10. **SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents** (arXiv:2612.16134) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16134v1 — **Layer 1 (Runtime-Level)**
+11. **Intent-Governed Tool Authorization for AI Agents** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.2139/ssrn.7195899 — **Layer 1 (Runtime-Level)**
+12. **A Survey on Agent Workflow – Status and Future** — 2025. Score=5.59, Citations=77. URL: https://doi.org/10.1109/icaibd64986.2025.11082076 — **Layer 0 (Spec-Level)**
+13. **ToolHop: A Query-Driven Benchmark for Evaluating Large Language Models in Multi-Hop Tool Use** — 2025. Score=5.58, Citations=75. URL: https://doi.org/10.18653/v1/2025.acl-long.150 — **Layer 2 (Behavioral-Level)**
+14. **MCPToolBench++: A Large Scale AI Agent Model Context Protocol MCP Tool Use Benchmark** — 2025. Score=5.50, Citations=62. URL: https://doi.org/10.48550/arxiv.2508.07575 — **Layer 2 (Behavioral-Level)**
+15. **BioSecBench-Refusal: A paired metric for performance and alignment in agentic biosecurity risk assessment** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2607.05462 — **Layer 2 (Behavioral-Level)**
+16. **Can LLM Agents Select and Engage with Biological Tools? An Initial Biosecurity Assessment** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.7249/rra4741-1 — **Layer unassigned**
+17. **HyperTool: Beyond Step-Wise Tool Calls for Tool-Augmented Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.13663 — **Layer 0 (Spec-Level)**
+18. **The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.18653/2026.emnlp-main.1577 — **Layer 1 (Runtime-Level)**
+19. **DynamicMCPBench: A Trace-Grounded, Effect-Scored Benchmark for LLM Agents over Live MCP Servers** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.18653/2026.emnlp-industry.202 — **Layer 0 (Spec-Level)**
+20. **Stateful Mediation and Selective Auditing for Financial Language-Model Actions: A Paired Controlled Simulator Study** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.54536/ajfti.v4i1.8543 — **Layer 1 (Runtime-Level)**
+21. **Typed Field Support with a Value-Only Deterministic Executor for Synthetic Financial Records: A Multi-Seed Controlled Evaluation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.54536/ajfti.v4i1.8551 — **Layer 2 (Behavioral-Level)**
+22. **AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation** — 2023. Score=5.37, Citations=4683. URL: https://doi.org/10.48550/arxiv.2308.08155 — **Layer 2 (Behavioral-Level)**
+23. **G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment** — 2023. Score=5.37, Citations=4645. URL: https://doi.org/10.18653/v1/2023.emnlp-main.153 — **Layer 2 (Behavioral-Level)**
+24. **AgentGuard: Repurposing Agentic Orchestrator for Safety Evaluation of Tool Orchestration** — 2025. Score=5.35, Citations=44. URL: https://doi.org/10.48550/arxiv.2502.09809 — **Layer 2 (Behavioral-Level)**
+25. **AgentAlign: Navigating Safety Alignment in the Shift from Informative to Agentic Large Language Models** — 2025. Score=5.32, Citations=41. URL: https://doi.org/10.48550/arxiv.2505.23020 — **Layer 2 (Behavioral-Level)**
+26. **Behavior Beyond Text: Evaluating Refusal Transfer Failure in LLM Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.28982 — **Layer 2 (Behavioral-Level)**
+27. **Metatoolagent: Towards Generalizable Tool Usage in LLMs Through Meta-Learning** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1109/icassp55912.2026.11463658 — **Layer unassigned**
+
 ## 2026-12-11 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

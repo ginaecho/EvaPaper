@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 12, 2026** — 29 newly surfaced papers](#december-12-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 11, 2026** — 28 newly surfaced papers](#december-11-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 10, 2026** — 30 newly surfaced papers](#december-10-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 09, 2026** — 30 newly surfaced papers](#december-09-2026-scout-addendum-30-newly-surfaced-papers)
@@ -17,6 +18,95 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 12, 2026 scout addendum: 29 newly surfaced papers
+
+1. **AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference** (2026) ([arXiv:2612.14279](https://arxiv.org/abs/2612.14279))
+   - 0 citations | Level unassigned
+
+2. **Context-aware prompt encoding compression and sentence-level pooling based LLMs for industrial equipment health status prediction** (2026) — [DOI](https://doi.org/10.1016/j.ress.2026.113841)
+   - 0 citations | Level unassigned
+
+3. **Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches** (2026) ([arXiv:2612.16389](https://arxiv.org/abs/2612.16389))
+   - 0 citations | Level unassigned
+
+4. **AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents** (2026) ([arXiv:2612.14827](https://arxiv.org/abs/2612.14827))
+   - 0 citations | Level unassigned
+
+5. **ASSAY: Testing Harness Edits Where the Agent Fails** (2026) ([arXiv:2612.17171](https://arxiv.org/abs/2612.17171))
+   - 0 citations | Level unassigned
+
+6. **ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.39144)
+   - 0 citations | Level unassigned
+
+7. **Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation** (2026) ([arXiv:2611.39580](https://arxiv.org/abs/2611.39580))
+   - 0 citations | Level unassigned
+
+8. **Defining Page-Centric Visual Document Retrieval and Evaluating Existing Benchmarks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.41360)
+   - 0 citations | Level unassigned
+
+9. **Measuring Personal Information Exposure in Mental Health-Related Conversations with LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.41045)
+   - 0 citations | Level unassigned
+
+10. **KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression** (2026) ([arXiv:2612.14019](https://arxiv.org/abs/2612.14019))
+   - 0 citations | Level unassigned
+
+11. **KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction** (2025) — [DOI](https://doi.org/10.52202/085713-5585)
+   - 159 citations | Level unassigned
+
+12. **MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.12893)
+   - 17 citations | Level unassigned
+
+13. **Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i39.40557)
+   - 10 citations | Level unassigned
+
+14. **FAMA: Failure-Aware Meta-Agentic Framework for Open-Source LLMs in Interactive Tool Use Environments** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1716)
+   - 9 citations | Level unassigned
+
+15. **Reflexion: language agents with verbal reinforcement learning** (2023) — [DOI](https://doi.org/10.52202/075280-0377)
+   - 10682 citations | Level unassigned
+
+16. **ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression** (2025) — [DOI](https://doi.org/10.1109/dac63849.2025.11132479)
+   - 105 citations | Level unassigned
+
+17. **Benchmarking Choice Consistency in Large Language Models: A Measurement-Theoretic Analysis of Transitivity Axiom** (2026) — [DOI](https://doi.org/10.1007/s42113-026-00342-3)
+   - 4 citations | Level unassigned
+
+18. **Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.36322)
+   - 4 citations | Level unassigned
+
+19. **WitCert: Sound Runtime Risk Observability and Gating for KV-Cache Quantization** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.28699)
+   - 4 citations | Level unassigned
+
+20. **AtomMem: Building Simple and Effective Memory System for LLM Agents via Atomic Facts** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.2387)
+   - 4 citations | Level unassigned
+
+21. **ARTEM: Enhancing Large Language Model Agents with Spatial-Temporal Episodic Memory** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i30.39773)
+   - 4 citations | Level unassigned
+
+22. **Multi-Layered Memory Architectures for LLM Agents: An Experimental Evaluation of Long-Term Context Retention** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.29194)
+   - 4 citations | Level unassigned
+
+23. **MemoryLACE: Memory Lifecycle-Aware Consolidation and Evidence Retrieval** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.03201)
+   - 4 citations | Level unassigned
+
+24. **Memadapter: Counterfactual Adaptation Against Memory-induced Sycophancy** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.05162)
+   - 4 citations | Level unassigned
+
+25. **Memory Inception: Latent-Space KV Cache Manipulation for Steering LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.06225)
+   - 4 citations | Level unassigned
+
+26. **Found in the middle: Calibrating Positional Attention Bias Improves Long Context Utilization** (2024) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.890)
+   - 198 citations | Level unassigned
+
+27. **Semantics-Adaptive Activation Intervention for LLMs via Dynamic Steering Vectors** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.12299)
+   - 93 citations | Level unassigned
+
+28. **Generative Agents: Interactive Simulacra of Human Behavior** (2023) — [DOI](https://doi.org/10.1145/3586183.3606763)
+   - 9017 citations | Level unassigned
+
+29. **Large Language Model Based Multi-agents: A Survey of Progress and Challenges** (2024) — [DOI](https://doi.org/10.24963/ijcai.2024/890)
+   - 2739 citations | Level unassigned
 
 ### December 11, 2026 scout addendum: 28 newly surfaced papers
 

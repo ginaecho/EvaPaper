@@ -15,6 +15,41 @@
 
 
 
+
+## 2026-12-12 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261212)
+1. **Multi-Task Deep Recommender Systems: A Survey** — 2026. Score=6.94, Citations=87. URL: https://doi.org/10.1145/3846376 — **Level unassigned**
+2. **Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing** (arXiv:2612.16875) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16875v1 — **Level unassigned**
+3. **Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast** (arXiv:2612.14174) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14174v2 — **Level unassigned**
+4. **GrowthHacker: Automated Off-Policy Evaluation Optimization Using Code-Modifying LLM Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3815588 — **Level unassigned**
+5. **Large Language Model–Based Conversational Systems for Health Care Support: Feasibility, Reliability, and Clinical Evaluation** — 2026. Score=5.00, Citations=0. URL: https://discovery.ucl.ac.uk/id/eprint/10231970/ — **Level unassigned**
+6. **Efficient Semantic ORDER BY via Transitivity-Aware LLM Batch Sorting** (arXiv:2611.32073) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.32073v1 — **Level unassigned**
+7. **Accumulative Modality Tokenization for Multimodal Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840848 — **Level unassigned**
+8. **CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation** (arXiv:2612.16098) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16098v1 — **Level unassigned**
+9. **Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces** (arXiv:2611.34214) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.34214v1 — **Level unassigned**
+10. **Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation** (arXiv:2612.03416) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.03416v1 — **Level unassigned**
+11. **A Survey of Personalization: From RAG to Agent** — 2026. Score=6.85, Citations=70. URL: https://doi.org/10.1145/3802586 — **Level unassigned**
+12. **FORGE: Forming Semantic Identifiers for Generative Retrieval in Industrial Datasets** — 2026. Score=6.83, Citations=66. URL: https://doi.org/10.1145/3770855.3817477 — **Level unassigned**
+13. **Recommender Systems Meet Large Language Model Agents: A Survey** — 2025. Score=6.65, Citations=55. URL: https://doi.org/10.1561/3300000050 — **Level unassigned**
+14. **AMEM4Rec: Leveraging Cross-User Similarity for Memory Evolution in Agentic LLM Recommenders** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.48550/arxiv.2602.08837 — **Level unassigned**
+15. **MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework** — 2024. Score=5.86, Citations=4561. URL: https://doi.org/10.48550/arxiv.2308.00352 — **Level unassigned**
+16. **τ-Rec: A Verifiable Benchmark for Agentic Recommender Systems** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.1145/3773078.3831847 — **Level unassigned**
+17. **AgentBench: Evaluating LLMs as Agents** — 2024. Score=5.71, Citations=3220. URL: https://doi.org/10.48550/arxiv.2308.03688 — **Level unassigned**
+18. **Advancing Cyber Incident Timeline Analysis Through Retrieval-Augmented Generation and Large Language Models** — 2025. Score=5.62, Citations=82. URL: https://doi.org/10.3390/computers14020067 — **Level unassigned**
+19. **Generative Recommendation: A Survey of Models, Systems, and Industrial Advances** — 2025. Score=5.60, Citations=4. URL: https://doi.org/10.36227/techrxiv.176523089.94266134/v2 — **Level unassigned**
+20. **Understanding user experience for mobile applications: a systematic literature review** — 2025. Score=5.58, Citations=75. URL: https://doi.org/10.1007/s42452-025-07170-3 — **Level unassigned**
+21. **VeriPlan: Integrating Formal Verification and LLMs into End-User Planning** — 2025. Score=5.54, Citations=69. URL: https://doi.org/10.1145/3706598.3714113 — **Level unassigned**
+22. **LUMOS: LLM-Driven Contrastive Federated Sequential Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1007/978-981-92-0263-8_22 — **Level unassigned**
+23. **Generative Models for Context-Aware Recommender Systems: A Survey** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1145/3816031 — **Level unassigned**
+24. **PaperFlow: Profiling, Recommending, and Adapting Across Daily Paper Streams** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.07454 — **Level unassigned**
+25. **Token-Efficient Long-Term Interest Sketching and Internalized Reasoning for LLM-based Recommendation** — 2026. Score=5.48, Citations=2. URL: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c9b551a2e195a209fc0b280de2f7f781-Abstract-Conference.html — **Level unassigned**
+26. **Fighting Numerical Hallucinations via Data-centric Compilation for Online Financial QA** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1145/3770855.3818407 — **Level unassigned**
+27. **Substrate Asymmetry in User-Side Memory: A Diagnostic Framework** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.11712 — **Level unassigned**
+28. **Personalizing LLMs with Binary Feedback: A Preference-Calibrated Optimization Framework** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.18653/v1/2026.acl-long.1222 — **Level unassigned**
+29. **PersonaX: A Recommendation Agent-Oriented User Modeling Framework for Long Behavior Sequence** — 2025. Score=5.47, Citations=58. URL: https://doi.org/10.18653/v1/2025.findings-acl.300 — **Level unassigned**
+
 ## 2026-12-11 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

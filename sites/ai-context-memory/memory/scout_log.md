@@ -13,6 +13,41 @@
 
 
 
+
+## 2026-12-12 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261212)
+1. **AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference** (arXiv:2612.14279) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14279v1 — **Level unassigned**
+2. **Context-aware prompt encoding compression and sentence-level pooling based LLMs for industrial equipment health status prediction** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.ress.2026.113841 — **Level unassigned**
+3. **Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches** (arXiv:2612.16389) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16389v1 — **Level unassigned**
+4. **AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents** (arXiv:2612.14827) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14827v1 — **Level unassigned**
+5. **ASSAY: Testing Harness Edits Where the Agent Fails** (arXiv:2612.17171) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17171v1 — **Level unassigned**
+6. **ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.39144 — **Level unassigned**
+7. **Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation** (arXiv:2611.39580) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.39580v1 — **Level unassigned**
+8. **Defining Page-Centric Visual Document Retrieval and Evaluating Existing Benchmarks** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.41360 — **Level unassigned**
+9. **Measuring Personal Information Exposure in Mental Health-Related Conversations with LLMs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.41045 — **Level unassigned**
+10. **KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression** (arXiv:2612.14019) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14019v1 — **Level unassigned**
+11. **KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction** — 2025. Score=7.10, Citations=159. URL: https://doi.org/10.52202/085713-5585 — **Level unassigned**
+12. **MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.48550/arxiv.2607.12893 — **Level unassigned**
+13. **Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.1609/aaai.v40i39.40557 — **Level unassigned**
+14. **FAMA: Failure-Aware Meta-Agentic Framework for Open-Source LLMs in Interactive Tool Use Environments** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.18653/v1/2026.findings-acl.1716 — **Level unassigned**
+15. **Reflexion: language agents with verbal reinforcement learning** — 2023. Score=5.73, Citations=10682. URL: https://doi.org/10.52202/075280-0377 — **Level unassigned**
+16. **ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression** — 2025. Score=5.72, Citations=105. URL: https://doi.org/10.1109/dac63849.2025.11132479 — **Level unassigned**
+17. **Benchmarking Choice Consistency in Large Language Models: A Measurement-Theoretic Analysis of Transitivity Axiom** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1007/s42113-026-00342-3 — **Level unassigned**
+18. **Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2609.36322 — **Level unassigned**
+19. **WitCert: Sound Runtime Risk Observability and Gating for KV-Cache Quantization** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2607.28699 — **Level unassigned**
+20. **AtomMem: Building Simple and Effective Memory System for LLM Agents via Atomic Facts** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.18653/2026.emnlp-main.2387 — **Level unassigned**
+21. **ARTEM: Enhancing Large Language Model Agents with Spatial-Temporal Episodic Memory** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1609/aaai.v40i30.39773 — **Level unassigned**
+22. **Multi-Layered Memory Architectures for LLM Agents: An Experimental Evaluation of Long-Term Context Retention** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2603.29194 — **Level unassigned**
+23. **MemoryLACE: Memory Lifecycle-Aware Consolidation and Evidence Retrieval** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2609.03201 — **Level unassigned**
+24. **Memadapter: Counterfactual Adaptation Against Memory-induced Sycophancy** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2610.05162 — **Level unassigned**
+25. **Memory Inception: Latent-Space KV Cache Manipulation for Steering LLMs** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2605.06225 — **Level unassigned**
+26. **Found in the middle: Calibrating Positional Attention Bias Improves Long Context Utilization** — 2024. Score=5.70, Citations=198. URL: https://doi.org/10.18653/v1/2024.findings-acl.890 — **Level unassigned**
+27. **Semantics-Adaptive Activation Intervention for LLMs via Dynamic Steering Vectors** — 2025. Score=5.67, Citations=93. URL: https://doi.org/10.48550/arxiv.2410.12299 — **Level unassigned**
+28. **Generative Agents: Interactive Simulacra of Human Behavior** — 2023. Score=5.66, Citations=9017. URL: https://doi.org/10.1145/3586183.3606763 — **Level unassigned**
+29. **Large Language Model Based Multi-agents: A Survey of Progress and Challenges** — 2024. Score=5.64, Citations=2739. URL: https://doi.org/10.24963/ijcai.2024/890 — **Level unassigned**
+
 ## 2026-12-11 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 
