@@ -16,6 +16,42 @@
 
 
 
+
+## 2026-12-13 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261213)
+1. **Transforming Science with Large Language Models: A Survey on AI-assisted Scientific Discovery, Experimentation, Content Generation, and Evaluation** — 2026. Score=7.16, Citations=145. URL: https://doi.org/10.1145/3845596 — **Level unassigned**
+2. **More Than a Score: Reinforcement Learning with Verbalized Feedback for Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.22410 — **Level unassigned**
+3. **Beyond Semantic IDs: Atomic Creator Tokens for Large-Scale Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.00323 — **Level unassigned**
+4. **Auditing an LLM AIOps Agent Against Its Own Safety Mechanisms** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-11179117/v1 — **Level unassigned**
+5. **Evaluating a Large Language Model Conversational Agent for Collecting Standardized Back Pain Data: A Cross-over Study of Accuracy, Usability, and User Preference** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1055/a-3009-7011 — **Level unassigned**
+6. **ConnectionMind: Leveraging Social Networks and Large Language Models for Personalized Recommendation at Meta** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840157 — **Level unassigned**
+7. **Evaluating multimodal large language models across the biomechanical analysis workflow in Paralympic athletics** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.3389/fspor.2026.1982688 — **Level unassigned**
+8. **A Behavioral Trait Leaks into Preferences: Diagnosing Trait Interference in LLM User Simulators** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3839914 — **Level unassigned**
+9. **Survey of Retrieval-Augmented Generation Methods for Medical Question Answering** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.3778/j.issn.1673-9418.2601010 — **Level unassigned**
+10. **PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent** (arXiv:2612.08826) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.08826v1 — **Level unassigned**
+11. **OneSearch: A Preliminary Exploration of the Unified End-to-End Generative Framework for E-commerce Search** — 2026. Score=7.05, Citations=112. URL: https://doi.org/10.48550/arxiv.2509.03236 — **Level unassigned**
+12. **GPR: Towards a Generative Pre-trained One-Model Paradigm for Large-Scale Advertising Recommendation** — 2026. Score=6.77, Citations=58. URL: https://doi.org/10.1145/3770855.3818425 — **Level unassigned**
+13. **Generative Recommendation for Large-Scale Advertising** — 2026. Score=6.54, Citations=34. URL: https://doi.org/10.1145/3770855.3818424 — **Level unassigned**
+14. **Vectorizing the Trie: Efficient Constrained Decoding for LLM-based Generative Retrieval on Accelerators** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.1145/3770855.3818506 — **Level unassigned**
+15. **Exposing Privacy Risks in Graph Retrieval-Augmented Generation** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.18653/v1/2026.findings-acl.899 — **Level unassigned**
+16. **Deploying Semantic ID-based Generative Retrieval for Large-Scale Podcast Discovery at Spotify** — 2026. Score=6.23, Citations=16. URL: https://doi.org/10.48550/arxiv.2603.17540 — **Level unassigned**
+17. **End-to-End Semantic ID Generation for Generative Advertisement Recommendation** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.48550/arxiv.2602.10445 — **Level unassigned**
+18. **Semantic IDs for Recommender Systems at Snapchat: Use Cases, Technical Challenges, and Design Choices** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.1145/3805712.3808405 — **Level unassigned**
+19. **CARD: Non-Uniform Quantization of Visual Semantic Unit for Generative Recommendation** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.1145/3805712.3809538 — **Level unassigned**
+20. **AgenticTagger: Generating Structured Item Representation for Recommendation with LLM Agents** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.18653/2026.findings-emnlp.2069 — **Level unassigned**
+21. **IntRR: A Framework for Integrating SID Redistribution and Length Reduction** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2602.20704 — **Level unassigned**
+22. **Semantic Trimming and Auxiliary Multi-step Prediction for Generative Recommendation** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2604.05329 — **Level unassigned**
+23. **Attractive Metadata Attack: Inducing LLM Agents to Invoke Malicious Tools** — 2025. Score=5.48, Citations=59. URL: https://doi.org/10.52202/085713-5434 — **Level unassigned**
+24. **Beyond Semantic IDs: Finite-Beam Reachability and Continuous-Query Generation in Generative Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2610.12977 — **Level unassigned**
+25. **Multimodal Enhancement of Sequential Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2602.07207 — **Level unassigned**
+26. **ReGeS: Reciprocal Retrieval–Generation Synergy for Conversational Recommender Systems** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1007/978-981-95-7251-9_6 — **Level unassigned**
+27. **Diffusion Language Model for Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2607.21519 — **Level unassigned**
+28. **Fair Agents: Balancing Multistakeholder Alignment in Multi-Agent Personalization Systems** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2605.02379 — **Level unassigned**
+29. **Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2610.00583 — **Level unassigned**
+30. **When Single-User-Oriented LLM-based Assistants Involve Others: A Scoping Review of Pathways, Risks, and Responses** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.14062 — **Level unassigned**
+
 ## 2026-12-12 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

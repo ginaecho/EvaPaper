@@ -14,6 +14,42 @@
 
 
 
+
+## 2026-12-13 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261213)
+1. **VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3767308.3835856 — **Level unassigned**
+2. **Compression Through a Context Lens: Evaluating Adaptation, Quantization, and Distillation in Arabic Legal LLMs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.07988 — **Level unassigned**
+3. **Rank-Preserving KV Cache Compression for Large Vision-Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3767308.3835410 — **Level unassigned**
+4. **Remember What Matters: Utility-Aware Adaptive Memory Management for Long-Term LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-11870850/v1 — **Level unassigned**
+5. **Reviewer #1 (Public review): A complementary learning system for continual episodic memory in large language models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.7554/elife.112891.1.sa2 — **Level unassigned**
+6. **Quantum Memory beyond Classical Bounds for Long-Context Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.16703 — **Level unassigned**
+7. **MEMENTO: Learning Context Management for Long Context Processing Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.00244 — **Level unassigned**
+8. **LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.06856 — **Level unassigned**
+9. **Measuring Risk, Not Harm: Detecting Psychological Harm Risk Factors in LLM Conversations** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.06806 — **Level unassigned**
+10. **Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge** (arXiv:2612.12641) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.12641v1 — **Level unassigned**
+11. **BadThink: Triggered Overthinking Attacks on Chain-of-Thought Reasoning in Large Language Models** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.1609/aaai.v40i38.40486 — **Level unassigned**
+12. **Toward Edge General Intelligence With Multiple-Large Language Model (Multi-LLM): Architecture, Trust, and Orchestration** — 2025. Score=5.72, Citations=105. URL: https://doi.org/10.1109/tccn.2025.3612760 — **Level unassigned**
+13. **OmniZip: Learning a Unified and Lightweight Lossless Compressor for Multi-Modal Data** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2602.22286 — **Level unassigned**
+14. **BitDecoding-FP4: Native FP4 KV Cache Decoding via Algorithm-System Co-Design** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2611.09825 — **Level unassigned**
+15. **Co-Constructing Alignment: A Participatory Approach to Situating AI Values** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1145/3805689.3812267 — **Level unassigned**
+16. **Stop Listening to Me! How Multi-turn Conversations Can Degrade LLM Reliability** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2603.11394 — **Level unassigned**
+17. **Dynamic Memory Forest: Constructing and Tracing Conversational Trajectories for Long-Term Conversation** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1145/3805712.3809646 — **Level unassigned**
+18. **Test-Time Learning for Large Language Models** — 2025. Score=5.68, Citations=95. URL: https://doi.org/10.48550/arxiv.2505.20633 — **Level unassigned**
+19. **Tree of Thoughts: Deliberate Problem Solving with Large Language Models** — 2023. Score=5.65, Citations=8992. URL: https://doi.org/10.52202/075280-0517 — **Level unassigned**
+20. **Prompt Compression with Context-Aware Sentence Encoding for Fast and Improved LLM Inference** — 2025. Score=5.65, Citations=88. URL: https://doi.org/10.1609/aaai.v39i23.34639 — **Level unassigned**
+21. **Memory Matters: The Need to Improve Long-Term Memory in LLM-Agents** — 2024. Score=5.61, Citations=162. URL: https://doi.org/10.1609/aaaiss.v2i1.27688 — **Level unassigned**
+22. **Twilight: Adaptive Attention Sparsity with Hierarchical Top-$p$ Pruning** — 2025. Score=5.60, Citations=79. URL: https://doi.org/10.52202/085713-3986 — **Level unassigned**
+23. **LongGenBench: Benchmarking Long-Form Generation in Long Context LLMs** — 2025. Score=5.60, Citations=79. URL: https://doi.org/10.48550/arxiv.2409.02076 — **Level unassigned**
+24. **Evaluating Goal Drift in Language Model Agents** — 2025. Score=5.60, Citations=79. URL: https://doi.org/10.1609/aies.v8i1.36541 — **Level unassigned**
+25. **Compression Tells Intelligence: Visual Coding, Visual Token Technology, and the Unification** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2601.20742 — **Level unassigned**
+26. **Learning to see before seeing: demystifying LLM visual priors from language pre-training** — 2026. Score=5.60, Citations=3. URL: https://ora.ox.ac.uk/objects/uuid:a381a18b-7d52-4221-92c0-8b229dda0ad8/files/rwp988n65p — **Level unassigned**
+27. **RelaxKV: Recomputation Guided by the Query with Sparse Context Attention for Efficient KV Cache Reuse** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2609.33503 — **Level unassigned**
+28. **Fewer Tokens, Smaller Cache: Reward-Coordinated Efficient Reasoning** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2608.04771 — **Level unassigned**
+29. **How Much Cache Does Reasoning Need? Depth-Cache Tradeoffs in KV-Compressed Transformers** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2604.17935 — **Level unassigned**
+30. **Retrieval-Driven Memory Reconsolidation for Long-Term LLM Agents** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2609.16053 — **Level unassigned**
+
 ## 2026-12-12 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

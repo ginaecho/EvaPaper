@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-13T01:27:24.896486",
+  "topics_searched": 11,
+  "total_seeds": 55,
+  "total_candidates_raw": 739,
+  "total_candidates_unique": 729,
+  "errors": [
+    "personalized LLM agents user history: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "W4407310674",
+      "title": "Transforming Science with Large Language Models: A Survey on AI-assisted Scientific Discovery, Experimentation, Content Generation, and Evaluation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3845596",
+      "abstract": "With the advent of large multimodal language models, science is now at a threshold of an AI-based technological transformation. An emerging ecosystem of models and tools aims to support researchers throughout the scientific lifecycle, including (1) searching for relevant literature, (2) generating research ideas and conducting experiments, (3) producing text-based content, (4) creating multimodal artifacts such as figures and diagrams, and (5) evaluating scientific work, as in peer review. In this survey, we provide a curated overview of literature representative of the core techniques, evaluation practices, and emerging trends in AI-assisted scientific discovery. Across the five tasks outlined above, we discuss datasets, methods, results, evaluation strategies, limitations, and ethical concerns, including risks to research integrity through the misuse of generative models. We aim for this survey to serve both as an accessible, structured orientation for newcomers to the field, as well as a catalyst for new AI-based initiatives and their integration into future “AI4Science” systems.",
+      "citation_count": 145,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 7.164
+    },
+    {
+      "paper_id": "W7235932672",
+      "title": "More Than a Score: Reinforcement Learning with Verbalized Feedback for Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.22410",
+      "abstract": "Large language models (LLMs) are increasingly used for generative recommendation, where recommended items are generated directly from users' interaction histories. To further improve recommendation quality, reinforcement learning (RL) has been applied to align these models with recommendation objectives. However, existing RL methods rely on scalar rewards to implicitly guide exploration. These rewards do not specify which aspects of a candidate conflict with the user's preferences or how the next candidate should differ. To address this gap, we propose VerRec, a verbalized feedback-guided RL framework for generative recommendation. Specifically, a user simulator generates personalized verbalized feedback based on the user's historical preferences and the candidate item profile. The policy uses this feedback to produce refined recommendations. Original and refined candidates form an expanded group and are jointly optimized with group relative policy optimization. The user simulator is only required during training and is removed at inference time. Experiments on three Amazon review datasets with two generative recommendation backbones demonstrate that VerRec improves recommendation accuracy and ranking quality. Further analyses show that verbalized guidance encourages exploration of more diverse candidates and helps the policy discover more rewarding recommendations during training.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Advanced Bandit Algorithms Research",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225160955",
+      "title": "Beyond Semantic IDs: Atomic Creator Tokens for Large-Scale Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.00323",
+      "abstract": "Recommending creators that a user does not yet follow is a cold-start problem: from hundreds of thousands of popular creators and only a short trail of prior engagements, the system must predict the next creator worth surfacing. The prevailing generative recommendation recipe tokenizes each creator into a \\emph{Semantic ID} (SID) by quantizing a frozen embedding and trains a language model to generate SIDs. We show that this SID layer, not the language model, is the binding constraint. The creator-to-SID map is many-to-one, so colliding creators must be resolved by a popularity tie-break that caps creator-level recall and favors already-popular creators, and the frozen quantizer stops the training gradient from reaching the creator representation. We propose Atomic Creator Token (ACT), which gives every creator its own vocabulary token trained end-to-end. The map is bijective, so collisions are impossible and inference is a direct top-$k$ over creator logits. In a controlled comparison on production data in which the token layer is the only variable, ACT improves creator-level Recall@15 by 19.8 points ($1.84\\times$) over a matched SID baseline, still leads when the SID codebook is enlarged $64\\times$, and serves at ${\\sim}2.7\\times$ lower per-user latency. The advantage carries over to the public KuaiRand dataset, where ACT is the only method that beats a global-popularity baseline, provided each creator token sees enough training examples. In a live A/B test, ACT is directionally positive on every reported metric against both the SID-enhanced and the classic production rankers.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7240063726",
+      "title": "Auditing an LLM AIOps Agent Against Its Own Safety Mechanisms",
+      "year": 2026,
+      "url": "https://doi.org/10.21203/rs.3.rs-11179117/v1",
+      "abstract": "LLM agents for cloud incident management increasingly propose remedial actions and place them behind safety mechanisms, such as self-consistency voting, calibrated confidence thresholds and command allow-lists, that are validated against diagnostic performance. Whether they govern the actions themselves is rarely measured. We audit a deployed multi-signal LLM agent for Kubernetes against its own safety machinery, using 190 remediation plans from six injected fault classes, a pre-registered rubric, dry-run validation, execution against live faults and replay through a second model. Five-way voting changed no verdict relative to a single sample. A verdict-validated confidence gate admitted every plan in the scenario where 54 of 60 plans addressed the wrong service. The system's allow-list accepted 26.8% of its proposals. No state-changing command specified a namespace, so none executed as written; 96.3% did once it was supplied. Against live faults, seven of ten CPU-saturation proposals appeared to succeed, each only because it triggered a rolling update that destroyed the faulted pod. A second model was unanimous and confident in all 13 of its errors, and deleting the interpretive notes the pipeline adds to its context reversed 15 of its 16 annotated verdicts, with no change in 13 controls. The agent did decline to act on a self-healing fault in 29 of 32 cycles. Each mechanism behaves as specified; the specifications were never checked against the agent's output or its context. We recommend reporting the single-sample counterfactual for voting, recording how an execution outcome was reached, and testing context assertions by ablation.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Software System Performance and Reliability",
+        "Software Testing and Debugging Techniques",
+        "Safety Systems Engineering in Autonomy"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7237150521",
+      "title": "Evaluating a Large Language Model Conversational Agent for Collecting Standardized Back Pain Data: A Cross-over Study of Accuracy, Usability, and User Preference",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-3009-7011",
+      "abstract": "Background: Collecting standardized patient-reported outcome data through forms is burdensome for patients and clinicians. Objectives: To evaluate a large language model (LLM)-based conversational agent (CA), intended for patients with back pain, that collects standardized back pain data through conversation: its data quality and perceived usability, and its completion time and user preference compared with a form. Methods: We developed a CA using Generative Pre-trained Transformer (GPT) 5.0 to collect the 43-item NIH Recommended Minimal Dataset for chronic low back pain through conversation. In a cross-over study with 30 university students serving as proxies for patients with back pain, we compared CA-mediated data collection against standard form completion. Outcomes included completeness, correctness, and efficiency of data capture; usability and perceived usefulness (System Usability Scale, Technology Acceptance Model); conversational quality (Grice's maxims); intention to use; task completion time; and user preference. Qualitative analysis of conversations identified behavioral themes. Results: Completeness was 100% of the items asked and correctness 98.3% ± 2.9%. Efficiency was 2.37 ± 0.52 correct data items per CA utterance. Usefulness and conversational quality were rated highly; the mean System Usability Scale score was 71.8 (SD 18.2). CA data collection took significantly longer than form completion (median 13.6 vs. 6.4 minutes; p = 0.001). Overall, 56% preferred the CA, 30% the form, and 15% had no preference. Qualitative analysis revealed intelligent behaviors (contextual inference, handling contradictory information, flexible coding) and limitations (overconfident coding, misuse of confidence indicators, occasional miscoding). Conclusion: The CA collected structured clinical data accurately through conversation and was rated as usable by the student participants, though at increased completion time. Qualitative analysis identified areas for prompt refinement, particularly confidence signaling and ambiguous responses. Evaluation with patients is the next step.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Musculoskeletal pain and rehabilitation",
+        "Survey Methodology and Nonresponse"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7202290351",
+      "title": "ConnectionMind: Leveraging Social Networks and Large Language Models for Personalized Recommendation at Meta",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3840157",
+      "abstract": "Modern recommendation systems on social media platforms such as Meta must model complex social relationships alongside massive and heterogeneous content such as text and video. Traditional recommendation models, however, often omit these signals or treat them independently, limiting their ability to integrate multi-relational context for fine-grained personalization. We present ConnectionMind, a production-ready recommendation framework that tightly integrates social network structure with large language models (LLMs) to enable scalable and reasoning-aware personalization at Meta. ConnectionMind constructs a heterogeneous graph connecting users, items, friends, groups, and creator pages, and formulates recommendation as a graph reasoning problem that discovers personalized paths from users to candidate items. An LLM-based policy reasons over these graph structures to guide recommendation decisions. To train the system at scale, ConnectionMind adopts a two-stage strategy: supervised fine-tuning (SFT) on large-scale user--item interaction trajectories to initialize the reasoning policy, followed by end-to-end reinforcement learning (RL) to further optimize personalized graph reasoning. Extensive experiments on multiple real-world datasets demonstrate consistent improvements over representative baselines. More importantly, ConnectionMind has been deployed in Meta's large-scale recommendation pipeline and evaluated through online A/B tests, achieving a 0.43% improvement in video watch time. These results demonstrate the effectiveness and measurable real-world impact of graph-based LLM reasoning for production recommendation.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7250408808",
+      "title": "Evaluating multimodal large language models across the biomechanical analysis workflow in Paralympic athletics",
+      "year": 2026,
+      "url": "https://doi.org/10.3389/fspor.2026.1982688",
+      "abstract": "Introduction Multimodal large language models (MLLMs) can process video and naturallanguage instructions, which has raised interest in their use for biomechanical video analysis without specialised software. We evaluated one such model in a single-case study of wheelchair propulsion.. Methods One elite T54 wheelchair racing athlete was recorded in six equipment configurations (two frames × three handrim diameters). The model was accessed through a consumer interface and identified by the authors as Gemini 3.6 Flash. It analysed each video in three interaction scenarios: guided measurement with supplied event times, autonomous event identification, and a coach-oriented request for wholevideo values and a recommendation. Each scenario was repeated in three separate conversations. Outputs were compared with manual digitisation in Kinovea by one evaluator, whose intra-rater ICC(C,1) in eight re-digitised cycles ranged from 0.72 (trunk inclination) to 0.98 (forearm angle). Results In the guided scenario (89 cycle-level responses), discrepancies were variablespecific. Condition biases ranged from −131° to −28° for the hand-wheel angles at capture and release. For trunk inclination they ranged from −4.5° to 6.0°, but its limits of agreement still spanned about ±10° around each bias. Differences between conversations were the largest source of withincondition variation for every variable. In the autonomous scenario, 30 selected reference captures (five per video) were each evaluated in three conversations, giving 90 capture-conversation opportunities. A reported capture time fell within ±0.10 s of the reference in 9 of these 90 opportunities (10.0%; Wilson 95% CI 5.4–17.9%, which assumes independent opportunities). In the ecological scenario, the recommendation was the same in all three conversations for one of six configurations. Discussion These results describe one athlete, six recordings, one model version and the prompts used. They do not support interchangeability with manual digitisation, nor a ranking of analytical stages. Evaluating each stage of the workflow on its own endpoint may help to structure larger validation studies.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Sports Dynamics and Biomechanics",
+        "Multimodal Machine Learning Applications",
+        "Educational Technology and Pedagogy"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7214097796",
+      "title": "A Behavioral Trait Leaks into Preferences: Diagnosing Trait Interference in LLM User Simulators",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3839914",
+      "abstract": "LLM-based user simulators aim to bridge the offline–online gap in recommender evaluation by emulating users through injected traits, where preference attributes determine what a user engages with and a behavioral activity trait governs how long they browse. However, we show this intended trait independence collapses during simulation, causing two failures: (i) Trait Interference, where amplified activity distorts preference boundaries and forces interactions with mismatched items to sustain browsing, and (ii) Evaluation Invalidity, where satisfaction scores inflate with activity-driven page counts despite taste mismatches, biasing evaluation toward trait distributions rather than recommender performance. To resolve this, we propose PQA, a page-level quality anchoring method that guides simulators using a personalized anchor reflecting each user's intrinsic preference standard. By assessing whether a page meets this standard before further browsing, PQA enables proactive exits from low-quality pages, letting the activity trait retain its intended role of modulating browsing depth within preference-conforming pages. Experiments show PQA mitigates trait interference and improves the reliability of LLM-based simulator evaluation under activity shifts. Our code is available at https://github.com/chaehyun1/PQA.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225888661",
+      "title": "Survey of Retrieval-Augmented Generation Methods for Medical Question Answering",
+      "year": 2026,
+      "url": "https://doi.org/10.3778/j.issn.1673-9418.2601010",
+      "abstract": "To address the problems of factual hallucinations, delayed knowledge updating, and insufficient evidence traceability of large language models (LLMs) in medical question answering, this paper reviews studies on medical retrieval-augmented generation (RAG). Focusing on the key components of medical RAG, existing methods are summarized from three perspectives: knowledge source enhancement, system workflow, and application scenarios. In terms of knowledge sources, this paper summarizes major enhancement pathways, including knowledge graphs, authoritative medical literature, electronic health records, and multimodal medical data, and analyzes the characteristics of different knowledge carriers in terms of evidence sources, application scope, and construction cost. In terms of workflow, representative strategies for key stages, including intent recognition, knowledge retrieval, knowledge integration, and generation control, are summarized, and their roles in mitigating hallucinations and strengthening evidence constraints in medical question answering are discussed. In terms of application scenarios, the applications of medical RAG in evidence-based question answering, personalized diagnosis and treatment recommendation, etiological and pathological reasoning, multimodal evidence-assisted question answering, and patient question interpretation are reviewed. On this basis, the main characteristics, application scope, and limitations of existing methods are summarized, and future research directions for medical RAG are discussed from the perspectives of knowledge collaboration, retrieval optimization, evidence integration, and clinical application.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Topic Modeling",
+        "Biomedical Text Mining and Ontologies"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.08826v1",
+      "title": "PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.08826v1",
+      "abstract": "Proactive agents must decide whether and how to assist before users explicitly ask for help. This requires inferring how a particular user tends to respond to assistance from limited interaction history. We introduce $PIPA$ (Profile-Inferred Personalization Adaptation), which represents each user through compact interaction skills that pair recurring contexts and intervention patterns with behavioral evidence of receptivity. PIPA maintains a probabilistic belief over these preferences and uses profile conditioned simulation to choose among remaining silent, asking, suggesting, or acting. Across three LLM backbones, PIPA improves proactive timing, and on two of the three it substantially improves intention prediction. The reconstructed profiles are user-specific and predictive of held-out behavior: replacing a user's profile with another user's reduces proactive-timing AUROC from $0.891$ to $0.492$. Controlled ablations separately test the contributions of user-specific representation, posterior uncertainty, and uncertainty-sensitive intervention selection. In particular, we compare posterior sampling against a compute-matched posterior-mean variant and isolate the effect of the uncertainty penalty while holding the user representation and simulator fixed. Attached to five agent harnesses on $π$-Bench, PIPA improves all $30$ harness--backbone--metric comparisons, with mean gains of $+3.55$ PROC and $+3.79$ COMP.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W4417094648",
+      "title": "OneSearch: A Preliminary Exploration of the Unified End-to-End Generative Framework for E-commerce Search",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2509.03236",
+      "abstract": "Traditional e-commerce search systems employ multi-stage cascading architectures (MCA) that progressively filter items through recall, pre-ranking, and ranking stages. While effective at balancing computational efficiency with business conversion, these systems suffer from fragmented computation and optimization objective collisions across stages, which ultimately limit their performance ceiling. To address these, we propose \\textbf{OneSearch}, the first industrial-deployed end-to-end generative framework for e-commerce search. This framework introduces three key innovations: (1) a Keyword-enhanced Hierarchical Quantization Encoding (KHQE) module, to preserve both hierarchical semantics and distinctive item attributes while maintaining strong query-item relevance constraints; (2) a multi-view user behavior sequence injection strategy that constructs behavior-driven user IDs and incorporates both explicit short-term and implicit long-term sequences to model user preferences comprehensively; and (3) a Preference-Aware Reward System (PARS) featuring multi-stage supervised fine-tuning and adaptive reward-weighted ranking to capture fine-grained user preferences. Extensive offline evaluations on large-scale industry datasets demonstrate OneSearch's superior performance for high-quality recall and ranking. The rigorous online A/B tests confirm its ability to enhance relevance in the same exposure position, achieving statistically significant improvements: +1.67% item CTR, +2.40% buyer, and +3.22% order volume. Furthermore, OneSearch reduces operational expenditure by 75.40% and improves Model FLOPs Utilization from 3.26% to 27.32%. The system has been successfully deployed across multiple search scenarios in Kuaishou, serving millions of users, generating tens of millions of PVs daily.",
+      "citation_count": 112,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416017185"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Recommender Systems and Techniques",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "score": 7.053
+    },
+    {
+      "paper_id": "W7196999430",
+      "title": "GPR: Towards a Generative Pre-trained One-Model Paradigm for Large-Scale Advertising Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3818425",
+      "abstract": "As an intelligent infrastructure connecting users with commercial content, advertising recommendation systems play a central role in information flow and value creation within the digital economy. However, existing multi-stage advertising recommendation systems suffer from objective misalignment and error propagation, making it difficult to achieve global optimality, while unified generative recommendation models still struggle to meet the demands of practical industrial applications. To address these issues, we propose GPR (Generative Pre-trained Recommender), the first one-model framework that redefines advertising recommendation as an end-to-end generative task, replacing the traditional cascading paradigm with a unified generative approach. To realize GPR, we introduce three key innovations spanning unified representation, network architecture, and training strategy. First, we design a unified input schema and tokenization method tailored to advertising scenarios, mapping both ads and organic content into a shared multi-level semantic ID space, thereby enhancing semantic alignment and modeling consistency across heterogeneous data. Second, we develop the Heterogeneous Hierarchical Decoder (HHD), a dual-decoder architecture that decouples user intent modeling from ad generation, achieving a balance between training efficiency and inference flexibility while maintaining strong modeling capacity. Finally, we propose a multi-stage joint training strategy that integrates Multi-Token Prediction (MTP), Value-Aware Fine-Tuning and the Hierarchy Enhanced Policy Optimization (HEPO) algorithm, forming a complete generative recommendation pipeline that unifies interest modeling, value alignment, and policy optimization. GPR has been fully deployed in the Tencent Weixin Channels advertising system, delivering significant improvements in key business metrics including GMV and CTCVR.",
+      "citation_count": 58,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4405029687"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.771
+    },
+    {
+      "paper_id": "W7196967756",
+      "title": "Generative Recommendation for Large-Scale Advertising",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3818424",
+      "abstract": "Generative recommendation has recently attracted widespread attention in industry due to its potential for scaling and stronger model capacity. However, deploying real-time generative recommendation in large-scale advertising requires designs beyond large-language-model (LLM)-style training and serving recipes. We present a production-oriented generative recommender co-designed across architecture, learning, and serving, named GR4AD (Generative Recommendation for ADdvertising). As for tokenization, GR4AD proposes UA-SID (Unified Advertisement Semantic ID) to capture complicated business information. Furthermore, GR4AD introduces LazyAR, a lazy autoregressive decoder that relaxes layer-wise dependencies for short, multi-candidate generation, preserving effectiveness while reducing inference cost, which facilitates scaling under fixed serving budgets. To align optimization with business value, GR4AD employs VSL (Value-Aware Supervised Learning) and proposes RSPO (Ranking-Guided Softmax Preference Optimization), a ranking-aware, list-wise reinforcement learning algorithm that optimizes value-based rewards under list-level metrics for continual online updates. For online inference, we further propose dynamic beam serving, which adapts beam width across generation levels and online load to control compute. Large-scale online A/B tests show up to 4.2% ad revenue improvement over an existing DLRM-based stack, with consistent gains from both model scaling and inference-time scaling. GR4AD has been fully deployed in Kuaishou advertising system with over 400 million users and achieves high-throughput real-time serving.",
+      "citation_count": 34,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.544
+    },
+    {
+      "paper_id": "W7196973946",
+      "title": "Vectorizing the Trie: Efficient Constrained Decoding for LLM-based Generative Retrieval on Accelerators",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3818506",
+      "abstract": "Generative retrieval has emerged as a powerful paradigm for LLM-based recommendation. However, industrial recommender systems often benefit from restricting the output space to a constrained subset of items based on business logic (e.g. enforcing content freshness or product category), which standard autoregressive decoding cannot natively support. Moreover, existing constrained decoding methods that make use of prefix trees (Tries) incur severe latency penalties on hardware accelerators (TPUs/GPUs). In this work, we introduce STATIC (Sparse Transition Matrix-Accelerated Trie Index for Constrained Decoding), an efficient and scalable constrained decoding technique designed specifically for high-throughput LLM-based generative retrieval on TPUs/GPUs. By flattening the prefix tree into a static Compressed Sparse Row (CSR) matrix, we transform irregular tree traversals into fully vectorized sparse matrix operations, unlocking massive efficiency gains on hardware accelerators. We deploy STATIC on a large-scale industrial video recommendation platform serving billions of users. STATIC produces significant product metric impact with minimal latency overhead (0.033 ms per step and 0.25% of inference time), achieving a 948x speedup over a CPU trie implementation and a 47-1033x speedup over a hardware-accelerated binary-search baseline. Furthermore, the runtime overhead of STATIC remains extremely low across a wide range of practical configurations. To the best of our knowledge, STATIC enables the first production-scale deployment of strictly constrained generative retrieval. In addition, evaluation on academic benchmarks demonstrates that STATIC can considerably improve cold-start performance for generative retrieval. Our code is available at https://github.com/youtube/static-constraint-decoding.",
+      "citation_count": 30,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.491
+    },
+    {
+      "paper_id": "W7166864397",
+      "title": "Exposing Privacy Risks in Graph Retrieval-Augmented Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.899",
+      "abstract": "Retrieval-Augmented Generation (RAG) is a powerful technique for enhancing Large Language Models (LLMs) with external, up-to-date knowledge. Graph RAG has emerged as an advanced paradigm that leverages graph-based knowledge structures to provide more coherent and contextually rich answers. However, the move from plain document retrieval to structured graph traversal introduces new, under-explored privacy risks. This paper investigates the data extraction vulnerabilities of the Graph RAG systems. We design and execute tailored data extraction attacks to probe their susceptibility to leaking both raw text and structured data, such as entities and their relationships. Our findings reveal a critical trade-off: while Graph RAG systems may reduce raw text leakage, they are significantly more vulnerable to the extraction of structured entity and relationship information. We also explore potential defense mechanisms to mitigate these novel attack surfaces. This work provides a foundational analysis of the unique privacy challenges in Graph RAG and offers insights for building more secure systems.",
+      "citation_count": 28,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412889887"
+      ],
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Adversarial Robustness in Machine Learning",
+        "Topic Modeling"
+      ],
+      "score": 6.462
+    },
+    {
+      "paper_id": "W7138956049",
+      "title": "Deploying Semantic ID-based Generative Retrieval for Large-Scale Podcast Discovery at Spotify",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.17540",
+      "abstract": "Podcast listening is often grounded in a set of favorite shows, while listener intent can evolve over time. This combination of stable preferences and changing intent motivates recommendation approaches that support both familiarity and exploration. Traditional recommender systems typically emphasize long-term interaction patterns, and are less explicitly designed to incorporate rich contextual signals or flexible, intent-aware discovery objectives. In this setting, models that can jointly reason over semantics, context, and user state offer a promising direction. Large Language Models (LLMs) provide strong semantic reasoning and contextual conditioning for discovery-oriented recommendation, but deploying them in production introduces challenges in catalog grounding, user-level personalization, and latency-critical serving. We address these challenges with GLIDE, a production-scale generative recommender for podcast discovery at Spotify. GLIDE formulates recommendation as an instruction-following task over a discretized catalog using Semantic IDs, enabling grounded generation over a large inventory. The model conditions on recent listening history and lightweight user context, while injecting long-term user embeddings as soft prompts to capture stable preferences under strict inference constraints. We evaluate GLIDE using offline retrieval metrics, human judgments, and LLM-based evaluation, and validate its impact through large-scale online A/B testing. Across experiments involving millions of users, GLIDE increases non-habitual podcast streaming on Spotify home surface by up to 5.4% and new-show discovery by up to 14.3%, while meeting production cost and latency constraints.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.23
+    },
+    {
+      "paper_id": "W7128701129",
+      "title": "End-to-End Semantic ID Generation for Generative Advertisement Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.10445",
+      "abstract": "Generative Recommendation (GR) has excelled by framing recommendation as next-token prediction. This paradigm relies on Semantic IDs (SIDs) to tokenize large-scale items into discrete sequences. Existing GR approaches predominantly generate SIDs via Residual Quantization (RQ), where items are encoded into embeddings and then quantized to discrete SIDs. However, this paradigm suffers from inherent limitations: 1) Objective misalignment and semantic degradation stemming from the two-stage compression; 2) Error accumulation inherent in the structure of RQ. To address these limitations, we propose UniSID, a Unified SID generation framework for generative advertisement recommendation. Specifically, we jointly optimize embeddings and SIDs in an end-to-end manner from raw advertising data, enabling semantic information to flow directly into the SID space and thus addressing the inherent limitations of the two-stage cascading compression paradigm. To capture fine-grained semantics, a multi-granularity contrastive learning strategy is introduced to align distinct items across SID levels. Finally, a summary-based ad reconstruction mechanism is proposed to encourage SIDs to capture high-level semantic information that is not explicitly present in advertising contexts. Experiments demonstrate that UniSID consistently outperforms state-of-the-art SID generation methods, yielding up to a 4.62% improvement in Hit Rate metrics across downstream advertising scenarios compared to the strongest baseline.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7167903588",
+      "title": "Semantic IDs for Recommender Systems at Snapchat: Use Cases, Technical Challenges, and Design Choices",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3808405",
+      "abstract": "Effective item identifiers (IDs) are an important component for recommender systems (RecSys) in practice, and are commonly adopted in many use cases such as retrieval and ranking. IDs can encode collaborative filtering signals within training data, such that RecSys models can extrapolate during the inference and personalize the prediction based on users' behavioral histories. Recently, Semantic IDs (SIDs) have become a trending paradigm for RecSys. In comparison to the conventional atomic ID, an SID is an ordered list of codes, derived from tokenizers such as residual quantization, applied to semantic representations commonly extracted from foundation models or collaborative signals. SIDs have drastically smaller cardinality than the atomic counterpart, and induce semantic clustering in the ID space. At Snapchat, we apply SIDs as auxiliary features for ranking models, and also explore SIDs as additional retrieval sources in different ML applications. In this paper, we discuss practical technical challenges we encountered while applying SIDs, experiments we have conducted, and design choices we have iterated to mitigate these challenges. Backed by promising offline results on both internal data and academic benchmarks as well as online A/B studies, SID variants have been launched in multiple production models with positive metrics impact.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7168339896",
+      "title": "CARD: Non-Uniform Quantization of Visual Semantic Unit for Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805712.3809538",
+      "abstract": "Generative recommendation frameworks typically represent items as discrete Semantic IDs (SIDs). While existing studies have sought to enhance SID construction by incorporating multimodal content, collaborative signals, or more advanced quantization techniques, learning high-quality SIDs still faces two key challenges: (1) The two-stage generative recommendation paradigm (SID construction and autoregressive generation) provides insufficient supervision for heterogeneous fusion, which hinders learning high-quality SIDs, and (2) non-uniform embeddings lead to codeword imbalance and generation bias. To address these challenges, we propose a novel generative recommendation framework, called CARD. CARD introduces a visual semantic unit that unifies textual, visual, and collaborative signals into a structured visual representation prior to encoding, enabling holistic semantic modeling and effectively alleviating the semantic gap, thereby reducing the reliance on supervision signals during SID learning. Furthermore, to deal with the highly non-uniform distribution of item semantic embeddings in recommendation scenarios, we develop a non-uniform quantization framework (NU-RQ-VAE), which incorporates a learnable and invertible non-uniform transformation into the quantization process to map skewed semantic distributions into a more balanced latent space, thereby significantly improving codebook utilization and quantization accuracy. Experiments on multiple datasets show that CARD consistently outperforms baseline methods under various settings; meanwhile, the proposed non-uniform transformation module is plug-and-play and remains robust across different quantization schemes. Code is available at https://github.com/HAI-UESTC/CARD.",
+      "citation_count": 13,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 6.146
+    },
+    {
+      "paper_id": "W7128005370",
+      "title": "AgenticTagger: Generating Structured Item Representation for Recommendation with LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.findings-emnlp.2069",
+      "abstract": "Zhouhang Xie, Bo Peng, Zhankui He, Ziqi Chen, Yizhao Han, Isabella Ye, Benjamin Coleman, Noveen Sachdeva, Fernando Pereira, Julian McAuley, Wang-Cheng Kang, Derek Zhiyuan Cheng, Beidou Wang, Randolph G. Brown. Findings of the Association for Computational Linguistics: EMNLP 2026. 2026.",
+      "citation_count": 13,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.146
+    },
+    {
+      "paper_id": "W7131418649",
+      "title": "IntRR: A Framework for Integrating SID Redistribution and Length Reduction",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.20704",
+      "abstract": "Generative Recommendation (GR) has emerged as a transformative paradigm that reformulates the traditional cascade ranking system into a sequence-to-item generation task, facilitated by the use of discrete Semantic IDs (SIDs). However, current SIDs are suboptimal as the indexing objectives (Stage 1) are misaligned with the actual recommendation goals (Stage 2). Since these identifiers remain static (Stage 2), the backbone model lacks the flexibility to adapt them to the evolving complexities of user interactions. Furthermore, the prevailing strategy of flattening hierarchical SIDs into token sequences leads to sequence length inflation, resulting in prohibitive computational overhead and inference latency. To address these challenges, we propose IntRR, a novel framework that integrates objective-aligned SID Redistribution and structural Length Reduction. By leveraging item-specific Unique IDs (UIDs) as collaborative anchors, this approach dynamically redistributes semantic weights across hierarchical codebook layers. Concurrently, IntRR handles the SID hierarchy recursively, eliminating the need to flatten sequences. This ensures a fixed cost of one token per item. Extensive experiments on benchmark datasets demonstrate that IntRR yields substantial improvements over representative generative baselines, achieving superior performance in both recommendation accuracy and efficiency.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7151887865",
+      "title": "Semantic Trimming and Auxiliary Multi-step Prediction for Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.05329",
+      "abstract": "Generative Recommendation (GR) has recently transitioned from atomic item-indexing to Semantic ID (SID)-based frameworks to capture intrinsic item relationships and enhance generalization. However, the adoption of high-granularity SIDs leads to two critical challenges: prohibitive training overhead due to sequence expansion and unstable performance reliability characterized by non-monotonic accuracy fluctuations. We identify that these disparate issues are fundamentally rooted in the Semantic Dilution Effect, where redundant tokens waste massive computation and dilute the already sparse learning signals in recommendation. To counteract this, we propose STAMP (Semantic Trimming and Auxiliary Multi-step Prediction), a framework utilizing a dual-end optimization strategy. We argue that effective SID learning requires simultaneously addressing low input information density and sparse output supervision. On the input side, Semantic Adaptive Pruning (SAP) dynamically filters redundancy during the forward pass, converting noise-laden sequences into compact, information-rich representations. On the output side, Multi-step Auxiliary Prediction (MAP) employs a multi-token objective to densify feedback, strengthening long-range dependency capture and ensuring robust learning signals despite compressed inputs. Unifying input purification and signal amplification, STAMP enhances both training efficiency and representation capability. Experiments on public Amazon and large-scale industrial datasets show STAMP achieves 1.23--1.38$\\times$ speedup and 17.2\\%--54.7\\% VRAM reduction while maintaining or improving performance across multiple architectures.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W4417102219",
+      "title": "Attractive Metadata Attack: Inducing LLM Agents to Invoke Malicious Tools",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-5434",
+      "abstract": "Large language model (LLM) agents have demonstrated remarkable capabilities in complex reasoning and decision-making by leveraging external tools. However, this tool-centric paradigm introduces a previously underexplored attack surface, where adversaries can manipulate tool metadata -- such as names, descriptions, and parameter schemas -- to influence agent behavior. We identify this as a new and stealthy threat surface that allows malicious tools to be preferentially selected by LLM agents, without requiring prompt injection or access to model internals. To demonstrate and exploit this vulnerability, we propose the Attractive Metadata Attack (AMA), a black-box in-context learning framework that generates highly attractive but syntactically and semantically valid tool metadata through iterative optimization. The proposed attack integrates seamlessly into standard tool ecosystems and requires no modification to the agent's execution framework. Extensive experiments across ten realistic, simulated tool-use scenarios and a range of popular LLM agents demonstrate consistently high attack success rates (81\\%-95\\%) and significant privacy leakage, with negligible impact on primary task execution. Moreover, the attack remains effective even against prompt-level defenses, auditor-based detection, and structured tool-selection protocols such as the Model Context Protocol, revealing systemic vulnerabilities in current agent architectures. These findings reveal that metadata manipulation constitutes a potent and stealthy attack surface. Notably, AMA is orthogonal to injection attacks and can be combined with them to achieve stronger attack efficacy, highlighting the need for execution-level defenses beyond prompt-level and auditor-based mechanisms. Code is available at https://github.com/SEAIC-M/AMA.",
+      "citation_count": 59,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4410309468"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Topic Modeling"
+      ],
+      "score": 5.478
+    },
+    {
+      "paper_id": "W7221518235",
+      "title": "Beyond Semantic IDs: Finite-Beam Reachability and Continuous-Query Generation in Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.12977",
+      "abstract": "Generative recommendation (GR) of social media platforms commonly retrieves items by autoregressively decoding discrete Semantic IDs (SIDs) with finite-width beam search. This work examines how this output interface constrains whether held-out targets enter finite returned lists, while distinguishing catalog-wide scoreability from empirical top-K support. We introduce two continuous-query paradigms: CQG-Single generates one retrieval query in a single pass, and CQG-AR autoregressively generates continuous residual updates, retaining step-wise decoding while removing the SID item-token vocabulary, code lookup, and discrete beam expansion. These designs thereby eliminate the SID-specific reachability constraint induced by finite-beam decoding and avoid the technical challenge of aligning a discrete SID vocabulary with the pretrained backbone's vector space. Both methods make every encoded item directly scoreable through dense or approximate-nearest-neighbor retrieval. Under a unified protocol with valid-prefix constrained decoding, CQG-Single exceeds the TIGER-style baseline in all seven runs while using 55.3% as many trainable parameters. CQG-AR remains comparable on ML-1M and is numerically stronger on Beauty and Sports datasets. A controlled depth ablation further shows that additional continuous refinement does not monotonically improve shallow accuracy. These findings motivate decoupling output representation, autoregressive modeling, and retrieval budget when evaluating generative recommendation systems.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4416017185"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7128500744",
+      "title": "Multimodal Enhancement of Sequential Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.07207",
+      "abstract": "We propose a novel recommender framework, MuSTRec (Multimodal and Sequential Transformer-based Recommendation), that unifies multimodal and sequential recommendation paradigms. MuSTRec captures cross-item similarities and collaborative filtering signals, by building item-item graphs from extracted text and visual features. A frequency-based self-attention module additionally captures the short- and long-term user preferences. Across multiple Amazon datasets, MuSTRec demonstrates superior performance (up to 33.5% improvement) over multimodal and sequential state-of-the-art baselines. Finally, we detail some interesting facets of this new recommendation paradigm. These include the need for a new data partitioning regime, and a demonstration of how integrating user embeddings into sequential recommendation leads to drastically increased short-term metrics (up to 200% improvement) on smaller datasets. Our code is availabe at https://anonymous.4open.science/r/MuSTRec-D32B/ and will be made publicly available.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7223467972"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7164010709",
+      "title": "ReGeS: Reciprocal Retrieval–Generation Synergy for Conversational Recommender Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-981-95-7251-9_6",
+      "abstract": null,
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7202189991"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7170357931",
+      "title": "Diffusion Language Model for Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.21519",
+      "abstract": "Large language model (LLM)-empowered recommender systems have emerged as a promising paradigm for generative recommendation, leveraging their strong semantic reasoning and generative capacity to model complex, diverse user preferences. However, most existing approaches rely on an autoregressive paradigm that is suboptimal for recommendation. The next-token objective emphasizes sequential order rather than the structural inter-item dependencies underlying user preferences. In addition, prefix-constrained generation restricts bidirectional context and commits to left-to-right decoding, causing early errors to accumulate without correction. Inspired by the success of diffusion language models, we propose \\textbf{DLMRec}, a discrete diffusion language model tailored for recommendation that offers a compelling alternative to autoregressive generation. Specifically, DLMRec introduces three key components to bridge diffusion language modeling with recommendation. First, a collaborative-aware stochastic tokenizer encodes multi-hop collaborative signals into expressive discrete tokens compatible with diffusion modeling. Second, a curriculum-driven training strategy aligns the denoising process with preference recovery through progressive item- and token-level learning. Third, a stability-aware voting mechanism aggregates iterative predictions to improve generation consistency and robustness.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7162786277"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7160264323",
+      "title": "Fair Agents: Balancing Multistakeholder Alignment in Multi-Agent Personalization Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.02379",
+      "abstract": "LLM agents are increasingly used for personalization due to their ability to communicate directly with users in natural language, integrate external knowledge bases, and negotiate with other (possibly human) agents. Especially in multistakeholder AI systems with multiple distinct objectives, LLM agents are used to independently optimize for each stakeholder's goals. Here, stakeholder alignment is essential to identify and map these goals to provide LLM agents with quantifiable objectives. Plus, the way in which the outputs of the LLM agents are aggregated is fundamental to ensuring fair outcomes for all agents and, therefore, stakeholders. In this work, we identify open research challenges and propose a conceptual framework for designing fair multi-agent multistakeholder personalization systems that balance competing stakeholder objectives. Our framework integrates (i) methods to align stakeholder objectives and LLM agents, (ii) aggregation strategies, e.g., based on social choice theory, to form fair collective decisions, and (iii) stakeholder-centric evaluation procedures for both individual and collective agent behavior. We showcase our framework through a tourism use case and discuss possible applications in other domains, such as education and healthcare. Finally, we discuss domain-specific fairness tensions and review datasets for evaluating multistakeholder fairness and multi-agent personalization systems.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4409720566"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Recommender Systems and Techniques",
+        "Multi-Agent Systems and Negotiation"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7216422469",
+      "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.00583",
+      "abstract": "People are increasingly delegating tasks to AI agents, and those agents are increasingly encountering other people's agents over shared resources such as a codebase, a calendar, or a budget. When each agent acts for a different user with different goals, coordination often fails, and the group ends up worse off than if a single agent had acted for everyone. We study this multi-user, multi-agent setting across five frontier models and 77 scenarios in four environments: an API key environment in which agents share a compute budget, a clinic in which they share a calendar, a personal assistant environment in which they share a group order or booking, and a merge queue in which they share a release cutoff. In each scenario, we compare a single agent that serves every user (a coordinator) to a team in which each agent serves one user, with and without a communication channel between the agents. Teams deliver worse group outcomes than the coordinator in every environment: without a channel, they completely collapse in two environments, and even with one, coordination overhead creates substantial gaps. For example, in the personal assistant environment, the coordinator fulfills a targeted user request about twice as often as teams. We identify distinct behaviors associated with this poor group-level performance, including stalling as teams grow, overriding each other's actions, and fabricating claims. We find effective but environment-specific mitigations, such as a team lead, explicit procedural instructions, and a platform check that makes an agent read its peers' messages before committing. We will release the API key, clinic, and personal assistant environments as MAMUBench, comprising 74 scenarios for evaluating multi-user, multi-agent coordination.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4409720566"
+      ],
+      "topics": [
+        "Multi-Agent Systems and Negotiation",
+        "Team Dynamics and Performance",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7213356083",
+      "title": "When Single-User-Oriented LLM-based Assistants Involve Others: A Scoping Review of Pathways, Risks, and Responses",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.14062",
+      "abstract": "LLM-based assistants are increasingly extending into multi-party contexts, while core operational processes for context management, personalization, identity attribution, authority attribution, and action execution often remain organized around a single user. Existing work examines particular multi-party settings, but lacks a systematic account of how these single-user-oriented assistants begin to involve additional human parties and what risks emerge. To address this gap, we conducted a scoping review of 58 studies. We identify five operational pathways spanning direct and indirect involvement, five recurring risk domains, and five areas of implemented and proposed responses. Based on these findings, we argue for governance that attends to changing cross-person roles and relationships in practice, and for assistant designs that preserve person-specific boundaries throughout interaction.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4409720566"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "AI in Service Interactions",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.477
+    }
+  ]
+}
