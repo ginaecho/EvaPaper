@@ -24,6 +24,7 @@ Write valid JSON with this shape:
       "priority_score": 92,
       "confidence": "high",
       "scope": "What is missing.",
+      "scope_relevance": "How the gap bears on the site's subject, and whether it is broad or narrow.",
       "why_missing": "Evidence-backed explanation.",
       "evidence": [
         {

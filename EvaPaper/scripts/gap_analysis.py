@@ -66,7 +66,27 @@ What to produce:
 - A summary of two or three sentences describing the overall pattern.
 - Between 3 and 6 opportunities, ranked from 1 by priority.
 
+How to rank. The site is about {site_scope}, and a reader expects the first \
+opportunity to be the one that matters most to that subject as a whole.
+- Rank first by reach: how much of the subject the gap affects. A gap that \
+touches several topics, or the claims most entries rely on, outranks a gap \
+inside one method family, however well documented.
+- Then by strength of evidence, and only then by how concrete the experiment is.
+- A topic with many entries supplies more evidence simply because it is large. \
+Do not rank a gap higher for that reason; <corpus> gives the topic counts so \
+you can allow for it.
+- The opportunities together should cover the subject: at most two may share \
+the same first entry in related_topics.
+- A narrow gap can still be listed. Rank it below the broader ones and say in \
+scope_relevance that it is narrow.
+
 For each opportunity:
+- title is one plain sentence a researcher from a neighbouring field can read. \
+Name what is missing; keep model names, benchmark names and metric names for \
+the scope field, and say there in a few words what each one is.
+- scope_relevance is one or two plain sentences saying how the gap bears on \
+{site_scope}: which part of the subject it affects and whether it is broad or \
+narrow. Do not use a method or benchmark name without saying what it is.
 - gap_type is one of: corpus_gap (thin in this corpus), field_gap (the corpus \
 suggests the field lacks it), evidence_gap (claims exist without measurement), \
 translation_gap (research exists but is not carried into practice).
@@ -89,7 +109,9 @@ entries were reviewed from abstracts or stored summaries only.
 
 <previous_analysis> holds the last review. Use it for continuity: keep an \
 opportunity if the current corpus still supports it, revise it where new \
-entries change the picture, and drop it if the corpus now covers it. Entries \
+entries change the picture, and drop it if the corpus now covers it. Rank \
+the kept ones again by the rule above; their previous order does not carry \
+over. Entries \
 discovered on or after {latest_scout_hint} are the newest and deserve the \
 closest look.
 
@@ -107,7 +129,7 @@ def _output_schema() -> dict:
         "additionalProperties": False,
         "required": [
             "rank", "title", "gap_type", "priority_score", "confidence", "scope",
-            "why_missing", "evidence", "llm_reasoning", "uncertainty",
+            "scope_relevance", "why_missing", "evidence", "llm_reasoning", "uncertainty",
             "coverage_check", "research_questions", "scout_queries",
             "related_topics", "related_layers",
         ],
@@ -118,6 +140,7 @@ def _output_schema() -> dict:
             "priority_score": {"type": "integer"},
             "confidence": {"type": "string", "enum": sorted(CONFIDENCE)},
             "scope": text,
+            "scope_relevance": text,
             "why_missing": text,
             "evidence": {
                 "type": "array",
@@ -204,7 +227,7 @@ def build_prompt(corpus: dict, previous: dict | None, feedback: str | None = Non
         f"<previous_analysis>\n{json.dumps(previous_view, ensure_ascii=False, indent=1)}\n</previous_analysis>",
         INSTRUCTIONS.format(
             topics=", ".join(sorted(TOPICS)), latest_scout_hint=corpus["latest_scout"], layer_rule=LAYER_RULE,
-            dashboard_source=DASHBOARD_SOURCE,
+            dashboard_source=DASHBOARD_SOURCE, site_scope=SITE["scope"],
         ),
     ]
     if feedback:

@@ -186,6 +186,12 @@ to Claude Opus 5.5 (`claude-opus-5-5`) through the Claude Code CLI and writes
   the corpus decides that, so a scout that adds nothing costs no model call.
 - **What the model writes:** the summary and the ranked opportunities only. The
   date, model name, counts and corpus fingerprint are computed by the script.
+- **How it ranks:** by how much of the site's subject a gap affects, then by
+  strength of evidence, then by how concrete the experiment is. A topic is not
+  ranked higher for having more papers, and at most two opportunities may share
+  a primary topic. Each opportunity has a `scope_relevance` sentence saying how
+  it relates to the site's subject and whether it is broad or narrow. The rank
+  is the model's judgement of this corpus, not a measure of the field.
 - **Checks before publishing:** the result must pass
   `skills/analyze-research-gaps/scripts/validate_opportunities.py`, every
   evidence source must be a corpus URL, and every matched title must be a corpus

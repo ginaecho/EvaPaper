@@ -109,6 +109,13 @@ class GapAnalysisTests(unittest.TestCase):
         for item in self.papers:
             self.assertIn(item.title, prompt)
 
+    def test_prompt_ranks_by_reach_and_asks_how_each_gap_relates_to_the_site(self):
+        corpus = gap_analysis.corpus_payload(self.papers, build_dashboard_data(self.papers, None))
+        prompt = gap_analysis.build_prompt(corpus, None)
+        self.assertIn("Rank first by reach", prompt)
+        self.assertIn(f"The site is about {gap_analysis.SITE['scope']}", prompt)
+        self.assertIn("scope_relevance", gap_analysis._output_schema()["properties"]["opportunities"]["items"]["required"])
+
     def test_out_of_scope_papers_are_left_out_of_the_corpus_sent_to_claude(self):
         papers = [*self.papers, replace(self.papers[0], paper_id="x:off", title="KV Cache Compression", topic="out_of_scope", layers=())]
         corpus = gap_analysis.corpus_payload(papers, build_dashboard_data(papers, None))

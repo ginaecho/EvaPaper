@@ -53,6 +53,12 @@ def validate(payload: dict) -> None:
                 isinstance(item.get(key), str) and item[key].strip(),
                 f"opportunity {rank}: {key} is required",
             )
+        # Analyses written before this field existed do not have it.
+        require(
+            "scope_relevance" not in item
+            or (isinstance(item["scope_relevance"], str) and item["scope_relevance"].strip()),
+            f"opportunity {rank}: scope_relevance must not be empty",
+        )
         require(len(item.get("evidence", [])) >= 2, f"opportunity {rank}: at least two evidence items required")
         for evidence in item["evidence"]:
             require(evidence.get("observation") and evidence.get("source"), f"opportunity {rank}: invalid evidence")
