@@ -201,8 +201,15 @@ result in `EvaPaper/data/paper_classifications.json`: one primary topic, the
 governance layers the paper operates at, whether it is in scope, and a
 one-sentence reason. Each paper is classified once; `--refresh` redoes all.
 
-- A paper Claude judges outside agent governance and evaluation is listed under
-  the topic **Out of scope**, with no layer, and is left out of the gap analysis.
+- A paper Claude judges outside the site's scope is stored as `out_of_scope`
+  in `paper_classifications.json`, so it is not classified again, and is left
+  out of the dashboard, its counts and the gap analysis. The dashboard's method
+  note says how many were set aside.
+- Such papers arrive because the scout follows citation links and keeps any
+  paper with two of the site's `scout.relevance_terms`, which are broad
+  ("llm", "agent"). A site can list `scout.required_terms` in `site.json`: a
+  paper must then also contain at least one of them, which stops most
+  unrelated papers before they reach the reports.
 - A paper Claude has not seen yet falls back to keyword matching. If no keyword
   matches it is **Unclassified**; nothing defaults to a topic or to Layer 0.
 - Titles listed in `TOPIC_OVERRIDES` in `governance_dashboard.py` keep their

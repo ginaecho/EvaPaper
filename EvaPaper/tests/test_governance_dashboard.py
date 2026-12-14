@@ -114,6 +114,42 @@ class DashboardDataTests(unittest.TestCase):
 
         self.assertEqual(data["analysis_freshness"]["status"], "missing")
 
+    def test_out_of_scope_papers_are_not_published(self):
+        papers = [
+            DashboardPaper("arxiv:a", "Kept", None, date(2026, 6, 1), "runtime", (1,)),
+            DashboardPaper("arxiv:b", "Unrelated", None, date(2026, 6, 2), "out_of_scope", ()),
+        ]
+
+        data = build_dashboard_data(papers)
+
+        self.assertEqual((data["paper_count"], data["screened_out_count"]), (1, 1))
+        self.assertEqual([paper["title"] for paper in data["papers"]], ["Kept"])
+        self.assertNotIn("out_of_scope", [topic["id"] for topic in data["topic_mix"]])
+        self.assertNotIn("out_of_scope", [row["topic"] for row in data["topic_layer_matrix"]])
+        self.assertAlmostEqual(sum(topic["ratio"] for topic in data["topic_mix"]), 1.0)
+        self.assertEqual([run["date"] for run in data["runs"]], ["2026-06-01"])
+        self.assertNotIn("out_of_scope", data["runs"][0]["cumulative_topics"])
+        self.assertEqual([node["title"] for node in data["association_graph"]["nodes"]], ["Kept"])
+        self.assertIn("found 1 entry that the classifier judged outside", data["methodology"]["ratio"])
+        self.assertNotIn("judged outside", build_dashboard_data(papers[:1])["methodology"]["ratio"])
+
+    def test_screening_a_paper_out_does_not_make_the_gap_analysis_stale(self):
+        papers = [
+            DashboardPaper("arxiv:a", "Kept", None, date(2026, 6, 1), "runtime", (1,)),
+            DashboardPaper("arxiv:b", "Unrelated", None, date(2026, 6, 2), "out_of_scope", ()),
+        ]
+        freshness = build_dashboard_data(papers)["analysis_freshness"]
+        analysis = {
+            "generated_at": "2026-06-02",
+            "corpus_snapshot": {
+                "latest_scout": freshness["latest_scout"], "graph_nodes": 2,
+                "corpus_fingerprint": freshness["corpus_fingerprint"],
+            },
+            "opportunities": [],
+        }
+
+        self.assertEqual(build_dashboard_data(papers, analysis)["analysis_freshness"]["status"], "current")
+
     def test_topic_ratios_sum_to_one(self):
         papers = [
             DashboardPaper("arxiv:a", "A", None, date(2026, 5, 30), "specification", (0,)),

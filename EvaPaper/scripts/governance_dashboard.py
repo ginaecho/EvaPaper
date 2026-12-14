@@ -476,7 +476,14 @@ def build_dashboard_data(
 ) -> dict:
     publication_dates = publication_dates or {}
     classifications = classifications or {}
-    papers = list(papers)
+    # The scout reaches papers through citation links and broad keywords, so
+    # some have nothing to do with the site. The classifier marks those out of
+    # scope; they stay in the stored data (so they are not fetched or classified
+    # again) but are not part of the published corpus.
+    all_papers = list(papers)
+    papers = [paper for paper in all_papers if paper.topic != OUT_OF_SCOPE]
+    screened_out = len(all_papers) - len(papers)
+    shown_topics = (*RESEARCH_TOPICS, UNCLASSIFIED)
     topic_counts = Counter(paper.topic for paper in papers)
     layer_counts = Counter(layer for paper in papers for layer in paper.layers)
     by_run: dict[date, list[DashboardPaper]] = defaultdict(list)
@@ -498,13 +505,14 @@ def build_dashboard_data(
                 "new_papers": len(run_papers),
                 "cumulative": cumulative,
                 "leading_topic": TOPICS[leader]["label"],
-                "topics": {topic: run_counts[topic] for topic in TOPIC_PRECEDENCE},
-                "cumulative_topics": {topic: current_counts[topic] for topic in TOPIC_PRECEDENCE},
+                "topics": {topic: run_counts[topic] for topic in shown_topics},
+                "cumulative_topics": {topic: current_counts[topic] for topic in shown_topics},
             }
         )
         previous_counts = current_counts
 
-    latest_date = max((paper.discovered for paper in papers), default=date.today())
+    # The latest scout is the latest run that found anything, kept or not.
+    latest_date = max((paper.discovered for paper in all_papers), default=date.today())
     recent_cutoff = runs[-3]["date"] if len(runs) >= 3 else (runs[0]["date"] if runs else latest_date.isoformat())
     recent_counts = Counter(
         paper.topic for paper in papers if paper.discovered.isoformat() >= recent_cutoff
@@ -517,7 +525,7 @@ def build_dashboard_data(
 
     association_graph = build_association_graph(papers)
     fingerprint = hashlib.sha256(json.dumps(
-        [asdict(paper) for paper in sorted(papers, key=lambda paper: paper.paper_id)],
+        [asdict(paper) for paper in sorted(all_papers, key=lambda paper: paper.paper_id)],
         sort_keys=True, default=str, separators=(",", ":"),
     ).encode("utf-8")).hexdigest()
     analysis = research_opportunities or {}
@@ -528,7 +536,7 @@ def build_dashboard_data(
         bool(analyzed_at) and analyzed_at[:10] >= latest_scout
         and snapshot.get("corpus_fingerprint") == fingerprint
         and snapshot.get("latest_scout") == latest_scout
-        and snapshot.get("graph_nodes") == len(papers)
+        and snapshot.get("graph_nodes") == len(all_papers)
     )
     status = "missing" if not analyzed_at else ("current" if current else "stale")
     if status == "current":
@@ -537,7 +545,7 @@ def build_dashboard_data(
         freshness_message = (
             f"OUTDATED ANALYSIS: reviewed {analyzed_at} for {snapshot.get('graph_nodes', 'unknown')} entries "
             f"through {snapshot.get('latest_scout', 'an unrecorded scout')}. "
-            f"The current corpus has {len(papers)} entries through {latest_scout}; "
+            f"The current corpus has {len(all_papers)} entries through {latest_scout}; "
             "its content or coverage does not match the reviewed snapshot. A new review is required."
         )
     else:
@@ -562,6 +570,7 @@ def build_dashboard_data(
         ),
         "generated_from_latest_scout": latest_date.isoformat(),
         "paper_count": len(papers),
+        "screened_out_count": screened_out,
         "scout_run_count": len(runs),
         "topic_mix": _topic_payload(topic_counts, len(papers)),
         "layer_mix": [
@@ -638,8 +647,13 @@ def build_dashboard_data(
             "ratio": (
                 "Each paper receives one primary topic so topic ratios sum to 100%. Topics and layers are "
                 "assigned per paper by an LLM classifier from the title and abstract; a paper it has not "
-                "yet seen falls back to keyword matching and is Unclassified when nothing matches. Papers "
-                "the classifier judged outside agent governance and evaluation are listed as Out of scope."
+                "yet seen falls back to keyword matching and is Unclassified when nothing matches."
+                + (
+                    f" The scout also found {screened_out} "
+                    f"{'entry' if screened_out == 1 else 'entries'} that the classifier judged outside "
+                    f"{SITE['scope']}; they are not shown or counted here."
+                    if screened_out else ""
+                )
             ),
             "layers": "Layer counts are multi-label and may exceed the total paper count.",
             "trend": "Trend lines use discovery dates from scout runs, not publication dates.",

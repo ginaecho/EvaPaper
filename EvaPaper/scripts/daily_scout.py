@@ -250,6 +250,10 @@ _RELEVANCE_TERMS = set(SITE["scout"]["relevance_terms"])
 # Irrelevant domains to reject
 _IRRELEVANT_TERMS = set(SITE["scout"]["irrelevant_terms"])
 _MIN_RELEVANCE_HITS = SITE["scout"]["min_relevance_hits"]
+# Terms that name the site's own subject. When a site lists any, a paper must
+# contain at least one. The relevance terms alone are broad ("llm", "agent"),
+# so without this any language-model paper a seed cites would pass.
+_REQUIRED_TERMS = set(SITE["scout"]["required_terms"])
 
 
 def _is_relevant_paper(paper: dict) -> bool:
@@ -263,6 +267,9 @@ def _is_relevant_paper(paper: dict) -> bool:
 
     # Reject if clearly irrelevant domain
     if any(t in full_text for t in _IRRELEVANT_TERMS):
+        return False
+
+    if _REQUIRED_TERMS and not any(t in full_text for t in _REQUIRED_TERMS):
         return False
 
     # Accept if matches relevance terms

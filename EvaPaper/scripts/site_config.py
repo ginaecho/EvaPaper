@@ -107,6 +107,7 @@ def normalise(site: dict) -> dict:
     scout = site.setdefault("scout", {})
     scout.setdefault("relevance_terms", [])
     scout.setdefault("irrelevant_terms", [])
+    scout.setdefault("required_terms", [])
     scout.setdefault("min_relevance_hits", 2 if scout["relevance_terms"] else 0)
     llm = site.setdefault("llm", {})
     llm.setdefault("provider", "claude-cli")

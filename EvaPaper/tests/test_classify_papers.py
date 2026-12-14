@@ -119,6 +119,18 @@ class NoDefaultTests(unittest.TestCase):
         self.assertEqual(daily_scout._infer_layer({"title": "KV Cache Compression"}), daily_scout.UNASSIGNED_LAYER)
         self.assertEqual(daily_scout._infer_layer({"title": "A sandbox"}), "Layer 1 (Runtime-Level)")
 
+    def test_the_scout_requires_a_subject_term_when_the_site_lists_any(self):
+        paper = {"title": "An LLM agent benchmark", "url": "https://arxiv.org/abs/2601.00001"}
+        on_subject = {**paper, "abstract": "We evaluate agents as recommenders."}
+        with patch.object(daily_scout, "_RELEVANCE_TERMS", {"llm", "agent"}), \
+                patch.object(daily_scout, "_IRRELEVANT_TERMS", set()), \
+                patch.object(daily_scout, "_MIN_RELEVANCE_HITS", 2):
+            with patch.object(daily_scout, "_REQUIRED_TERMS", set()):
+                self.assertTrue(daily_scout._is_relevant_paper(paper))
+            with patch.object(daily_scout, "_REQUIRED_TERMS", {"recommend"}):
+                self.assertFalse(daily_scout._is_relevant_paper(paper))
+                self.assertTrue(daily_scout._is_relevant_paper(on_subject))
+
     def test_fallback_topics_appear_only_when_a_paper_uses_them(self):
         clean = build_dashboard_data([PAPERS[2]])
         self.assertNotIn("unclassified", [topic["id"] for topic in clean["topic_mix"]])
