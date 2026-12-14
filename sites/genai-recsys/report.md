@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 14, 2026** — 26 newly surfaced papers](#december-14-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 13, 2026** — 30 newly surfaced papers](#december-13-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 12, 2026** — 29 newly surfaced papers](#december-12-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 11, 2026** — 28 newly surfaced papers](#december-11-2026-scout-addendum-28-newly-surfaced-papers)
@@ -20,6 +21,86 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 14, 2026 scout addendum: 26 newly surfaced papers
+
+1. **"I had nobody to turn to": Why LGBTQ+ People Choose (Not) to Use AI Chatbots for Personal Health and Relationship Advice** (2026) ([arXiv:2611.08854](https://arxiv.org/abs/2611.08854))
+   - 0 citations | Level unassigned
+
+2. **Clinically grounded large language models for personalized diabetes management with continuous glucose monitoring** (2026) ([arXiv:2612.08854](https://arxiv.org/abs/2612.08854))
+   - 0 citations | Level unassigned
+
+3. **Hierarchical Conditional Transition Memory for Generative Recommendation** (2026) ([arXiv:2612.03251](https://arxiv.org/abs/2612.03251))
+   - 0 citations | Level unassigned
+
+4. **Open-Ended Autonomous Model Research for Recommendation Systems** (2026) ([arXiv:2612.16576](https://arxiv.org/abs/2612.16576))
+   - 0 citations | Level unassigned
+
+5. **From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail** (2026) ([arXiv:2612.15411](https://arxiv.org/abs/2612.15411))
+   - 0 citations | Level unassigned
+
+6. **Keep it Simple! A Multiple-Choice Task can Benefit Generative Recommendation** (2026) ([arXiv:2611.19320](https://arxiv.org/abs/2611.19320))
+   - 0 citations | Level unassigned
+
+7. **BasketTactics: Benchmarking Possession-Level Tactical Reasoning in Basketball** (2026) ([arXiv:2611.40744](https://arxiv.org/abs/2611.40744))
+   - 0 citations | Level unassigned
+
+8. **HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems** (2026) ([arXiv:2612.05834](https://arxiv.org/abs/2612.05834))
+   - 0 citations | Level unassigned
+
+9. **From Sessions to Serving: Integrating LLM-Based Embeddings into Retrieval for Production Content Recommendation** (2026) ([arXiv:2611.26096](https://arxiv.org/abs/2611.26096))
+   - 0 citations | Level unassigned
+
+10. **Towards an Autonomous AI Steward for Large-Scale Physics Experiments: Integrating Causal Diagnostics, RAG, and Conformal Prediction** (2026) ([arXiv:2611.09298](https://arxiv.org/abs/2611.09298))
+   - 0 citations | Level unassigned
+
+11. **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search** (2026) ([arXiv:2612.17347](https://arxiv.org/abs/2612.17347))
+   - 0 citations | Level unassigned
+
+12. **Code as Pixels: Language Model Programs for Better Image Diffusion** (2026) ([arXiv:2612.17346](https://arxiv.org/abs/2612.17346))
+   - 0 citations | Level unassigned
+
+13. **Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?** (2026) ([arXiv:2612.17333](https://arxiv.org/abs/2612.17333))
+   - 0 citations | Level unassigned
+
+14. **Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans** (2026) ([arXiv:2612.17326](https://arxiv.org/abs/2612.17326))
+   - 0 citations | Level unassigned
+
+15. **FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning** (2026) ([arXiv:2612.17241](https://arxiv.org/abs/2612.17241))
+   - 0 citations | Level unassigned
+
+16. **Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents** (2026) ([arXiv:2612.17231](https://arxiv.org/abs/2612.17231))
+   - 0 citations | Level unassigned
+
+17. **The Vase Test: When Honest Work Fails the Check in Robot-Use Agents** (2026) ([arXiv:2612.17223](https://arxiv.org/abs/2612.17223))
+   - 0 citations | Level unassigned
+
+18. **Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation** (2026) ([arXiv:2612.17026](https://arxiv.org/abs/2612.17026))
+   - 0 citations | Level unassigned
+
+19. **Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation** (2026) ([arXiv:2612.16780](https://arxiv.org/abs/2612.16780))
+   - 0 citations | Level unassigned
+
+20. **One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music** (2026) ([arXiv:2612.16518](https://arxiv.org/abs/2612.16518))
+   - 0 citations | Level unassigned
+
+21. **Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation** (2026) ([arXiv:2612.16498](https://arxiv.org/abs/2612.16498))
+   - 0 citations | Level unassigned
+
+22. **From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG** (2026) ([arXiv:2612.16401](https://arxiv.org/abs/2612.16401))
+   - 0 citations | Level unassigned
+
+23. **Shared Vision, Simple Decoding: A Strong Brain-to-Image Baseline** (2026) ([arXiv:2612.16287](https://arxiv.org/abs/2612.16287))
+   - 0 citations | Level unassigned
+
+24. **Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents** (2026) ([arXiv:2612.16165](https://arxiv.org/abs/2612.16165))
+   - 0 citations | Level unassigned
+
+25. **From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation** (2026) ([arXiv:2612.15929](https://arxiv.org/abs/2612.15929))
+   - 0 citations | Level unassigned
+
+26. **CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents** (2026) ([arXiv:2612.15367](https://arxiv.org/abs/2612.15367))
+   - 0 citations | Level unassigned
 
 ### December 13, 2026 scout addendum: 30 newly surfaced papers
 

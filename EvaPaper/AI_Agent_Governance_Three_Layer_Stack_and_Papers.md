@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 14, 2026** — 29 newly surfaced papers](#december-14-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 13, 2026** — 29 newly surfaced papers](#december-13-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 12, 2026** — 27 newly surfaced papers](#december-12-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 11, 2026** — 29 newly surfaced papers](#december-11-2026-scout-addendum-29-newly-surfaced-papers)
@@ -39,6 +40,95 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 14, 2026 scout addendum: 29 newly surfaced papers
+
+1. **Agent-Guided Configuration Tuning for SMT Solvers** (2026) ([arXiv:2611.20484](https://arxiv.org/abs/2611.20484))
+   - 0 citations | Layer 0 (Spec-Level)
+
+2. **Consensus-Gated Lateral Prompting for Mathematical Discovery** (2026) ([arXiv:2612.17067](https://arxiv.org/abs/2612.17067))
+   - 0 citations | Layer 0 (Spec-Level)
+
+3. **Reliability Must Be A Protocol-Level Requirement of the Agentic Web** (2026) ([arXiv:2612.16953](https://arxiv.org/abs/2612.16953))
+   - 0 citations | Layer 0 (Spec-Level)
+
+4. **ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment** (2026) ([arXiv:2611.37035](https://arxiv.org/abs/2611.37035))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **VAST: Compiling Grounded Vulnerability Scenarios into Verifiable, Multi-Step Environments for Evaluating LLM Red-Team Agents** (2026) ([arXiv:2611.19465](https://arxiv.org/abs/2611.19465))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+6. **MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures** (2026) ([arXiv:2612.05121](https://arxiv.org/abs/2612.05121))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks** (2026) ([arXiv:2611.31839](https://arxiv.org/abs/2611.31839))
+   - 0 citations | Layer 0 (Spec-Level)
+
+8. **Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries** (2026) ([arXiv:2611.33486](https://arxiv.org/abs/2611.33486))
+   - 0 citations | Layer 0 (Spec-Level)
+
+9. **Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts** (2026) ([arXiv:2612.03504](https://arxiv.org/abs/2612.03504))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+10. **FlowPlan: Reducing the Token Cost of Coding Agents with Abstraction-Guided Planning and Verification** (2026) ([arXiv:2611.13241](https://arxiv.org/abs/2611.13241))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+11. **From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era** (2026) ([arXiv:2612.14701](https://arxiv.org/abs/2612.14701))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+12. **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** (2026) ([arXiv:2612.14628](https://arxiv.org/abs/2612.14628))
+   - 0 citations | Layer 0 (Spec-Level)
+
+13. **PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies** (2026) ([arXiv:2612.12919](https://arxiv.org/abs/2612.12919))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+14. **From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools** (2026) ([arXiv:2612.12444](https://arxiv.org/abs/2612.12444))
+   - 0 citations | Layer unassigned
+
+15. **Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation** (2026) ([arXiv:2612.09097](https://arxiv.org/abs/2612.09097))
+   - 0 citations | Layer 0 (Spec-Level)
+
+16. **Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers** (2026) ([arXiv:2612.03603](https://arxiv.org/abs/2612.03603))
+   - 0 citations | Layer 0 (Spec-Level)
+
+17. **Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance** (2026) ([arXiv:2612.03493](https://arxiv.org/abs/2612.03493))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+18. **SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills** (2026) ([arXiv:2612.04441](https://arxiv.org/abs/2612.04441))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+19. **Software Engineering After Human Comprehension? Review the Checks Instead of Code** (2026) ([arXiv:2612.01434](https://arxiv.org/abs/2612.01434))
+   - 0 citations | Layer 0 (Spec-Level)
+
+20. **SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation** (2026) ([arXiv:2612.01225](https://arxiv.org/abs/2612.01225))
+   - 0 citations | Layer 0 (Spec-Level)
+
+21. **An Autonomous AI Agent for Validating External Attack-Surface Exploitability** (2026) ([arXiv:2612.17044](https://arxiv.org/abs/2612.17044))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+22. **BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation** (2026) ([arXiv:2612.16247](https://arxiv.org/abs/2612.16247))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+23. **What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security** (2026) ([arXiv:2612.15715](https://arxiv.org/abs/2612.15715))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+24. **DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation** (2026) ([arXiv:2612.15364](https://arxiv.org/abs/2612.15364))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+25. **The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs Are Not Enough** (2026) ([arXiv:2612.14705](https://arxiv.org/abs/2612.14705))
+   - 0 citations | Layer unassigned
+
+26. **When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code** (2026) ([arXiv:2612.14384](https://arxiv.org/abs/2612.14384))
+   - 0 citations | Layer 0 (Spec-Level)
+
+27. **PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?** (2026) ([arXiv:2612.13924](https://arxiv.org/abs/2612.13924))
+   - 0 citations | Layer unassigned
+
+28. **CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs** (2026) ([arXiv:2612.13899](https://arxiv.org/abs/2612.13899))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+29. **ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation** (2026) ([arXiv:2612.13651](https://arxiv.org/abs/2612.13651))
+   - 0 citations | Layer 1 (Runtime-Level)
 
 ### December 13, 2026 scout addendum: 29 newly surfaced papers
 

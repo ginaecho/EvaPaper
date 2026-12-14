@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 14, 2026** — Scout Update: 29 papers](#december-14-2026-scout-update)
 - [**December 13, 2026** — Scout Update: 29 papers](#december-13-2026-scout-update)
 - [**December 12, 2026** — Scout Update: 27 papers](#december-12-2026-scout-update)
 - [**December 11, 2026** — Scout Update: 29 papers](#december-11-2026-scout-update)
@@ -95,6 +96,56 @@
 
 
 ---
+
+
+---
+
+## December 14, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (11 papers)
+
+- **Agent-Guided Configuration Tuning for SMT Solvers** (2026) — [arXiv:2611.20484](https://arxiv.org/abs/2611.20484)
+- **Consensus-Gated Lateral Prompting for Mathematical Discovery** (2026) — [arXiv:2612.17067](https://arxiv.org/abs/2612.17067)
+- **Reliability Must Be A Protocol-Level Requirement of the Agentic Web** (2026) — [arXiv:2612.16953](https://arxiv.org/abs/2612.16953)
+- **Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks** (2026) — [arXiv:2611.31839](https://arxiv.org/abs/2611.31839)
+- **Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries** (2026) — [arXiv:2611.33486](https://arxiv.org/abs/2611.33486)
+- **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** (2026) — [arXiv:2612.14628](https://arxiv.org/abs/2612.14628)
+- **Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation** (2026) — [arXiv:2612.09097](https://arxiv.org/abs/2612.09097)
+- **Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers** (2026) — [arXiv:2612.03603](https://arxiv.org/abs/2612.03603)
+- **Software Engineering After Human Comprehension? Review the Checks Instead of Code** (2026) — [arXiv:2612.01434](https://arxiv.org/abs/2612.01434)
+- **SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation** (2026) — [arXiv:2612.01225](https://arxiv.org/abs/2612.01225)
+- **When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code** (2026) — [arXiv:2612.14384](https://arxiv.org/abs/2612.14384)
+
+### Layer 1 (Runtime-Level) (9 papers)
+
+- **VAST: Compiling Grounded Vulnerability Scenarios into Verifiable, Multi-Step Environments for Evaluating LLM Red-Team Agents** (2026) — [arXiv:2611.19465](https://arxiv.org/abs/2611.19465)
+- **Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts** (2026) — [arXiv:2612.03504](https://arxiv.org/abs/2612.03504)
+- **From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era** (2026) — [arXiv:2612.14701](https://arxiv.org/abs/2612.14701)
+- **PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies** (2026) — [arXiv:2612.12919](https://arxiv.org/abs/2612.12919)
+- **Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance** (2026) — [arXiv:2612.03493](https://arxiv.org/abs/2612.03493)
+- **An Autonomous AI Agent for Validating External Attack-Surface Exploitability** (2026) — [arXiv:2612.17044](https://arxiv.org/abs/2612.17044)
+- **What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security** (2026) — [arXiv:2612.15715](https://arxiv.org/abs/2612.15715)
+- **DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation** (2026) — [arXiv:2612.15364](https://arxiv.org/abs/2612.15364)
+- **ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation** (2026) — [arXiv:2612.13651](https://arxiv.org/abs/2612.13651)
+
+### Layer 2 (Behavioral-Level) (6 papers)
+
+- **ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment** (2026) — [arXiv:2611.37035](https://arxiv.org/abs/2611.37035)
+- **MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures** (2026) — [arXiv:2612.05121](https://arxiv.org/abs/2612.05121)
+- **FlowPlan: Reducing the Token Cost of Coding Agents with Abstraction-Guided Planning and Verification** (2026) — [arXiv:2611.13241](https://arxiv.org/abs/2611.13241)
+- **SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills** (2026) — [arXiv:2612.04441](https://arxiv.org/abs/2612.04441)
+- **BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation** (2026) — [arXiv:2612.16247](https://arxiv.org/abs/2612.16247)
+- **CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs** (2026) — [arXiv:2612.13899](https://arxiv.org/abs/2612.13899)
+
+### Layer unassigned (3 papers)
+
+- **From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools** (2026) — [arXiv:2612.12444](https://arxiv.org/abs/2612.12444)
+- **The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs Are Not Enough** (2026) — [arXiv:2612.14705](https://arxiv.org/abs/2612.14705)
+- **PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?** (2026) — [arXiv:2612.13924](https://arxiv.org/abs/2612.13924)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 13, 2026 Scout Update
 

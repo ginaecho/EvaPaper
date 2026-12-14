@@ -23,6 +23,41 @@
 
 
 
+
+## 2026-12-14 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261214)
+1. **Agent-Guided Configuration Tuning for SMT Solvers** (arXiv:2611.20484) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.20484v1 — **Layer 0 (Spec-Level)**
+2. **Consensus-Gated Lateral Prompting for Mathematical Discovery** (arXiv:2612.17067) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17067v1 — **Layer 0 (Spec-Level)**
+3. **Reliability Must Be A Protocol-Level Requirement of the Agentic Web** (arXiv:2612.16953) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16953v1 — **Layer 0 (Spec-Level)**
+4. **ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment** (arXiv:2611.37035) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.37035v1 — **Layer 2 (Behavioral-Level)**
+5. **VAST: Compiling Grounded Vulnerability Scenarios into Verifiable, Multi-Step Environments for Evaluating LLM Red-Team Agents** (arXiv:2611.19465) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.19465v1 — **Layer 1 (Runtime-Level)**
+6. **MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures** (arXiv:2612.05121) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.05121v2 — **Layer 2 (Behavioral-Level)**
+7. **Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks** (arXiv:2611.31839) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.31839v1 — **Layer 0 (Spec-Level)**
+8. **Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries** (arXiv:2611.33486) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.33486v1 — **Layer 0 (Spec-Level)**
+9. **Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts** (arXiv:2612.03504) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.03504v1 — **Layer 1 (Runtime-Level)**
+10. **FlowPlan: Reducing the Token Cost of Coding Agents with Abstraction-Guided Planning and Verification** (arXiv:2611.13241) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.13241v1 — **Layer 2 (Behavioral-Level)**
+11. **From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era** (arXiv:2612.14701) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14701v1 — **Layer 1 (Runtime-Level)**
+12. **Which Rules Govern Which Actions: Specification Modeling of Agent Skills** (arXiv:2612.14628) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14628v1 — **Layer 0 (Spec-Level)**
+13. **PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies** (arXiv:2612.12919) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.12919v1 — **Layer 1 (Runtime-Level)**
+14. **From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools** (arXiv:2612.12444) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.12444v1 — **Layer unassigned**
+15. **Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation** (arXiv:2612.09097) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.09097v2 — **Layer 0 (Spec-Level)**
+16. **Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers** (arXiv:2612.03603) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.03603v1 — **Layer 0 (Spec-Level)**
+17. **Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance** (arXiv:2612.03493) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.03493v2 — **Layer 1 (Runtime-Level)**
+18. **SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills** (arXiv:2612.04441) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.04441v1 — **Layer 2 (Behavioral-Level)**
+19. **Software Engineering After Human Comprehension? Review the Checks Instead of Code** (arXiv:2612.01434) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.01434v1 — **Layer 0 (Spec-Level)**
+20. **SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation** (arXiv:2612.01225) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.01225v1 — **Layer 0 (Spec-Level)**
+21. **An Autonomous AI Agent for Validating External Attack-Surface Exploitability** (arXiv:2612.17044) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17044v1 — **Layer 1 (Runtime-Level)**
+22. **BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation** (arXiv:2612.16247) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16247v1 — **Layer 2 (Behavioral-Level)**
+23. **What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security** (arXiv:2612.15715) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.15715v1 — **Layer 1 (Runtime-Level)**
+24. **DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation** (arXiv:2612.15364) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.15364v1 — **Layer 1 (Runtime-Level)**
+25. **The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs Are Not Enough** (arXiv:2612.14705) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14705v1 — **Layer unassigned**
+26. **When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code** (arXiv:2612.14384) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14384v1 — **Layer 0 (Spec-Level)**
+27. **PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?** (arXiv:2612.13924) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.13924v1 — **Layer unassigned**
+28. **CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs** (arXiv:2612.13899) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.13899v1 — **Layer 2 (Behavioral-Level)**
+29. **ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation** (arXiv:2612.13651) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.13651v1 — **Layer 1 (Runtime-Level)**
+
 ## 2026-12-13 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

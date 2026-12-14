@@ -15,6 +15,39 @@
 
 
 
+
+## 2026-12-14 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261214)
+1. **When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses** (arXiv:2612.04885) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.04885v1 — **Level unassigned**
+2. **Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents** (arXiv:2612.14626) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14626v1 — **Level unassigned**
+3. **HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates** (arXiv:2612.16354) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16354v1 — **Level unassigned**
+4. **MIRAGE: Unlocking Proactive Video Understanding from Image Streams** (arXiv:2612.11602) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.11602v1 — **Level unassigned**
+5. **Agentic Context Management for Multi-Turn Human-AI Conversations** (arXiv:2611.00518) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.00518v1 — **Level unassigned**
+6. **Prompt-Induced Residual Trajectories: A Schema-Free Framework for Latent Dimension Discovery with Large Language Models** (arXiv:2612.01493) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.01493v1 — **Level unassigned**
+7. **One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents** (arXiv:2612.13381) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.13381v1 — **Level unassigned**
+8. **GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models** (arXiv:2612.14078) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.14078v1 — **Level unassigned**
+9. **Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration** (arXiv:2612.11426) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.11426v2 — **Level unassigned**
+10. **Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions** (arXiv:2612.01009) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.01009v1 — **Level unassigned**
+11. **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search** (arXiv:2612.17347) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17347v1 — **Level unassigned**
+12. **Code as Pixels: Language Model Programs for Better Image Diffusion** (arXiv:2612.17346) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17346v1 — **Level unassigned**
+13. **Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?** (arXiv:2612.17333) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17333v1 — **Level unassigned**
+14. **Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans** (arXiv:2612.17326) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17326v1 — **Level unassigned**
+15. **FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning** (arXiv:2612.17241) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17241v1 — **Level unassigned**
+16. **Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents** (arXiv:2612.17231) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17231v1 — **Level unassigned**
+17. **The Vase Test: When Honest Work Fails the Check in Robot-Use Agents** (arXiv:2612.17223) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17223v1 — **Level unassigned**
+18. **Agentic Skill Attribution via Causal Graph Discovery** (arXiv:2612.15898) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.15898v1 — **Level unassigned**
+19. **GALA: Global Amortized Latent Attention for KV Cache Compression** (arXiv:2612.10105) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.10105v1 — **Level unassigned**
+20. **MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving** (arXiv:2612.09588) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.09588v1 — **Level unassigned**
+21. **LLMGD: Compressing LLMs with Layerwise Geodesic Distances** (arXiv:2612.09079) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.09079v1 — **Level unassigned**
+22. **Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs** (arXiv:2612.08889) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.08889v3 — **Level unassigned**
+23. **GraphGram: Compressing LLM Input Embeddings with Shared Spelling Graphs** (arXiv:2612.07240) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.07240v1 — **Level unassigned**
+24. **AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems** (arXiv:2612.17228) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17228v1 — **Level unassigned**
+25. **Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems** (arXiv:2612.17184) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17184v1 — **Level unassigned**
+26. **A Ray-Tracing GPU Simulator Calibrated Through LLM Agents** (arXiv:2612.17039) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17039v1 — **Level unassigned**
+27. **SOFIA: An AI agent for dynamical particle simulations, from scientific objective to validated complex materials** (arXiv:2612.16800) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16800v1 — **Level unassigned**
+
 ## 2026-12-13 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 

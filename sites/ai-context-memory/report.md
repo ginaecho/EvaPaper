@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 14, 2026** — 27 newly surfaced papers](#december-14-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 13, 2026** — 30 newly surfaced papers](#december-13-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 12, 2026** — 29 newly surfaced papers](#december-12-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 11, 2026** — 28 newly surfaced papers](#december-11-2026-scout-addendum-28-newly-surfaced-papers)
@@ -19,6 +20,89 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 14, 2026 scout addendum: 27 newly surfaced papers
+
+1. **When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses** (2026) ([arXiv:2612.04885](https://arxiv.org/abs/2612.04885))
+   - 0 citations | Level unassigned
+
+2. **Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents** (2026) ([arXiv:2612.14626](https://arxiv.org/abs/2612.14626))
+   - 0 citations | Level unassigned
+
+3. **HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates** (2026) ([arXiv:2612.16354](https://arxiv.org/abs/2612.16354))
+   - 0 citations | Level unassigned
+
+4. **MIRAGE: Unlocking Proactive Video Understanding from Image Streams** (2026) ([arXiv:2612.11602](https://arxiv.org/abs/2612.11602))
+   - 0 citations | Level unassigned
+
+5. **Agentic Context Management for Multi-Turn Human-AI Conversations** (2026) ([arXiv:2611.00518](https://arxiv.org/abs/2611.00518))
+   - 0 citations | Level unassigned
+
+6. **Prompt-Induced Residual Trajectories: A Schema-Free Framework for Latent Dimension Discovery with Large Language Models** (2026) ([arXiv:2612.01493](https://arxiv.org/abs/2612.01493))
+   - 0 citations | Level unassigned
+
+7. **One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents** (2026) ([arXiv:2612.13381](https://arxiv.org/abs/2612.13381))
+   - 0 citations | Level unassigned
+
+8. **GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models** (2026) ([arXiv:2612.14078](https://arxiv.org/abs/2612.14078))
+   - 0 citations | Level unassigned
+
+9. **Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration** (2026) ([arXiv:2612.11426](https://arxiv.org/abs/2612.11426))
+   - 0 citations | Level unassigned
+
+10. **Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions** (2026) ([arXiv:2612.01009](https://arxiv.org/abs/2612.01009))
+   - 0 citations | Level unassigned
+
+11. **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search** (2026) ([arXiv:2612.17347](https://arxiv.org/abs/2612.17347))
+   - 0 citations | Level unassigned
+
+12. **Code as Pixels: Language Model Programs for Better Image Diffusion** (2026) ([arXiv:2612.17346](https://arxiv.org/abs/2612.17346))
+   - 0 citations | Level unassigned
+
+13. **Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?** (2026) ([arXiv:2612.17333](https://arxiv.org/abs/2612.17333))
+   - 0 citations | Level unassigned
+
+14. **Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans** (2026) ([arXiv:2612.17326](https://arxiv.org/abs/2612.17326))
+   - 0 citations | Level unassigned
+
+15. **FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning** (2026) ([arXiv:2612.17241](https://arxiv.org/abs/2612.17241))
+   - 0 citations | Level unassigned
+
+16. **Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents** (2026) ([arXiv:2612.17231](https://arxiv.org/abs/2612.17231))
+   - 0 citations | Level unassigned
+
+17. **The Vase Test: When Honest Work Fails the Check in Robot-Use Agents** (2026) ([arXiv:2612.17223](https://arxiv.org/abs/2612.17223))
+   - 0 citations | Level unassigned
+
+18. **Agentic Skill Attribution via Causal Graph Discovery** (2026) ([arXiv:2612.15898](https://arxiv.org/abs/2612.15898))
+   - 0 citations | Level unassigned
+
+19. **GALA: Global Amortized Latent Attention for KV Cache Compression** (2026) ([arXiv:2612.10105](https://arxiv.org/abs/2612.10105))
+   - 0 citations | Level unassigned
+
+20. **MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving** (2026) ([arXiv:2612.09588](https://arxiv.org/abs/2612.09588))
+   - 0 citations | Level unassigned
+
+21. **LLMGD: Compressing LLMs with Layerwise Geodesic Distances** (2026) ([arXiv:2612.09079](https://arxiv.org/abs/2612.09079))
+   - 0 citations | Level unassigned
+
+22. **Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs** (2026) ([arXiv:2612.08889](https://arxiv.org/abs/2612.08889))
+   - 0 citations | Level unassigned
+
+23. **GraphGram: Compressing LLM Input Embeddings with Shared Spelling Graphs** (2026) ([arXiv:2612.07240](https://arxiv.org/abs/2612.07240))
+   - 0 citations | Level unassigned
+
+24. **AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems** (2026) ([arXiv:2612.17228](https://arxiv.org/abs/2612.17228))
+   - 0 citations | Level unassigned
+
+25. **Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems** (2026) ([arXiv:2612.17184](https://arxiv.org/abs/2612.17184))
+   - 0 citations | Level unassigned
+
+26. **A Ray-Tracing GPU Simulator Calibrated Through LLM Agents** (2026) ([arXiv:2612.17039](https://arxiv.org/abs/2612.17039))
+   - 0 citations | Level unassigned
+
+27. **SOFIA: An AI agent for dynamical particle simulations, from scientific objective to validated complex materials** (2026) ([arXiv:2612.16800](https://arxiv.org/abs/2612.16800))
+   - 0 citations | Level unassigned
 
 ### December 13, 2026 scout addendum: 30 newly surfaced papers
 

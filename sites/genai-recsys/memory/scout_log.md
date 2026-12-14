@@ -17,6 +17,38 @@
 
 
 
+
+## 2026-12-14 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (26 papers)
+
+### New Papers (Found: 20261214)
+1. **"I had nobody to turn to": Why LGBTQ+ People Choose (Not) to Use AI Chatbots for Personal Health and Relationship Advice** (arXiv:2611.08854) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.08854v1 — **Level unassigned**
+2. **Clinically grounded large language models for personalized diabetes management with continuous glucose monitoring** (arXiv:2612.08854) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.08854v1 — **Level unassigned**
+3. **Hierarchical Conditional Transition Memory for Generative Recommendation** (arXiv:2612.03251) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.03251v1 — **Level unassigned**
+4. **Open-Ended Autonomous Model Research for Recommendation Systems** (arXiv:2612.16576) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16576v1 — **Level unassigned**
+5. **From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail** (arXiv:2612.15411) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.15411v1 — **Level unassigned**
+6. **Keep it Simple! A Multiple-Choice Task can Benefit Generative Recommendation** (arXiv:2611.19320) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.19320v2 — **Level unassigned**
+7. **BasketTactics: Benchmarking Possession-Level Tactical Reasoning in Basketball** (arXiv:2611.40744) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.40744v2 — **Level unassigned**
+8. **HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems** (arXiv:2612.05834) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.05834v1 — **Level unassigned**
+9. **From Sessions to Serving: Integrating LLM-Based Embeddings into Retrieval for Production Content Recommendation** (arXiv:2611.26096) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.26096v1 — **Level unassigned**
+10. **Towards an Autonomous AI Steward for Large-Scale Physics Experiments: Integrating Causal Diagnostics, RAG, and Conformal Prediction** (arXiv:2611.09298) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.09298v1 — **Level unassigned**
+11. **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search** (arXiv:2612.17347) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17347v1 — **Level unassigned**
+12. **Code as Pixels: Language Model Programs for Better Image Diffusion** (arXiv:2612.17346) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17346v1 — **Level unassigned**
+13. **Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?** (arXiv:2612.17333) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17333v1 — **Level unassigned**
+14. **Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans** (arXiv:2612.17326) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17326v1 — **Level unassigned**
+15. **FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning** (arXiv:2612.17241) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17241v1 — **Level unassigned**
+16. **Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents** (arXiv:2612.17231) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17231v1 — **Level unassigned**
+17. **The Vase Test: When Honest Work Fails the Check in Robot-Use Agents** (arXiv:2612.17223) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17223v1 — **Level unassigned**
+18. **Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation** (arXiv:2612.17026) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17026v1 — **Level unassigned**
+19. **Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation** (arXiv:2612.16780) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16780v1 — **Level unassigned**
+20. **One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music** (arXiv:2612.16518) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16518v1 — **Level unassigned**
+21. **Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation** (arXiv:2612.16498) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16498v1 — **Level unassigned**
+22. **From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG** (arXiv:2612.16401) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16401v1 — **Level unassigned**
+23. **Shared Vision, Simple Decoding: A Strong Brain-to-Image Baseline** (arXiv:2612.16287) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16287v1 — **Level unassigned**
+24. **Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents** (arXiv:2612.16165) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.16165v1 — **Level unassigned**
+25. **From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation** (arXiv:2612.15929) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.15929v1 — **Level unassigned**
+26. **CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents** (arXiv:2612.15367) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.15367v1 — **Level unassigned**
+
 ## 2026-12-13 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 
