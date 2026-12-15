@@ -16,6 +16,35 @@
 
 
 
+
+## 2026-12-15 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (23 papers)
+
+### New Papers (Found: 20261215)
+1. **CoDi-ABEM: An efficient LLM-based prompt compression and knowledge distillation fusion strategy for automated multi-zone building energy modeling** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/s12273-026-1502-4 — **Level unassigned**
+2. **Beyond Compressing Everything: Contrastive Memory Learning for Selective Context Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.16384 — **Level unassigned**
+3. **Transformer-FSQ: Discrete Latents for Extreme KV-Cache Compression** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.09598 — **Level unassigned**
+4. **FortMem: Secure Stateful Data Management for Long-Term LLM Agent Memory** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840872 — **Level unassigned**
+5. **Reviewer #2 (Public review): A complementary learning system for continual episodic memory in large language models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.7554/elife.112891.1.sa1 — **Level unassigned**
+6. **Query-Aware Context Compression for Efficient Long-Context Language Model Inference** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.54097/zhed3474 — **Level unassigned**
+7. **You don't need long context** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2611.05306 — **Level unassigned**
+8. **THEATRON: A Benchmark for Evaluating Persona Persistence in Long-Horizon LLM Decision-Making** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.11487 — **Level unassigned**
+9. **Context-Dependent Reliability of LLM-as-a-Judge: A Behavioral Audit of Conversational History and Interface Configuration** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-11802033/v1 — **Level unassigned**
+10. **LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems** (arXiv:2612.21308) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.21308v1 — **Level unassigned**
+11. **Bienenelfe: A Sovereign European Model on the Pareto Frontier** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2610.31945 — **Level unassigned**
+12. **A Benchmark and Diagnostic Study of Epistemic Admission in Shared Agent Memory** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2609.30813 — **Level unassigned**
+13. **Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2605.13831 — **Level unassigned**
+14. **KVCompose: Efficient Structured KV Cache Compression with Composite Tokens** — 2025. Score=5.60, Citations=4. URL: https://doi.org/10.48550/arxiv.2509.05165 — **Level unassigned**
+15. **SVD-LLM V2: Optimizing Singular Value Truncation for Large Language Model Compression** — 2025. Score=5.59, Citations=77. URL: https://doi.org/10.18653/v1/2025.naacl-long.217 — **Level unassigned**
+16. **Don't Just Chase “Highlighted Tokens” in MLLMs: Revisiting Visual Holistic Context Retention** — 2025. Score=5.59, Citations=77. URL: https://doi.org/10.52202/085713-1327 — **Level unassigned**
+17. **Scaling LLM Multi-turn RL with End-to-end Summarization-based Context Management** — 2025. Score=5.58, Citations=74. URL: https://doi.org/10.48550/arxiv.2510.06727 — **Level unassigned**
+18. **Position: Episodic Memory is the Missing Piece for Long-Term LLM Agents** — 2025. Score=5.58, Citations=74. URL: https://doi.org/10.48550/arxiv.2502.06975 — **Level unassigned**
+19. **Deep Research: A Systematic Survey** — 2025. Score=5.53, Citations=67. URL: https://doi.org/10.20944/preprints202511.2077.v1 — **Level unassigned**
+20. **Sample Efficient Alignment Learning With Episodic Control** — 2025. Score=5.50, Citations=3. URL: https://doi.org/10.18653/v1/2025.findings-emnlp.560 — **Level unassigned**
+21. **100-LongBench: Are de facto Long-Context Benchmarks Literally Evaluating Long-Context Ability?** — 2025. Score=5.50, Citations=3. URL: https://doi.org/10.48550/arxiv.2505.19293 — **Level unassigned**
+22. **One Size Does Not Fit All: Token-Wise Adaptive Compression for KV Cache** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.18653/2026.emnlp-main.524 — **Level unassigned**
+23. **HARD-KV: Head-Adaptive Regularization for Decoding-time KV Compression** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.28831 — **Level unassigned**
+
 ## 2026-12-14 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 

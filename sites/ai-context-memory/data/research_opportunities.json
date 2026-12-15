@@ -1,42 +1,179 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 398,
-    "academic_paper_count": 393,
-    "scope_note": "Automated review of the 288 in-scope entries among 396 deduplicated dashboard entries through the 2026-12-14 scout (108 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 282 entries. 393 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 14,
-    "latest_scout": "2026-12-14",
-    "graph_nodes": 396,
-    "graph_edges": 710,
-    "corpus_fingerprint": "7b4ecbe8846b17373a17f5246b27d29d178b8817b5d8743a5856b9a4859f516d"
+    "source_record_count": 421,
+    "academic_paper_count": 416,
+    "scope_note": "Automated review of the 307 in-scope entries among 419 deduplicated dashboard entries through the 2026-12-15 scout (112 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 299 entries. 416 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 15,
+    "latest_scout": "2026-12-15",
+    "graph_nodes": 419,
+    "graph_edges": 764,
+    "corpus_fingerprint": "6b6e77a0c339ee7e5226cec9c9124c20096b9ec147aa2badd8753161411cb729"
   },
-  "summary": "The index holds 396 entries, 288 of them in scope. It has no entries newer than the 2026-12-14 batch the last review covered, so most opportunities carry over with small revisions. The pattern still holds: methods report the saving or safety property they were built for and leave other costs unmeasured. Those other costs include deletion reaching derived memories, prompt-cache breaks, extra generated tokens, query cost, and instruction authority after context is compacted. One opportunity is new: AuthorityKV shows KV compression can make a model obey a lower-authority instruction, and no entry checks whether text compaction does the same. The skill-attribution item was dropped because only one entry supports it. All judgements come from abstracts or stored summaries, not full papers.",
+  "summary": "The index now holds 419 entries, 307 of them in scope; 19 are new on 2026-12-15. The pattern from the last review still holds. Methods report the one saving or safety property they were built for, and leave other costs and risks unmeasured. Those include how much later tokens cost, prompt-cache breaks, extra generated output, whether memories can be trusted and deleted, and whether claims about human-like memory hold up against plain baselines. Three new entries sharpen two of these gaps: 'You don't need long context' on cost, and FortMem and the shared-memory admission benchmark on trust. The previous items on cache breaks and on extra output tokens are merged into one cost-accounting opportunity, and a gap on human-like memory is added. All judgements come from abstracts or stored summaries, not full papers.",
   "opportunities": [
     {
       "rank": 1,
-      "title": "Make forget requests reach merged and derived memories, using group tracing",
-      "gap_type": "field_gap",
-      "priority_score": 86,
+      "title": "Compare context compression, memory and plain long context on the full cost of a session, not on tokens kept",
+      "gap_type": "evidence_gap",
+      "priority_score": 88,
       "confidence": "medium",
-      "scope": "Run Bemula's forget requests against MGTM, EventTree MemForest, REALM and MemoryLACE. Compare three deletion methods: removing the single entry, following provenance links, and MemSurgeon-style group expansion. Score each with MemOps' forgetting probes.",
-      "why_missing": "Bemula reports that almost no forget request succeeds. MemSurgeon traces groups of related entries, but only for poison, not user deletion. MGTM stores each fact again inside a parent summary.",
+      "scope": "Run full long context, text compaction (CliffCompaction, MEMENTO, APEC: methods that summarise or trim agent history), KV-cache compression (ThinKV, Random Attention: methods that drop or shrink stored attention states) and keeping the full KV on SSD (MFlashKV) on CompactionBench, a benchmark of multi-turn coding sessions. For each session record task success, how much each token costs given its position, prompt-cache hit rate (measured with the KVBytePack audit tool), extra generated tokens, latency, and price under the retained-context billing model.",
+      "scope_relevance": "This affects the central claim of the compression and economics literature: that keeping less context saves money without hurting answers. It is broad, because compaction, KV compression and long-context models all report their savings in different units.",
+      "why_missing": "Each cost is measured in isolation. One entry finds late tokens cost up to 7x more, another finds cache breaks, another finds outputs get longer. No entry adds them up across the competing designs.",
+      "evidence": [
+        {
+          "observation": "'You don't need long context' (12-15): later tokens cost up to 7x more than earlier ones on open-weight models, and frequent compaction loses little accuracy.",
+          "source": "https://doi.org/10.48550/arxiv.2611.05306"
+        },
+        {
+          "observation": "KVBytePack: small serialization changes drop prompt-cache hit rates from 75-90% to 0%.",
+          "source": "http://arxiv.org/abs/2612.14019v1"
+        },
+        {
+          "observation": "CompactionBench: 7.8% of sessions trigger compaction but they account for 44.2% of tokens, and compaction sharply reduces prefix-cache reuse.",
+          "source": "https://doi.org/10.20944/preprints202611.0780.v1"
+        },
+        {
+          "observation": "ReCo: a smaller KV cache makes the model generate more tokens, partly cancelling the saving.",
+          "source": "https://doi.org/10.48550/arxiv.2608.04771"
+        },
+        {
+          "observation": "QAB-R (12-15) reports retained length and CPU cost, and states that downstream accuracy and GPU speed were not measured.",
+          "source": "https://doi.org/10.54097/zhed3474"
+        }
+      ],
+      "llm_reasoning": "Position-dependent prices favour compaction. Cache breaks and longer outputs work against it. The net ranking is therefore not knowable from any single reported number. This conclusion is wrong if the ranking stays the same under token counts and under full session cost.",
+      "uncertainty": "Prices differ by provider, and the 7x figure comes from open-weight serving. MFlashKV requires serving infrastructure that API users cannot access. Full papers may report costs the abstracts leave out. I reviewed abstracts only.",
+      "coverage_check": {
+        "query_terms": [
+          "compaction cost",
+          "prompt cache",
+          "position-dependent token cost",
+          "output length KV compression"
+        ],
+        "matched_titles": [
+          "You don't need long context",
+          "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+          "Benchmarking Long-Horizon Agent Context Compaction with CompactionBench",
+          "Fewer Tokens, Smaller Cache: Reward-Coordinated Efficient Reasoning",
+          "Rethinking Key-Value Cache Compression Techniques for Large Language Model Serving",
+          "Measuring and Charging for Retained Context in Long-Context LLM Services",
+          "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+          "Query-Aware Context Compression for Efficient Long-Context Language Model Inference"
+        ],
+        "interpretation": "Each cost component is measured somewhere in the index. No entry combines them in one comparison across designs."
+      },
+      "research_questions": [
+        "Does the cost ranking of five context strategies change (Kendall tau below 0.6) between counting retained tokens and counting full session cost?",
+        "At 1M-token sessions, does SSD-backed full KV cost less per solved task than the best compaction method once cache breaks are priced in?"
+      ],
+      "scout_queries": [
+        "end-to-end cost context compaction prompt caching agents",
+        "KV cache compression generated tokens latency total cost",
+        "long context versus compaction inference cost"
+      ],
+      "related_topics": [
+        "memory_economics",
+        "context_compression",
+        "long_context_models"
+      ],
+      "related_layers": []
+    },
+    {
+      "rank": 2,
+      "title": "Check whether compressing or storing context strips away which source a piece of content came from and how much it should be trusted",
+      "gap_type": "evidence_gap",
+      "priority_score": 80,
+      "confidence": "medium",
+      "scope": "Apply AuthorityKV's test (does a model obey a lower-authority instruction after compression?) to text compactors (CliffCompaction, MEMENTO, AC3) and to memory consolidation. Add the false-claim admission probes from CPB (the Correlated Promotion Benchmark for shared agent memory) and the HijackKV poisoning setting from LatentJoin (reused attention caches). Test one shared defence: keeping source tags with content through every compression step, as FortMem and PPMF do for stored memory.",
+      "scope_relevance": "This covers compression, long-term memory and cache reuse together, because each step can erase where content came from. That makes the gap broad.",
+      "why_missing": "Loss of source or authority is measured separately for KV eviction, memory consolidation, shared-memory admission and cache reuse. No entry tests text compaction or tests one defence across all of these steps.",
+      "evidence": [
+        {
+          "observation": "AuthorityKV: three compressors reverse 2,055 of 7,200 decisions that the uncompressed models get right.",
+          "source": "https://arxiv.org/abs/2612.14376"
+        },
+        {
+          "observation": "CPB (12-15): once a false belief enters shared memory, the consumer asserts it in 0.97-0.99 of probes, and no non-oracle policy rejects paraphrased copies.",
+          "source": "https://doi.org/10.48550/arxiv.2609.30813"
+        },
+        {
+          "observation": "FortMem (12-15) scores trust using provenance and detects 96.3% of poisoned snapshots.",
+          "source": "https://doi.org/10.1145/3799682.3840872"
+        },
+        {
+          "observation": "LatentJoin (12-15): poisoned reused caches succeed in 90-95% of attacks until a spectral guard is added.",
+          "source": "http://arxiv.org/abs/2612.21308v1"
+        },
+        {
+          "observation": "PPMF: when consolidation is lossy, vulnerable memories reach an attack success rate of up to 1.000.",
+          "source": "https://doi.org/10.48550/arxiv.2607.29167"
+        }
+      ],
+      "llm_reasoning": "Summaries flatten roles and sources, just as eviction and consolidation do, so authority reversals and laundered claims should appear in text compaction too. This conclusion is wrong if summarizers reliably keep system instructions and source tags verbatim.",
+      "uncertainty": "Production harnesses may already pin system prompts. CPB's numbers come from its own scenarios, and effect sizes may depend on how attacks are constructed. I reviewed abstracts only.",
+      "coverage_check": {
+        "query_terms": [
+          "authority reversal",
+          "provenance",
+          "memory poisoning",
+          "shared memory admission",
+          "KV reuse poisoning"
+        ],
+        "matched_titles": [
+          "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+          "A Benchmark and Diagnostic Study of Epistemic Admission in Shared Agent Memory",
+          "FortMem: Secure Stateful Data Management for Long-Term LLM Agent Memory",
+          "LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems",
+          "Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory",
+          "State Contamination in Memory-Augmented LLM Agents",
+          "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents"
+        ],
+        "interpretation": "Losing source or authority is documented at four separate steps. Text compaction, and a defence that works across all steps, are untested."
+      },
+      "research_questions": [
+        "On System-IFEval with injected instructions, do summarizing compactors reverse more than 10% of authority decisions while CliffCompaction, which only drops content, reverses under 3%?",
+        "Does carrying source tags through compaction cut false-claim adoption on CPB-Live below 0.1 without losing more than 5 points of answer coverage?"
+      ],
+      "scout_queries": [
+        "instruction hierarchy context compaction prompt injection",
+        "provenance preservation summarization agent memory",
+        "trust propagation shared memory multi-agent"
+      ],
+      "related_topics": [
+        "context_compression",
+        "agent_long_term_memory",
+        "evaluation"
+      ],
+      "related_layers": []
+    },
+    {
+      "rank": 3,
+      "title": "Make requests to forget reach memories that were merged, summarised or derived from the original",
+      "gap_type": "field_gap",
+      "priority_score": 74,
+      "confidence": "medium",
+      "scope": "Run the forget requests from Bemula (a memory-unlearning benchmark) against memory systems that build summaries or merge entries: MGTM, EventTree MemForest, REALM and MemoryLACE. Compare three ways of deleting: removing the single entry, following provenance links, and MemSurgeon-style group tracing (expanding from one entry to its copies and derived entries). Score each with MemOps' forgetting probes.",
+      "scope_relevance": "This concerns long-term agent memory and its governance: whether stored context can actually be removed. It is moderately broad, because most memory systems consolidate entries.",
+      "why_missing": "Bemula shows forgetting almost never succeeds. Group tracing exists for removing poison but not for deletions users request. Consolidating designs keep copies of facts in summaries.",
       "evidence": [
         {
           "observation": "Bemula: no evaluated system passes more than 1.5% of forget requests end to end.",
           "source": "https://doi.org/10.48550/arxiv.2610.18052"
         },
         {
-          "observation": "MemSurgeon (12-14) traces copies, fragments and derived entries. It cuts attack success to 0% while removing at most 0.3% of benign entries.",
+          "observation": "MemSurgeon traces copies, fragments and derived entries. It cuts attack success to 0% while removing at most 0.3% of benign entries.",
           "source": "http://arxiv.org/abs/2612.13381v1"
         },
         {
-          "observation": "MGTM (12-14): a summary hit pulls in all of its child facts.",
+          "observation": "MGTM: a hit on a summary pulls in all of its child facts.",
           "source": "http://arxiv.org/abs/2612.14626v1"
         }
       ],
-      "llm_reasoning": "Poison and personal data both survive through copies and derived entries, so group tracing should carry over from poison repair to deletion. This is wrong if Bemula's failures come mainly from extraction attacks rather than from leftover entries in the store.",
-      "uncertainty": "MemSurgeon starts from an alarm, but a deletion starts from text the user supplies. Neither benchmark's abstract breaks failures down by system design. I reviewed abstracts only.",
+      "llm_reasoning": "Personal data, like poison, survives through copies and derived entries, so group tracing should transfer from poison removal to deletion. This conclusion is wrong if Bemula's failures come mostly from extraction attacks rather than from residue left in the store.",
+      "uncertainty": "MemSurgeon starts from an alarm, whereas a deletion starts from text the user supplies. Neither abstract breaks failures down by system design. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
           "memory unlearning",
@@ -46,22 +183,21 @@
         ],
         "matched_titles": [
           "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
-          "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
           "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
           "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+          "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
           "Retrieval-Driven Memory Reconsolidation for Long-Term LLM Agents",
           "MemoryLACE: Memory Lifecycle-Aware Consolidation and Evidence Retrieval"
         ],
-        "interpretation": "The index has forgetting benchmarks, consolidation designs and a group-tracing repair method. No entry links tracing to deletions users request."
+        "interpretation": "The index has a forgetting benchmark, consolidating designs and a group-tracing repair method. No entry connects tracing to deletions users request."
       },
       "research_questions": [
-        "Does group expansion raise Bemula's end-to-end pass rate above 30% while keeping preservation of unrelated memories within 5 points of the control?",
-        "Under extraction attacks, does MGTM leak deleted facts through parent summaries at least twice as often as a store of raw records?"
+        "Does group tracing raise Bemula's end-to-end pass rate above 30% while keeping unrelated memories within 5 points of the control?",
+        "Under extraction attacks, do deleted facts leak through MGTM's summaries at least twice as often as from a store of raw records?"
       ],
       "scout_queries": [
         "memory unlearning LLM agents derived memory deletion",
-        "provenance tracing agent memory repair",
-        "right to be forgotten conversational agent memory"
+        "provenance tracing agent memory repair"
       ],
       "related_topics": [
         "agent_long_term_memory",
@@ -71,73 +207,138 @@
       "related_layers": []
     },
     {
-      "rank": 2,
-      "title": "Price compaction and context rebuilding by prompt-cache breaks, against keeping the full KV on SSD",
+      "rank": 4,
+      "title": "Re-rank long-term memory systems using full cost and several scoring methods, instead of one judge's accuracy score",
       "gap_type": "evidence_gap",
-      "priority_score": 82,
-      "confidence": "medium",
-      "scope": "Over repeated passes on CompactionBench, compare CliffCompaction, MEMENTO, Context Bookmarking, APEC and AC3. Add an arm that keeps the full KV on SSD, as MFlashKV does. Count cache breaks with KVBytePack's audit and price each session with the retained-context billing model.",
-      "why_missing": "The abstracts of AC3 and MEMENTO do not report cache behaviour. MFlashKV offers a no-compaction alternative, but no entry compares the two approaches on cost.",
+      "priority_score": 68,
+      "confidence": "high",
+      "scope": "Rescore MGTM, REALM, RWM, write-efficient MemForest, LycheeMemory V2 and plain retrieval on LongMemEval and LoCoMo, the two standard long-conversation memory benchmarks. Score with token-F1 and two LLM judges, and add amortized cost from the Efficiency Frontier framework (write cost spread over the queries that share it) at three query budgets.",
+      "scope_relevance": "Most memory-system entries in the index rest their claims on these two benchmarks scored by an LLM judge. Unstable rankings would affect the whole memory literature, not one method.",
+      "why_missing": "Systems report either write cost or accuracy, rarely both. One entry finds that the scoring metric alone shifts results by 27.5 points.",
       "evidence": [
         {
-          "observation": "KVBytePack: small serialization changes drop prompt-cache hit rates from 75-90% to 0%.",
-          "source": "http://arxiv.org/abs/2612.14019v1"
+          "observation": "Nous measures a 27.5-point gap between token-F1 and LLM-judge scores on identical outputs.",
+          "source": "https://doi.org/10.48550/arxiv.2606.22030"
         },
         {
-          "observation": "CompactionBench: 7.8% of sessions trigger compaction but they use 44.2% of tokens, and compaction sharply reduces prefix-cache reuse.",
-          "source": "https://doi.org/10.20944/preprints202611.0780.v1"
+          "observation": "Anatomy of Agentic Memory reports benchmark saturation, judge sensitivity and overlooked system costs.",
+          "source": "https://doi.org/10.48550/arxiv.2602.19320"
         },
         {
-          "observation": "MFlashKV (12-14) serves agent KV histories from HBM and SSD at HBM-level throughput.",
-          "source": "http://arxiv.org/abs/2612.09588v1"
+          "observation": "MGTM reports write-stage tokens only, and RWM says it does not establish computational overhead.",
+          "source": "http://arxiv.org/abs/2612.14626v1"
+        },
+        {
+          "observation": "The Efficiency Frontier offers an amortized cost model but was tested only on HotpotQA.",
+          "source": "https://doi.org/10.1109/lmiat70705.2026.11682707"
         }
       ],
-      "llm_reasoning": "Any design that rewrites earlier context loses the cached prefix. Once those cache breaks are priced in, keeping everything in cheap storage could beat compaction. This is wrong if the ranking is the same under token counts and under cache-aware cost.",
-      "uncertainty": "MFlashKV needs serving infrastructure that API users cannot reach. The billing model was calibrated on one stack. I reviewed abstracts only.",
+      "llm_reasoning": "If the judge and the cost horizon both move scores by double-digit points, the published leaderboards may not be stable. This conclusion is wrong if rankings hold across metrics, budgets and horizons.",
+      "uncertainty": "Full papers may include sweeps that the abstracts omit. Judge disagreement may be concentrated on a few question types. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
-          "compaction",
-          "prompt cache",
-          "KV offload SSD",
-          "context rebuild"
+          "LLM-as-judge",
+          "amortized cost",
+          "memory benchmark saturation"
         ],
         "matched_titles": [
-          "MEMENTO: Learning Context Management for Long Context Processing Agents",
-          "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
-          "Measuring and Charging for Retained Context in Long-Context LLM Services",
-          "Benchmarking Long-Horizon Agent Context Compaction with CompactionBench",
-          "Agentic Context Management for Multi-Turn Human-AI Conversations",
-          "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-          "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents"
+          "When Does Belief-Based Agent Memory Help? Reliability-Conditional Updating and Provenance-Capped Poisoning Defense",
+          "Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations",
+          "The Efficiency Frontier: A Unified Framework for Cost–Performance Optimization in LLM Context Management",
+          "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+          "Remember What Matters: Utility-Aware Adaptive Memory Management for Long-Term LLM Agents",
+          "LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level Consolidation"
         ],
-        "interpretation": "The index has the audit tool, a cost model and the competing designs. No entry combines them across repeated passes."
+        "interpretation": "Metric sensitivity and the cost framework are both documented. No entry re-ranks systems with both applied."
       },
       "research_questions": [
-        "After five or more passes, does AC3 or MEMENTO break the prompt cache at least twice as often as APEC?",
-        "At 1M-token sessions, does SSD-backed full KV cost less per solved task than the best compaction design?"
+        "Across two judges, token-F1 and three budgets, do the LongMemEval rankings of six systems correlate with Kendall tau below 0.5?",
+        "At 10 queries per history, does MGTM beat LycheeMemory V2 on cost per correct answer?"
       ],
       "scout_queries": [
-        "prefix cache reuse context compaction agents",
-        "KV cache SSD offloading agent sessions cost"
+        "LLM-as-judge reliability conversational memory benchmark",
+        "amortized cost long-term agent memory evaluation"
       ],
       "related_topics": [
-        "context_compression",
-        "memory_economics",
+        "evaluation",
+        "agent_long_term_memory",
+        "memory_economics"
+      ],
+      "related_layers": []
+    },
+    {
+      "rank": 5,
+      "title": "Test whether the human memory mechanisms built into AI memory systems help beyond plain retrieval, and whether they behave like human memory",
+      "gap_type": "evidence_gap",
+      "priority_score": 60,
+      "confidence": "medium",
+      "scope": "Take human-inspired systems (Human-Inspired Memory Architecture, HeLa-Mem, MemoryBank's forgetting curve). Remove each mechanism, such as sleep-style consolidation, interference-based forgetting or reinforcement through co-activation, and compare against raw retrieval at equal token budgets on EvolMem, a benchmark grounded in cognitive psychology. Also check behaviour against the human reference data released by 'Simulating Human Memory'.",
+      "scope_relevance": "This bears on the human-like memory part of the subject: whether borrowing from cognitive science improves responses or only renames ordinary engineering. It is moderately broad, covering 27 entries in that topic plus many agent-memory designs.",
+      "why_missing": "Human-inspired designs report gains on standard benchmarks but seldom remove one mechanism at a time against matched non-cognitive baselines. Human comparison data exists but is not used to evaluate these systems.",
+      "evidence": [
+        {
+          "observation": "Human-Inspired Memory Architecture: at a 200K-token budget its six-mechanism pipeline matches raw retrieval (70.1% vs 71.2%, overlapping confidence intervals).",
+          "source": "https://doi.org/10.48550/arxiv.2605.08538"
+        },
+        {
+          "observation": "EvolMem: agent memory mechanisms do not necessarily improve LLM memory abilities.",
+          "source": "https://doi.org/10.48550/arxiv.2601.03543"
+        },
+        {
+          "observation": "'Simulating Human Memory': out-of-the-box models remember better than humans in classic psychology experiments, and the authors release human reference data.",
+          "source": "https://doi.org/10.48550/arxiv.2605.25680"
+        },
+        {
+          "observation": "human_like_memory holds 27 of 307 in-scope entries (8.8%), several of them eLife review records rather than separate studies.",
+          "source": "data/dashboard.json"
+        }
+      ],
+      "llm_reasoning": "If the cognitive mechanisms mattered, removing any one of them should cost accuracy at a fixed budget. The one matched comparison in the index shows parity instead. This conclusion is wrong if per-mechanism ablations in the full papers already show clear gains.",
+      "uncertainty": "The full papers may contain ablations. Being human-like may be desirable for user simulation even without accuracy gains. The topic's classifier assignments are noisy. I reviewed abstracts only.",
+      "coverage_check": {
+        "query_terms": [
+          "human-inspired memory",
+          "forgetting curve",
+          "consolidation ablation",
+          "human memory comparison"
+        ],
+        "matched_titles": [
+          "Human-Inspired Memory Architecture for LLM Agents",
+          "HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents",
+          "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+          "EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory",
+          "Simulating Human Memory with Language Models",
+          "Position: Episodic Memory is the Missing Piece for Long-Term LLM Agents"
+        ],
+        "interpretation": "Cognitively motivated designs and human comparison data both exist. Matched ablations that link the two are thin in this index."
+      },
+      "research_questions": [
+        "At equal token budgets, does removing any single cognitive mechanism lower EvolMem or LongMemEval accuracy by more than 2 points?",
+        "Do systems with human-style forgetting fit human recall curves better than raw retrieval does, and does a better fit predict better answers?"
+      ],
+      "scout_queries": [
+        "ablation cognitive-inspired memory LLM agents",
+        "human memory benchmark comparison language model forgetting"
+      ],
+      "related_topics": [
+        "human_like_memory",
+        "agent_long_term_memory",
         "evaluation"
       ],
       "related_layers": []
     },
     {
-      "rank": 3,
-      "title": "Neutralize only the harmful assistant turns, where AC3's full reset fails",
+      "rank": 6,
+      "title": "Remove only the assistant's own past replies that mislead it, rather than wiping or keeping all of them",
       "gap_type": "field_gap",
-      "priority_score": 76,
+      "priority_score": 52,
       "confidence": "medium",
-      "scope": "Build a selector that works at inference time and neutralizes only harmful assistant turns. Compare it with AC3, dropping all assistant messages, and the hindsight Turn Surgery oracle on Lost in Conversation, CDR-Stream and tau2-bench.",
-      "why_missing": "AC3's reset cannot pick out individual turns, and it trails full context in stateful tool use. Turn Surgery shows single-turn edits help but needs hindsight. No entry has a selector that runs at inference time.",
+      "scope": "Build a selector that runs at inference time and neutralizes individual harmful assistant turns. Compare it with AC3 (a method that rebuilds context from user messages), with dropping all assistant messages, and with the hindsight Turn Surgery oracle (editing one past turn at a time) on Lost in Conversation, CDR-Stream and tau2-bench, which are multi-turn and tool-use benchmarks.",
+      "scope_relevance": "This is a narrow gap about what to keep from conversation history inside the context window during multi-turn chats.",
+      "why_missing": "Full resets cannot pick out single turns and fail at stateful tool use. Editing single turns helps but has only been done with hindsight.",
       "evidence": [
         {
-          "observation": "AC3: dropping all assistant messages collapses to 0% on tau2-bench, AC3 falls slightly behind full context, and its reset is not span-selective.",
+          "observation": "AC3: dropping all assistant messages collapses to 0% on tau2-bench, and AC3's reset is not span-selective.",
           "source": "http://arxiv.org/abs/2611.00518v1"
         },
         {
@@ -145,12 +346,12 @@
           "source": "https://doi.org/10.48550/arxiv.2609.05882"
         },
         {
-          "observation": "Silent Cost: a solver-verified state summary keeps accuracy 0.52 to 0.59 higher than full history.",
+          "observation": "Silent Cost: a verified state summary keeps accuracy 0.52 to 0.59 higher than full history.",
           "source": "https://doi.org/10.48550/arxiv.2611.20071"
         }
       ],
-      "llm_reasoning": "Some assistant turns carry state the agent needs, and others carry errors. A selector that tells them apart should beat both full reset and full history. This is wrong if AC3 already matches the oracle wherever later turns rarely refer back to assistant output.",
-      "uncertainty": "AC3 reports that pollution is contagious, so a selector that reads assistant turns may itself be misled. The oracle's gains may partly come from regeneration noise. I reviewed abstracts only.",
+      "llm_reasoning": "Some assistant turns carry needed state and others carry errors, so selecting between them should beat both extremes. This conclusion is wrong if AC3 already matches the oracle wherever later turns rarely refer back to assistant output.",
+      "uncertainty": "AC3 reports that pollution is contagious, so a selector that reads assistant turns may itself be misled. The oracle's gains may include regeneration noise. I reviewed abstracts only.",
       "coverage_check": {
         "query_terms": [
           "assistant history pollution",
@@ -164,7 +365,7 @@
           "Do LLMs Benefit From Their Own Words?",
           "LLMs Get Lost In Multi-Turn Conversation"
         ],
-        "interpretation": "Resets that need no oracle now exist. Selecting individual turns in stateful tool use is still untested."
+        "interpretation": "Resets that need no oracle exist. Selecting individual turns during stateful tool use is untested."
       },
       "research_questions": [
         "On tau2-bench, does a turn-level selector match or beat full context where AC3 does not?",
@@ -178,174 +379,6 @@
         "long_context_models",
         "context_compression",
         "evaluation"
-      ],
-      "related_layers": []
-    },
-    {
-      "rank": 4,
-      "title": "Check whether text compaction makes models obey lower-authority instructions, as KV compression does",
-      "gap_type": "evidence_gap",
-      "priority_score": 72,
-      "confidence": "medium",
-      "scope": "Apply AuthorityKV's protocol for authority reversals to text compactors: CliffCompaction, MEMENTO, AC3 and agent summarizers. Measure how often system or developer instructions lose to user, tool or retrieved text after compaction. Test protecting spans by role and provenance as a defence.",
-      "why_missing": "AuthorityKV measures authority reversals only for score-based KV eviction. The provenance-laundering and state-contamination entries show that summarization can erase where content came from. No entry measures whether compaction flips instruction priority.",
-      "evidence": [
-        {
-          "observation": "AuthorityKV: three compressors reverse 2,055 of 7,200 decisions that the uncompressed models get right.",
-          "source": "https://arxiv.org/abs/2612.14376"
-        },
-        {
-          "observation": "PPMF: with lossy consolidation, vulnerable memories reach up to 1.000 attack success rate because the low-trust source is erased.",
-          "source": "https://doi.org/10.48550/arxiv.2607.29167"
-        },
-        {
-          "observation": "State Contamination: toxic context compressed into summaries falls below detector thresholds but still raises downstream toxicity.",
-          "source": "https://doi.org/10.48550/arxiv.2605.16746"
-        },
-        {
-          "observation": "CliffCompaction only truncates or drops content and never rephrases it, which may preserve role boundaries.",
-          "source": "https://doi.org/10.48550/arxiv.2609.26779"
-        }
-      ],
-      "llm_reasoning": "Rewriting with a summarizer flattens roles, much as KV eviction does, so reversals should appear. Compaction that only drops content should show fewer. This is wrong if summarizers reliably keep system instructions verbatim.",
-      "uncertainty": "Production harnesses may already pin system prompts. The size of the effect may depend on the injection benchmark used. I reviewed abstracts only.",
-      "coverage_check": {
-        "query_terms": [
-          "authority reversal",
-          "instruction hierarchy compression",
-          "provenance laundering",
-          "compaction"
-        ],
-        "matched_titles": [
-          "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
-          "Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory",
-          "State Contamination in Memory-Augmented LLM Agents",
-          "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
-          "Context Compression for Long-Horizon AI Agents: Lifecycle Management, Token Economics, and Production Patterns"
-        ],
-        "interpretation": "Authority reversal under KV eviction and provenance loss in memory are each measured. Instruction priority under text compaction is not."
-      },
-      "research_questions": [
-        "On System-IFEval with injections, do summarizing compactors cause more than 10% authority reversals while CliffCompaction causes under 3%?",
-        "Does protecting spans by role remove at least 80% of reversals at an unchanged token budget?"
-      ],
-      "scout_queries": [
-        "instruction hierarchy context compaction prompt injection",
-        "summarization provenance loss agent security"
-      ],
-      "related_topics": [
-        "context_compression",
-        "agent_long_term_memory",
-        "evaluation"
-      ],
-      "related_layers": []
-    },
-    {
-      "rank": 5,
-      "title": "Report compression savings after counting extra generated tokens",
-      "gap_type": "evidence_gap",
-      "priority_score": 68,
-      "confidence": "medium",
-      "scope": "Re-run ThinKV, Random Attention, ICLR and MEMENTO at matched budgets. Report generated tokens, turns, latency and total cost against full context, and test whether ReCo's reward coordination closes the gap.",
-      "why_missing": "Three entries report that compression can lengthen outputs, but most compressor abstracts report only cache kept or throughput.",
-      "evidence": [
-        {
-          "observation": "ReCo: a smaller cache leads the model to generate more tokens, which partly cancels the saving.",
-          "source": "https://doi.org/10.48550/arxiv.2608.04771"
-        },
-        {
-          "observation": "Rethinking KV Cache Compression: compression may produce longer outputs and raise end-to-end latency.",
-          "source": "https://doi.org/10.48550/arxiv.2503.24000"
-        },
-        {
-          "observation": "ICLR: deleting reasoning at one step changes total computation nonlinearly.",
-          "source": "https://doi.org/10.48550/arxiv.2609.29875"
-        }
-      ],
-      "llm_reasoning": "If outputs grow, savings counted from cache size overstate the real saving and may reorder methods. This is wrong if output length changes by less than 5% at the budgets reported.",
-      "uncertainty": "Full papers may report output lengths that the abstracts omit. The effect may depend on model and task. I reviewed abstracts only.",
-      "coverage_check": {
-        "query_terms": [
-          "output length",
-          "end-to-end latency",
-          "KV compression reasoning"
-        ],
-        "matched_titles": [
-          "Fewer Tokens, Smaller Cache: Reward-Coordinated Efficient Reasoning",
-          "Rethinking Key-Value Cache Compression Techniques for Large Language Model Serving",
-          "When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression",
-          "ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models",
-          "Random Attention: Rethinking KV Cache Eviction for Efficient Reasoning"
-        ],
-        "interpretation": "The effect is reported, but no entry compares output-length growth across compressors on the same tasks."
-      },
-      "research_questions": [
-        "At 10% KV retention on AIME, do outputs grow by more than 20% for at least half of the compressors?",
-        "Once extra generated tokens are counted, does the cost ranking differ from the ranking by cache kept (Kendall tau below 0.6)?"
-      ],
-      "scout_queries": [
-        "KV cache compression output length increase",
-        "end-to-end cost KV eviction generated tokens"
-      ],
-      "related_topics": [
-        "memory_economics",
-        "context_compression",
-        "evaluation"
-      ],
-      "related_layers": []
-    },
-    {
-      "rank": 6,
-      "title": "Re-rank memory systems with write cost and query cost spread over the same number of queries",
-      "gap_type": "evidence_gap",
-      "priority_score": 62,
-      "confidence": "high",
-      "scope": "Apply the Efficiency Frontier's amortized cost model to MGTM, REALM, RWM, write-efficient MemForest, LycheeMemory V2 and plain retrieval. Use three query budgets and two amortization horizons, scored with token-F1 and two LLM judges.",
-      "why_missing": "MGTM reports only write cost, and REALM and RWM report accuracy without cost. No entry ranks these systems on combined write and query cost.",
-      "evidence": [
-        {
-          "observation": "MGTM uses at most 22.3% of baseline write-stage tokens. Its abstract gives no query-time cost.",
-          "source": "http://arxiv.org/abs/2612.14626v1"
-        },
-        {
-          "observation": "RWM says it does not establish computational overhead or a full lifecycle policy.",
-          "source": "https://doi.org/10.21203/rs.3.rs-11870850/v1"
-        },
-        {
-          "observation": "Nous measures a 27.5-point gap between token-F1 and LLM-judge scores on identical outputs.",
-          "source": "https://doi.org/10.48550/arxiv.2606.22030"
-        }
-      ],
-      "llm_reasoning": "Systems cheap to write and systems cheap to query should trade places as the number of queries sharing the write cost changes. This is wrong if rankings stay stable across budgets, horizons and metrics.",
-      "uncertainty": "The Efficiency Frontier was tested only on HotpotQA. Full papers may include budget sweeps. I reviewed abstracts only.",
-      "coverage_check": {
-        "query_terms": [
-          "amortized cost",
-          "write cost",
-          "LLM-as-judge"
-        ],
-        "matched_titles": [
-          "The Efficiency Frontier: A Unified Framework for Cost–Performance Optimization in LLM Context Management",
-          "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
-          "Retrieval-Driven Memory Reconsolidation for Long-Term LLM Agents",
-          "Remember What Matters: Utility-Aware Adaptive Memory Management for Long-Term LLM Agents",
-          "LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level Consolidation",
-          "When Does Belief-Based Agent Memory Help? Reliability-Conditional Updating and Provenance-Capped Poisoning Defense"
-        ],
-        "interpretation": "The index has a cost framework and systems that each report one side of cost. No entry puts them in one ranking."
-      },
-      "research_questions": [
-        "Across three budgets and two horizons, do LongMemEval rankings of six systems correlate with Kendall tau below 0.5?",
-        "At 10 queries per history, does MGTM beat LycheeMemory V2 on cost per correct answer?"
-      ],
-      "scout_queries": [
-        "amortized cost conversational memory benchmark",
-        "memory construction cost long-term agent memory"
-      ],
-      "related_topics": [
-        "evaluation",
-        "agent_long_term_memory",
-        "memory_economics"
       ],
       "related_layers": []
     }

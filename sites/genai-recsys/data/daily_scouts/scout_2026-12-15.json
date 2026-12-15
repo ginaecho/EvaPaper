@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-15T06:57:18.488591",
+  "topics_searched": 11,
+  "total_seeds": 55,
+  "total_candidates_raw": 725,
+  "total_candidates_unique": 712,
+  "errors": [
+    "personalized LLM agents user history: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "W7214178998",
+      "title": "Representation Control for Large Language Models: Survey and Research Challenges",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3846173",
+      "abstract": "Large language models (LLMs) are capable of completing a variety of tasks, but remain unpredictable and intractable. Representation Control (RepControl) seeks to resolve this problem through targeted interventions that modify high-level representations of concepts such as honesty, harmfulness or power-seeking. We formalize the goals and methods of RepControl to present a cohesive picture of work in this emerging field, focusing on techniques that steer model behavior by manipulating internal activations at inference time. We compare these control methods with alternative approaches, such as prompt-engineering and fine-tuning. We outline challenges such as performance degradation, computational overhead, and limitations in steering precision. We present a clear agenda for future research to build more steerable, personalized, and reliable LLMs through advances in RepControl techniques.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.301
+    },
+    {
+      "paper_id": "W7225097843",
+      "title": "Co-JDPRec: Collaborative Joint Dynamic Pruning for Efficient LLM-based Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3840997",
+      "abstract": "Generative recommendation leverages Large Language Models (LLMs) to model item semantics and user preference dynamics through sequence-to-token generation, but deep Transformer layers and wide Feed Forward Network (FFN) dimensions introduce substantial memory and latency overhead in online recommendation scenarios. Existing LLM pruning methods are mainly designed to preserve general language modeling ability, often overlooking the recommendation-specific states shaped by item semantics, collaborative signals, and temporal preference dynamics. To address this limitation, we propose Co-JDPRec, a collaborative joint dynamic pruning framework that shifts the pruning objective from parameter removal to recommendation-state preservation. Specifically, Co-JDPRec introduces a task-aware saliency criterion that combines collaborative alignment and sequence-order sensitivity, enabling the model to identify neurons critical for user-item relations and evolving preference dynamics. Guided by this saliency, Co-JDPRec jointly searches FFN width and layer depth to derive a compact heterogeneous architecture, followed by distillation recovery to restore recommendation performance. Theoretically, Co-JDPRec characterizes structural importance via first-order Taylor sensitivity under recommendation-aware objectives. Empirically, it achieves superior accuracy–efficiency trade-offs on both title-based and semantic-ID-based generative recommendation backbones, validating the effectiveness of recommendation-state-aware pruning.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Advanced Neural Network Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225300755",
+      "title": "Item Representations Matter: Bridging Hard Semantic IDs and Soft Prototype Mixtures for Generative Retrieval",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.05799",
+      "abstract": "Modern recommender systems rely on generative retrieval techniques to predict the next item either as discrete codes or as a continuous vector. On the one hand, Semantic IDs (SIDs) give discrete models shared parameters and pretrained semantic structure, but discretizing items into hard codes discards some information from the original content embeddings. On the other hand, continuous models avoid quantization, yet typically use flat item lookup tables with no explicit parameter tying across items. We ask whether a continuous recommender can introduce shared structure without making it a discrete bottleneck. We propose CAP-Mix, a flow recommender that represents each item as a soft mixture of shared prototypes plus an item-specific vector. The assignments, prototypes, and item vectors are trained jointly, and the soft representation is retained at inference. Pretrained information is optional: SID responsibilities can serve as a prior over assignments, while a full content embedding can initialize the item-specific vector without changing the initial flat table. In matched comparisons on three datasets, CAP-Mix improves over a flat table on the two sparse Amazon datasets and yields a small gain on Steam when trained without pretrained information. Given only an offline SID, it outperforms a hard table built from the same tokenizer by 4.45-14.90% in HR@5. Given the full content embedding, it matches or improves a strong flat table while hard assignments regress on the sparse Amazon datasets. Overall, averaged across six benchmarks, CAP-Mix improves HR@5 and NDCG@5 by 6.9% and 13.6% relative to the best evaluated baseline for each dataset and metric, while delivering 1.4-161x the inference throughput of the discrete baselines in our experiments.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7251523438",
+      "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.17804",
+      "abstract": "Enterprise LLM deployment is evolving from single-model chatbots to multi-component agent fleets, but the literature that could guide this transition is split into two camps that rarely talk to each other. Architecture papers propose idealized target-state blueprints; industry surveys report aggregate adoption percentages. Neither connects a specific architectural pattern to the organizational conditions required to operate it safely in production. We synthesize evidence from recent empirical studies of production agent systems and industry research (Gartner, Menlo Ventures, McKinsey, Deloitte) into a six-pattern conceptual taxonomy of enterprise LLM deployments, ordered by the governance surface each pattern introduces: prompt-and-respond chatbots, RAG-augmented assistants, workflow automation agents, multi-agent orchestration systems, embedded copilots, and autonomous decision agents. For each pattern we characterize the architecture, the failures reported in the cited literature, and the governance implications of each added boundary. Read through the lens of environment interactivity (this is not an environment-design study), the enterprise IT and governance context functions as an interactive environment whose feedback and verification infrastructure becomes the binding constraint as agent autonomy scales. We argue that governance overhead compounds non-linearly as systems add components, and that organizations adopting multi-agent orchestration without first operating simpler patterns court predictable breakdowns rooted in missing observability and audit infrastructure. We illustrate the taxonomy with a hypothetical deployment scenario and propose a Deployment Pattern Maturity Model (DPMM), a qualitative diagnostic heuristic, not a validated predictive model, that maps organizational readiness indicators to recommended deployment patterns.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Information Technology Governance and Strategy",
+        "Software System Performance and Reliability"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7250361996",
+      "title": "An emotion-aware LLM-enhanced conversational recommendation mechanism for personalized reading",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.ipm.2026.105380",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "AI in Service Interactions"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7224083810",
+      "title": "Latent Residual Reasoning for Ranking in Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3841103",
+      "abstract": "Generative recommendation (GR) models for ranking typically adopt a fast-thinking direct prediction paradigm with strong practical efficiency. However, ranking requires fine-grained scoring across multiple candidate items, while existing GR models still mainly rely on one-shot prediction. This raises the question whether additional inference-time computation can further improve ranking quality. Recently, inspired by Chain-of-Thought (CoT) reasoning in large language models (LLMs), some work has begun to introduce reasoning into recommendation systems. Some of these methods rely on LLM reasoning frameworks to perform explicit reasoning in textual space, but such designs are not suitable for more widely deployed non-textual recommendation models. A more relevant direction is to introduce latent reasoning into ID-based recommendation models. Although recent work has extended latent reasoning to industrial ranking, how successive reasoning steps should improve fine-grained candidate scores remains less explored. To address this problem, we propose Refiner, a latent residual reasoning framework with parameter-efficient fine-tuning for generative ranking. Our approach introduces three key components: (1) a residual reasoning mechanism that progressively refines ranking scores through cumulative additive corrections, (2) history queries that provide condensed user behavior representations to enhance candidate-specific reasoning, and (3) a parameter-efficient fine-tuning strategy that leverages LoRA modules to adapt pre-trained models for latent reasoning. Extensive experiments on two public benchmarks, an offline industrial dataset, and an online A/B test demonstrate that Refiner consistently improves over direct prediction, validating its effectiveness and practical utility.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.301
+    },
+    {
+      "paper_id": "W7225104231",
+      "title": "MUSER: Memory-Augmented Multimodal Sequential Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3841142",
+      "abstract": "Multimodal Large Language Models offer unprecedented capabilities for sequential recommendation, yet their deployment is fundamentally bottlenecked by the conflict between finite context windows and unbounded interaction histories. Existing methods typically compress multimodal behaviors into textual summaries, inevitably precipitating semantic degradation and interest homogenization. To resolve this, we propose MUSER, a Memory-augmented framework for mUltimodal SEquential Recommendation, built upon a collaborative dual-agent architecture. Specifically, a User Agent maintains a parametric memory via structured input, forget, and rerank operations, guided by a dynamic personality parameter and an Isomorphic Consistency Planning mechanism to ensure long-term preference stability. Concurrently, a Recommendation Agent leverages this stateful memory under a decision-reason bi-objective scheme to jointly optimize recommendation accuracy and high-fidelity textual explanations. Extensive experiments on three real-world benchmarks demonstrate that MUSER significantly outperforms state-of-the-art (SoTA) baselines.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7241973123",
+      "title": "Multi-interest Recommendation with Adaptive LLM Reasoning",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/978-3-032-45766-0_29",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7250260958",
+      "title": "The Application of Large Language Models in Personalized Education",
+      "year": 2026,
+      "url": "https://doi.org/10.63313/ijed.9123",
+      "abstract": "Since the release of ChatGPT in November 2022, generative artificial intelligence—represented by large language models (LLMs)—has rapidly penetrated the education sector, with “personalized education” emerging as its most visionary application. Drawing on authoritative Chinese and English literature, systematic reviews, randomized controlled trials, and policy reports from recent years, this paper systematically reviews the current state of research, major technical approaches, and representative achievements in this field. Research indicates that, at the application level, LLMs have given rise to six types of scenarios: intelligent tutoring systems, automated assessment and feedback, learning content generation, task support, learning support, and chatbots. Among these, intelligent tutoring systems (ITS) represent the area with the highest concentration of empirical research (Shi et al., 2026); At the technical level, major approaches have emerged, including prompt engineering, fine-tuning and domain adaptation, retrieval-augmented generation (RAG), knowledge tracking (KT) and learner modeling, as well as agent and multi-agent collaboration; In terms of effectiveness, randomized controlled trials—such as the UK’s LearnLM trial, the World Bank trial in Nigeria, and Harvard’s “Doubling Learning” study—have shown that LLM-based tutoring can yield learning gains; however, effect sizes exhibit significant heterogeneity: meta-analyses estimate an average effect of approximately 0.125 standard deviations, which is far lower than values reported in individual studies. Effectiveness is highly dependent on instructional design; unrestrained use may actually produce negative outcomes. At the same time, core challenges include hallucinations and reliability, overreliance, equity and privacy, the role of teachers, and the “absence of a learner model.” Based on the above analysis, the study proposes three directions worthy of further research: explainable and intervenable instructional alignment; learner modeling and longitudinal impact assessment oriented toward long-term development; and multi-agent educational ecosystems and governance based on human-machine collaboration.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Intelligent Tutoring Systems and Adaptive Learning",
+        "Artificial Intelligence in Education",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.05422v2",
+      "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.05422v2",
+      "abstract": "Personalized large language model (LLM) agents must decide which user preferences to retain and when those preferences apply. GAPMem is a boundary-first, graph-constrained framework for preference memory formation and retrieval. It distinguishes explicit preferences extracted from dialogue from implicit preferences consolidated from existing memories, links preferences to source evidence and observed context, and encodes applicability, exclusions, conflicts, and updates through typed graph relations. Boundary constraints filter preferences before activation and ranking. We report an exploratory retrieval study on three CUPID cases, comparing a full-history LLM with raw-memory, raw-plus-scenario, evidence-based preference, and scenario-aware preference retrieval. Scenario-aware preference retrieval achieved an F1 of 0.8235. Evidence-based retrieval achieved strict checklist coverage of 1.0000 across three cases and an F1 of 0.6667 on two scored cases. Adding scenario-aware retrieval to raw memory increased F1 from 0.3333 to 0.4667. These descriptive results are limited to a small case set with model-based judgments and incomplete reproducibility records. They do not independently validate graph constraints, boundary-first admission, or end-to-end personalization.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7160611021",
+      "title": "STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.06527",
+      "abstract": "Large Language Model (LLM) agents are increasingly expected to maintain coherent, long-term personalized memory, yet current benchmarks primarily measure static fact retrieval, overlooking the ability to revise stored beliefs when new evidence emerges. We identify a critical and underexplored failure mode, Implicit Conflict: a later observation invalidates an earlier memory without explicit negation, requiring contextual inference and commonsense reasoning to detect. To rigorously evaluate this capability, we introduce STALE, a benchmark of 400 expert-validated conflict scenarios (1,200 evaluation queries across three probing dimensions) spanning over 100 everyday topics with contexts up to 150K tokens. We propose a three-dimensional probing framework that tests State Resolution (detecting that a prior belief is outdated), Premise Resistance (rejecting queries that falsely presuppose a stale state), and Implicit Policy Adaptation (proactively applying updated states in downstream behavior). A systematic evaluation of frontier LLMs and specialized memory frameworks reveals a pervasive gap between retrieving updated evidence and acting on it, with even the best evaluated model achieving only 55.2% overall accuracy. Models often accept outdated assumptions embedded in a user's query, and they struggle to recognize when a change in one aspect of the user's state should invalidate related memories. To establish an initial baseline for state-aware memory, we further present CUPMem, a prototype that strengthens write-time revision through structured state consolidation and propagation-aware search, suggesting that explicit state adjudication is a promising direction for robust agentic memory.",
+      "citation_count": 92,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7111091985"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "AI-based Problem Solving and Planning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.968
+    },
+    {
+      "paper_id": "W7161017814",
+      "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.12493",
+      "abstract": "Long-term memory is crucial for agents in specialized web environments, where success depends on recalling interface affordances, state dynamics, workflows, and recurring failure modes. However, existing memory benchmarks for agents mostly focus on user histories, short traces, or downstream task success, leaving open how to directly evaluate whether memory systems effectively internalize environment-specific experience. To address this gap, we introduce LongMemEval-V2 (LME-V2), a benchmark for evaluating whether memory systems can help agents acquire the experience needed to become knowledgeable colleagues in customized environments. LME-V2 contains 451 manually curated questions covering five core memory abilities for web agents: static state recall, dynamic state tracking, workflow knowledge, environment gotchas, and premise awareness. Questions are paired with history trajectories containing up to 500 trajectories and 115M tokens. We use a context gathering formulation: memory systems consume history trajectories and return compact evidence for downstream question answering. We propose a suite of two memory methods: AgentRunbook-R, an efficient RAG-based memory with knowledge pools for raw state observations, events, and strategy notes, and AgentRunbook-C, which stores trajectories as files and invokes a coding agent to gather evidence in an augmented sandbox. Experiments show that AgentRunbook-C achieves the best performance with 72.5% average accuracy, outperforming the strongest RAG baseline (48.5%) and the off-the-shelf coding agent baseline (69.3%). Despite the strong performance gains, coding agent based methods have high latency costs. While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains. Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience.",
+      "citation_count": 56,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7111091985"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "score": 6.756
+    },
+    {
+      "paper_id": "W7196935077",
+      "title": "Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3817589",
+      "abstract": "Long-term conversational memory in practical LLM applications is inherently collaborative: information is produced by multiple participants, scattered across groups and channels, revised over time, and implicitly grounded in roles and social context. Yet there is currently no established benchmark that evaluates memory under interaction patterns resembling real-world deployment, as existing benchmarks largely focus on dyadic or single-topic dialogues. In this paper, we introduce EverMemBench, the first benchmark designed for long-horizon collaborative memory, built from multi-party, multi-group conversations spanning over one million tokens with dense cross-topic interleaving, temporally evolving decisions, and role-conditioned personas. EverMemBench evaluates memory systems using 2,400 QA pairs across three dimensions essential for real applications: fine-grained recall, memory awareness, and user profile understanding. Our evaluation reveals fundamental limitations of current systems: multi-hop reasoning collapses under multi-party attribution even with oracle evidence (26% accuracy), temporal reasoning fails without explicit version semantics beyond timestamps, and memory awareness is bottlenecked by retrieval, as similarity-based methods miss implicitly relevant information. EverMemBench thus represents a concrete step toward realistic evaluation of LLM memory and a cornerstone benchmark for developing next-generation LLMs that reason over time, roles, and collaborative interaction structure. Our benchmark and code are publicly available at https://github.com/EverMind-AI/EverMemBench.",
+      "citation_count": 49,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7111091985"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.699
+    },
+    {
+      "paper_id": "W7166819725",
+      "title": "RealMem: Benchmarking LLMs in Real-World Memory-Driven Interaction",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.703",
+      "abstract": "As Large Language Models (LLMs) evolve from static dialogue interfaces to autonomous general agents, effective memory is paramount to ensuring long-term consistency. However, existing benchmarks primarily focus on casual conversation or task-oriented dialogue, failing to capture “long-term project-oriented” interactions where agents must track evolving goals. To bridge this gap, we introduce RealMem, the first benchmark grounded in realistic project scenarios. RealMem comprises over 2,000 cross-session dialogues across eleven scenarios, utilizing natural user queries for evaluation. We propose a synthesis pipeline that integrates Project Foundation Construction, Multi-Agent Dialogue Generation, and Memory and Schedule Management to simulate the dynamic evolution of memory. Experiments reveal that current memory systems face significant challenges in managing the long-term project states and dynamic context dependencies inherent in real-world projects. Our code and datasets are available at https://anonymous.4open.science/r/realmem-A1E4.",
+      "citation_count": 39,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7111091985"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI-based Problem Solving and Planning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.602
+    },
+    {
+      "paper_id": "W7124725341",
+      "title": "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms",
+      "year": 2026,
+      "url": "https://doi.org/10.20944/preprints202601.0618.v2",
+      "abstract": "Large Language Model (LLM)-based agents have fundamentally reshaped artificial intelligence by integrating external tools and planning capabilities. While memory mechanisms have emerged as the architectural cornerstone of these systems, current research remains fragmented, oscillating between operating system engineering and cognitive science. This theoretical divide prevents a unified view of technological synthesis and a coherent evolutionary perspective. To bridge this gap, this survey proposes a novel evolutionary framework for LLM agent memory mechanisms, formalizing the development process into three stages: Storage (trajectory preservation), Reflection (trajectory refinement), and Experience (trajectory abstraction). We first formally define these three stages before analyzing the three core drivers of this evolution: the necessity for long-range consistency, the challenges in dynamic environments, and the ultimate goal of continual learning. Furthermore, we specifically explore two transformative mechanisms in the frontier Experience stage: proactive exploration and cross-trajectory abstraction. By synthesizing these disparate views, this work offers robust design principles and a clear roadmap for the development of next-generation LLM agents.",
+      "citation_count": 37,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7111091985"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications",
+        "Psychiatry, Mental Health, Neuroscience"
+      ],
+      "score": 6.58
+    },
+    {
+      "paper_id": "W7171732929",
+      "title": "What Motivates Whom? A Survey of Newcomers to OSS and Experienced OSS Practitioners",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.25126",
+      "abstract": "Open source software (OSS) development continues to expand, yet software practitioners often struggle to select suitable projects, leading to inefficient onboarding and disengagement. Understanding how contributors select OSS projects is important for supporting contributors onboarding, engagement, and long-term participation within OSS communities. This study investigates contributors' project-selection preferences in OSS projects and examines how these preferences correlate with contributors' motivations and demographic backgrounds. Through an online survey of 208 practitioners, we found that demographic factors, such as age, gender, and the OSS role they held, significantly correlate with their motivations. Additionally, preferences for project characteristics such as project age, development stage, and documentation quality vary based on specific motivations. Importantly, our findings are presented through a comparative lens, analyzing the responses of newcomers to OSS and experienced OSS practitioners separately to uncover their distinct preferences. Lastly, we explore software practitioners' perspectives on how existing recommendation systems could better support project selection and align with their motivations. By disentangling the unique needs of newcomers to OSS and OSS practitioners, our findings provide insights for researchers, OSS project owners, and software practitioners to improve contributor onboarding, engagement, and retention, while also informing future project recommendation systems and improving the OSS ecosystem.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4406548969",
+        "cites_seed:W4406242249"
+      ],
+      "topics": [
+        "Open Source Software Innovations",
+        "Software Engineering Techniques and Practices",
+        "Software Engineering Research"
+      ],
+      "score": 6.501
+    },
+    {
+      "paper_id": "W7160988989",
+      "title": "$δ$-mem: Efficient Online Memory for Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.12357",
+      "abstract": "Large language models increasingly need to accumulate and reuse historical information in long-term assistants and agent systems. Simply expanding the context window is costly and often fails to ensure effective context utilization. We propose $δ$-mem, a lightweight memory mechanism that augments a frozen full-attention backbone with a compact online state of associative memory. $δ$-mem compresses past information into a fixed-size state matrix updated by delta-rule learning, and uses its readout to generate low-rank corrections to the backbone's attention computation during generation. With only an $8\\times8$ online memory state, $δ$-mem improves the average score to $1.10\\times$ that of the frozen backbone and $1.15\\times$ that of the strongest non-$δ$-mem memory baseline. It achieves larger gains on memory-heavy benchmarks, reaching $1.31\\times$ on MemoryAgentBench and $1.20\\times$ on LoCoMo, while largely preserving general capabilities. These results show that effective memory can be realized through a compact online state directly coupled with attention computation, without full fine-tuning, backbone replacement, or explicit context extension.",
+      "citation_count": 30,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7111091985"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 6.491
+    },
+    {
+      "paper_id": "W7140323224",
+      "title": "PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task Environments",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.23231",
+      "abstract": "Empowering large language models with long-term memory is crucial for building agents that adapt to users' evolving needs. Existing evaluations of this capability typically interleave preference-related dialogues with irrelevant conversations, reducing the task to needle-in-a-haystack retrieval while ignoring relationships between events driving user preference evolution. Such settings overlook a fundamental characteristic of real-world personalization: preferences emerge gradually and accumulate across interactions within noisy contexts. To bridge this gap, we introduce PERMA, a benchmark designed to evaluate persona consistency over time beyond static preference recall. Additionally, we incorporate (1) text variability and (2) linguistic alignment to simulate erratic user inputs and individual idiolects in real-world data. PERMA consists of temporally ordered interaction events spanning multiple sessions and domains, with preference-related queries inserted over time. We design both multiple-choice and interactive tasks to probe the model's understanding of persona along the interaction timeline. Experiments demonstrate that by linking related interactions, advanced memory systems extract precise preferences and reduce token consumption, outperforming traditional semantic retrieval of raw dialogues. Nevertheless, they still struggle to maintain a coherent persona across temporal depth and cross-domain interference, highlighting the need for more robust personalized memory management in agents. Our code and data are open-sourced at https://github.com/PolarisLiu1/PERMA.",
+      "citation_count": 28,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7111091985"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.462
+    },
+    {
+      "paper_id": "W7154564095",
+      "title": "PersonaVLM: Long-Term Personalized Multimodal LLMs",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.13074",
+      "abstract": "Multimodal Large Language Models (MLLMs) serve as daily assistants for millions. However, their ability to generate responses aligned with individual preferences remains limited. Prior approaches enable only static, single-turn personalization through input augmentation or output alignment, and thus fail to capture users' evolving preferences and personality over time (see Fig.1). In this paper, we introduce PersonaVLM, an innovative personalized multimodal agent framework designed for long-term personalization. It transforms a general-purpose MLLM into a personalized assistant by integrating three key capabilities: (a) Remembering: It proactively extracts and summarizes chronological multimodal memories from interactions, consolidating them into a personalized database. (b) Reasoning: It conducts multi-turn reasoning by retrieving and integrating relevant memories from the database. (c) Response Alignment: It infers the user's evolving personality throughout long-term interactions to ensure outputs remain aligned with their unique characteristics. For evaluation, we establish Persona-MME, a comprehensive benchmark comprising over 2,000 curated interaction cases, designed to assess long-term MLLM personalization across seven key aspects and 14 fine-grained tasks. Extensive experiments validate our method's effectiveness, improving the baseline by 22.4% (Persona-MME) and 9.8% (PERSONAMEM) under a 128k context, while outperforming GPT-4o by 5.2% and 2.0%, respectively. Project page: https://PersonaVLM.github.io.",
+      "citation_count": 28,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7111091985"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Speech and dialogue systems",
+        "Recommender Systems and Techniques"
+      ],
+      "score": 6.462
+    },
+    {
+      "paper_id": "W7162891184",
+      "title": "APAO: Bridging the Training-Inference Gap in Generative Recommendation via Adaptive Prefix-Aware Optimization",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3818052",
+      "abstract": "Generative recommendation has recently emerged as a promising paradigm for sequential recommendation. It formulates the task as an autoregressive generation process, predicting tokens of the next item conditioned on user interaction histories. Existing generative recommendation models are typically trained with token-level likelihood objectives such as cross-entropy loss, while employing beam search during inference to generate ranked candidates. However, this leads to a fundamental training-inference inconsistency: standard training assumes ground-truth tokens are always available, while beam search prunes low-probability branches during inference, causing the correct item to be prematurely discarded when its prefixes receive low scores. To address this issue, we propose the Adaptive Prefix-Aware Optimization (APAO) framework, which introduces prefix-level optimization losses to better align the training objective with the inference setting. Furthermore, we design an adaptive worst-prefix optimization strategy that dynamically focuses on the most vulnerable prefixes during training, thereby enhancing the model's ability to retain correct candidates under beam search constraints. We provide theoretical analyses to demonstrate the effectiveness and efficiency of our framework. Extensive experiments show that APAO consistently alleviates the training-inference inconsistency and improves performance across generative recommendation backbones. The source code is publicly available at https://github.com/yuyq18/APAO.",
+      "citation_count": 21,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4403346118"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "score": 6.342
+    },
+    {
+      "paper_id": "W7125686510",
+      "title": "How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2601.16621",
+      "abstract": "Large language model (LLM)-powered assistants have recently integrated memory mechanisms that record user preferences, leading to more personalized and user-aligned responses. However, irrelevant personalized memories are often introduced into the context, interfering with the LLM's intent understanding. To comprehensively investigate the dual effects of personalization, we develop RPEval, a benchmark comprising a personalized intent reasoning dataset and a multi-granularity evaluation protocol. RPEval reveals the widespread phenomenon of irrational personalization in existing LLMs and, through error pattern analysis, illustrates its negative impact on user experience. Finally, we introduce RP-Reasoner, which treats memory utilization as a pragmatic reasoning process, enabling the selective integration of personalized information. Experimental results demonstrate that our method significantly outperforms carefully designed baselines on RPEval, and resolves 80% of the bad cases observed in a large-scale commercial personalized assistant, highlighting the potential of pragmatic reasoning to mitigate irrational personalization. Our benchmark is publicly available at https://github.com/XueyangFeng/RPEval.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7111091985"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Natural Language Processing Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7197002792",
+      "title": "Synthetic Interaction Data for Scalable Personalization in Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3770855.3817563",
+      "abstract": "Personalized prompting offers large opportunities for deploying large language models (LLMs) to diverse users, yet existing prompt optimization methods primarily focus on task-level optimization, while largely overlooking user-specific preferences and latent constraints of individual users. This gap is primarily due to (i)~the absence of high-quality, privacy-sensitive data that capture personalized user–LLM interactions at scale, and (ii)~the lack of robust reward signals for individual preferences. To overcome existing data limitations, we introduce a high-fidelity synthetic data generation framework called PersonaGym. Unlike prior work that treats personalization as static persona--preference pairs, PersonaGym models a dynamic preference process via an agentic LLM system to simulate realistic preference behaviors and semantic-aware noise in order to generate personalized multi-turn interaction trajectories. Using PersonaGym, we release PersonaAtlas, a large-scale, high-quality, and diverse synthetic dataset of high-fidelity multi-turn personalized interaction trajectories that closely mirror real-world preference expression and noise patterns. We further propose Personalized Prompt Optimization (PPOpt), a scalable and model-agnostic framework that optimizes user prompts based on interaction histories without modifying the deployed LLM. PPOpt adopts a reason-then-optimize paradigm that infers an explicit user profile and conditions prompt rewriting on the user profile to avoid rewarding hacking. Our training procedure for PPOpt integrates a cold-start supervised prior with outcome-driven multi-objective reinforcement learning. We present extensive experiments to demonstrate consistent improvements over state-of-the-art baselines in terms of task performance, personalization quality, and robustness to noisy as well as to sparse preference signals.",
+      "citation_count": 9,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7111091985"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Speech and dialogue systems",
+        "Topic Modeling"
+      ],
+      "score": 6.0
+    },
+    {
+      "paper_id": "W4392679398",
+      "title": "Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2403.05530",
+      "abstract": "In this report, we introduce the Gemini 1.5 family of models, representing the next generation of highly compute-efficient multimodal models capable of recalling and reasoning over fine-grained information from millions of tokens of context, including multiple long documents and hours of video and audio. The family includes two new models: (1) an updated Gemini 1.5 Pro, which exceeds the February version on the great majority of capabilities and benchmarks; (2) Gemini 1.5 Flash, a more lightweight variant designed for efficiency with minimal regression in quality. Gemini 1.5 models achieve near-perfect recall on long-context retrieval tasks across modalities, improve the state-of-the-art in long-document QA, long-video QA and long-context ASR, and match or surpass Gemini 1.0 Ultra's state-of-the-art performance across a broad set of benchmarks. Studying the limits of Gemini 1.5's long-context ability, we find continued improvement in next-token prediction and near-perfect retrieval (>99%) up to at least 10M tokens, a generational leap over existing models such as Claude 3.0 (200k) and GPT-4 Turbo (128k). Finally, we highlight real-world use cases, such as Gemini 1.5 collaborating with professionals on completing their tasks achieving 26 to 75% time savings across 10 different job categories, as well as surprising new capabilities of large language models at the frontier; when given a grammar manual for Kalamang, a language with fewer than 200 speakers worldwide, the model learns to translate English to Kalamang at a similar level to a person who learned from the same content.",
+      "citation_count": 5887,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7111091985"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.97
+    },
+    {
+      "paper_id": "W7214379198",
+      "title": "Not All Branches Are Equal: Adaptive Semantic ID Construction for Generative Recommendation",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3773078.3831756",
+      "abstract": "Generative recommendation models represent items as sequences of discrete tokens known as semantic IDs. Existing approaches derive these identifiers using residual or hierarchical vector quantization, assuming that tokens carry independent semantic meaning across quantization levels. Revisiting this assumption, we argue that semantic IDs should behave as hierarchical paths where each token’s meaning is conditioned on its prefix. This highlights a mismatch between conventional fixed-codebook quantization and the hierarchical structure implicitly learned by generative recommenders. Motivated by this insight, we propose Adaptive Silhouette Tree (AST), a top-down divisive clustering method that constructs semantic IDs as paths within a tree structure. Unlike prior methods with fixed branching factors, AST dynamically determines the number of branches at each node by maximizing the silhouette coefficient, enabling finer partitions in dense regions and compact groupings in homogeneous ones. We further introduce constrained variants that enforce minimum probability mass during splitting to improve supervision for long-tail items. Extensive experiments on five Amazon Review datasets of varying sizes and domains show that AST significantly outperforms strong baselines. These results demonstrate that aligning semantic ID construction with the inherent hierarchical structure of generative recommenders leads to more effective recommendations.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414744275"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7214027402",
+      "title": "Guiding the coarse levels of semantic IDs makes the fine levels learnable",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.22227",
+      "abstract": "Generative retrieval represents each item by a short Semantic ID and casts recommendation as autoregressive generation of that sequence. Because the tokenizer is trained independently to reconstruct an item embedding, its codes are aligned with neither the downstream LLM nor the end task. Nearly every SID system therefore spends extra effort to bridge this gap--alignment corpora, reasoning/RL, or per-token encoders to make codes legible, or learned tokenizer supervision to make them task-aware--yet the recovered meaning is content-derived and may not be the meaning the task needs. We introduce Guided SID, which instead makes the levels that matter most meaningful by construction: we force the coarse RQ-VAE levels to encode a predefined categorical attribute--chosen to be text-grounded (hence legible to the LLM) and task-relevant--by deterministic supervised index assignment (overriding nearest-neighbor selection with the attribute label) while keeping the codebooks learnable (they still receive reconstruction gradients). A trie-merge construction maps any high-cardinality or set-valued attribute onto the fixed code budget while keeping merged buckets semantically coherent. Guiding costs nothing intrinsically: collision and reconstruction match or beat the vanilla baseline despite pinning the coarse level. In a matched end-to-end A/B differing only in the SID encoding, the guided retriever improves recall@k at every list length we measure (1.36x at k=1, 1.39x at k=10), raises mean reciprocal rank from 0.0260 to 0.0355, and predicts the pre-defined attribute 4.2x more often.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7223974298"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W4407134979",
+      "title": "Reinforced Prompt Personalization for Recommendation with Large Language Models",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3716320",
+      "abstract": "Designing effective prompts can empower LLMs to understand user preferences and provide recommendations with intent comprehension and knowledge utilization capabilities. Nevertheless, recent studies predominantly concentrate on task-wise prompting, developing fixed prompt templates shared across all users in a given recommendation task (e.g., rating or ranking). Although convenient, task-wise prompting overlooks individual user differences, leading to inaccurate analysis of user interests. In this work, we introduce the concept of instance-wise prompting, aiming at personalizing discrete prompts for individual users. Toward this end, we propose Reinforced Prompt Personalization (RPP) to realize it automatically. To improve efficiency and quality, RPP personalizes prompts at the sentence level rather than searching in the vast vocabulary word-by-word. Specifically, RPP breaks down the prompt into four patterns, tailoring patterns based on multi-agent and combining them. Then the personalized prompts interact with LLMs (environment) iteratively, to boost LLMs’ recommending performance (reward). In addition to RPP, to improve the scalability of action space, our proposal of RPP+ dynamically refines the selected actions with LLMs throughout the iterative process. Extensive experiments on various datasets demonstrate the superiority of RPP/RPP+ over traditional recommender models, few-shot methods, and other prompt-based methods, underscoring the significance of instance-wise prompting in LLMs for recommendation. Our code is available at https://github.com/maowenyu-11/RPP.",
+      "citation_count": 55,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4412877063"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.448
+    },
+    {
+      "paper_id": "W4391871574",
+      "title": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2402.09353",
+      "abstract": "Among the widely used parameter-efficient fine-tuning (PEFT) methods, LoRA and its variants have gained considerable popularity because of avoiding additional inference costs. However, there still often exists an accuracy gap between these methods and full fine-tuning (FT). In this work, we first introduce a novel weight decomposition analysis to investigate the inherent differences between FT and LoRA. Aiming to resemble the learning capacity of FT from the findings, we propose Weight-Decomposed Low-Rank Adaptation (DoRA). DoRA decomposes the pre-trained weight into two components, magnitude and direction, for fine-tuning, specifically employing LoRA for directional updates to efficiently minimize the number of trainable parameters. By employing \\ours, we enhance both the learning capacity and training stability of LoRA while avoiding any additional inference overhead. \\ours~consistently outperforms LoRA on fine-tuning LLaMA, LLaVA, and VL-BART on various downstream tasks, such as commonsense reasoning, visual instruction tuning, and image/video-text understanding. Code is available at https://github.com/NVlabs/DoRA.",
+      "citation_count": 1765,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4414818050"
+      ],
+      "topics": [
+        "Domain Adaptation and Few-Shot Learning",
+        "Topic Modeling",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.447
+    },
+    {
+      "paper_id": "W4414736234",
+      "title": "PrefillOnly: An Inference Engine for Prefill-only Workloads in Large Language Model Applications",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3731569.3764834",
+      "abstract": "Besides typical generative applications, like ChatGPT, GitHub Copilot, and Cursor, we observe an emerging trend that LLMs are increasingly used in traditional discriminative tasks, such as recommendation, credit verification, and data labeling. The key characteristic of these emerging use cases is that the LLM generates only a single output token, rather than an arbitrarily long sequence of tokens. We refer to this as a prefill-only workload. However, since existing LLM engines assume arbitrary output lengths, they fail to leverage the unique properties of prefill-only workloads. In this paper, we present PrefillOnly, the first LLM inference engine that improves the inference throughput and latency by fully embracing the properties of prefill-only workloads. First, since it generates only one token, PrefillOnly only needs to store the KV cache of only the last computed layer, rather than of all layers. This drastically reduces the GPU memory footprint of LLM inference and allows handling long inputs without using solutions that reduce throughput, such as cross-GPU KV cache parallelization. Second, because the output length is fixed, rather than arbitrary, PrefillOnly can precisely determine the job completion time (JCT) of each prefill-only request before it starts. This enables efficient JCT-aware scheduling policies such as shortest prefill first. PrefillOnly can process up to 4× larger queries per second without inflating the average and P99 latency.",
+      "citation_count": 54,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414687820"
+      ],
+      "topics": [
+        "Parallel Computing and Optimization Techniques",
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "score": 5.44
+    },
+    {
+      "paper_id": "W4404313135",
+      "title": "Towards Next-Generation LLM-based Recommender Systems: A Survey and Beyond",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2410.19744",
+      "abstract": "Large language models (LLMs) have not only revolutionized the field of natural language processing (NLP) but also have the potential to bring a paradigm shift in many other fields due to their remarkable abilities of language understanding, as well as impressive generalization capabilities and reasoning skills. As a result, recent studies have actively attempted to harness the power of LLMs to improve recommender systems, and it is imperative to thoroughly review the recent advances and challenges of LLM-based recommender systems. Unlike existing work, this survey does not merely analyze the classifications of LLM-based recommendation systems according to the technical framework of LLMs. Instead, it investigates how LLMs can better serve recommendation tasks from the perspective of the recommender system community, thus enhancing the integration of large language models into the research of recommender system and its practical application. In addition, the long-standing gap between academic research and industrial applications related to recommender systems has not been well discussed, especially in the era of large language models. In this review, we introduce a novel taxonomy that originates from the intrinsic essence of recommendation, delving into the application of large language model-based recommendation systems and their industrial implementation. Specifically, we propose a three-tier structure that more accurately reflects the developmental progression of recommendation systems from research to practical implementation, including representing and understanding, scheming and utilizing, and industrial deployment. Furthermore, we discuss critical challenges and opportunities in this emerging field. A more up-to-date version of the papers is maintained at: https://github.com/jindongli-Ai/Next-Generation-LLM-based-Recommender-Systems-Survey.",
+      "citation_count": 105,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4411030024",
+        "related:W7126716730"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.425
+    },
+    {
+      "paper_id": "W4414035062",
+      "title": "Semantic IDs for Joint Generative Search and Recommendation",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3705328.3759300",
+      "abstract": "Generative models powered by Large Language Models (LLMs) are emerging as a unified solution for powering both recommendation and search tasks. A key design choice in these models is how to represent items, traditionally through unique identifiers (IDs) and more recently with Semantic IDs composed of discrete codes, obtained from embeddings. While task-specific embedding models can improve performance for individual tasks, they may not generalize well in a joint setting. In this paper, we explore how to construct Semantic IDs that perform well both in search and recommendation when using a unified model. We compare a range of strategies to construct Semantic IDs, looking into task-specific and cross-tasks approaches, and also whether each task should have its own semantic ID tokens in a joint search and recommendation generative model. Our results show that using a bi-encoder model fine-tuned on both search and recommendation tasks to obtain item embeddings, followed by the construction of a unified Semantic ID space provides an effective trade-off, enabling strong performance in both tasks. We hope these findings spark follow-up work on generalisable, semantically grounded ID schemes and inform the next wave of unified generative recommender architectures.",
+      "citation_count": 51,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4407764961"
+      ],
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.416
+    }
+  ]
+}

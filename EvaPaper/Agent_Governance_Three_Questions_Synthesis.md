@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 15, 2026** — Scout Update: 29 papers](#december-15-2026-scout-update)
 - [**December 14, 2026** — Scout Update: 29 papers](#december-14-2026-scout-update)
 - [**December 13, 2026** — Scout Update: 29 papers](#december-13-2026-scout-update)
 - [**December 12, 2026** — Scout Update: 27 papers](#december-12-2026-scout-update)
@@ -99,6 +100,56 @@
 
 
 ---
+
+
+---
+
+## December 15, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (4 papers)
+
+- **Trajectory-Level Security Debt in LLM Coding Agents** (2026) — [DOI](https://doi.org/10.1609/aaaiss.v10i1.43533)
+- **Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.07412)
+- **SOK: BRIDGING RESEARCH AND PRACTICE IN LLM AGENT SECURITY** (2025) — [DOI](https://doi.org/10.1184/r1/30610928)
+- **A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.21148)
+
+### Layer 1 (Runtime-Level) (5 papers)
+
+- **TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.04571)
+- **AI Security and Trust: Securing Generative and Agentic AI Systems** (2026) — [DOI](https://doi.org/10.5281/zenodo.24455480)
+- **MI9: An Integrated Runtime Governance Framework for Agentic AI** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.03858)
+- **Agentic Configuration Management (ACM): A Reference Configuration Model for Governed Agentic Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.11166)
+- **The Capability Paradox: How Smarter Auditors Make Multi-Agent Systems Less Secure** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.17480)
+
+### Layer 2 (Behavioral-Level) (18 papers)
+
+- **MetaPI: Constructing Prompt Injection Benchmarks from LLM Agent Benchmark** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.10026)
+- **EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.01881)
+- **Agentic Coding Reliability Benchmark (ACRB): Multi-Trial Consistency, Flakiness Avoidance, and Regression-Penalized Evaluation** (2026) — [DOI](https://doi.org/10.5281/zenodo.25164242)
+- **FinForesight: A Diagnostic Backtesting Benchmark for Deep Research Systems in Financial Forecasting** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.01621)
+- **When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.14581)
+- **Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents** (2026) — [arXiv:2612.20734](https://arxiv.org/abs/2612.20734)
+- **The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.26294)
+- **Demystifying LLM-Based Software Engineering Agents: A Review of Capabilities, Benchmarks, and Failure Modes** (2026) — [DOI](https://doi.org/10.65204/djes.v3i3.828)
+- **SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.20285)
+- **AgentRxiv: Towards Collaborative Autonomous Research** (2025) — [DOI](https://doi.org/10.3929/ethz-c-000794599)
+- **SWE-GPT: A Process-Centric Language Model for Automated Software Improvement** (2025) — [DOI](https://doi.org/10.1145/3728981)
+- **Agentic and generative AI for intelligent autonomous vulnerability assessment and penetration testing: A systematic analysis** (2026) — [DOI](https://doi.org/10.1016/j.cosrev.2026.101083)
+- **DeceptionBench: A Comprehensive Benchmark for AI Deception Behaviors in Real-world Scenarios** (2025) — [DOI](https://doi.org/10.52202/085713-1979)
+- **MLE-Dojo: Interactive Environments for Empowering LLM Agents in Machine Learning Engineering** (2025) — [DOI](https://doi.org/10.52202/085713-0139)
+- **Empirical benchmarking of large language models for data science coding: a multidimensional evaluation** (2026) — [DOI](https://doi.org/10.1007/s10664-026-10927-y)
+- **The Evaluation Challenge of Agency: Reliability, Contamination, and Evolution in LLM Agents** (2026) — [DOI](https://doi.org/10.36227/techrxiv.177222530.04005985/v1)
+- **Can Agents Deceive? Evaluating Reasoning and Deception in ParliamentBench using a Social Deduction Game** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.28146)
+- **Mosaic: A Multi-Level Framework for Observing and Evaluating Performance of Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.1145/3772363.3798830)
+
+### Layer unassigned (2 papers)
+
+- **Governing Agentic AI: An Onto-Relational-Sophic (ORS) Framework for Deployment-Sensitive Governance** (2026) — [DOI](https://doi.org/10.1007/s43681-026-01546-w)
+- **Commercial LLM Agents Are Already Vulnerable to Simple Yet Dangerous Attacks** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.08586)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 14, 2026 Scout Update
 
