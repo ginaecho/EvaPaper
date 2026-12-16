@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 16, 2026** — 26 newly surfaced papers](#december-16-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 15, 2026** — 23 newly surfaced papers](#december-15-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 14, 2026** — 27 newly surfaced papers](#december-14-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 13, 2026** — 30 newly surfaced papers](#december-13-2026-scout-addendum-30-newly-surfaced-papers)
@@ -21,6 +22,86 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 16, 2026 scout addendum: 26 newly surfaced papers
+
+1. **QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model** (2026) ([arXiv:2612.20962](https://arxiv.org/abs/2612.20962))
+   - 0 citations | Level unassigned
+
+2. **Task-Aware Context Compression for Long-Term AI Conversations: A Review and Conceptual Framework** (2026) — [DOI](https://doi.org/10.64388/ire1725684)
+   - 0 citations | Level unassigned
+
+3. **SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.15740)
+   - 0 citations | Level unassigned
+
+4. **LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.04831)
+   - 0 citations | Level unassigned
+
+5. **Pebbles by day, habit by night: pre-registered tests of an episodic memory and nightly self-distillation in a 30M-parameter language model, and what failed** (2026) — [DOI](https://doi.org/10.5281/zenodo.24843306)
+   - 0 citations | Level unassigned
+
+6. **A Hybrid Framework for Clinical Diagnosis Classification Using Long-Context Language Models and Optimized Feature Representations** (2026) — [DOI](https://doi.org/10.1922/comdem.v4i1.19290)
+   - 0 citations | Level unassigned
+
+7. **Far, Not Just Long: What Limits Long-Context Speculative Decoding** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.03576)
+   - 0 citations | Level unassigned
+
+8. **DuReader Chinese Dataset for Citation Evaluation in Long-Context Question Answering** (2026) — [DOI](https://doi.org/10.57760/sciencedb.j00133.000mo)
+   - 0 citations | Level unassigned
+
+9. **LulawiCode: Recall, Don't Summarize. Extending an LLM Agent's Context Window and Memory Using Need-Guided MapReduce, Without Changing the Model** (2026) — [DOI](https://doi.org/10.5281/zenodo.25215432)
+   - 0 citations | Level unassigned
+
+10. **Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising** (2026) ([arXiv:2612.19625](https://arxiv.org/abs/2612.19625))
+   - 0 citations | Level unassigned
+
+11. **Cartridges++: KV Cache Compression without Off-Context Derailment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.35621)
+   - 2 citations | Level unassigned
+
+12. **A Probabilistic Interpretation of KV Cache Eviction** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.28293)
+   - 2 citations | Level unassigned
+
+13. **Adaptive Filtering of the KV Cache: Diagnosing and Correcting Structural-Role Bias in LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.13205)
+   - 2 citations | Level unassigned
+
+14. **KV Cache Offloading for Context-Intensive Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.08426)
+   - 2 citations | Level unassigned
+
+15. **EvoMemState: Evolving Memory State for Personal Agents** (2026) — [DOI](https://doi.org/10.20944/preprints202611.0407.v1)
+   - 2 citations | Level unassigned
+
+16. **All Futures at Once: Supporting Speculative Design for Placemaking with Multi-Agent Social Simulation** (2026) — [DOI](https://doi.org/10.1145/3772318.3791543)
+   - 2 citations | Level unassigned
+
+17. **A complementary learning system for continual episodic memory in large language models** (2026) — [DOI](https://doi.org/10.7554/elife.112891)
+   - 2 citations | Level unassigned
+
+18. **OctoLong: Mid-Training On Cross-Repository Code Contexts Enhances Long-Context Modeling** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.05141)
+   - 2 citations | Level unassigned
+
+19. **Q-ROAR: Outlier-Aware Rescaling for RoPE Position Interpolation in Quantized Long-Context LLMs (Student Abstract)** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i48.42269)
+   - 2 citations | Level unassigned
+
+20. **Automating clinical information retrieval from Finnish electronic health records using large language models** (2026) — [DOI](https://doi.org/10.1038/s41746-026-03282-1)
+   - 2 citations | Level unassigned
+
+21. **MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.2574)
+   - 2 citations | Level unassigned
+
+22. **SeDT: Sentence-Transformer Decision-Transformer Conditioning for Multi-Turn Conversation Reliability** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.26788)
+   - 2 citations | Level unassigned
+
+23. **A Comprehensive Overview and Analysis of Large Language Models: Trends and Challenges** (2025) — [DOI](https://doi.org/10.1109/access.2025.3573955)
+   - 57 citations | Level unassigned
+
+24. **Long-VITA: Scaling Large Multi-modal Models to 1 Million Tokens with Leading Short-Context Accuracy** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.05177)
+   - 57 citations | Level unassigned
+
+25. **Found in the Middle: How Language Models Use Long Contexts Better via Plug-and-Play Positional Encoding** (2024) — [DOI](https://doi.org/10.52202/079017-1943)
+   - 112 citations | Level unassigned
+
+26. **AttentionRAG: Attention-Guided Context Pruning in Retrieval-Augmented Generation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2503.10720)
+   - 55 citations | Level unassigned
 
 ### December 15, 2026 scout addendum: 23 newly surfaced papers
 

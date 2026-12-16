@@ -17,6 +17,38 @@
 
 
 
+
+## 2026-12-16 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (26 papers)
+
+### New Papers (Found: 20261216)
+1. **QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model** (arXiv:2612.20962) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.20962v1 — **Level unassigned**
+2. **Task-Aware Context Compression for Long-Term AI Conversations: A Review and Conceptual Framework** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.64388/ire1725684 — **Level unassigned**
+3. **SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.15740 — **Level unassigned**
+4. **LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.04831 — **Level unassigned**
+5. **Pebbles by day, habit by night: pre-registered tests of an episodic memory and nightly self-distillation in a 30M-parameter language model, and what failed** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24843306 — **Level unassigned**
+6. **A Hybrid Framework for Clinical Diagnosis Classification Using Long-Context Language Models and Optimized Feature Representations** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1922/comdem.v4i1.19290 — **Level unassigned**
+7. **Far, Not Just Long: What Limits Long-Context Speculative Decoding** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.03576 — **Level unassigned**
+8. **DuReader Chinese Dataset for Citation Evaluation in Long-Context Question Answering** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.57760/sciencedb.j00133.000mo — **Level unassigned**
+9. **LulawiCode: Recall, Don't Summarize. Extending an LLM Agent's Context Window and Memory Using Need-Guided MapReduce, Without Changing the Model** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25215432 — **Level unassigned**
+10. **Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising** (arXiv:2612.19625) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.19625v1 — **Level unassigned**
+11. **Cartridges++: KV Cache Compression without Off-Context Derailment** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.35621 — **Level unassigned**
+12. **A Probabilistic Interpretation of KV Cache Eviction** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2608.28293 — **Level unassigned**
+13. **Adaptive Filtering of the KV Cache: Diagnosing and Correcting Structural-Role Bias in LLM Inference** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2607.13205 — **Level unassigned**
+14. **KV Cache Offloading for Context-Intensive Tasks** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2604.08426 — **Level unassigned**
+15. **EvoMemState: Evolving Memory State for Personal Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.20944/preprints202611.0407.v1 — **Level unassigned**
+16. **All Futures at Once: Supporting Speculative Design for Placemaking with Multi-Agent Social Simulation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1145/3772318.3791543 — **Level unassigned**
+17. **A complementary learning system for continual episodic memory in large language models** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.7554/elife.112891 — **Level unassigned**
+18. **OctoLong: Mid-Training On Cross-Repository Code Contexts Enhances Long-Context Modeling** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2608.05141 — **Level unassigned**
+19. **Q-ROAR: Outlier-Aware Rescaling for RoPE Position Interpolation in Quantized Long-Context LLMs (Student Abstract)** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1609/aaai.v40i48.42269 — **Level unassigned**
+20. **Automating clinical information retrieval from Finnish electronic health records using large language models** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1038/s41746-026-03282-1 — **Level unassigned**
+21. **MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.18653/2026.emnlp-main.2574 — **Level unassigned**
+22. **SeDT: Sentence-Transformer Decision-Transformer Conditioning for Multi-Turn Conversation Reliability** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2605.26788 — **Level unassigned**
+23. **A Comprehensive Overview and Analysis of Large Language Models: Trends and Challenges** — 2025. Score=5.46, Citations=57. URL: https://doi.org/10.1109/access.2025.3573955 — **Level unassigned**
+24. **Long-VITA: Scaling Large Multi-modal Models to 1 Million Tokens with Leading Short-Context Accuracy** — 2025. Score=5.46, Citations=57. URL: https://doi.org/10.48550/arxiv.2502.05177 — **Level unassigned**
+25. **Found in the Middle: How Language Models Use Long Contexts Better via Plug-and-Play Positional Encoding** — 2024. Score=5.45, Citations=112. URL: https://doi.org/10.52202/079017-1943 — **Level unassigned**
+26. **AttentionRAG: Attention-Guided Context Pruning in Retrieval-Augmented Generation** — 2025. Score=5.45, Citations=55. URL: https://doi.org/10.48550/arxiv.2503.10720 — **Level unassigned**
+
 ## 2026-12-15 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (23 papers)
 

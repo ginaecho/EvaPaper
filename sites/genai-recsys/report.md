@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 16, 2026** — 26 newly surfaced papers](#december-16-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 15, 2026** — 23 newly surfaced papers](#december-15-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 14, 2026** — 26 newly surfaced papers](#december-14-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 13, 2026** — 30 newly surfaced papers](#december-13-2026-scout-addendum-30-newly-surfaced-papers)
@@ -22,6 +23,86 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 16, 2026 scout addendum: 26 newly surfaced papers
+
+1. **FAIDER: Fairness-Aware Item-Level Decoding for Large Language Model Recommenders** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.10285)
+   - 0 citations | Level unassigned
+
+2. **From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.41578)
+   - 0 citations | Level unassigned
+
+3. **From Matching to Generation: Learning Hierarchical Semantic Motion IDs for Generative Text-to-Motion Retrieval** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.36827)
+   - 0 citations | Level unassigned
+
+4. **C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.32780)
+   - 0 citations | Level unassigned
+
+5. **Grounding Large Language Models with External Knowledge: Graphs, Evidence and Tools** (2026) — [DOI](https://doi.org/10.26190/unsworks/32905)
+   - 0 citations | Level unassigned
+
+6. **Q-CamTuning: A Multimodal Large Language Model for Fine-Grained Quality Reasoning in Livestreaming Camera Tuning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.03007)
+   - 0 citations | Level unassigned
+
+7. **SGLP: Semantic-Guided Graph Structure Learning with LLM Structural Priors for Cross-Domain Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1145/3799682.3840931)
+   - 0 citations | Level unassigned
+
+8. **ClusterRec: Cluster-Aware Recommendation with Large Language Models for Efficient and Scalable Inference** (2026) — [DOI](https://doi.org/10.1145/3799682.3840613)
+   - 0 citations | Level unassigned
+
+9. **QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance** (2026) ([arXiv:2612.22469](https://arxiv.org/abs/2612.22469))
+   - 0 citations | Level unassigned
+
+10. **HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents** (2026) ([arXiv:2611.25855](https://arxiv.org/abs/2611.25855))
+   - 0 citations | Level unassigned
+
+11. **Personalized Generation In Large Model Era: A Survey** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1201)
+   - 50 citations | Level unassigned
+
+12. **R$^2$ec: Towards Large Recommender Models with Reasoning** (2025) — [DOI](https://doi.org/10.52202/085713-2088)
+   - 48 citations | Level unassigned
+
+13. **Comprehending Knowledge Graphs with Large Language Models for Recommender Systems** (2025) — [DOI](https://doi.org/10.1145/3726302.3729932)
+   - 46 citations | Level unassigned
+
+14. **Research on Model Parallelism and Data Parallelism Optimization Methods in Large Language Model—Based Recommendation Systems** (2025) — [DOI](https://doi.org/10.1109/icaita67588.2025.11137951)
+   - 43 citations | Level unassigned
+
+15. **When Large Vision Language Models Meet Multimodal Sequential Recommendation: An Empirical Study** (2025) — [DOI](https://doi.org/10.1145/3696410.3714764)
+   - 42 citations | Level unassigned
+
+16. **Collaboration of Large Language Models and Small Recommendation Models for Device-Cloud Recommendation** (2025) — [DOI](https://doi.org/10.1145/3690624.3709335)
+   - 41 citations | Level unassigned
+
+17. **PRIME: Large Language Model Personalization with Cognitive Dual-Memory and Personalized Thought Process** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1711)
+   - 39 citations | Level unassigned
+
+18. **A survey of multimodal recommender systems: methods, challenges, and future directions** (2026) — [DOI](https://doi.org/10.1007/s13735-026-00406-x)
+   - 1 citations | Level unassigned
+
+19. **VaLiDRec: Variable-Length LLM-Aligned Semantic IDs for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.25209)
+   - 1 citations | Level unassigned
+
+20. **Position-Aware Drafting for Inference Acceleration in LLM-Based Generative List-Wise Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.27747)
+   - 1 citations | Level unassigned
+
+21. **Think, But Don't Tell: Implicit Reasoning for LLM-based Sequential Recommendation via Multi-Teacher Distillation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809758)
+   - 1 citations | Level unassigned
+
+22. **WhisperRec: Latent Reasoning for Efficient Foundation Recommendation Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.26621)
+   - 1 citations | Level unassigned
+
+23. **From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.29983)
+   - 1 citations | Level unassigned
+
+24. **Restoring Collaborative Signals in Semantic-ID Generative Recommendation via Personalized Natural Language** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.27682)
+   - 1 citations | Level unassigned
+
+25. **Robust Post-Training for Generative Recommenders: Why Exponential Reward-Weighted SFT Outperforms RLHF** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.10279)
+   - 1 citations | Level unassigned
+
+26. **Deep Interest Mining for Intent-Enriched Semantic IDs in Multimodal Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.20861)
+   - 1 citations | Level unassigned
 
 ### December 15, 2026 scout addendum: 23 newly surfaced papers
 

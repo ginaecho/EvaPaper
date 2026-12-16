@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 16, 2026** — Scout Update: 29 papers](#december-16-2026-scout-update)
 - [**December 15, 2026** — Scout Update: 29 papers](#december-15-2026-scout-update)
 - [**December 14, 2026** — Scout Update: 29 papers](#december-14-2026-scout-update)
 - [**December 13, 2026** — Scout Update: 29 papers](#december-13-2026-scout-update)
@@ -103,6 +104,56 @@
 
 
 ---
+
+
+---
+
+## December 16, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (5 papers)
+
+- **To Think or to Act? A Single Activation Direction Controls Adaptive Tool Use in LLM Agents** (2026) — [DOI](https://doi.org/10.20944/preprints202612.0077.v1)
+- **Replication package for "When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench"** (2026) — [DOI](https://doi.org/10.5281/zenodo.23683805)
+- **RefactorAssist: Agentic Refinement for Reliable Code Refactoring** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.00924)
+- **Agentic AI Security & Autonomous Red-Teaming** (2026) — [Link](https://asrjetsjournal.org/American_Scientific_Journal/article/view/12196)
+- **K-Level Reasoning: Establishing Higher Order Beliefs in Large Language Models for Strategic Reasoning** (2025) — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.370)
+
+### Layer 1 (Runtime-Level) (7 papers)
+
+- **Decision-Calibrated Human–AI Collaboration: A Governance Framework for Generative and Agentic AI in Management** (2026) — [DOI](https://doi.org/10.22105/masi.v3i4.110)
+- **Large Language Model-based Multi-agent Systems for Data Science: A Systematic Review of Architectures, Evaluation Practices and Reliability (retrospective registration)** (2026) — [DOI](https://doi.org/10.17605/osf.io/q9jm5)
+- **CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent** (2026) — [arXiv:2612.20859](https://arxiv.org/abs/2612.20859)
+- **AgentRoom: Concurrent Multi-Agent Coding in a CRDT-Backed Shared Workspace** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.23740)
+- **HARP: Measuring Harm Amplification in Multi-Agent LLM Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27489)
+- **AgentXploit: Autonomous Repository-to-Runtime Red-Teaming for AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.31318)
+- **MANTRA: Enhancing Automated Method-Level Refactoring with Contextual RAG and Multi-Agent LLM Collaboration** (2025) — [DOI](https://doi.org/10.48550/arxiv.2503.14340)
+
+### Layer 2 (Behavioral-Level) (14 papers)
+
+- **Visual Cipher Bench: Benchmarking LLM Agents on Long-Horizon Visual Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.16861)
+- **SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions** (2026) — [arXiv:2612.17741](https://arxiv.org/abs/2612.17741)
+- **SWE-OPD: On-Policy Distillation for Agentic Coding** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.21020)
+- **DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation** (2026) — [arXiv:2612.17071](https://arxiv.org/abs/2612.17071)
+- **DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle** (2026) — [DOI](https://doi.org/10.48550/arxiv.2512.04324)
+- **CWE-bench: Refocusing Agentic Security from Exploitation to Defense** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.17020)
+- **Evaluating Deep Research Agents on Expert Consulting Work: A Benchmark with Verifiers, Rubrics, and Cognitive Traps** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.17554)
+- **Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents** (2026) — [DOI](https://doi.org/10.1145/3858063.3858879)
+- **Evaluating the Search Agent in a Parallel World** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.04751)
+- **GeoAnalystBench: A GeoAI Benchmark for Assessing Large Language Models for Spatial Analysis Workflow and Code Generation** (2025) — [DOI](https://doi.org/10.1111/tgis.70135)
+- **AgentSense: Benchmarking Social Intelligence of Language Agents through Interactive Scenarios** (2025) — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.257)
+- **Code Llama: Open Foundation Models for Code** (2023) — [DOI](https://doi.org/10.48550/arxiv.2308.12950)
+- **Teaching Large Language Models to Self-Debug** (2024) — [DOI](https://doi.org/10.48550/arxiv.2304.05128)
+- **MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?** (2025) — [DOI](https://doi.org/10.52202/085713-3036)
+
+### Layer unassigned (3 papers)
+
+- **THE SECURITY RISKS OF AGENTIC AI: AUTONOMOUS DECISION-MAKING, SYSTEM VULNERABILITIES, AND CYBER GOVERNANCE** (2026) — [DOI](https://doi.org/10.5281/zenodo.25092482)
+- **Self-Evolving Search Index** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.19656)
+- **Security of LLM-based agents regarding attacks, defenses, and applications: A comprehensive survey** (2025) — [DOI](https://doi.org/10.1016/j.inffus.2025.103941)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 15, 2026 Scout Update
 

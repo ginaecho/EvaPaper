@@ -25,6 +25,41 @@
 
 
 
+
+## 2026-12-16 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261216)
+1. **Visual Cipher Bench: Benchmarking LLM Agents on Long-Horizon Visual Reasoning** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.16861 — **Layer 2 (Behavioral-Level)**
+2. **SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions** (arXiv:2612.17741) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17741v1 — **Layer 2 (Behavioral-Level)**
+3. **Decision-Calibrated Human–AI Collaboration: A Governance Framework for Generative and Agentic AI in Management** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.22105/masi.v3i4.110 — **Layer 1 (Runtime-Level)**
+4. **Large Language Model-based Multi-agent Systems for Data Science: A Systematic Review of Architectures, Evaluation Practices and Reliability (retrospective registration)** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.17605/osf.io/q9jm5 — **Layer 1 (Runtime-Level)**
+5. **To Think or to Act? A Single Activation Direction Controls Adaptive Tool Use in LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.20944/preprints202612.0077.v1 — **Layer 0 (Spec-Level)**
+6. **CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent** (arXiv:2612.20859) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.20859v1 — **Layer 1 (Runtime-Level)**
+7. **Replication package for "When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench"** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.23683805 — **Layer 0 (Spec-Level)**
+8. **SWE-OPD: On-Policy Distillation for Agentic Coding** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.21020 — **Layer 2 (Behavioral-Level)**
+9. **THE SECURITY RISKS OF AGENTIC AI: AUTONOMOUS DECISION-MAKING, SYSTEM VULNERABILITIES, AND CYBER GOVERNANCE** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25092482 — **Layer unassigned**
+10. **DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation** (arXiv:2612.17071) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17071v2 — **Layer 2 (Behavioral-Level)**
+11. **DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle** — 2026. Score=6.59, Citations=38. URL: https://doi.org/10.48550/arxiv.2512.04324 — **Layer 2 (Behavioral-Level)**
+12. **AgentRoom: Concurrent Multi-Agent Coding in a CRDT-Backed Shared Workspace** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2608.23740 — **Layer 1 (Runtime-Level)**
+13. **CWE-bench: Refocusing Agentic Security from Exploitation to Defense** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2610.17020 — **Layer 2 (Behavioral-Level)**
+14. **HARP: Measuring Harm Amplification in Multi-Agent LLM Systems** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2605.27489 — **Layer 1 (Runtime-Level)**
+15. **Evaluating Deep Research Agents on Expert Consulting Work: A Benchmark with Verifiers, Rubrics, and Cognitive Traps** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2605.17554 — **Layer 2 (Behavioral-Level)**
+16. **Self-Evolving Search Index** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.19656 — **Layer unassigned**
+17. **Agent Policy-Value Audit: Separating Transition Composition from Event Selection in Financial LLM Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1145/3858063.3858879 — **Layer 2 (Behavioral-Level)**
+18. **Evaluating the Search Agent in a Parallel World** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2603.04751 — **Layer 2 (Behavioral-Level)**
+19. **RefactorAssist: Agentic Refinement for Reliable Code Refactoring** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2608.00924 — **Layer 0 (Spec-Level)**
+20. **AgentXploit: Autonomous Repository-to-Runtime Red-Teaming for AI Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.31318 — **Layer 1 (Runtime-Level)**
+21. **Agentic AI Security & Autonomous Red-Teaming** — 2026. Score=5.48, Citations=2. URL: https://asrjetsjournal.org/American_Scientific_Journal/article/view/12196 — **Layer 0 (Spec-Level)**
+22. **GeoAnalystBench: A GeoAI Benchmark for Assessing Large Language Models for Spatial Analysis Workflow and Code Generation** — 2025. Score=5.47, Citations=58. URL: https://doi.org/10.1111/tgis.70135 — **Layer 2 (Behavioral-Level)**
+23. **Security of LLM-based agents regarding attacks, defenses, and applications: A comprehensive survey** — 2025. Score=5.47, Citations=58. URL: https://doi.org/10.1016/j.inffus.2025.103941 — **Layer unassigned**
+24. **AgentSense: Benchmarking Social Intelligence of Language Agents through Interactive Scenarios** — 2025. Score=5.46, Citations=57. URL: https://doi.org/10.18653/v1/2025.naacl-long.257 — **Layer 2 (Behavioral-Level)**
+25. **Code Llama: Open Foundation Models for Code** — 2023. Score=5.41, Citations=5103. URL: https://doi.org/10.48550/arxiv.2308.12950 — **Layer 2 (Behavioral-Level)**
+26. **K-Level Reasoning: Establishing Higher Order Beliefs in Large Language Models for Strategic Reasoning** — 2025. Score=5.41, Citations=50. URL: https://doi.org/10.18653/v1/2025.naacl-long.370 — **Layer 0 (Spec-Level)**
+27. **Teaching Large Language Models to Self-Debug** — 2024. Score=5.40, Citations=1568. URL: https://doi.org/10.48550/arxiv.2304.05128 — **Layer 2 (Behavioral-Level)**
+28. **MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?** — 2025. Score=5.37, Citations=46. URL: https://doi.org/10.52202/085713-3036 — **Layer 2 (Behavioral-Level)**
+29. **MANTRA: Enhancing Automated Method-Level Refactoring with Contextual RAG and Multi-Agent LLM Collaboration** — 2025. Score=5.37, Citations=46. URL: https://doi.org/10.48550/arxiv.2503.14340 — **Layer 1 (Runtime-Level)**
+
 ## 2026-12-15 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 
