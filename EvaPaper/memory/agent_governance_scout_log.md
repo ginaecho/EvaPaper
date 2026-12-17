@@ -26,6 +26,40 @@
 
 
 
+
+## 2026-12-17 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261217)
+1. **Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic** (arXiv:2612.23324) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.23324 — **Layer 2 (Behavioral-Level)**
+2. **Securing Sustainable AI Adoption in Small Businesses: A Governance Framework for Agentic AI Risk** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2991/978-94-6239-899-3_25 — **Layer 2 (Behavioral-Level)**
+3. **Supplementary materials for: Large Language Model-based Multi-agent Systems for Data Science: A Systematic Review of Architectures, Evaluation Practices and Reliability** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25202905 — **Layer 2 (Behavioral-Level)**
+4. **Training LLM Agents to Recover from Tool-Response Interruptions** (arXiv:2612.23508) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.23508 — **Layer 2 (Behavioral-Level)**
+5. **Benchmarking Continual Learning in Orchestration Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.00604 — **Layer 1 (Runtime-Level)**
+6. **Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents** (arXiv:2612.24607) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.24607v1 — **Layer 1 (Runtime-Level)**
+7. **SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.20489 — **Layer 2 (Behavioral-Level)**
+8. **Agentic AI and national security: a primer** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21953/researchonline.lse.ac.uk.00142265 — **Layer unassigned**
+9. **SecondChance: Benchmarking Reliable Error Recovery in AI Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2611.31586 — **Layer 2 (Behavioral-Level)**
+10. **Operationalising Trust and Governance for Agentic AI: An Enterprise Architecture Framework for Autonomous Systems** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.51583/ijltemas.2026.151100156 — **Layer 0 (Spec-Level)**
+11. **Agent systems with harness engineering: a systematic survey** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1007/s11704-026-61123-6 — **Layer 1 (Runtime-Level)**
+12. **Spatial Reasoning in Multimodal Large Language Models: A Survey of Tasks, Benchmarks and Methods** — 2025. Score=5.37, Citations=46. URL: https://doi.org/10.48550/arxiv.2511.15722 — **Layer 2 (Behavioral-Level)**
+13. **HyperAgent: Generalist Software Engineering Agents to Solve Coding Tasks at Scale** — 2024. Score=5.35, Citations=89. URL: https://doi.org/10.48550/arxiv.2409.16299 — **Layer 2 (Behavioral-Level)**
+14. **Multi-Agent Debate for LLM Judges with Adaptive Stability Detection** — 2025. Score=5.35, Citations=44. URL: https://doi.org/10.52202/085713-1548 — **Layer 2 (Behavioral-Level)**
+15. **Artificial Intelligence Risk Management Framework (AI RMF 1.0)** — 2023. Score=5.33, Citations=4245. URL: https://doi.org/10.6028/nist.ai.100-1 — **Layer unassigned**
+16. **AgentA/B: Automated and Scalable Web A/BTesting with Interactive LLM Agents** — 2025. Score=5.32, Citations=41. URL: https://doi.org/10.48550/arxiv.2504.09723 — **Layer 1 (Runtime-Level)**
+17. **LLM-Based Data Science Agents: A Survey of Capabilities, Challenges, and Future Directions** — 2025. Score=5.31, Citations=40. URL: https://doi.org/10.48550/arxiv.2510.04023 — **Layer 2 (Behavioral-Level)**
+18. **The State of Evaluating LLM Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.2139/ssrn.6172280 — **Layer unassigned**
+19. **DeceptGuard :A Constitutional Oversight Framework For Detecting Deception in LLM Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2603.13791 — **Layer 1 (Runtime-Level)**
+20. **VisCritic-GIS: A Visualization-Critic–Empowered Framework for Multi-Agent Geospatial Task Reasoning and Execution** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.5194/egusphere-egu26-10473 — **Layer 1 (Runtime-Level)**
+21. **ANASSA: An Agentic AI Orchestration Framework for Spatial Intelligence** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.14824 — **Layer 0 (Spec-Level)**
+22. **Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2612.08592 — **Layer 2 (Behavioral-Level)**
+23. **AtomRec: Evolving Atomic Memory for Agentic Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.04882 — **Layer 2 (Behavioral-Level)**
+24. **A Phased Workflow for Operating LLM-Based Coding Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3799682.3839253 — **Layer 1 (Runtime-Level)**
+25. **When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.15459 — **Layer 0 (Spec-Level)**
+26. **DRYLAB-Bench: Benchmarking the Biosecurity Risk of Agentic LLM Mutation Design** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.13116 — **Layer 2 (Behavioral-Level)**
+27. **ATTUNER: Recomputation-Free Agentic Context KV Reuse** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.36722 — **Layer 2 (Behavioral-Level)**
+28. **SPT: Skills as Pre-Training Data for Agentic Language Models** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2608.26563 — **Layer 1 (Runtime-Level)**
+
 ## 2026-12-16 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 17, 2026** — 28 newly surfaced papers](#december-17-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 16, 2026** — 29 newly surfaced papers](#december-16-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 15, 2026** — 29 newly surfaced papers](#december-15-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 14, 2026** — 29 newly surfaced papers](#december-14-2026-scout-addendum-29-newly-surfaced-papers)
@@ -42,6 +43,92 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 17, 2026 scout addendum: 28 newly surfaced papers
+
+1. **Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic** (2026) ([arXiv:2612.23324](https://arxiv.org/abs/2612.23324))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+2. **Securing Sustainable AI Adoption in Small Businesses: A Governance Framework for Agentic AI Risk** (2026) — [DOI](https://doi.org/10.2991/978-94-6239-899-3_25)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+3. **Supplementary materials for: Large Language Model-based Multi-agent Systems for Data Science: A Systematic Review of Architectures, Evaluation Practices and Reliability** (2026) — [DOI](https://doi.org/10.5281/zenodo.25202905)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+4. **Training LLM Agents to Recover from Tool-Response Interruptions** (2026) ([arXiv:2612.23508](https://arxiv.org/abs/2612.23508))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **Benchmarking Continual Learning in Orchestration Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.00604)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+6. **Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents** (2026) ([arXiv:2612.24607](https://arxiv.org/abs/2612.24607))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+7. **SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.20489)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+8. **Agentic AI and national security: a primer** (2026) — [DOI](https://doi.org/10.21953/researchonline.lse.ac.uk.00142265)
+   - 0 citations | Layer unassigned
+
+9. **SecondChance: Benchmarking Reliable Error Recovery in AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.31586)
+   - 2 citations | Layer 2 (Behavioral-Level)
+
+10. **Operationalising Trust and Governance for Agentic AI: An Enterprise Architecture Framework for Autonomous Systems** (2026) — [DOI](https://doi.org/10.51583/ijltemas.2026.151100156)
+   - 0 citations | Layer 0 (Spec-Level)
+
+11. **Agent systems with harness engineering: a systematic survey** (2026) — [DOI](https://doi.org/10.1007/s11704-026-61123-6)
+   - 2 citations | Layer 1 (Runtime-Level)
+
+12. **Spatial Reasoning in Multimodal Large Language Models: A Survey of Tasks, Benchmarks and Methods** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.15722)
+   - 46 citations | Layer 2 (Behavioral-Level)
+
+13. **HyperAgent: Generalist Software Engineering Agents to Solve Coding Tasks at Scale** (2024) — [DOI](https://doi.org/10.48550/arxiv.2409.16299)
+   - 89 citations | Layer 2 (Behavioral-Level)
+
+14. **Multi-Agent Debate for LLM Judges with Adaptive Stability Detection** (2025) — [DOI](https://doi.org/10.52202/085713-1548)
+   - 44 citations | Layer 2 (Behavioral-Level)
+
+15. **Artificial Intelligence Risk Management Framework (AI RMF 1.0)** (2023) — [DOI](https://doi.org/10.6028/nist.ai.100-1)
+   - 4245 citations | Layer unassigned
+
+16. **AgentA/B: Automated and Scalable Web A/BTesting with Interactive LLM Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.09723)
+   - 41 citations | Layer 1 (Runtime-Level)
+
+17. **LLM-Based Data Science Agents: A Survey of Capabilities, Challenges, and Future Directions** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.04023)
+   - 40 citations | Layer 2 (Behavioral-Level)
+
+18. **The State of Evaluating LLM Agents** (2026) — [DOI](https://doi.org/10.2139/ssrn.6172280)
+   - 1 citations | Layer unassigned
+
+19. **DeceptGuard :A Constitutional Oversight Framework For Detecting Deception in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.13791)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+20. **VisCritic-GIS: A Visualization-Critic–Empowered Framework for Multi-Agent Geospatial Task Reasoning and Execution** (2026) — [DOI](https://doi.org/10.5194/egusphere-egu26-10473)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+21. **ANASSA: An Agentic AI Orchestration Framework for Spatial Intelligence** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.14824)
+   - 1 citations | Layer 0 (Spec-Level)
+
+22. **Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.08592)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+23. **AtomRec: Evolving Atomic Memory for Agentic Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.04882)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+24. **A Phased Workflow for Operating LLM-Based Coding Agents** (2026) — [DOI](https://doi.org/10.1145/3799682.3839253)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+25. **When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.15459)
+   - 1 citations | Layer 0 (Spec-Level)
+
+26. **DRYLAB-Bench: Benchmarking the Biosecurity Risk of Agentic LLM Mutation Design** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.13116)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+27. **ATTUNER: Recomputation-Free Agentic Context KV Reuse** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.36722)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+28. **SPT: Skills as Pre-Training Data for Agentic Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.26563)
+   - 1 citations | Layer 1 (Runtime-Level)
 
 ### December 16, 2026 scout addendum: 29 newly surfaced papers
 

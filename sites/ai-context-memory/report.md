@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 17, 2026** — 27 newly surfaced papers](#december-17-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 16, 2026** — 26 newly surfaced papers](#december-16-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 15, 2026** — 23 newly surfaced papers](#december-15-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 14, 2026** — 27 newly surfaced papers](#december-14-2026-scout-addendum-27-newly-surfaced-papers)
@@ -22,6 +23,89 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 17, 2026 scout addendum: 27 newly surfaced papers
+
+1. **Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models** (2026) ([arXiv:2612.17909](https://arxiv.org/abs/2612.17909))
+   - 0 citations | Level unassigned
+
+2. **DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.22714)
+   - 0 citations | Level unassigned
+
+3. **PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.07418)
+   - 0 citations | Level unassigned
+
+4. **Evidence-Dependent Belief Revision, Tarjan SCC Cycle Guarding, and Evidence-Closure Retrieval for Long-Term LLM Memory Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.24781716)
+   - 1 citations | Level unassigned
+
+5. **MES-MoE: Orthogonal Division of Labor Between Episodic Slot Banks and Householder Tensor-Product States in Constant-Memory Language Models** (2026) — [DOI](https://doi.org/10.5281/zenodo.25129970)
+   - 0 citations | Level unassigned
+
+6. **Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.05460)
+   - 0 citations | Level unassigned
+
+7. **Reasoning Length, Calculation Errors and Condition Dilution on WindBench** (2026) ([arXiv:2612.24519](https://arxiv.org/abs/2612.24519))
+   - 0 citations | Level unassigned
+
+8. **D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory** (2026) ([arXiv:2612.01976](https://arxiv.org/abs/2612.01976))
+   - 0 citations | Level unassigned
+
+9. **Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.29497)
+   - 1 citations | Level unassigned
+
+10. **MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches** (2026) ([arXiv:2612.24377](https://arxiv.org/abs/2612.24377))
+   - 0 citations | Level unassigned
+
+11. **Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving** (2026) — [DOI](https://doi.org/10.1145/3773772)
+   - 391 citations | Level unassigned
+
+12. **TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate** (2026) — [DOI](https://doi.org/10.48550/arxiv.2504.19874)
+   - 227 citations | Level unassigned
+
+13. **Oolong: Evaluating Long Context Reasoning and Aggregation Capabilities** (2026) — [DOI](https://doi.org/10.52202/087202-0726)
+   - 53 citations | Level unassigned
+
+14. **MEMENTO: Teaching LLMs to Manage Their Context** (2026) — [DOI](https://doi.org/10.52202/087202-0621)
+   - 28 citations | Level unassigned
+
+15. **DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.10819)
+   - 428 citations | Level unassigned
+
+16. **Ada-KV: Optimizing KV Cache Eviction by Adaptive Budget Allocation for Efficient LLM Inference** (2025) — [DOI](https://doi.org/10.52202/085713-3773)
+   - 339 citations | Level unassigned
+
+17. **RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval** (2025) — [DOI](https://doi.org/10.52202/085713-1816)
+   - 227 citations | Level unassigned
+
+18. **ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.21465)
+   - 216 citations | Level unassigned
+
+19. **PQCache: Product Quantization-based KVCache for Long Context LLM Inference** (2025) — [DOI](https://doi.org/10.1145/3725338)
+   - 165 citations | Level unassigned
+
+20. **ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference** (2025) — [DOI](https://doi.org/10.52202/085713-0966)
+   - 113 citations | Level unassigned
+
+21. **LV-Eval: A Balanced Long-Context Benchmark with 5 Length Levels Up to 256K** (2025) — [DOI](https://doi.org/10.52202/087201-0416)
+   - 112 citations | Level unassigned
+
+22. **DreamBench-SWE: A Multi-Session Memory-Hygiene Benchmark for Software Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.20664)
+   - 3 citations | Level unassigned
+
+23. **DynamicKV: Task-Aware Adaptive KV Cache Compression for Long Context LLMs** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.426)
+   - 71 citations | Level unassigned
+
+24. **RULER: What’s the Real Context Size of Your Long-Context Language Models?** (2024) — [DOI](https://doi.org/10.52202/087200-0102)
+   - 2034 citations | Level unassigned
+
+25. **BeaconKV: Key-Value Cache Compression Guided by Beacon Queries for Efficient Large Reasoning Model Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.04971)
+   - 2 citations | Level unassigned
+
+26. **Query-Focused Retrieval Heads Improve Long-Context Reasoning and Re-ranking** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1214)
+   - 54 citations | Level unassigned
+
+27. **MMLongBench: Benchmarking Long-Context Vision-Language Models Effectively and Thoroughly** (2025) — [DOI](https://doi.org/10.52202/085713-3627)
+   - 53 citations | Level unassigned
 
 ### December 16, 2026 scout addendum: 26 newly surfaced papers
 

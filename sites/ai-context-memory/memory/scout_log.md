@@ -18,6 +18,39 @@
 
 
 
+
+## 2026-12-17 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261217)
+1. **Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models** (arXiv:2612.17909) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17909v1 — **Level unassigned**
+2. **DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.22714 — **Level unassigned**
+3. **PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.07418 — **Level unassigned**
+4. **Evidence-Dependent Belief Revision, Tarjan SCC Cycle Guarding, and Evidence-Closure Retrieval for Long-Term LLM Memory Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.5281/zenodo.24781716 — **Level unassigned**
+5. **MES-MoE: Orthogonal Division of Labor Between Episodic Slot Banks and Householder Tensor-Product States in Constant-Memory Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25129970 — **Level unassigned**
+6. **Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.05460 — **Level unassigned**
+7. **Reasoning Length, Calculation Errors and Condition Dilution on WindBench** (arXiv:2612.24519) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.24519v1 — **Level unassigned**
+8. **D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory** (arXiv:2612.01976) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.01976v1 — **Level unassigned**
+9. **Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.29497 — **Level unassigned**
+10. **MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches** (arXiv:2612.24377) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.24377v1 — **Level unassigned**
+11. **Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving** — 2026. Score=7.59, Citations=391. URL: https://doi.org/10.1145/3773772 — **Level unassigned**
+12. **TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate** — 2026. Score=7.36, Citations=227. URL: https://doi.org/10.48550/arxiv.2504.19874 — **Level unassigned**
+13. **Oolong: Evaluating Long Context Reasoning and Aggregation Capabilities** — 2026. Score=6.73, Citations=53. URL: https://doi.org/10.52202/087202-0726 — **Level unassigned**
+14. **MEMENTO: Teaching LLMs to Manage Their Context** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.52202/087202-0621 — **Level unassigned**
+15. **DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads** — 2025. Score=6.33, Citations=428. URL: https://doi.org/10.48550/arxiv.2410.10819 — **Level unassigned**
+16. **Ada-KV: Optimizing KV Cache Eviction by Adaptive Budget Allocation for Efficient LLM Inference** — 2025. Score=6.23, Citations=339. URL: https://doi.org/10.52202/085713-3773 — **Level unassigned**
+17. **RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval** — 2025. Score=6.06, Citations=227. URL: https://doi.org/10.52202/085713-1816 — **Level unassigned**
+18. **ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference** — 2025. Score=6.04, Citations=216. URL: https://doi.org/10.48550/arxiv.2410.21465 — **Level unassigned**
+19. **PQCache: Product Quantization-based KVCache for Long Context LLM Inference** — 2025. Score=5.92, Citations=165. URL: https://doi.org/10.1145/3725338 — **Level unassigned**
+20. **ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference** — 2025. Score=5.76, Citations=113. URL: https://doi.org/10.52202/085713-0966 — **Level unassigned**
+21. **LV-Eval: A Balanced Long-Context Benchmark with 5 Length Levels Up to 256K** — 2025. Score=5.75, Citations=112. URL: https://doi.org/10.52202/087201-0416 — **Level unassigned**
+22. **DreamBench-SWE: A Multi-Session Memory-Hygiene Benchmark for Software Agents** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2608.20664 — **Level unassigned**
+23. **DynamicKV: Task-Aware Adaptive KV Cache Compression for Long Context LLMs** — 2025. Score=5.56, Citations=71. URL: https://doi.org/10.18653/v1/2025.findings-emnlp.426 — **Level unassigned**
+24. **RULER: What’s the Real Context Size of Your Long-Context Language Models?** — 2024. Score=5.51, Citations=2034. URL: https://doi.org/10.52202/087200-0102 — **Level unassigned**
+25. **BeaconKV: Key-Value Cache Compression Guided by Beacon Queries for Efficient Large Reasoning Model Inference** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.04971 — **Level unassigned**
+26. **Query-Focused Retrieval Heads Improve Long-Context Reasoning and Re-ranking** — 2025. Score=5.44, Citations=54. URL: https://doi.org/10.18653/v1/2025.emnlp-main.1214 — **Level unassigned**
+27. **MMLongBench: Benchmarking Long-Context Vision-Language Models Effectively and Thoroughly** — 2025. Score=5.43, Citations=53. URL: https://doi.org/10.52202/085713-3627 — **Level unassigned**
+
 ## 2026-12-16 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (26 papers)
 

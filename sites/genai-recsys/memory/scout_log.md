@@ -20,6 +20,42 @@
 
 
 
+
+## 2026-12-17 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261217)
+1. **CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context** (arXiv:2612.25099) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.25099v1 — **Level unassigned**
+2. **Token-Native Serving Architecture for Generative Recommendation with Semantic IDs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3860904.3860917 — **Level unassigned**
+3. **Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.20599 — **Level unassigned**
+4. **IMPLEMENTATION OF BODY-AWARE CONVERSATIONAL AI FOR PERSONALIZED FASHION RECOMMENDATIONS IN E-COMMERCE** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.47668/edusaintek.v13i2.1908 — **Level unassigned**
+5. **Performance of Multimodal Large Language Models in Lateral TAP Block Ultrasound Video Interpretation: A Prospective Comparative Study—Multimodal LLMs in TAP Block Ultrasound** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.3390/diagnostics16244260 — **Level unassigned**
+6. **Learning from How Users Interpret: Personalizing Recommendation Explanation Order** (arXiv:2611.08785) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.08785v1 — **Level unassigned**
+7. **Learning to Rank Explanations for Recommendation with Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.04775 — **Level unassigned**
+8. **Reflection Is Not Always Worth It: Budgeted Reflection Allocation for Recommendation Agents** (arXiv:2611.19847) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.19847v1 — **Level unassigned**
+9. **A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning** (arXiv:2612.24647) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.24647v1 — **Level unassigned**
+10. **ReSID: Rethinking Long-Tail Retrieval in Generative Recommendation through Item Reachability** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.16404 — **Level unassigned**
+11. **Learning Better Reasoning for Generative Recommendation with Semantic IDs** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.29973 — **Level unassigned**
+12. **Reasoning Reranking with Semantic IDs as the Sole Item Representation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.22797 — **Level unassigned**
+13. **A Systematic Study of Semantic ID Spaces for Generative Information Retrieval** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.08732 — **Level unassigned**
+14. **Revisiting Generative vs. Dense Retrieval: A Static Value Prior Reverses the Gap** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.19065 — **Level unassigned**
+15. **Better Rankers, Worse Retrievers: The Hidden Cost of RL Post-Training in Generative Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.22838 — **Level unassigned**
+16. **Do Recommendation Algorithms Work When Users Are LLM Agents? A Case Study on Moltbook** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2606.29762 — **Level unassigned**
+17. **ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.40294 — **Level unassigned**
+18. **Secure Recommender Systems: A Co-evolutionary Survey of Vulnerabilities, Attacks, and Defenses** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3849811 — **Level unassigned**
+19. **UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.30932 — **Level unassigned**
+20. **Simulating Users to Evaluate LLM-Generated Explanations in Recommender Systems: A Unified Agentic Framework and Empirical Study with Preliminary Results** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.3390/electronics15204640 — **Level unassigned**
+21. **Beyond Single-Signal Retrieval: A Graph-Aware Agentic Framework for Conversational Music Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3842413.3842415 — **Level unassigned**
+22. **From Static Recommendations to Autonomous Decisions: A Framework for Agentic Recommendation Systems with Memory, Reasoning and Tool Use** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.56830/ijsie202606 — **Level unassigned**
+23. **Position: Recommender Systems Should Move Beyond Platform-Centric Ranking toward Personal Agent-Mediated Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.11942 — **Level unassigned**
+24. **From Volume to Value: Preference-Aligned Memory Construction for On-Device RAG** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2605.18271 — **Level unassigned**
+25. **Semantic Routing: Fusing LLMs and Combinatorial Optimization Problems within the Generative Problem Solving (GPS) Domain** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1142/s1793351x26430038 — **Level unassigned**
+26. **A Practitioner’s Runbook for Building Scalable Recommendation Systems in Large-Scale E-Commerce Platforms** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.22399/ijcesen.5231 — **Level unassigned**
+27. **A Multi-Behavior and Sequence-Aware Recommendation Method** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.3390/electronics15030700 — **Level unassigned**
+28. **Do All Nodes Benefit Equally from Knowledge Graphs? Adaptive Node-Aware KG Fusion for Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3799682.3840942 — **Level unassigned**
+29. **LLMSQRec: A study on a large language model‐based framework for dual‐view semantic‐quantized recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.4218/etrij.2025-0394 — **Level unassigned**
+30. **MiniMaestro: Resource-Conscious Conversational Music Recommendation with a Single Open-Weight 8B Model** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3842413.3842428 — **Level unassigned**
+
 ## 2026-12-16 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (26 papers)
 

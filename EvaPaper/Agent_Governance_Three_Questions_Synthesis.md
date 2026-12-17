@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 17, 2026** — Scout Update: 28 papers](#december-17-2026-scout-update)
 - [**December 16, 2026** — Scout Update: 29 papers](#december-16-2026-scout-update)
 - [**December 15, 2026** — Scout Update: 29 papers](#december-15-2026-scout-update)
 - [**December 14, 2026** — Scout Update: 29 papers](#december-14-2026-scout-update)
@@ -107,6 +108,55 @@
 
 
 ---
+
+
+---
+
+## December 17, 2026 Scout Update
+
+New papers discovered: **28** across governance layers.
+
+### Layer 0 (Spec-Level) (3 papers)
+
+- **Operationalising Trust and Governance for Agentic AI: An Enterprise Architecture Framework for Autonomous Systems** (2026) — [DOI](https://doi.org/10.51583/ijltemas.2026.151100156)
+- **ANASSA: An Agentic AI Orchestration Framework for Spatial Intelligence** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.14824)
+- **When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.15459)
+
+### Layer 1 (Runtime-Level) (8 papers)
+
+- **Benchmarking Continual Learning in Orchestration Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.00604)
+- **Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents** (2026) — [arXiv:2612.24607](https://arxiv.org/abs/2612.24607)
+- **Agent systems with harness engineering: a systematic survey** (2026) — [DOI](https://doi.org/10.1007/s11704-026-61123-6)
+- **AgentA/B: Automated and Scalable Web A/BTesting with Interactive LLM Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.09723)
+- **DeceptGuard :A Constitutional Oversight Framework For Detecting Deception in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.13791)
+- **VisCritic-GIS: A Visualization-Critic–Empowered Framework for Multi-Agent Geospatial Task Reasoning and Execution** (2026) — [DOI](https://doi.org/10.5194/egusphere-egu26-10473)
+- **A Phased Workflow for Operating LLM-Based Coding Agents** (2026) — [DOI](https://doi.org/10.1145/3799682.3839253)
+- **SPT: Skills as Pre-Training Data for Agentic Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.26563)
+
+### Layer 2 (Behavioral-Level) (14 papers)
+
+- **Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic** (2026) — [arXiv:2612.23324](https://arxiv.org/abs/2612.23324)
+- **Securing Sustainable AI Adoption in Small Businesses: A Governance Framework for Agentic AI Risk** (2026) — [DOI](https://doi.org/10.2991/978-94-6239-899-3_25)
+- **Supplementary materials for: Large Language Model-based Multi-agent Systems for Data Science: A Systematic Review of Architectures, Evaluation Practices and Reliability** (2026) — [DOI](https://doi.org/10.5281/zenodo.25202905)
+- **Training LLM Agents to Recover from Tool-Response Interruptions** (2026) — [arXiv:2612.23508](https://arxiv.org/abs/2612.23508)
+- **SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.20489)
+- **SecondChance: Benchmarking Reliable Error Recovery in AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.31586)
+- **Spatial Reasoning in Multimodal Large Language Models: A Survey of Tasks, Benchmarks and Methods** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.15722)
+- **HyperAgent: Generalist Software Engineering Agents to Solve Coding Tasks at Scale** (2024) — [DOI](https://doi.org/10.48550/arxiv.2409.16299)
+- **Multi-Agent Debate for LLM Judges with Adaptive Stability Detection** (2025) — [DOI](https://doi.org/10.52202/085713-1548)
+- **LLM-Based Data Science Agents: A Survey of Capabilities, Challenges, and Future Directions** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.04023)
+- **Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.08592)
+- **AtomRec: Evolving Atomic Memory for Agentic Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.04882)
+- **DRYLAB-Bench: Benchmarking the Biosecurity Risk of Agentic LLM Mutation Design** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.13116)
+- **ATTUNER: Recomputation-Free Agentic Context KV Reuse** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.36722)
+
+### Layer unassigned (3 papers)
+
+- **Agentic AI and national security: a primer** (2026) — [DOI](https://doi.org/10.21953/researchonline.lse.ac.uk.00142265)
+- **Artificial Intelligence Risk Management Framework (AI RMF 1.0)** (2023) — [DOI](https://doi.org/10.6028/nist.ai.100-1)
+- **The State of Evaluating LLM Agents** (2026) — [DOI](https://doi.org/10.2139/ssrn.6172280)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 16, 2026 Scout Update
 
