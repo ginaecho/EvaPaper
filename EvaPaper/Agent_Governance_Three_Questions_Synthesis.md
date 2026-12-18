@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 18, 2026** — Scout Update: 29 papers](#december-18-2026-scout-update)
 - [**December 17, 2026** — Scout Update: 28 papers](#december-17-2026-scout-update)
 - [**December 16, 2026** — Scout Update: 29 papers](#december-16-2026-scout-update)
 - [**December 15, 2026** — Scout Update: 29 papers](#december-15-2026-scout-update)
@@ -111,6 +112,56 @@
 
 
 ---
+
+
+---
+
+## December 18, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (3 papers)
+
+- **Governance by Objectives for AI Agent Systems: What a 1954 management framework gets right about governing agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.24770130)
+- **Tool Specifications Matter: Uncovering and Mitigating Safety Risks in AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.29254)
+- **DSA: Evidence-Aware LLM-Agent Orchestration for Multi-Market Stock Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.26990)
+
+### Layer 1 (Runtime-Level) (3 papers)
+
+- **Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.33676)
+- **From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents** (2026) — [arXiv:2612.29081](https://arxiv.org/abs/2612.29081)
+- **Knowledge or Calculator? Decomposing the Skill Premium in Verifiable Financial Agent Workflows** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.03564)
+
+### Layer 2 (Behavioral-Level) (20 papers)
+
+- **A survey of code review benchmarks and evaluation practices in Pre-LLM and LLM era** (2026) — [DOI](https://doi.org/10.1007/s10664-026-11010-2)
+- **MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning** (2026) — [arXiv:2612.27067](https://arxiv.org/abs/2612.27067)
+- **Collective Reliability and Correlated Failure in Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.5281/zenodo.25265636)
+- **daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently** (2026) — [arXiv:2612.29038](https://arxiv.org/abs/2612.29038)
+- **SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.21946)
+- **Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.26283)
+- **AI Safety: How Would We Know? Optimization, Evidence, and Assurance** (2026) — [arXiv:2612.11547](https://arxiv.org/abs/2612.11547)
+- **RLVMR: Reinforcement Learning with Verifiable Meta-Reasoning Rewards for Robust Long-Horizon Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.22844)
+- **When Tools Fail: Benchmarking Dynamic Replanning and Anomaly Recovery in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.05806)
+- **Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts** (2026) — [DOI](https://doi.org/10.48550/arxiv.2508.06361)
+- **The Misattribution Gap: When Memory Poisoning Looks Like Model Failure in Agentic AI Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.22842)
+- **TestJack: Should you trust the results in coding benchmarks? Agentic Coding Benchmarks Auditing via Evaluator Evolution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.10619)
+- **AI-Trader: Benchmarking Autonomous Agents in Real-Time Financial Markets** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.10971)
+- **LLM-Based Multi-Agent Blackboard System for Information Discovery in Data Science** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.01285)
+- **The 2026 Singapore Consensus on Global AI Safety Research Priorities** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.14611)
+- **Time Series Augmented Generation for Financial Applications** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.19633)
+- **AlphaPilot: Multi-Turn Tool-Using LLM Agents for Adaptive Alpha Mining with Reinforcement Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.15488)
+- **TauIndianBankBench: Procedure-Aware, Action-Oriented Evaluation of Tool-Using Conversational Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.30161)
+- **IndicBankBench: Evaluating Safety and Reliability of Language Model Assistants in Indian Retail Banking** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.29167)
+- **An Interactive Paradigm for Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.24266)
+
+### Layer unassigned (3 papers)
+
+- **AI agents put offensive cyber within reach of novices: Comparing the performance of AI agents to humans in offensive cyber operations** (2026) — [DOI](https://doi.org/10.7249/rra3892-2)
+- **DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.03714)
+- **Information Retrieval Misses the Mark for LLM Agents** (2026) — [DOI](https://doi.org/10.2139/ssrn.6903579)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 17, 2026 Scout Update
 

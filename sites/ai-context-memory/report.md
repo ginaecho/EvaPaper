@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 18, 2026** — 26 newly surfaced papers](#december-18-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 17, 2026** — 27 newly surfaced papers](#december-17-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 16, 2026** — 26 newly surfaced papers](#december-16-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 15, 2026** — 23 newly surfaced papers](#december-15-2026-scout-addendum-23-newly-surfaced-papers)
@@ -23,6 +24,86 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 18, 2026 scout addendum: 26 newly surfaced papers
+
+1. **Edge-Lite: A Lightweight Task-Aware Prompt Compression Framework for Scientific Question Answering** (2026) — [DOI](https://doi.org/10.5281/zenodo.25317268)
+   - 0 citations | Level unassigned
+
+2. **AutoCache: Agentic Search for LLM Prefix Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.03651)
+   - 0 citations | Level unassigned
+
+3. **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration** (2026) ([arXiv:2612.29397](https://arxiv.org/abs/2612.29397))
+   - 0 citations | Level unassigned
+
+4. **CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.24625)
+   - 0 citations | Level unassigned
+
+5. **Statistical mechanics of episodic memory in LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.36995)
+   - 0 citations | Level unassigned
+
+6. **Long-Context Safety in Large Language Models: An Empirical Evaluation of Context and Position Effects** (2026) — [DOI](https://doi.org/10.5281/zenodo.25273460)
+   - 0 citations | Level unassigned
+
+7. **Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.26529)
+   - 0 citations | Level unassigned
+
+8. **It Is Not All There: LLM Assistants Declare Their Recall of a User's History Complete Too Early** (2026) — [DOI](https://doi.org/10.5281/zenodo.25192343)
+   - 0 citations | Level unassigned
+
+9. **Model Compression and Inference Acceleration for Large Language Models: A Survey** (2026) ([arXiv:2612.27335](https://arxiv.org/abs/2612.27335))
+   - 0 citations | Level unassigned
+
+10. **Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression** (2026) ([arXiv:2612.27983](https://arxiv.org/abs/2612.27983))
+   - 0 citations | Level unassigned
+
+11. **MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.02259)
+   - 340 citations | Level unassigned
+
+12. **Content-Aware Mamba for Learned Image Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2508.02192)
+   - 15 citations | Level unassigned
+
+13. **Hierarchical Document Refinement for Long-context Retrieval-augmented Generation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.176)
+   - 52 citations | Level unassigned
+
+14. **Evaluating Very Long-Term Conversational Memory of LLM Agents** (2024) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.747)
+   - 1547 citations | Level unassigned
+
+15. **PISCO: Pretty Simple Compression for Retrieval-Augmented Generation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.800)
+   - 46 citations | Level unassigned
+
+16. **Sequence Parallelism: Long Sequence Training from System Perspective** (2023) — [DOI](https://doi.org/10.18653/v1/2023.acl-long.134)
+   - 275 citations | Level unassigned
+
+17. **LEGO-GraphRAG: Modularizing Graph-Based Retrieval-Augmented Generation for Design Space Exploration** (2025) — [DOI](https://doi.org/10.14778/3748191.3748194)
+   - 41 citations | Level unassigned
+
+18. **REFRAG: Rethinking RAG based Decoding** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.01092)
+   - 40 citations | Level unassigned
+
+19. **Pretraining Context Compressor for Large Language Models with Embedding-Based Memory** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1394)
+   - 39 citations | Level unassigned
+
+20. **PC-SubMax: Efficient Prompt Compression via Regularized Submodular Maximization** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.32474)
+   - 1 citations | Level unassigned
+
+21. **WaveLLM: Wavelet-Domain LLM Entropy Modeling for Lossless Image Compression** (2026) — [DOI](https://doi.org/10.1145/3767308.3836432)
+   - 1 citations | Level unassigned
+
+22. **DTOC: Dynamic Tool Output Compression for Adaptive Context Management in AI Agents** (2026) — [DOI](https://doi.org/10.1007/978-3-032-41086-3_22)
+   - 1 citations | Level unassigned
+
+23. **DynSplit-KV: Dynamic Semantic Splitting for KVCache Compression in Efficient Long-Context LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.03184)
+   - 1 citations | Level unassigned
+
+24. **SGD-KV: Summarization Guided KV Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.03235)
+   - 1 citations | Level unassigned
+
+25. **HyperDFlash: Hyper-Connection-Aligned Block Speculative Decoding with Gated Residual Reduction** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.26744)
+   - 1 citations | Level unassigned
+
+26. **iS-KV: Online Low-Rank KV Cache Compression via Block-Incremental SVD** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.02815)
+   - 1 citations | Level unassigned
 
 ### December 17, 2026 scout addendum: 27 newly surfaced papers
 

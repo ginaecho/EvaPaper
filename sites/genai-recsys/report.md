@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 18, 2026** — 26 newly surfaced papers](#december-18-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 17, 2026** — 30 newly surfaced papers](#december-17-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 16, 2026** — 26 newly surfaced papers](#december-16-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 15, 2026** — 23 newly surfaced papers](#december-15-2026-scout-addendum-23-newly-surfaced-papers)
@@ -24,6 +25,86 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 18, 2026 scout addendum: 26 newly surfaced papers
+
+1. **Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval** (2026) ([arXiv:2612.27648](https://arxiv.org/abs/2612.27648))
+   - 0 citations | Level unassigned
+
+2. **CARE: Contrastive-Anchored Residual Encoding with Listwise Reconstruction for Retrieval-Oriented Semantic IDs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.20721)
+   - 0 citations | Level unassigned
+
+3. **Match AI: LLM-pohjaisen suosittelujärjestelmän suunnittelu ja toteutus IT-päättäjien ja palveluntarjoajien yhdistämiseen** (2026) — [Link](https://aaltodoc.aalto.fi/handle/123456789/150772)
+   - 0 citations | Level unassigned
+
+4. **Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy** (2026) ([arXiv:2612.11759](https://arxiv.org/abs/2612.11759))
+   - 0 citations | Level unassigned
+
+5. **Aligning Large Language Models with Affective Multimodal Signals for Marketing Content Generation** (2026) — [Link](https://journals.hubblepress.com/index.php/HXXZ/article/view/77)
+   - 0 citations | Level unassigned
+
+6. **A Study of Biases in LLM-Generated Musical Taste Profiles for Recommendation** (2026) — [DOI](https://doi.org/10.1145/3815194)
+   - 2 citations | Level unassigned
+
+7. **A Multilingual and Multimodal Cross-Lingual Movie Recommendation Framework Using Retrieval-Augmented Generation and Graph Neural Networks** (2026) — [DOI](https://doi.org/10.55248/gengpi.07.1226.41032)
+   - 0 citations | Level unassigned
+
+8. **Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations** (2026) ([arXiv:2612.27628](https://arxiv.org/abs/2612.27628))
+   - 0 citations | Level unassigned
+
+9. **Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective** (2026) ([arXiv:2612.28748](https://arxiv.org/abs/2612.28748))
+   - 0 citations | Level unassigned
+
+10. **LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization** (2026) ([arXiv:2612.25975](https://arxiv.org/abs/2612.25975))
+   - 0 citations | Level unassigned
+
+11. **HMR-LLM: Hybrid Multimodal Sequential Recommendation with LLM Reranking** (2025) — [DOI](https://doi.org/10.1109/bigdata66926.2025.11401803)
+   - 3 citations | Level unassigned
+
+12. **Sequential Recommender Systems: Challenges, Progress and Prospects** (2019) — [DOI](https://doi.org/10.24963/ijcai.2019/883)
+   - 711 citations | Level unassigned
+
+13. **Dialogue-Aware Conversational Music Recommendation via Multi-Modal Retrieval and Weighted RRF** (2026) — [DOI](https://doi.org/10.1145/3842413.3842417)
+   - 1 citations | Level unassigned
+
+14. **Adaptive Graph Convolution With Diffusion Models for Multimodal Recommendation** (2026) — [DOI](https://doi.org/10.1109/tkde.2026.3706381)
+   - 1 citations | Level unassigned
+
+15. **User Profiling and Its Dynamics: A Narrative Review** (2026) — [DOI](https://doi.org/10.1177/30504554251407092)
+   - 1 citations | Level unassigned
+
+16. **Latent Personal Memory: Represent personal memory as dynamic soft prompts** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.624)
+   - 1 citations | Level unassigned
+
+17. **ColdChat: benchmarking large language model personalization using limited real-user interaction history** (2026) — [DOI](https://doi.org/10.1007/s11704-026-51716-6)
+   - 1 citations | Level unassigned
+
+18. **CUEing User Simulators: Calibrated User Embeddings for Multi-Turn Benchmarking** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.02460)
+   - 1 citations | Level unassigned
+
+19. **A Tutorial on Retrieval-Augmented Generation for LLM-based Recommender Systems** (2026) — [DOI](https://doi.org/10.1145/3770855.3816447)
+   - 1 citations | Level unassigned
+
+20. **A Survey on Knowledge Graph for Enhancing the Performance of LLM-Based Recommendation Systems** (2026) — [DOI](https://doi.org/10.1109/kst67832.2026.11432099)
+   - 1 citations | Level unassigned
+
+21. **Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.01134)
+   - 1 citations | Level unassigned
+
+22. **CFALR: Collaborative Filtering-Augmented Large Language Model for Personalized Fashion Outfit Recommendation** (2026) — [DOI](https://doi.org/10.1145/3829367)
+   - 1 citations | Level unassigned
+
+23. **Reason-to-Recommend: Using Interaction-of-Thought Reasoning to Enhance LLM Recommendation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.05069)
+   - 38 citations | Level unassigned
+
+24. **Latent Inter-User Difference Modeling for LLM Personalization** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.536)
+   - 38 citations | Level unassigned
+
+25. **Exploring Safety-Utility Trade-Offs in Personalized Language Models** (2025) — [DOI](https://doi.org/10.18653/v1/2025.naacl-long.565)
+   - 38 citations | Level unassigned
+
+26. **What to Do Next: Modeling User Behaviors by Time-LSTM** (2017) — [DOI](https://doi.org/10.24963/ijcai.2017/504)
+   - 600 citations | Level unassigned
 
 ### December 17, 2026 scout addendum: 30 newly surfaced papers
 

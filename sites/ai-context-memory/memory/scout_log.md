@@ -19,6 +19,38 @@
 
 
 
+
+## 2026-12-18 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (26 papers)
+
+### New Papers (Found: 20261218)
+1. **Edge-Lite: A Lightweight Task-Aware Prompt Compression Framework for Scientific Question Answering** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25317268 — **Level unassigned**
+2. **AutoCache: Agentic Search for LLM Prefix Cache Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.03651 — **Level unassigned**
+3. **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration** (arXiv:2612.29397) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.29397v1 — **Level unassigned**
+4. **CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.24625 — **Level unassigned**
+5. **Statistical mechanics of episodic memory in LLMs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.36995 — **Level unassigned**
+6. **Long-Context Safety in Large Language Models: An Empirical Evaluation of Context and Position Effects** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25273460 — **Level unassigned**
+7. **Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.26529 — **Level unassigned**
+8. **It Is Not All There: LLM Assistants Declare Their Recall of a User's History Complete Too Early** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25192343 — **Level unassigned**
+9. **Model Compression and Inference Acceleration for Large Language Models: A Survey** (arXiv:2612.27335) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27335v1 — **Level unassigned**
+10. **Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression** (arXiv:2612.27983) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27983v1 — **Level unassigned**
+11. **MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent** — 2026. Score=7.53, Citations=340. URL: https://doi.org/10.48550/arxiv.2507.02259 — **Level unassigned**
+12. **Content-Aware Mamba for Learned Image Compression** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.48550/arxiv.2508.02192 — **Level unassigned**
+13. **Hierarchical Document Refinement for Long-context Retrieval-augmented Generation** — 2025. Score=5.42, Citations=52. URL: https://doi.org/10.18653/v1/2025.acl-long.176 — **Level unassigned**
+14. **Evaluating Very Long-Term Conversational Memory of LLM Agents** — 2024. Score=5.39, Citations=1547. URL: https://doi.org/10.18653/v1/2024.acl-long.747 — **Level unassigned**
+15. **PISCO: Pretty Simple Compression for Retrieval-Augmented Generation** — 2025. Score=5.37, Citations=46. URL: https://doi.org/10.18653/v1/2025.findings-acl.800 — **Level unassigned**
+16. **Sequence Parallelism: Long Sequence Training from System Perspective** — 2023. Score=5.34, Citations=275. URL: https://doi.org/10.18653/v1/2023.acl-long.134 — **Level unassigned**
+17. **LEGO-GraphRAG: Modularizing Graph-Based Retrieval-Augmented Generation for Design Space Exploration** — 2025. Score=5.32, Citations=41. URL: https://doi.org/10.14778/3748191.3748194 — **Level unassigned**
+18. **REFRAG: Rethinking RAG based Decoding** — 2025. Score=5.31, Citations=40. URL: https://doi.org/10.48550/arxiv.2509.01092 — **Level unassigned**
+19. **Pretraining Context Compressor for Large Language Models with Embedding-Based Memory** — 2025. Score=5.30, Citations=39. URL: https://doi.org/10.18653/v1/2025.acl-long.1394 — **Level unassigned**
+20. **PC-SubMax: Efficient Prompt Compression via Regularized Submodular Maximization** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.32474 — **Level unassigned**
+21. **WaveLLM: Wavelet-Domain LLM Entropy Modeling for Lossless Image Compression** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3767308.3836432 — **Level unassigned**
+22. **DTOC: Dynamic Tool Output Compression for Adaptive Context Management in AI Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1007/978-3-032-41086-3_22 — **Level unassigned**
+23. **DynSplit-KV: Dynamic Semantic Splitting for KVCache Compression in Efficient Long-Context LLM Inference** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2602.03184 — **Level unassigned**
+24. **SGD-KV: Summarization Guided KV Cache Compression** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.03235 — **Level unassigned**
+25. **HyperDFlash: Hyper-Connection-Aligned Block Speculative Decoding with Gated Residual Reduction** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2606.26744 — **Level unassigned**
+26. **iS-KV: Online Low-Rank KV Cache Compression via Block-Incremental SVD** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.02815 — **Level unassigned**
+
 ## 2026-12-17 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 

@@ -21,6 +21,38 @@
 
 
 
+
+## 2026-12-18 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (26 papers)
+
+### New Papers (Found: 20261218)
+1. **Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval** (arXiv:2612.27648) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27648v1 — **Level unassigned**
+2. **CARE: Contrastive-Anchored Residual Encoding with Listwise Reconstruction for Retrieval-Oriented Semantic IDs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.20721 — **Level unassigned**
+3. **Match AI: LLM-pohjaisen suosittelujärjestelmän suunnittelu ja toteutus IT-päättäjien ja palveluntarjoajien yhdistämiseen** — 2026. Score=5.00, Citations=0. URL: https://aaltodoc.aalto.fi/handle/123456789/150772 — **Level unassigned**
+4. **Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy** (arXiv:2612.11759) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.11759v1 — **Level unassigned**
+5. **Aligning Large Language Models with Affective Multimodal Signals for Marketing Content Generation** — 2026. Score=5.00, Citations=0. URL: https://journals.hubblepress.com/index.php/HXXZ/article/view/77 — **Level unassigned**
+6. **A Study of Biases in LLM-Generated Musical Taste Profiles for Recommendation** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1145/3815194 — **Level unassigned**
+7. **A Multilingual and Multimodal Cross-Lingual Movie Recommendation Framework Using Retrieval-Augmented Generation and Graph Neural Networks** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.55248/gengpi.07.1226.41032 — **Level unassigned**
+8. **Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations** (arXiv:2612.27628) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27628v1 — **Level unassigned**
+9. **Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective** (arXiv:2612.28748) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.28748v1 — **Level unassigned**
+10. **LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization** (arXiv:2612.25975) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.25975v1 — **Level unassigned**
+11. **HMR-LLM: Hybrid Multimodal Sequential Recommendation with LLM Reranking** — 2025. Score=5.50, Citations=3. URL: https://doi.org/10.1109/bigdata66926.2025.11401803 — **Level unassigned**
+12. **Sequential Recommender Systems: Challenges, Progress and Prospects** — 2019. Score=5.31, Citations=711. URL: https://doi.org/10.24963/ijcai.2019/883 — **Level unassigned**
+13. **Dialogue-Aware Conversational Music Recommendation via Multi-Modal Retrieval and Weighted RRF** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3842413.3842417 — **Level unassigned**
+14. **Adaptive Graph Convolution With Diffusion Models for Multimodal Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1109/tkde.2026.3706381 — **Level unassigned**
+15. **User Profiling and Its Dynamics: A Narrative Review** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1177/30504554251407092 — **Level unassigned**
+16. **Latent Personal Memory: Represent personal memory as dynamic soft prompts** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.18653/2026.findings-emnlp.624 — **Level unassigned**
+17. **ColdChat: benchmarking large language model personalization using limited real-user interaction history** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1007/s11704-026-51716-6 — **Level unassigned**
+18. **CUEing User Simulators: Calibrated User Embeddings for Multi-Turn Benchmarking** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.02460 — **Level unassigned**
+19. **A Tutorial on Retrieval-Augmented Generation for LLM-based Recommender Systems** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3770855.3816447 — **Level unassigned**
+20. **A Survey on Knowledge Graph for Enhancing the Performance of LLM-Based Recommendation Systems** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1109/kst67832.2026.11432099 — **Level unassigned**
+21. **Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2612.01134 — **Level unassigned**
+22. **CFALR: Collaborative Filtering-Augmented Large Language Model for Personalized Fashion Outfit Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3829367 — **Level unassigned**
+23. **Reason-to-Recommend: Using Interaction-of-Thought Reasoning to Enhance LLM Recommendation** — 2025. Score=5.29, Citations=38. URL: https://doi.org/10.48550/arxiv.2506.05069 — **Level unassigned**
+24. **Latent Inter-User Difference Modeling for LLM Personalization** — 2025. Score=5.29, Citations=38. URL: https://doi.org/10.18653/v1/2025.emnlp-main.536 — **Level unassigned**
+25. **Exploring Safety-Utility Trade-Offs in Personalized Language Models** — 2025. Score=5.29, Citations=38. URL: https://doi.org/10.18653/v1/2025.naacl-long.565 — **Level unassigned**
+26. **What to Do Next: Modeling User Behaviors by Time-LSTM** — 2017. Score=5.27, Citations=600. URL: https://doi.org/10.24963/ijcai.2017/504 — **Level unassigned**
+
 ## 2026-12-17 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 
