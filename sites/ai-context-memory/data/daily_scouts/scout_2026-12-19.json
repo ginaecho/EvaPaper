@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-19T10:59:51.697088",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 528,
+  "total_candidates_unique": 514,
+  "errors": [],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "W7252957956",
+      "title": "Cost Optimization of LLM-Based Applications: A Literature Review of Semantic Caching, Model Routing, and Context Compression",
+      "year": 2026,
+      "url": "https://www.utupub.fi/handle/11111/65704",
+      "abstract": "Large language model (LLM)-based applications can involve substantial and variable usage costs, particularly when applications rely on repeated model calls, expensive models, or large amounts of input and output tokens. As the use of LLMs continues to expand, several optimization techniques have been proposed to reduce these costs while maintaining acceptable application performance. Among the most prominent approaches are semantic caching, model routing, and context compression, which target different sources of LLM usage expenditure. This thesis investigates the reported cost effects of semantic caching, model routing, and context compression in LLM-based applications through a literature review. The study examines two research questions: what cost effects and cost-related indicators have been reported for these three optimization methods, and what factors contribute to differences in their reported cost effects. The review focuses primarily on commercial API usage costs and token consumption, while generally excluding the economics of model training and self-hosted inference. Relevant literature was identified through searches of Scopus, Web of Science, IEEE Xplore, ACM Digital Library, and Google Scholar, complemented by reference-list snowballing. According to the results, model routing and context compression provide the strongest evidence of reductions in estimated API costs. These estimates are calculated by applying published token prices to measured token counts, and none of the reviewed studies compares actual billed costs with and without an optimization. Studies on semantic caching report fewer model calls, lower token consumption and shorter response times, but no direct monetary effects. The reported effects are not directly comparable, as the studies differ in their workloads, pricing assumptions and baselines, and in whether the cost of the optimization itself is included. This overhead, such as embedding generation, routing decisions or a separate compression model, can reduce net savings. Cost reductions must also be assessed against output quality and latency. Overall, no single optimization method provides the greatest cost reduction across all LLM-based applications. The cost effects of semantic caching, model routing and context compression depend on workload characteristics, pricing structures, optimization overhead and the required level of output quality. Consequently, cost optimization should be evaluated based on the net cost of completing tasks at an acceptable level of quality, rather than on reported percentage reductions or technical indicators alone.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Cloud Computing and Resource Management"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225750582",
+      "title": "Verify Before You Fetch: Reliable KV Cache Compression for LLM Inference",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.11319",
+      "abstract": "Long-context applications, long-lived agents, and multi-agent systems require large language models (LLMs) to process and retain extensive information. In these settings, the KV cache can exceed GPU high-bandwidth memory (HBM) capacity, necessitating offloading to host memory, where CPU-to-GPU transfers can dominate inference latency. While KV cache compression can reduce data movement, query-agnostic compression that guarantees accurate attention for arbitrary queries is extremely challenging, if not impossible. We introduce VerKV, a hybrid approach that provides $(ε, δ)$ guarantees for approximating attention on any given query. VerKV maintains a compact set of query-agnostic pivotal tokens on the GPU, together with a token-level sketch of the full KV cache, while retaining the complete cache in CPU memory. We introduce a novel stochastic sampling procedure, PoissonComp, to select the pivotal tokens. At inference time, our proposed KVFetch algorithm uses the pivotal tokens and the sketch to estimate the relative error of the resulting attention computation. If the estimate satisfies a user-specified $(ε, δ)$ tolerance, inference proceeds without accessing host memory. Otherwise, VerKV performs query-aware retrieval to fetch additional tokens from the CPU, refining the attention computation to meet the required tolerance. Thus, VerKV enables attention with bounded approximation error while minimizing CPU-to-GPU transfers. We show that PoissonComp outperforms state-of-the-art approaches to KV cache compression. Combined with KVFetch, it achieves near-dense performance (90-100% of dense quality at 32K context length, averaged over RULER and LOFT), using Qwen3-4B, Qwen3.5-9B and Ministral-3-8B, while reducing the GPU memory footprint by 8-32x and keeping CPU-to-GPU memory fetches within 2-23% of the cache per generated token, depending on the model.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Parallel Computing and Optimization Techniques",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7240945930",
+      "title": "The LLM Proposes, a Deterministic Gate Decides: Verbatim-Grounded Memory for LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.24647026",
+      "abstract": "In long-term memory for LLM agents, the LLM itself often decides what to write to memory, what to update, and what to delete. In this design, an LLM's fabrications, and external text that slips into a conversation, enter persistent memory unchecked. This paper describes a design in which the LLM only proposes memory candidates and a deterministic gate decides whether each is admitted. The gate checks only whether the string (span) a proposal cites as its evidence appears in the conversation verbatim, by substring matching after Unicode normalization (NFKC) and whitespace normalization. It then sorts proposals into three tiers by where they are grounded: (1) records grounded in the user's utterances, (2) inferences grounded only in the assistant's utterances, and (3) proposals grounded nowhere (quarantined). The decision uses no LLM self-report, no LLM or NLI judgment, and no self-consistency. Around this gate, we place an append-only ledger, non-destructive generation management, a two-layer architecture (records and read-time-derived clusters) for long-term accumulation, and context compaction without summaries that restricts window contents to verbatim ledger text and ledger references. This paper presents the design and structural properties verified by deterministic checks; benchmark evaluations are left for future work. Reference implementation (beta): https://github.com/cosmopanda432/raiya",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.29342v1",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.29342v1",
+      "abstract": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including $π_{0.5}$ fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.29327v1",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.29327v1",
+      "abstract": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, with 28x fewer parameters, and WellLog-LLM-7B comes within one point of it with 109x fewer. Both surpass the 1T-parameter Kimi-K2.6 and are on par with or better than the closed-source Gemini 2.5 Pro, and WellLog-LLM-3.7B is on par with Kimi-K2.6. Post-training raises the Overall score of every backbone by 9 to 11 points. Project page: https://welllogbench.com/ Petrophys: https://welllogbench.com/petrophys/ Hugging Face: https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.27804v1",
+      "title": "Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.27804v1",
+      "abstract": "Scalable Vector Graphics (SVG) and related vector formats encode images as editable, resolution-independent programs used across digital design, scientific communication, document authoring, and user interfaces. Generative models have changed how such programs are produced, from differentiable inverse rendering and diffusion-guided optimization to language models that write SVG code and agents that plan, render, inspect, and revise their own output. This survey treats SVG generation as structured visual program synthesis. A generated SVG is useful only if it parses, renders the intended content, keeps a compact and editable source, and meets the needs of its target domain. We classify the reviewed methods along four axes, namely task, generation mechanism, feedback loop, and application domain. Using this classification, we review the main method families across generation, recovery, editing, and animation, alongside the datasets and benchmarks of the field. We describe the evaluation metrics in current use together with what each can and cannot detect, and we organize recurring failure modes into a minimum reporting standard. We close with open problems in long-context SVG modeling, scientific figure generation, editability evaluation, and animation.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CV"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.27765v1",
+      "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.27765v1",
+      "abstract": "Key-value (KV) cache compression is essential for long-context language model inference, yet preserving current attention outputs does not necessarily preserve future attention behavior. In softmax attention, discrepancies in historical partition mass can remain invisible to static compression objectives and become consequential when new tokens are appended. We develop a continuation-aware compression framework based on append-observational distortion (AOD), establishing representation limits for separable attention kernels, deriving compositional fidelity guarantees for quantized attention states, and showing that independently compressed historical blocks can be maintained without accumulating cross-block compression error. This analysis motivates mixed-precision allocation based on future observable distortion rather than current attention-output error alone. Controlled experiments on Qwen2.5-7B and Llama-3.1-8B under matched physical storage caps show that AOD-guided allocation reduces mean held-out next-token KL divergence by approximately 10%--12% relative to current-output-error allocation. The packed compression framework achieves a fourfold reduction in pre-decode KV storage, while offline profiling substantially reduces compression overhead. Together, these results demonstrate the practical value of continuation fidelity as an optimization principle for LLM memory management.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.28848v1",
+      "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.28848v1",
+      "abstract": "Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids this growth by compressing key-value pairs into a fixed-size recurrent state, but later updates can overwrite earlier associations before a relevant query arrives, impairing long-range retrieval. We propose Kwen (KDA reborn in Qwen), a fully recurrent model obtained by converting post-trained Qwen3.5 teachers. Kwen replaces the teacher's Gated Delta Network (GDN) layers with ordinary KDA and the teacher's full-attention layers with expanded-state KDA (ES-KDA), doubling the recurrent state capacity at those former attention layers. We transfer compatible teacher projections and GDN decay parameters, then adapt the replacement mixers under teacher supervision before fine-tuning the full model. Together, state expansion and parameter transfer support capability recovery after full attention is removed. At 2B and 4B scales, the converted models recover substantial performance on knowledge, mathematics, and coding tasks, with particularly strong recovery on knowledge and mathematics. Reasoning-intensive tasks improve more gradually. On RULER, Kwen 4B averages 96.5% over nine tasks and six input lengths from 4K to 128K while keeping request-state allocation fixed. At 128K input tokens, its request cache is 131 MiB compared with 4,158 MiB for Qwen3.5-4B, while optimized end-to-end runtime is 1.65 times faster. These results characterize teacher-guided conversion as a deployment-oriented approach for obtaining fixed-state recurrent models from post-trained hybrid language models.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7225073325",
+      "title": "PyRAMIND: Auditable Deterministic Pyramid Memory for Long-Running LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3799682.3840047",
+      "abstract": "Long-running LLM agents are increasingly considered for regulated, high-consequence domains such as finance, compliance, and audit, where memory must be accurate, traceable, replayable, and inspectable after a decision. Existing agent-memory systems often invoke an LLM during maintenance operations such as fact extraction, consolidation, updating, summarization, and forgetting. Although effective, this design makes it harder to reconstruct why a memory existed, changed, or was removed at a particular point in time. We present PyRAMIND (Pyramidal Retention with Arithmetic Memory for Inference-time Determinism), an auditable memory architecture in which write consolidation, reinforcement, forgetting, tier promotion, and retrieval scoring are closed-form arithmetic over cached embeddings. Only optional entity tagging at ingest and answer generation at query time call an external LLM. Given fixed embeddings, cached boundary-model outputs, parameters, and software, each maintenance transition is replayable from ordered inputs. PyRAMIND stores memories in a four-tier Pyramid ( raw → facts → themes → worldview ) and ranks them with a max-ensemble retention score modulated by local semantic density. Under a matched harness, PyRAMIND achieves competitive accuracy on long-horizon memory tasks ( 0.93 on LongMemEval-S) despite eliminating LLM calls from the memory-maintenance path, while reducing memory-lifecycle token expenditure to 1.4k LLM tokens per turn versus 3.1k for reproduced Mem0 OSS and 4.2k for Zep v3. Performance is weaker on temporal and multi-hop reasoning tasks ( 0.62 on LoCoMo), highlighting the continued value of richer relational memory structures for compositional reasoning. These results suggest that strong long-term memory performance is possible without LLM-mediated maintenance, and motivate future replayable memory systems that add temporal and relational structure while preserving auditable deterministic maintenance.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.26010v1",
+      "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.26010v1",
+      "abstract": "Large language models are becoming personal agents that run everyday errands for one user over months. Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene proactively. We present LifeArcBench, a benchmark for personal agents in the Chinese everyday-services ecosystem. Agents act in an environment with transactional service ledgers, seven read-only connectors, and household long-term memory. Ten fictional personas in eight cities yield 600 consecutive episodes over 825 days, while each persona's searchable history grows from 9.2K to 166.8K tokens. Scoring is two-stage: deterministic code checks hard constraints, and a fine-tuned 4B option-judge scores the remaining semantics (86.33% accuracy, $κ=0.647$ on 300 doubly annotated trajectories). Across 12 models (7,200 trajectories) the best success rate is 78.00%. On 60 unprompted long-range episodes, a stronger BM25+dense retriever adds 11.7-15.0 points on two models, placing all past assistant conversations ($\\le$60K tokens) in context lifts them to 56.7-75.0%, and handing over the 1-2 source records raises four representative models from 13.3-35.0% to 61.7-86.7%: the main bottleneck is proactive cross-domain query planning, followed by multi-constraint accounting. Models also diverge on pre-authorized direct handling, completing writes after consent, and proactive reminder timing.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W4417012919",
+      "title": "Monet: Reasoning in Latent Visual Space Beyond Image and Language",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/cvpr54509.2026.01124",
+      "abstract": "\"Thinking with images\" has emerged as an effective paradigm for advancing visual reasoning, extending beyond text-only chains of thought by injecting visual evidence into intermediate reasoning steps. However, existing methods fall short of human-like abstract visual thinking, as their flexibility is fundamentally limited by external tools. In this work, we introduce Monet, a training framework that enables multimodal large language models (MLLMs) to reason directly within the latent visual space by generating continuous embeddings that function as intermediate visual thoughts. We identify two core challenges in training MLLMs for latent visual reasoning: high computational cost in latent-vision alignment and insufficient supervision over latent embeddings, and address them with a three-stage distillation-based supervised fine-tuning (SFT) pipeline. We further reveal a limitation of applying GRPO to latent reasoning: it primarily enhances text-based reasoning rather than latent reasoning. To overcome this, we propose VLPO (Visual-latent Policy Optimization), a reinforcement learning method that explicitly incorporates latent embeddings into policy gradient updates. To support SFT, we construct Monet-SFT-125K, a high-quality text-image interleaved CoT dataset containing 125K real-world, chart, OCR, and geometry CoTs. Our model, Monet-7B, shows consistent gains across real-world perception and reasoning benchmarks and exhibits strong out-of-distribution generalization on challenging abstract visual reasoning tasks. We also empirically analyze the role of each training component and discuss our early unsuccessful attempts, providing insights for future developments in visual latent reasoning. Our model, data, and code are available at https://github.com/NOVAglow646/Monet.",
+      "citation_count": 95,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4404347231"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Generative Adversarial Networks and Image Synthesis"
+      ],
+      "score": 6.982
+    },
+    {
+      "paper_id": "W7165669240",
+      "title": "Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.22528",
+      "abstract": "Modern LLM agents increasingly rely on context compaction, summarization, or eviction to keep long-running sessions within a token budget. We show that this context-management layer is a safety-critical failure surface: in-context governance constraints that agents reliably obey while visible can be silently removed by compaction, causing the same agent to perform prohibited tool actions later in the session. We call this failure mode Governance Decay. We introduce ConstraintRot, a benchmark of long-horizon agent scenarios with deterministic tool-call grading, and measure compaction-induced violations across seven model families. Across 1,323 episodes, violation rises from 0% with the policy in full context to 30% after compaction, reaching 59% for some models; when the constraint survives the summary, violation remains 0%, but when it is dropped, violation reaches 38%. We further study a Compaction-Eviction Attack, in which adversarial in-context content biases the summarizer to omit a legitimate policy, and show that optimized injections defeat every evaluated model. Finally, we propose Constraint Pinning, a simple training-free mitigation that quarantines governance constraints from lossy compaction and restores violation to 0% in our benchmark. These results identify context management as a first-class governance surface for deployed LLM agents.",
+      "citation_count": 48,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414808569"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Safety Systems Engineering in Autonomy"
+      ],
+      "score": 6.69
+    },
+    {
+      "paper_id": "W7151378852",
+      "title": "MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.04853",
+      "abstract": "Large Language Model (LLM) agents require persistent memory to maintain personalization, factual continuity, and long-horizon reasoning, yet standard context-window and retrieval-augmented generation (RAG) pipelines degrade over multi-session interactions. We present MemMachine, an open-source memory system that integrates short-term, long-term episodic, and profile memory within a ground-truth-preserving architecture that stores entire conversational episodes and reduces lossy LLM-based extraction. MemMachine uses contextualized retrieval that expands nucleus matches with surrounding context, improving recall when relevant evidence spans multiple dialogue turns. Across benchmarks, MemMachine achieves strong accuracy-efficiency tradeoffs: on LoCoMo it reaches 0.9169 using gpt4.1-mini; on LongMemEvalS (ICLR 2025), a six-dimension ablation yields 93.0 percent accuracy, with retrieval-stage optimizations -- retrieval depth tuning (+4.2 percent), context formatting (+2.0 percent), search prompt design (+1.8 percent), and query bias correction (+1.4 percent) -- outperforming ingestion-stage gains such as sentence chunking (+0.8 percent). GPT-5-mini exceeds GPT-5 by 2.6 percent when paired with optimized prompts, making it the most cost-efficient setup. Compared to Mem0, MemMachine uses roughly 80 percent fewer input tokens under matched conditions. A companion Retrieval Agent adaptively routes queries among direct retrieval, parallel decomposition, or iterative chain-of-query strategies, achieving 93.2 percent on HotpotQA-hard and 92.6 percent on WikiMultiHop under randomized-noise conditions. These results show that preserving episodic ground truth while layering adaptive retrieval yields robust, efficient long-term memory for personalized LLM agents.",
+      "citation_count": 31,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4406785183"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Speech and dialogue systems"
+      ],
+      "score": 6.505
+    },
+    {
+      "paper_id": "W7164554888",
+      "title": "TellOnce: Correcting Coding Agents Once, Improving Their Future Actions",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.13174",
+      "abstract": "Interactive LLM agents increasingly work with users across tasks, yet remembering a previous correction does not ensure that the agent changes its behavior in the future. In a diagnostic constructed from anonymized real-world agent interactions, agents using Mem0 still violate 57.5% of applicable preference checks. We introduce TellOnce, a drop-in personalization layer that turns conversational corrections into persistent, scoped, and revisable behavioral rules without updating the underlying agent model. TellOnce identifies which requirements should persist, determines when they apply, reconciles subsequent feedback with existing rules, and prepares reusable checks when reliable verification is possible. We evaluate whether learned corrections improve future behavior by freezing the learned state and testing on subsequent tasks without additional user corrections. Across three models on ClawArena and MemoryArena, TellOnce achieves the lowest preference violation rate in all six settings, reducing violations relative to PGMem by 19.3-42.3 percentage points on ClawArena and 3.0-22.9 points on MemoryArena, while maintaining broadly comparable task performance. On SWE-Together, TellOnce further improves task quality on new coding tasks by learning from feedback received during earlier tasks. Experiment code is available at https://github.com/YujunZhou/TellOnce_exp, and the deployable skill at https://github.com/YujunZhou/tellonce.",
+      "citation_count": 22,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417157534"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI-based Problem Solving and Planning",
+        "Intelligent Tutoring Systems and Adaptive Learning"
+      ],
+      "score": 6.362
+    },
+    {
+      "paper_id": "W7221814168",
+      "title": "TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.16733",
+      "abstract": "We present a suite of 50 unpublished research-level theoretical physics problems with verifiable answers. Without AI assistance, a typical problem in our collection could be solved by a world expert in about a day or less but would take considerably longer for experts in adjacent specialties. We test the ability of off-the-shelf AI agents to tackle these problems autonomously, without human hints. When given access to tools available in a realistic setting, including the ability to search the literature and write scripts for numerical and symbolic work, the best-performing agent, GPT-6-Astra harnessed in Codex, obtains the final answers with a near-perfect accuracy of 98% at an average cost under USD 3 per problem. On average, agents show only small changes in accuracy when denied web search and access to background research papers, suggesting significant memorization of the literature. These results suggest that state-of-the-art agents can accurately perform concrete calculations required across theoretical physics research. We comment on the broader implications of these findings and discuss possible explanations for the current lack of agent-led breakthroughs in theoretical physics despite their outstanding problem-solving abilities.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7213595079"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Artificial Intelligence in Healthcare and Education",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7106108817",
+      "title": "Can You Learn to See Without Images? Procedural Warm-Up for Vision Transformers",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/cvpr54509.2026.02561",
+      "abstract": "Transformers are remarkably versatile, suggesting the existence of generic inductive biases beneficial across modalities. In this work, we explore a new way to instil such biases in vision transformers (ViTs) through pretraining on procedurally generated data devoid of visual or semantic content. We generate this data with simple algorithms such as formal grammars, so the results bear no relationship to either natural or synthetic images. We use this procedurally generated data to pretrain ViTs in a warm-up phase that bypasses their visual patch embedding mechanisms, thus encouraging the models to internalise abstract computational priors. When followed by standard image-based training, this warm-up significantly improves data efficiency, convergence speed, and downstream performance. On ImageNet-1K, for example, allocating just 1% of the training budget to procedural data improves final accuracy by over 1.7%. In terms of its effect on performance, 1% procedurally generated data is thus equivalent to 28% of the ImageNet-1K data. These findings suggest a promising path toward new data-efficient and domain-agnostic pretraining strategies.",
+      "citation_count": 11,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414838301"
+      ],
+      "topics": [
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Neural Network Applications",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 6.079
+    },
+    {
+      "paper_id": "W7141464322",
+      "title": "Adaptive Learned Image Compression with Graph Neural Networks",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/cvpr54509.2026.01135",
+      "abstract": "Efficient image compression relies on modeling both local and global redundancy. Most state-of-the-art (SOTA) learned image compression (LIC) methods are based on CNNs or Transformers, which are inherently rigid. Standard CNN kernels and window-based attention mechanisms impose fixed receptive fields and static connectivity patterns, which potentially couple non-redundant pixels simply due to their proximity in Euclidean space. This rigidity limits the model's ability to adaptively capture spatially varying redundancy across the image, particularly at the global level. To overcome these limitations, we propose a content-adaptive image compression framework based on Graph Neural Networks (GNNs). Specifically, our approach constructs dual-scale graphs that enable flexible, data-driven receptive fields. Furthermore, we introduce adaptive connectivity by dynamically adjusting the number of neighbors for each node based on local content complexity. These innovations empower our Graph-based Learned Image Compression (GLIC) model to effectively model diverse redundancy patterns across images, leading to more efficient and adaptive compression. Experiments demonstrate that GLIC achieves state-of-the-art performance, achieving BD-rate reductions of 19.29%, 21.69%, and 18.71% relative to VTM-9.1 on Kodak, Tecnick, and CLIC, respectively. Code will be released at https://github.com/UnoC-727/GLIC.",
+      "citation_count": 11,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414838301"
+      ],
+      "topics": [
+        "Advanced Data Compression Techniques",
+        "Video Coding and Compression Technologies",
+        "Image and Video Quality Assessment"
+      ],
+      "score": 6.079
+    },
+    {
+      "paper_id": "W7221006331",
+      "title": "EngramEdit: Decoupled Knowledge Updates in LLMs through Conditional Memory",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.10533",
+      "abstract": "Conditional memory architectures such as DeepSeek Engram use input n-grams to look up learned embeddings, expanding the capacity of large language models (LLMs) with limited additional computation. Beyond model scaling, this architecture has demonstrated the potential to decouple factual knowledge storage from general-purpose computation, offering a promising route to updating factual knowledge while keeping the Transformer backbone fixed. Realizing this potential is challenging because different expressions of a fact may activate different n-gram embeddings, while updating shared embeddings can unintentionally change the model's predictions about other facts. We propose EngramEdit for decoupled knowledge updates through conditional memory. EngramEdit first computes target memory representations that make the model predict the updated fact across multiple expressions. It then jointly updates the shared n-gram embeddings to match these targets across expressions and edits, penalizing updates to frequently reused embeddings more strongly to preserve unrelated knowledge. Experiments show that EngramEdit enables independent factual knowledge updates through conditional memory, achieving near-perfect editing success. Revised knowledge is usable across unseen expressions and in multi-hop reasoning, with nearly three times the strongest baseline's accuracy under chain-of-thought (CoT) prompting. Unrelated knowledge and general capabilities are largely preserved even as factual updates accumulate. These findings show that EngramEdit turns conditional memory into an editable knowledge interface, extending its role beyond model scaling to support decoupled knowledge updates.",
+      "citation_count": 11,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7213595079"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "score": 6.079
+    },
+    {
+      "paper_id": "W7212044902",
+      "title": "Query-Oblivious Coresets for Softmax Attention: Improved Bounds and Efficient Constructions",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.06327",
+      "abstract": "A query-oblivious coreset for a softmax-attention head is a subset of the key--value pairs whose attention output is within $\\varepsilon$ of the full one for every query in a ball. With $ρ$ the query radius times the centred key radius, we build such coresets of size $O(e^ρ(\\sqrt{d_v}+\\sqrt{d_k\\log(1+ρ)})/\\varepsilon)$ in randomised polynomial time, improving the existential $O(\\sqrt d\\,e^{ρ+\\frac12\\logρ+o(\\log\\logρ)}/\\varepsilon)$ of Liberty, Andoni and Kleiner to within $\\sqrt{\\log(1+ρ)}$ of their $Ω(\\sqrt d\\,e^ρ/\\varepsilon)$ lower bound: a spherical lift of both balls into one exponential-kernel instance admits the Bozzai--Rothvoss chaining bound, and Chevet's inequality splits key from value dimension. A sampling cap $O(e^{2ρ}/\\varepsilon^{2})$ completes the envelope, and in fixed dimension Tai's diameter-free bound removes the logarithm. A census of every head of Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct finds $ρ\\ge24.100$, so every whole-ball bound with a factor $e^ρ/\\varepsilon$ prescribes a coreset larger than the cache: the algorithmic contribution is asymptotic on these models.",
+      "citation_count": 6,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7167257601"
+      ],
+      "topics": [
+        "Stochastic Gradient Optimization Techniques",
+        "Complexity and Algorithms in Graphs",
+        "Advanced Database Systems and Queries"
+      ],
+      "score": 5.845
+    },
+    {
+      "paper_id": "W7241987188",
+      "title": "Append-Observational Geometry and Nonlinear Widths of Softmax Attention States",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.38381",
+      "abstract": "Softmax attention exposes normalized outputs while concealing historical normalization mass, so distinct histories agreeing on every current query can diverge after receiving the same new key-value tokens. We model attention states as additive numerator-partition pairs equipped with an append-observational metric measuring worst-case distinguishability under common continuations, together with a positive-cone embedding establishing maximum-error merge stability and quantitative conditions for append-robust approximation. Using continuous nonlinear widths, we construct variable-key histories with identical normalized outputs that nonetheless require full local representation dimension under future appends---both in one dimension and, via an orthogonal-axis construction ($d_k \\ge L$), at an $L$-independent macroscopic threshold surviving repeated permitted unit-weight appends within a linear suffix horizon $H_* = O(L)$. For multi-session sharing, we establish matching collective dimensions separating shared from private information both for a fixed-key circular harmonic family and for a variable-key family driven purely by hidden historical mass ($F_{S_i} \\equiv M$). Finally, we establish indefinite-horizon maintenance via positive moment-preserving recompression, extend it to approximate numerical reductions (with logarithmic dyadic drift and non-accumulating kernel error) and relative-precision weight quantization ($O(\\log\\log T)$ weight bit-width), and show how existing attention coresets inherit append-robust certificates after appropriate reweighting. All results address bounded single-head softmax attention under open-loop continuations.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7167257601"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Neural Networks and Applications",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7138943141",
+      "title": "CraniMem: Cranial Inspired Gated and Bounded Memory for Agentic Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.15642",
+      "abstract": "Large language model (LLM) agents are increasingly deployed in long running workflows, where they must preserve user and task state across many turns. Many existing agent memory systems behave like external databases with ad hoc read/write rules, which can yield unstable retention, limited consolidation, and vulnerability to distractor content. We present CraniMem, a neurocognitively motivated, gated and bounded multi-stage memory design for agentic systems. CraniMem couples goal conditioned gating and utility tagging with a bounded episodic buffer for near term continuity and a structured long-term knowledge graph for durable semantic recall. A scheduled consolidation loop replays high utility traces into the graph while pruning low utility items, keeping memory growth in check and reducing interference. On long horizon benchmarks evaluated under both clean inputs and injected noise, CraniMem is more robust than a Vanilla RAG and Mem0 baseline and exhibits smaller performance drops under distraction. Our code is available at https://github.com/PearlMody05/Cranimem and the accompanying PyPI package at https://pypi.org/project/cranimem.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7165844965"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7168282280",
+      "title": "The Path to Self-Evolving Clinical Systems: Scaling Medical Agents from Assistance to Autonomy",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.11175",
+      "abstract": "The growing ability of large language models and vision-language models to jointly interpret and reason over images and text is reshaping medical imaging AI, moving it from task-specific predictors toward autonomous agents that perceive, reason, plan, remember, and act in clinical environments. This survey departs from the capability-first perspective of existing literature and instead begins from clinical deployment, asking what tasks, contamination-resistant benchmarks, and interactive training environments are required before medical agents can be trusted in practice. Medical agents are formalized as sequential decision-making systems under partial observability, together with a three-level autonomy taxonomy spanning assisted, cooperative, and fully autonomous operation. The field is organized along a unified scaling spine consisting of framework scaling, capability scaling, and environment scaling. Within this framework, clinical environment scaling, the integration of tools, data, and clinical gyms, is identified as the most actionable yet underexplored direction for agents operating in PACS, EHR, and FHIR ecosystems. Clinical self-evolution, where agents improve through interaction with their environments rather than parameter scaling alone, is further positioned as a key research frontier, drawing insights from self-improving agents, agent gyms, and test-time compute scaling. Applications across radiology, pathology, ophthalmology, and hospital workflows are examined together with deployment challenges including hallucination, cascading failures, and fairness. By consolidating more than 300 references, with particular emphasis on advances from 2025 to 2026, this survey provides a roadmap toward trustworthy, self-improving medical imaging systems for real clinical practice.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4411113376"
+      ],
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Multimodal Machine Learning Applications",
+        "Technology and Human Factors in Education and Health"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7225116110",
+      "title": "Accept Changes, Reject Attacks: Robust Memory Management for LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.41056",
+      "abstract": "Since large language model (LLM) agents rely on long-term memory, what they store now shapes what they do later. A memory manager decides how each input changes this memory and which records the agent acts on. It can fail in two ways: keeping a fact that has since changed (outdated memory), or storing a planted passage or injected instruction (memory poisoning). Most prior work studies them separately, yet they call for opposite write decisions, so no fixed write rule handles both. We therefore formalize memory robustness as handling both without doing worse on other inputs. Since accuracy checks only the answer, we measure robustness with evidence-conditioned accuracy (ECA), which also checks that the records the manager selects include all the evidence the answer needs, updated and free of attacks. However, existing memory systems and defenses are not more robust than an untuned manager on our test sets. We improve robustness with a simple one-shot recipe that fine-tunes the manager on episodes synthesized around a single conversation with inserted changes and attacks. On three backbones, it improves every category score on our test sets and more than doubles the untuned manager's overall ECA, though robustness remains incomplete.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7165844965"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Topic Modeling",
+        "Security and Verification in Computing"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7140166038",
+      "title": "Conversation Tree Architecture: A Structured Framework for Context-Aware Multi-Branch LLM Conversations",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.21278",
+      "abstract": "Large language models (LLMs) are increasingly deployed for extended, multi-topic conversations, yet the flat, append-only structure of current conversation interfaces introduces a fundamental limitation: all context accumulates in a single unbounded window, causing topically distinct threads to bleed into one another and progressively degrade response quality. We term this failure mode logical context poisoning. In this paper, we introduce the Conversation Tree Architecture (CTA), a hierarchical framework that organizes LLM conversations as trees of discrete, context-isolated nodes. Each node maintains its own local context window; structured mechanisms govern how context flows between parent and child nodes, downstream on branch creation and upstream on branch deletion. We additionally introduce volatile nodes, transient branches whose local context must be selectively merged upward or permanently discarded before purging. We formalize the architecture's primitives, characterize the open design problems in context flow, relate our framework to prior work in LLM memory management, and describe a working prototype implementation. The CTA provides a principled foundation for structured conversational context management and extends naturally to multi-agent settings.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7117462274"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7153785799",
+      "title": "Branchat: A Tree-Structured Interface for Efficient Revisitation in Long-Horizon LLM Conversations",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3772363.3798792",
+      "abstract": "Linear chat interfaces for Large Language Models (LLMs) can make complex, multi-turn work difficult. Users often struggle to manage context states and revisit prior information, leading to reduced task efficiency and potentially affecting the interaction experience. To address this, we introduce Branchat, which implements a tree-structured interface that enables users to freely control context scoping when completing tasks and to efficiently revisit with LLMs. In a within-subject study (N = 12) against a linear chat baseline, our preliminary results show that participants using Branchat reported faster completion times, reduced cognitive load, higher trust, and stronger self-efficacy in task completion. We discuss how Branchat can drive the development of current conversation-based applications and guide future design.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7117462274"
+      ],
+      "topics": [
+        "Usability and User Interface Design",
+        "Speech and dialogue systems",
+        "Innovative Human-Technology Interaction"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7221758626",
+      "title": "To Cache or Not to Cache: Understanding and Mitigating Safety Incompatibility in Cross-Model KV Cache Reuse",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.15721",
+      "abstract": "Cross-model KV cache sharing reduces prefill computation by allowing a receiver model to reuse prefix KV states generated by a related sender model. Existing methods optimize such reuse for latency and generation quality, but its safety implications remain unclear. In this work, we systematically evaluate this issue across diverse sender-receiver pairs and reuse configurations. We refer to deviations from the receiver's native safety behavior as safety incompatibility. Our study shows that both the direction and magnitude of safety incompatibility depend on the model pair and reuse configuration, with value reuse causing substantially larger deviations than key reuse across all evaluated pairs. Furthermore, we propose VReparo, a technique that learns per-layer and per-KV-head affine maps offline to align reused sender value tensors with their receiver-native counterparts before decoding. Across two model pairs under full KV reuse and the state-of-the-art selective reuse setting, VReparo reduces the average HarmBench attack success rate (ASR) from 57.28% to 39.21% and the average StrongREJECT score from 0.4215 to 0.2163 upon our benchmarks, while retaining an average Time to First Token (TTFT) reduction of 85.62%.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414804970"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Topic Modeling"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7220907379",
+      "title": "Monte Carlo Estimation for KV Cache Eviction",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.07643",
+      "abstract": "Most KV-cache eviction methods ask, in effect, which memory appeared important while reading the prompt? We instead ask which memory will matter while answering? Since decoding queries are unavailable at eviction time, prior future-aware methods rely on pseudo-responses or synthetic future-query estimates. We cast fixed-budget future-aware eviction as distributional estimation over plausible model-conditional query trajectories and introduce LORE-KV (Lookahead Output-perturbation with Reliability-weighted Ensembles for Key-Value caches), a training-free method that samples short autoregressive continuations from the frozen target model and uses their response-side query states to estimate prompt-token utility. Tokens are scored by projected leave-one-out attention-output deletion cost and aggregated across sampled futures with optional trajectory weighting. The temporary continuations are discarded before final decoding, requiring no auxiliary model or training. Ablations isolate the mechanism: at B=128, a single response-side continuation recovers about 89% of the gain over the prompt-window control, while additional futures provide smaller improvements. At B=128, LORE-KV raises the LongBench average on Qwen2.5-14B from 45.49 to 48.24 (+2.75) and the 16K RULER average on Mistral-7B from 45.20 to 51.05 (+5.85); on Llama-3.1-8B, the RULER margin over AnDPro widens to +8.13 and +11.65 points at 64K and 128K contexts. Gains diminish at larger cache budgets and coexist with task-level regressions. LORE-KV incurs 1.46-2.77x AnDPro's per-sample wall-clock time as a one-time compression overhead across six dense and hybrid-attention backbones. Project webpage: https://ahsanbilal7.github.io/train_free_kv/",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414804970"
+      ],
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7202179078",
+      "title": "KVDiagnosis: A Diagnostic Benchmark for KV-Cache Compression in Long-Context Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2608.09412",
+      "abstract": "KV-cache compression reduces long-context memory, but aggregate task scores reveal neither which correct executions fail nor why. We present KVDiagnosis, a diagnostic dataset and benchmark with three contributions. First, a 25-method taxonomy groups methods into five mechanism families and links them to eight verified implementations and their valid diagnostic measurements. Second, for every supported method setting, we evaluate all sources in each fixed split against a per-source FullCache control before selecting FullCache-correct/compressed-wrong (C-to-W) rows separately for each method-setting, so no compressor defines another's test set. Third, a common record format links paired outputs and run metadata to cache, likelihood, attention, and decoding measurements with explicit applicability states. On Qwen3-8B, four evidence-aware workloads yield 59 800 supported compressed runs over 2600 sources and 12 520 C-to-W rows. Under fixed diagnostic rules, 63.2% have low or partial measured/projected coverage. Only 19 rows (0.2%) combine high measured/projected coverage with strong likelihood drift; another 2,126 (17.0%) preserve structural position addressability, for which representation fidelity remains unknown, while showing the same drift. Against C-to-C success controls, all ten diagnostics separate failed from successful compression (stratified AUROC 0.684-0.871). Among 96 reproducible low-EAR failures, a controlled 4x evidence-attention boost repairs 29.2%, versus 6.3% under a count-matched sham intervention and 3.3% degradation on matched C-to-C controls. Code and data are available at https://github.com/ChosenQC/KVDiagnosis.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4414804970"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7223056889",
+      "title": "Memories That Outlive Their Reasons: Dependency-Tethered Memory for Tool-Using LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.25123",
+      "abstract": "Agents now act on the Web, publishing packages, models and datasets through registry APIs, and remembering past verifications spares them the work. But a verdict rests on premises. When a signing key is revoked, everything built on it stops passing, yet the advisory names only the key, and the old verdicts of its dependents may never share a retrieval window with it. This non-locality of invalidation turns memory into a liability: in long simulated chats, an agent reading a memory of atomic facts publishes 62% of the objects whose failure lies upstream, each backed by a record that was true when written. Yet derivation is local even when invalidation is not. Tether records, at write time, the exact versions each verdict derives from, and at read time withdraws any verdict whose support has failed anywhere in the store; the agent reads the same fields as before. On Fallout, a generator of versioned worlds with hypothesis-blind simulated histories shared by every memory, Tether publishes 0.3% of upstream-failing objects across three domains when relations are stated with their verdicts, with 37% fewer verification calls than checking everything. A-Mem and Graphiti re-verify most candidates (0.83--0.86 checks per candidate), which limits their savings, yet publish 9% of upstream-failing objects; Mem0 relies on memory more and publishes 42%. Flushing every verdict on any failure is as safe as Tether but costs 32% more checks. The gain over fact memory holds with three open-weight backbones, a whole-store window and real Go advisories. These gains depend on capturing dependencies: when relations arrive in sessions apart from their verdicts, Tether's downstream unsafe publication rate rises to 9.4--22.1%. It also degrades with weaker writers that miss dependencies or invalidation events.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7165844965"
+      ],
+      "topics": [
+        "Advanced Database Systems and Queries",
+        "Software Engineering Research",
+        "Scientific Computing and Data Management"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7225161577",
+      "title": "Exact Fusion of Softmax Attention Heads Can Require Exponentially Many Atoms",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2611.02943",
+      "abstract": "Fusing independently normalized attention heads can increase the number of explicit key-value entries, or atoms, needed to preserve their output. We prove a sharp separation for $W_d(q)=\\sum_{j=1}^dσ(q_j)$: its $d$ two-atom heads use $2d$ head-atom terms, whereas its minimum single-head representation has exactly $2^d$ atoms, even with arbitrary fixed replacement keys, scalar values, and positive masses. The same lower bound holds for every fixed uniform error below $1/2$ on $\\mathbb R^d$, and the threshold is sharp. The proof uses exposed-key normal cones; exact equality on any nonempty open query domain inherits the bound. The resulting atom bound for a fixed head count is tight when that count divides $d$. A normalized family retains its exponential exact minimum while approaching a constant on fixed-radius query balls. For pretrained-model caches, a classical affine-rank bound and a certified instance exclude exact vector preservation at a specified atom count. Learned-cache comparisons on two disjoint banks of 64 contexts show budget-dependent reversals and calibration effects.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7167257601"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Neural Networks and Applications",
+        "Stochastic Gradient Optimization Techniques"
+      ],
+      "score": 5.477
+    }
+  ]
+}

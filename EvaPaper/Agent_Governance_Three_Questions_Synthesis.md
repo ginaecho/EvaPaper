@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 19, 2026** — Scout Update: 30 papers](#december-19-2026-scout-update)
 - [**December 18, 2026** — Scout Update: 29 papers](#december-18-2026-scout-update)
 - [**December 17, 2026** — Scout Update: 28 papers](#december-17-2026-scout-update)
 - [**December 16, 2026** — Scout Update: 29 papers](#december-16-2026-scout-update)
@@ -115,6 +116,57 @@
 
 
 ---
+
+
+---
+
+## December 19, 2026 Scout Update
+
+New papers discovered: **30** across governance layers.
+
+### Layer 0 (Spec-Level) (3 papers)
+
+- **Investment Risk Assessment through Agentic AI and Financial Data Spaces** (2026) — [Link](http://hdl.handle.net/10362/207755)
+- **LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools** (2026) — [arXiv:2612.28703](https://arxiv.org/abs/2612.28703)
+- **When Benchmarks Stop Being Enough: Fields of Benchmarks and the Science of Evaluation Beyond Scores** (2026) — [DOI](https://doi.org/10.5281/zenodo.21856038)
+
+### Layer 1 (Runtime-Level) (9 papers)
+
+- **RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation** (2026) — [arXiv:2612.28436](https://arxiv.org/abs/2612.28436)
+- **Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.27948)
+- **CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents** (2026) — [arXiv:2612.27096](https://arxiv.org/abs/2612.27096)
+- **AgentWorm: Self-Propagating Attacks Across LLM Agent Ecosystems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.15727)
+- **From Governance Norms to Enforceable Controls: A Layered Translation Method for Runtime Guardrails in Agentic AI** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.05229)
+- **Benign in Isolation, Harmful in Composition: Security Risks in Agent Skill Ecosystems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.15242)
+- **HINTBench: Horizon-agent Intrinsic Non-attack Trajectory Benchmark** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1639)
+- **OrchestraBench: Evaluating Multi-Agent Orchestration Failure Modes, Recovery, and Decomposition Quality** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.05263)
+- **MCP-DPT: A Defense-Placement Taxonomy and Coverage Analysis for Model Context Protocol Security** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.07551)
+
+### Layer 2 (Behavioral-Level) (16 papers)
+
+- **Organizing, Orchestrating, and Benchmarking Agent Skills at Ecosystem Scale** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.02176)
+- **EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis** (2026) — [arXiv:2612.29131](https://arxiv.org/abs/2612.29131)
+- **MingTang-Researcher: A Deep Research Agent for Acupuncture Evidence Synthesis** (2026) — [DOI](https://doi.org/10.17632/k8nt522mch)
+- **Why LLM Routing Is Hard** (2026) — [arXiv:2612.26120](https://arxiv.org/abs/2612.26120)
+- **R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution** (2026) — [arXiv:2612.18709](https://arxiv.org/abs/2612.18709)
+- **Safeguarding LLM Agents against Long-Horizon Threats via Shadow Memory** (2026) — [DOI](https://doi.org/10.1145/3830454.3846601)
+- **Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.02644)
+- **Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack** (2025) — [DOI](https://doi.org/10.48550/arxiv.2404.01833)
+- **RealUserSim: Bridging the Reality Gap in Agent Benchmarking via Grounded User Simulation** (2026) — [DOI](https://doi.org/10.52202/087202-0232)
+- **Emergence World: Adversarial Stress-Testing of Long-Horizon Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.17320)
+- **HarnessSafe: Evaluating Safety Across Persistent Carriers in Agent Harnesses** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.06984)
+- **LongDS-Bench: On the Failure of Long-Horizon Agentic Data Analysis** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.584)
+- **AgentCollab: A Self-Evaluation-Driven Collaboration Paradigm for Efficient LLM Agents** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.2400)
+- **BLINDSPOT: A Benchmark for Safety and Refusal Calibration in Long-Horizon Tool-Using Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.16305)
+- **Not Acting Is Not One Decision: Two Abstention Triggers in Tool-Using Agents, Why the Calibration and Permission Readings Cover Different Ones, and the Cost Term Neither Supplies** (2026) — [DOI](https://doi.org/10.5281/zenodo.22803147)
+- **MetaCogAgent: A Metacognitive Multi-Agent LLM Framework with Self-Aware Task Delegation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.17292)
+
+### Layer unassigned (2 papers)
+
+- **Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.11988)
+- **Habitat as the Missing Layer in Physical AI Deployment** (2026) — [DOI](https://doi.org/10.5281/zenodo.19671246)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 18, 2026 Scout Update
 

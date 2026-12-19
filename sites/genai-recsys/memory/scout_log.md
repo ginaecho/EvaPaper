@@ -22,6 +22,23 @@
 
 
 
+
+## 2026-12-19 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (11 papers)
+
+### New Papers (Found: 20261219)
+1. **Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering** (arXiv:2612.27085) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27085v1 — **Level unassigned**
+2. **Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals** (arXiv:2612.27569) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27569v1 — **Level unassigned**
+3. **AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems** (arXiv:2612.17228) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17228v1 — **Level unassigned**
+4. **Remembering Is Not Enough: Evaluating Timing and Omission in Longitudinal AI Mental Health Support** (arXiv:2611.08721) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.08721v1 — **Level unassigned**
+5. **TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation** (arXiv:2612.20941) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.20941v1 — **Level unassigned**
+6. **An AI scientist for verifiable wireless communications research** (arXiv:2612.23943) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.23943v1 — **Level unassigned**
+7. **Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation** (arXiv:2612.21865) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.21865v1 — **Level unassigned**
+8. **Can Weight-Space Programming Misalign LLMs?** (arXiv:2612.15908) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.15908v1 — **Level unassigned**
+9. **Memory-Aware Multi-Agent Architecture with LLM-based Orchestration for Conversational Recommendation** (arXiv:2611.08718) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.08718v1 — **Level unassigned**
+10. **Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation** (arXiv:2611.39580) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.39580v1 — **Level unassigned**
+11. **When large language models meet personalization: perspectives of challenges and opportunities** — 2024. Score=5.05, Citations=708. URL: https://doi.org/10.1007/s11280-024-01276-1 — **Level unassigned**
+
 ## 2026-12-18 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (26 papers)
 

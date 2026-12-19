@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 19, 2026** — 11 newly surfaced papers](#december-19-2026-scout-addendum-11-newly-surfaced-papers)
 - [**December 18, 2026** — 26 newly surfaced papers](#december-18-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 17, 2026** — 30 newly surfaced papers](#december-17-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 16, 2026** — 26 newly surfaced papers](#december-16-2026-scout-addendum-26-newly-surfaced-papers)
@@ -25,6 +26,41 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 19, 2026 scout addendum: 11 newly surfaced papers
+
+1. **Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering** (2026) ([arXiv:2612.27085](https://arxiv.org/abs/2612.27085))
+   - 0 citations | Level unassigned
+
+2. **Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals** (2026) ([arXiv:2612.27569](https://arxiv.org/abs/2612.27569))
+   - 0 citations | Level unassigned
+
+3. **AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems** (2026) ([arXiv:2612.17228](https://arxiv.org/abs/2612.17228))
+   - 0 citations | Level unassigned
+
+4. **Remembering Is Not Enough: Evaluating Timing and Omission in Longitudinal AI Mental Health Support** (2026) ([arXiv:2611.08721](https://arxiv.org/abs/2611.08721))
+   - 0 citations | Level unassigned
+
+5. **TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation** (2026) ([arXiv:2612.20941](https://arxiv.org/abs/2612.20941))
+   - 0 citations | Level unassigned
+
+6. **An AI scientist for verifiable wireless communications research** (2026) ([arXiv:2612.23943](https://arxiv.org/abs/2612.23943))
+   - 0 citations | Level unassigned
+
+7. **Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation** (2026) ([arXiv:2612.21865](https://arxiv.org/abs/2612.21865))
+   - 0 citations | Level unassigned
+
+8. **Can Weight-Space Programming Misalign LLMs?** (2026) ([arXiv:2612.15908](https://arxiv.org/abs/2612.15908))
+   - 0 citations | Level unassigned
+
+9. **Memory-Aware Multi-Agent Architecture with LLM-based Orchestration for Conversational Recommendation** (2026) ([arXiv:2611.08718](https://arxiv.org/abs/2611.08718))
+   - 0 citations | Level unassigned
+
+10. **Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation** (2026) ([arXiv:2611.39580](https://arxiv.org/abs/2611.39580))
+   - 0 citations | Level unassigned
+
+11. **When large language models meet personalization: perspectives of challenges and opportunities** (2024) — [DOI](https://doi.org/10.1007/s11280-024-01276-1)
+   - 708 citations | Level unassigned
 
 ### December 18, 2026 scout addendum: 26 newly surfaced papers
 

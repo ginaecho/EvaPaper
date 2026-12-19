@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 19, 2026** — 24 newly surfaced papers](#december-19-2026-scout-addendum-24-newly-surfaced-papers)
 - [**December 18, 2026** — 26 newly surfaced papers](#december-18-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 17, 2026** — 27 newly surfaced papers](#december-17-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 16, 2026** — 26 newly surfaced papers](#december-16-2026-scout-addendum-26-newly-surfaced-papers)
@@ -24,6 +25,80 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 19, 2026 scout addendum: 24 newly surfaced papers
+
+1. **Cost Optimization of LLM-Based Applications: A Literature Review of Semantic Caching, Model Routing, and Context Compression** (2026) — [Link](https://www.utupub.fi/handle/11111/65704)
+   - 0 citations | Level unassigned
+
+2. **Verify Before You Fetch: Reliable KV Cache Compression for LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.11319)
+   - 2 citations | Level unassigned
+
+3. **The LLM Proposes, a Deterministic Gate Decides: Verbatim-Grounded Memory for LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.24647026)
+   - 0 citations | Level unassigned
+
+4. **SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation** (2026) ([arXiv:2612.29342](https://arxiv.org/abs/2612.29342))
+   - 0 citations | Level unassigned
+
+5. **Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation** (2026) ([arXiv:2612.29327](https://arxiv.org/abs/2612.29327))
+   - 0 citations | Level unassigned
+
+6. **Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations** (2026) ([arXiv:2612.27804](https://arxiv.org/abs/2612.27804))
+   - 0 citations | Level unassigned
+
+7. **Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression** (2026) ([arXiv:2612.27765](https://arxiv.org/abs/2612.27765))
+   - 0 citations | Level unassigned
+
+8. **Kwen: From Post-Trained Qwen to Fixed-State Recurrence** (2026) ([arXiv:2612.28848](https://arxiv.org/abs/2612.28848))
+   - 0 citations | Level unassigned
+
+9. **PyRAMIND: Auditable Deterministic Pyramid Memory for Long-Running LLM Agents** (2026) — [DOI](https://doi.org/10.1145/3799682.3840047)
+   - 0 citations | Level unassigned
+
+10. **LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation** (2026) ([arXiv:2612.26010](https://arxiv.org/abs/2612.26010))
+   - 0 citations | Level unassigned
+
+11. **Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.22528)
+   - 48 citations | Level unassigned
+
+12. **MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.04853)
+   - 31 citations | Level unassigned
+
+13. **TellOnce: Correcting Coding Agents Once, Improving Their Future Actions** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.13174)
+   - 22 citations | Level unassigned
+
+14. **EngramEdit: Decoupled Knowledge Updates in LLMs through Conditional Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.10533)
+   - 11 citations | Level unassigned
+
+15. **Append-Observational Geometry and Nonlinear Widths of Softmax Attention States** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.38381)
+   - 5 citations | Level unassigned
+
+16. **CraniMem: Cranial Inspired Gated and Bounded Memory for Agentic Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.15642)
+   - 5 citations | Level unassigned
+
+17. **Accept Changes, Reject Attacks: Robust Memory Management for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.41056)
+   - 4 citations | Level unassigned
+
+18. **Conversation Tree Architecture: A Structured Framework for Context-Aware Multi-Branch LLM Conversations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.21278)
+   - 4 citations | Level unassigned
+
+19. **Branchat: A Tree-Structured Interface for Efficient Revisitation in Long-Horizon LLM Conversations** (2026) — [DOI](https://doi.org/10.1145/3772363.3798792)
+   - 4 citations | Level unassigned
+
+20. **To Cache or Not to Cache: Understanding and Mitigating Safety Incompatibility in Cross-Model KV Cache Reuse** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.15721)
+   - 3 citations | Level unassigned
+
+21. **Monte Carlo Estimation for KV Cache Eviction** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.07643)
+   - 3 citations | Level unassigned
+
+22. **KVDiagnosis: A Diagnostic Benchmark for KV-Cache Compression in Long-Context Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.09412)
+   - 3 citations | Level unassigned
+
+23. **Memories That Outlive Their Reasons: Dependency-Tethered Memory for Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.25123)
+   - 3 citations | Level unassigned
+
+24. **Exact Fusion of Softmax Attention Heads Can Require Exponentially Many Atoms** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.02943)
+   - 2 citations | Level unassigned
 
 ### December 18, 2026 scout addendum: 26 newly surfaced papers
 

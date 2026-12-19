@@ -20,6 +20,36 @@
 
 
 
+
+## 2026-12-19 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (24 papers)
+
+### New Papers (Found: 20261219)
+1. **Cost Optimization of LLM-Based Applications: A Literature Review of Semantic Caching, Model Routing, and Context Compression** — 2026. Score=5.00, Citations=0. URL: https://www.utupub.fi/handle/11111/65704 — **Level unassigned**
+2. **Verify Before You Fetch: Reliable KV Cache Compression for LLM Inference** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2611.11319 — **Level unassigned**
+3. **The LLM Proposes, a Deterministic Gate Decides: Verbatim-Grounded Memory for LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24647026 — **Level unassigned**
+4. **SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation** (arXiv:2612.29342) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.29342v1 — **Level unassigned**
+5. **Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation** (arXiv:2612.29327) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.29327v1 — **Level unassigned**
+6. **Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations** (arXiv:2612.27804) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27804v1 — **Level unassigned**
+7. **Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression** (arXiv:2612.27765) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27765v1 — **Level unassigned**
+8. **Kwen: From Post-Trained Qwen to Fixed-State Recurrence** (arXiv:2612.28848) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.28848v1 — **Level unassigned**
+9. **PyRAMIND: Auditable Deterministic Pyramid Memory for Long-Running LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840047 — **Level unassigned**
+10. **LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation** (arXiv:2612.26010) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.26010v1 — **Level unassigned**
+11. **Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents** — 2026. Score=6.69, Citations=48. URL: https://doi.org/10.48550/arxiv.2606.22528 — **Level unassigned**
+12. **MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents** — 2026. Score=6.50, Citations=31. URL: https://doi.org/10.48550/arxiv.2604.04853 — **Level unassigned**
+13. **TellOnce: Correcting Coding Agents Once, Improving Their Future Actions** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2606.13174 — **Level unassigned**
+14. **EngramEdit: Decoupled Knowledge Updates in LLMs through Conditional Memory** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.48550/arxiv.2610.10533 — **Level unassigned**
+15. **Append-Observational Geometry and Nonlinear Widths of Softmax Attention States** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2611.38381 — **Level unassigned**
+16. **CraniMem: Cranial Inspired Gated and Bounded Memory for Agentic Systems** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2603.15642 — **Level unassigned**
+17. **Accept Changes, Reject Attacks: Robust Memory Management for LLM Agents** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2610.41056 — **Level unassigned**
+18. **Conversation Tree Architecture: A Structured Framework for Context-Aware Multi-Branch LLM Conversations** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2603.21278 — **Level unassigned**
+19. **Branchat: A Tree-Structured Interface for Efficient Revisitation in Long-Horizon LLM Conversations** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.1145/3772363.3798792 — **Level unassigned**
+20. **To Cache or Not to Cache: Understanding and Mitigating Safety Incompatibility in Cross-Model KV Cache Reuse** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2610.15721 — **Level unassigned**
+21. **Monte Carlo Estimation for KV Cache Eviction** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2610.07643 — **Level unassigned**
+22. **KVDiagnosis: A Diagnostic Benchmark for KV-Cache Compression in Long-Context Language Models** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2608.09412 — **Level unassigned**
+23. **Memories That Outlive Their Reasons: Dependency-Tethered Memory for Tool-Using LLM Agents** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2610.25123 — **Level unassigned**
+24. **Exact Fusion of Softmax Attention Heads Can Require Exponentially Many Atoms** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2611.02943 — **Level unassigned**
+
 ## 2026-12-18 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (26 papers)
 
