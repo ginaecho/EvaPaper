@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-20T11:01:52.835538",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 499,
+  "total_candidates_unique": 486,
+  "errors": [
+    "lost in the middle long context: openalex search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "lost in the middle long context: semantic scholar search failed: HTTPError: HTTP Error 429: ",
+    "lost in the middle long context: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests",
+    "conversation history summarization LLM: openalex recent search failed: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "arXiv:2612.27611v1",
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.27611v1",
+      "abstract": "Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic capabilities---workflow generation, tool use, complex instruction following, long-context understanding, and interactive real-world application. Experiments with several low-rank factorization methods show that they degrade the evaluated agentic capabilities, with substantial score drops on our long-context understanding and interactive real-world application benchmarks. To investigate these performance drops, we compare the behavior of full and compressed models during multi-turn task execution and find that compressed agents fail to reuse relevant information already available in their interaction history and repeat unsuccessful actions despite error feedback from the environment. To complement this behavioral analysis, we further examine how low-rank factorization affects attention-weight distributions. Our results show that compressed query/key projections shift attention-weight distributions away from those of the full model. We also find that moving a compressed agent's attention weights halfway toward those of the full model during decoding increases its average task progress. Guided by these findings, we investigate whether the performance losses of low-rank compressed agents can be mitigated using recovery strategies, including longer recovery, logit distillation, and AttnAlign, which aims to align the compressed model's attention-weight distributions with those of the full model. AttnAlign improves agent performance in most of the evaluated settings without adding extra parameters or inference-time operations.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.28833v1",
+      "title": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.28833v1",
+      "abstract": "Self-evolving agents accumulate lessons and exceptions in reusable skills. SkillZip compresses repeated instructions within a skill, and SkillZip Pro extends this approach to progressively loaded file bundles while preserving loading paths and public entries. However, fewer tokens do not always mean less real billing cost. To turn these token reductions into serving cost savings, a compiler must also preserve input that the inference cache can reuse. We introduce SkillZip Pro MAX, which extends SkillZip Pro by accounting for cache reuse when choosing how to compress and organize skill files. For each option that preserves the skill's requirements, it tokenizes complete requests and calculates the total cost of building the files and processing their inputs, charging cached and uncached tokens separately. Instructions shared by private branches are moved to a common prefix, allowing requests that use different branches to reuse cached computation. For continual compression, as skills evolve, updates are applied immediately to the skills. The system recompresses these files only when the expected savings on future requests outweigh the cost of recompression and the extra cost of processing previously cached tokens again.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.29028v1",
+      "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.29028v1",
+      "abstract": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as memory characteristics and task requirements change. We therefore formulate long-term memory management as instance-conditioned policy specialization over a shared space of executable decisions. We present MemDirector, an adaptive memory-management framework that couples a shared memory execution pipeline with a learnable policy router. Conditioned on the memory context and downstream questions, the router selects a structured skill specifying the writing preference, conflict policy, topic policy, retrieval mode, fusion policy, and answer policy. Each skill component is then dispatched to its corresponding stage of the execution pipeline, enabling finite and verifiable control without relying on free-form instructions. The shared execution pipeline represents information as Faceted Memory Units and organizes related or conflicting units through persistent main and secondary topic links, providing a common substrate on which different skill configurations can be executed. Because optimal skills are not directly annotated, we initialize the router with utility-ranked teacher demonstrations and further optimize it with GRPO using end-to-end question-answering utility and format compliance as rewards. On the full 120-row MemoryAgentBench test set, MemDirector uses a unified, data-source-agnostic prompt to achieve the best performance on seven of ten data sources and a macro-average score of 0.450, 17.5 percentage points above the strongest reproduced system-level baseline.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7247341063",
+      "title": "EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.07317",
+      "abstract": "Multimodal large language models (MLLMs) have shown potential for video understanding, yet long video moment localization remains challenging due to limited visual token budgets and context length. Existing MLLM-based approaches commonly adopt coarse-to-fine localization, where sparse observations at the coarse stage may fail to distinguish the target moment from temporally nearby or semantically similar hard negatives. To address this limitation, we propose \\textbf{EpiSelect}, an episodic memory-based selection framework for long video moment localization. EpiSelect first obtains a compact set of candidate segments from a conventional temporal localizer and then performs fine-grained reasoning with an MLLM. Each candidate is processed over multiple turns to construct episodic memory, which progressively preserves query-relevant and temporally organized evidence. The MLLM then jointly examines the candidate segments and their fine-grained episodic memories to select the best-matching segment. To optimize this long-horizon reasoning process, we further introduce a step-wise policy optimization strategy with confidence-aware scoring and localized credit assignment, providing dense supervision under group relative policy optimization (GRPO). Extensive experiments across three long-video localization benchmark settings demonstrate that EpiSelect achieves state-of-the-art performance while maintaining favorable efficiency and consistent gains across different candidate generators. Our code is available at https://github.com/Yisen-Feng/EpiSelect.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Video Analysis and Summarization",
+        "Human Pose and Action Recognition"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.28884v1",
+      "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.28884v1",
+      "abstract": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-for-bit exact, sustain corpus-scale throughput, and encode megabyte prompts quickly. Existing tokenizers miss this triad: fast CPU engines saturate host memory channels, keep unbounded per-worker caches, and take milliseconds on megabyte prompts, while prior GPU tokenizers either alter regex splitting (changing IDs) or run slower than CPUs because hits and looping misses share lockstep warps. We present SieveTok, a stateless, bit-for-bit exact GPU tokenizer serving bulk batches and low-latency requests side by side. SieveTok builds on two observations: over 90% of regex-split pieces are already single vocabulary tokens found in one lookup, and skipping merges makes a GPU tokenize text three times faster than PCIe can feed it, leaving two-thirds of its SMs free for online requests. SieveTok splits text with bit-parallel regex masks, resolves hits in one offline-verified L2 lookup, deduplicates misses per batch for length-grouped warp merges, and harvests feed-idle SMs into request lanes isolated across SMs, work queues, and copy engines. SieveTok matches plain-text reference IDs bit-for-bit across six BPE families. Its kernels exceed 100 GB/s on modern GPUs (13.5-19.5x faster than the prior exact GPU kernel across seven GPU models), with sub-millisecond median latency up to 1 MiB prompts. An eight-GPU server delivers 195-326 GB/s (42-71 billion tokens/s) host-to-host (8.1-13.5x a 128-core CPU node), while isolated request lanes on one GPU serve ~40,000 4 KiB requests/s at sub-millisecond p99 beside a full-rate batch stream.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.DC",
+        "cs.CL",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.27517v1",
+      "title": "Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.27517v1",
+      "abstract": "We peek into the inner workings of vision-language models (VLMs) and provide a mechanistic account of how they perform spatial reasoning, a foundational yet little-understood capability. Building on these insights, we control, head by head, how much of the image the model sees, cutting the visual KV cache to less than 30% of its full size without losing accuracy. Through region-level interventions on positional encodings and attention flow, we reveal distinct contributions of target-object positional encodings and background-token interactions across the vision encoder (VE) and the large language model (LLM). Interactions among background tokens supply the spatial context needed for reasoning, and the LLM reads this information through sparse, specialized attention heads. Across different VLMs, restricting the selected 2.4-19.6% of heads to background-only or target-only visual access preserves near-full accuracy. Building on these findings, we propose a head-specific visual KV compression method, which keeps the complete visual context for the identified background heads and compresses the visual KV for the remaining heads instead of applying the same token budget to every head. Our method maintains accuracy on both spatial reasoning and general vision-language benchmarks while retaining less than 30% of visual KV entries. Our results provide insights into the spatial reasoning mechanisms in VLMs that directly translate to more efficient inference. Code will be made publicly available at https://github.com/JcaiJcai/SpatialXAI upon acceptance.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.28739v1",
+      "title": "FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.28739v1",
+      "abstract": "Linear attention replaces the growing key-value cache of Transformers with a fixed-size recurrent state, but repeatedly accessing this state can still incur substantial memory traffic during batched decoding. Low-rank approximation offers a natural way to reduce this cost. However, maintaining such representations online is challenging due to the cost of repeated singular value decompositions (SVDs). To address this, we introduce FastRebase, which selectively compresses recurrent states into a hybrid low-rank representation throughout inference without online SVDs. Our key insight is that rank allocation and subspace tracking can be decoupled. FastRebase uses decay-aware offline calibration to select heads for compression and determine their ranks. Its hybrid state combines a low-rank history with a residual buffer of recent key-value associations, enabling periodic rebasing that amortizes the cost of subspace updates over multiple decoding steps. At each rebase, FastRebase adapts the subspace to the input sequence using GPU-efficient projections and small-matrix solves. We implement FastRebase with custom Triton kernels and evaluate it on four linear attention models spanning scalar decay, diagonal decay, and delta-rule transitions. FastRebase reduces recurrent-state traffic by 67.1-86.8% while closely matching the dense baselines in zero-shot accuracy, long-context perplexity, and retrieval accuracy. At batch size 128 on an H100 GPU, the traffic reduction translates into 2.42-5.32x speedups for linear-attention recurrence and 1.49-2.39x for end-to-end decoding. These benefits extend to the Qwen3.5-9B hybrid model, where FastRebase accelerates decoding while maintaining near-dense quality.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.28911v1",
+      "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.28911v1",
+      "abstract": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $τ$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC. ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging Face (https://huggingface.co/kkcc-x/Alice-Live).",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.SD",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7238793488",
+      "title": "Episodic Memory for Artificial Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.5445/ir/1000199157",
+      "abstract": "Das episodische Gedächtnis (EG) ist ein zentraler Bestandteil der menschlichen Kognition, der das Speichern, Strukturieren und Abrufen vergangener Erfahrungen ermöglicht. Für künstliche Agenten sind vergleichbare Fähigkeiten entscheidend, um in langfristigen Einsatzszenarien transparent und adaptiv zu agieren. So etwa sollte ein Assistenzroboter seine Erfahrungen verbalisieren, vergange- ne Beobachtungen und Handlungen zusammenfassen und Fragen dazu beantworten können. Dies verbessert nicht nur die natürliche Mensch-Roboter-Interaktion, sondern stärkt auch Transparenz, Vertrauen und die Analyse von Fehlverhalten sowie das Lernen aus Erfahrungen. Ähnlich können persönliche Assistenzsysteme wie Smart Glasses das menschliche Gedächtnis erweitern, indem sie Fragen zu aufgezeichneten Erlebnissen beantworten. Die Umsetzung solcher Systeme bringt drei zentrale Herausforderungen mit sich: (i) die kontinuierliche Konstruktion eines EG aus unbegrenzten, multimodalen Datenströmen, (ii) die Organisation und Priorisierung von Erinnerungen in semantisch und zeitlich kohärenten Einheiten sowie deren Nutzung zum Lernen und (iii) der effiziente Zugriff auf gespeichertes Wissen, etwa zur Beantwortung natürlichsprachlicher Anfragen oder zur Verhaltensverbesserung. Diese Arbeit entwickelt Methoden zur Modellierung, Nutzung und Verbalisierung eines egozentrischen EG für künstliche Agenten und leistet drei wesentliche Beiträge: (1) ein Verfahren zum inkrementellen Lernen aus Nutzerfeedback, bei dem problematische Episoden reflektiert und verbessert gespeichert werden, (2) Ende-zu-Ende-Ansätze zur Beantwortung von Anfragen aus episodischen Beobachtungsströ- men sowie ein entsprechender Datensatz auf egozentrischen Videos und (3) eine modulare Architektur, die hierarchische Gedächtnisrepräsentationen kontinuierlich aktualisiert, Speicher durch Zusammenfassung und Vergessen verwaltet und effizienten Informationsabruf ermöglicht. Die Ansätze werden in zwei Domänen evaluiert: (a) persönliche Assistenzsysteme mit egozentrischer Wahrnehmung, die Menschen bei der Erinnerung unterstützen, und (b) Robotik, in der ein humanoider Roboter Erfahrungen zusammenfasst, Fragen beantwortet und sein Verhalten basierend auf Feedback verbessert. Die Ergebnisse zeigen, dass die vorgeschlagenen Methoden ein skalierbares EG für künstliche Agenten ermöglichen, das lebenslange Erfahrungen verarbeitet, effizient organisiert und sich anhand von Feedback kontinuierlich verbessert.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Memory Processes and Influences",
+        "Cognitive Architectures and Artificial General Intelligence"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.28759v1",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.28759v1",
+      "abstract": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and avoiding context contamination; we ask whether an optimized SAS can match those gains on modern backbones. We compare optimized SAS and MAS across reasoning, business automation, document research, and software engineering tasks with Claude Sonnet 4.6 and 5, Gemini 3.8 Flash, and Qwen3-235B. With the newest models tested (Sonnet 5 and Gemini 3.8 Flash), SAS match or beat every MAS across our benchmarks, usually at lower cost (up to three times cheaper) and up to three times lower median latency. In fact, when an optimizer can build either, it explores both but usually returns a SAS, as SAS candidates score best. More generally, on these models, no MAS outperforms running the same workflow in one context, provided the SAS uses the same test-time compute. On SWE-bench Lite, WideSearch, ADRS, and SkyDiscover, our SAS also match or beat human-designed published MAS, including recent systems reporting state-of-the-art or expert-level results. Across all settings, a MAS outperforms the best SAS only on the older or weaker backbones, Sonnet 4.6 and Qwen3-235B, where fresh subagent contexts counteract early stopping or accuracy plateaus on long trajectories. These results support a practical default on modern backbones: optimize a SAS first, and add agents only when a controlled comparison shows that they help.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7077315241",
+      "title": "Human-inspired Episodic Memory for Infinite Context LLMs",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2407.09450",
+      "abstract": "Large language models (LLMs) have shown remarkable capabilities, but still struggle with processing extensive contexts, limiting their ability to maintain coherence and accuracy over long sequences. In contrast, the human brain excels at organising and retrieving episodic experiences across vast temporal scales, spanning a lifetime. In this work, we introduce EM-LLM, a novel approach that integrates key aspects of human episodic memory and event cognition into LLMs with no fine-tuning, enabling them to handle practically infinite context lengths while maintaining computational efficiency. EM-LLM organises sequences of tokens into coherent episodic events using a combination of Bayesian surprise and graph-theoretic boundary refinement in an online fashion. When needed, these events are retrieved through a two-stage memory process, combining similarity-based and temporally contiguous retrieval for efficient, human-inspired access to relevant information. Experiments on the LongBench and $\\infty$-Bench benchmarks demonstrate EM-LLM's superior performance, consistently outperforming the state-of-the-art retrieval model InfLLM across various baseline LLMs. In addition, EM-LLM outperforms its popular counterpart, RAG, in a wide range of tasks, while requiring similar resources. Notably, EM-LLM's performance even surpasses full-context models in most tasks, while successfully performing retrieval across 10 million tokens -- a scale computationally infeasible for such models. Finally, our analysis reveals strong correlations between EM-LLM's event segmentation and human-perceived events, suggesting parallels between this artificial system and its biological counterpart, thereby offering a novel computational framework for exploring human memory mechanisms.",
+      "citation_count": 142,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4406785183",
+        "related:W4416251297"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Memory Processes and Influences"
+      ],
+      "score": 7.055
+    },
+    {
+      "paper_id": "W4416235023",
+      "title": "Structured Uncertainty guided Clarification for LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.2028",
+      "abstract": "LLM agents with tool-calling capabilities often fail when user instructions are ambiguous or incomplete, leading to incorrect invocations and task failures. Existing approaches operate in unstructured language spaces, generating clarifying questions through prompting strategies that lack principled criteria for determining which questions to ask and when to stop. We introduce a principled formulation of structured uncertainty that operates directly over tool parameters and their domains, cleanly separating specification uncertainty (what the user wants) from model uncertainty (what the LLM predicts). Our formulation uses Expected Value of Perfect Information (EVPI) to quantify the disambiguation value of each potential question, balanced against aspect-based cost modeling that prevents redundant questioning. We demonstrate the versatility of this formulation through two applications. First, SAGE-Agent uses structured uncertainty for inference-time question selection, achieving 7–39% higher coverage on ambiguous tasks while reducing clarification questions by 1.5–2.7 x compared to strong prompting and uncertainty-based baselines. Second, we show that structured uncertainty provides effective training signals: uncertainty-guided reward modeling boosts When2Call accuracy from 36.5% to 65.2% (3B model) and 36.7% to 62.9% (7B model) through uncertainty-weighted GRPO training, demonstrating more sample-efficient reinforcement learning for tool-calling agents. To enable evaluation, we present ClarifyBench , the first multi-turn dynamic tool-calling disambiguation benchmark. Our results establish structured uncertainty as a principled framework that improves both inference-time interaction efficiency and training-time sample efficiency in tool-augmented agents.",
+      "citation_count": 83,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4403580102"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "score": 6.924
+    },
+    {
+      "paper_id": "W7083686985",
+      "title": "No Prompt Left Behind: Exploiting Zero-Variance Prompts in LLM Reinforcement Learning via Entropy-Guided Advantage Shaping",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2509.21880",
+      "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) is a powerful framework for improving the reasoning abilities of Large Language Models (LLMs). However, current methods such as GRPO rely only on problems where the model responses to the same input differ in correctness, while ignoring those where all responses receive the same reward -- so-called zero-variance prompts. In this work, we argue that such prompts are not useless but can, in fact, provide meaningful feedback for policy optimization. To this end, we introduce Reinforcement Learning with Zero-Variance Prompts (RL-ZVP), a novel algorithm that extract learning signals from zero-variance prompts. RL-ZVP directly rewards correctness and penalizes errors even without contrasting responses, modulating feedback with token-level characteristics to preserve informative, nuanced signals. Across six math reasoning benchmarks, RL-ZVP achieves significant improvements of up to 8.61 points in accuracy and 7.77 points in pass rate over GRPO, while consistently outperforming other baselines that filter out zero-variance prompts. These results highlight the untapped potential of learning from zero-variance prompts in RLVR. The project page is available at https://bltnynk.github.io/publications/rl-zvp/.",
+      "citation_count": 63,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4404347231"
+      ],
+      "topics": [
+        "Reinforcement Learning in Robotics",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.806
+    },
+    {
+      "paper_id": "W7154077322",
+      "title": "HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to Ask for Help?",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.09408",
+      "abstract": "Frontier coding agents solve complex tasks when given complete context but collapse when specifications are incomplete or ambiguous. The bottleneck is not raw capability, but judgment: knowing when to act autonomously and when to ask for help. Current benchmarks are blind to this failure mode. They supply unambiguous detailed instructions and solely reward execution correctness, so an agent that makes a lucky guess for a missing requirement will score identically to one that would have asked to be certain. We present HiL-Bench (Human-in-the-Loop Benchmark) to measure this selective escalation skill. Each task contains human-validated blockers (missing information, ambiguous requests, contradictory information) that surface only through progressive exploration, not upfront inspection. Our core metric, Ask-F1, the harmonic mean of question precision and blocker recall, captures the tension between over-asking and silent guessing; its structure architecturally prevents gaming through question spam. Evaluation across SWE and text-to-SQL domains reveals a large universal judgment gap: no frontier model recovers more than a fraction of its full-information performance when deciding whether to ask. Failure analysis identifies three key help-seeking patterns: overconfident wrong beliefs with no gap detection; high uncertainty detection yet persistent errors; broad, imprecise escalation without self-correction. These consistent patterns confirm poor help-seeking is a model-level flaw, not task-specific. RL training on shaped Ask-F1 reward shows judgment is trainable: a 32B model improves both help-seeking quality and task pass rate, with gains that transfer across domains. The model does not learn domain-specific heuristics for when to ask; it learns to detect unresolvable uncertainty and act on it.",
+      "citation_count": 62,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4403580102"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Software Engineering Research",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.799
+    },
+    {
+      "paper_id": "W7166849597",
+      "title": "Value of Information: A Framework for Human–Agent Communication",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1987",
+      "abstract": "Large Language Model (LLM) agents deployed for real-world tasks face a fundamental dilemma: user requests are underspecified, yet agents must decide whether to act on incomplete information or interrupt users for clarification. Existing approaches either rely on brittle confidence thresholds that require task-specific tuning, or fail to account for the varying stakes of different decisions. We introduce a decision-theoretic framework that resolves this trade-off through the Value of Information (VoI), enabling agents to dynamically weigh the expected utility gain from asking questions against the cognitive cost imposed on users. Our inference-time method requires no hyperparameter tuning and adapts seamlessly across contexts—from casual games to medical diagnosis. Experiments across four diverse domains (20 Questions, medical diagnosis, flight booking, and e-commerce) show that VoI consistently matches or exceeds the best manually-tuned baselines, achieving up to 1.36 utility points higher in high-cost settings. This work provides a parameter-free framework for adaptive agent communication that explicitly balances task risk, query ambiguity, and user effort.",
+      "citation_count": 42,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4403580102"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI-based Problem Solving and Planning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.633
+    },
+    {
+      "paper_id": "W7143470053",
+      "title": "Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.findings-emnlp.15",
+      "abstract": "As Large Language Model (LLM) agents are increasingly deployed in open-ended domains like software engineering, they frequently encounter underspecified instructions that lack crucial context. While human developers naturally resolve underspecification by asking clarifying questions, current agents are largely optimized for autonomous execution. In this work, we systematically evaluate the clarification-seeking abilities of LLM agents on an underspecified variant of SWE-bench Verified. We propose an uncertainty-aware multi-agent scaffold that decouples underspecification detection from code execution. Across both proprietary and open-weight frontier LLMs, our scaffold achieves a 69.40% task resolve rate, significantly outperforming a standard single-agent setup and closing the performance gap with agents operating on fully specified instructions. Furthermore, we find that the multi-agent system exhibits well-calibrated information-seeking behavior, conserving queries on simple tasks while proactively seeking information on more complex issues. These findings indicate that current models can be turned into proactive collaborators, where agents independently recognize when to ask questions to elicit missing information in real-world, underspecified tasks.",
+      "citation_count": 36,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4403580102"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Software Engineering Techniques and Practices",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.568
+    },
+    {
+      "paper_id": "W7127294868",
+      "title": "Feedback by Design: Understanding and Overcoming User Feedback Barriers in Conversational Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3772318.3791600",
+      "abstract": "High-quality feedback is essential for effective human–AI interaction. It bridges knowledge gaps, corrects digressions, and shapes system behavior; both during interaction and throughout model development. Yet despite its importance, human feedback to AI is often infrequent and low quality. This gap motivates a critical examination of human feedback during interactions with AIs. To understand and overcome the challenges preventing users from giving high-quality feedback, we conducted two studies examining feedback dynamics between humans and conversational agents (CAs). Our formative study, through the lens of Grice’s maxims, identified four Feedback Barriers—Common Ground, Verifiability, Communication, and Informativeness—that prevent high-quality feedback by users. Building on these findings, we derive three design desiderata and show that systems incorporating scaffolds aligned with these desiderata enabled users to provide higher-quality feedback. Finally, we detail a call for action to the broader AI community for advances in Large Language Models capabilities to overcome Feedback Barriers.",
+      "citation_count": 32,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4403580102"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI in Service Interactions",
+        "Social Robot Interaction and HRI"
+      ],
+      "score": 6.519
+    },
+    {
+      "paper_id": "W7166870529",
+      "title": "When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.845",
+      "abstract": "Large language models (LLMs) often respond even when prompts omit critical details or include misleading information, leading to hallucinations or reinforced misconceptions. We study how to evaluate and improve LLMs’ ability to decide when and what to ask for clarification without sacrificing task performance. We introduce AskBench, an interactive benchmark that converts standard QA pairs into multi-turn interactions with explicit checkpoints. A unified judge loop evaluates final answers and simulates user responses as needed. AskBench covers two settings: AskMind, with intent-deficient queries requiring clarification, and AskOverconfidence, with queries containing false premises that must be identified and corrected. We further propose rubric-guided reinforcement learning with verifier-based rewards (RLVR), which uses structured rubrics to encourage targeted clarification. Experiments show consistent improvements in accuracy, rubric adherence, and interaction efficiency, with strong generalization to unseen domains.",
+      "citation_count": 29,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4403580102"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "score": 6.477
+    },
+    {
+      "paper_id": "W7131832378",
+      "title": "SideQuest: Model-Driven KV Cache Management for Long-Horizon Agentic Workloads",
+      "year": 2026,
+      "url": "https://doi.org/10.52202/087202-0790",
+      "abstract": "Long-running agentic tasks, such as deep research, require multi-hop reasoning over information distributed across multiple webpages and documents. In such tasks, the LLM context is dominated by tokens from external retrieval, causing memory usage to grow rapidly and limiting decode performance. While several KV cache compression techniques exist for long-context inputs, we find that existing heuristics fail to support multi-step reasoning models effectively. We address this challenge with SideQuest -- a novel approach that leverages the Large Reasoning Model (LRM) itself to perform KV cache compression by reasoning about the usefulness of tokens in its context. To prevent the tokens associated with this management process from polluting the model's memory, we frame KV cache compression as an auxiliary task executed in parallel to the main reasoning task. Our evaluations, using a model trained with just 215 samples, show that SideQuest reduces peak token usage by up to 65% on agentic tasks with minimal degradation in accuracy, outperforming heuristic-based KV cache compression techniques.",
+      "citation_count": 25,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415110306"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.415
+    },
+    {
+      "paper_id": "W7166808295",
+      "title": "Read As Human: Compressing Context via Parallelizable Close Reading and Skimming",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1309",
+      "abstract": "Large Language Models (LLMs) demonstrate exceptional capability across diverse tasks. However, their deployment in long-context scenarios is hindered by two challenges: computational inefficiency and redundant information. We propose RAM (Read As HuMan), a context compression framework that adopts an adaptive hybrid reading strategy, to address these challenges. Inspired by human reading behavior (i.e., close reading important content while skimming less relevant content), RAM partitions the context into segments and encodes them with the input query in parallel. High-relevance segments are fully retained (close reading), while low-relevance ones are query-guided compressed into compact summary vectors (skimming). Both explicit textual segments and implicit summary vectors are concatenated and fed into decoder to achieve both superior performance and natural language format interpretability. To refine the decision boundary between close reading and skimming, we further introduce a contrastive learning objective based on positive and negative query–segment pairs. Experiments demonstrate that RAM outperforms existing baselines on multiple question answering and summarization benchmarks across two backbones, while delivering up to a 12x end-to-end speedup on long inputs (average length 16K; maximum length 32K).",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7090139269"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.204
+    },
+    {
+      "paper_id": "W7162467975",
+      "title": "Knowing but Not Showing: LLMs Recognize Ambiguity but Rarely Ask Clarifying Questions",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.25284",
+      "abstract": "User queries are often underspecified and may admit multiple valid interpretations. Rather than silently making assumptions about the user's intent, a helpful assistant should surface such ambiguity by asking a clarifying question. Doing so requires two abilities: recognizing that a query is ambiguous, and acting on that recognition by seeking clarification instead of answering directly. To study these abilities, we evaluate models on ambiguous, unambiguous, and disambiguated questions in three settings: standard question answering, explicit ambiguity judgment, and behavioral analysis, where a judge model classifies responses as direct answers, refusals, or clarifying questions. We find a clear gap between recognition and behavior: models often identify ambiguity when explicitly asked to judge it, yet in the QA setting they overwhelmingly default to direct answers. Retrieved context further widens this gap by improving answerability while making models even less likely to ask clarifying questions.",
+      "citation_count": 14,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4403580102"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.176
+    },
+    {
+      "paper_id": "W4417104132",
+      "title": "CompressKV: Semantic Retrieval Heads Know What Tokens are Not Important Before Generation",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2508.02401",
+      "abstract": "Recent advances in large language models (LLMs) have significantly boosted long-context processing. However, the increasing key-value (KV) cache size poses critical challenges to memory and execution efficiency. Most KV cache compression methods rely on heuristic token eviction using all attention heads in Grouped Query Attention (GQA)-based LLMs. This method ignores the different functionalities of attention heads, leading to the eviction of critical tokens and thus degrades the performance of LLMs. To address the issue above, instead of using all the attention heads in GQA-based LLMs to determine important tokens as in the previous work, we first identify the attention heads in each layer that are not only capable of retrieving the initial and final tokens of a prompt, but also capable of retrieving important tokens within the text and attending to their surrounding semantic context. Afterwards, we exploit such heads to determine the important tokens and retain their corresponding KV cache pairs. Furthermore, we analyze the cache eviction error of each layer individually and introduce a layer-adaptive KV cache allocation strategy. Experimental results demonstrate the proposed CompressKV consistently outperforms state-of-the-art approaches under various memory budgets on LongBench and Needle-in-a-Haystack benchmarks. Our code is publicly available at: https://github.com/TUDa-HWAI/CompressKV.git.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4399414358",
+        "related:W4414804970"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 6.104
+    },
+    {
+      "paper_id": "W7170693974",
+      "title": "One More Turn, Less Regret: A Regret-Based Multi-Turn Benchmark for LLMs' Clarification Policies",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.21143",
+      "abstract": "Ambiguous user requests make clarification a sequential decision problem for conversational LLM assistants: they must decide whether to ask, what to ask, when to stop, and when to answer. We introduce RegretBench, a multi-turn benchmark that evaluates clarification as policy behavior rather than isolated question quality. RegretBench provides a hidden-intent formulation of ambiguity, supports free-form interaction grounded in semantic-state tracking, and introduces a regret-based objective that measures how much value a model loses relative to a reference clarification policy. Experiments on open-domain QA and product recommendation scenarios show that final success alone is insufficient, as models with similar accuracy can differ substantially in efficiency, robustness to user behaviors, and stopping decisions. By jointly measuring intent resolution, interaction cost, ineffective clarification, and regret, RegretBench reveals whether models clarify usefully and efficiently. Our results show that effective clarification requires more than plausible questions: models must ask the right question at the right time and stop once the user's intended meaning is clear.",
+      "citation_count": 10,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4403580102"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI in Service Interactions",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.041
+    },
+    {
+      "paper_id": "W4390722419",
+      "title": "Long Context Compression with Activation Beacon",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2401.03462",
+      "abstract": "Long context compression is a critical research problem due to its significance in reducing the high computational and memory costs associated with LLMs. In this paper, we propose Activation Beacon, a plug-in module for transformer-based LLMs that targets effective, efficient, and flexible compression of long contexts. To achieve this, our method introduces the following technical designs. 1) We directly compress the activations (i.e. keys and values at every layer), rather than leveraging soft prompts to relay information (which constitute a major bottleneck to encapsulate the complex information within long contexts). 2) We tailor the compression workflow, where each fine-grained input unit is progressively compressed, enabling high-quality compression and efficient computation during both training and inference. 3) We train the model through compression-based auto-regression, making full use of plain texts and instructional data to optimize the model's compression performance. 4) During training, we randomly sample a compression ratio at each step, teaching the model to support a wide range of compression configurations. Extensive evaluations are conducted on various long-context tasks whose lengths (e.g., 128K) may far exceed the maximum training length (20K), such as document understanding, few-shot learning, and Needle-in-a-Haystack. Whilst existing methods struggle to handle these challenging tasks, Activation Beacon maintains a comparable performance to the uncompressed baseline across various scenarios, achieving a 2x acceleration in inference time and an 8x reduction of memory costs for KV cache. Our data, model, and code have been released at \\url{https://github.com/FlagOpen/FlagEmbedding/}.",
+      "citation_count": 196,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7090139269"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Advanced Neural Network Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.994
+    },
+    {
+      "paper_id": "W4387390366",
+      "title": "Retrieval meets Long Context Large Language Models",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2310.03025",
+      "abstract": "Extending the context window of large language models (LLMs) is getting popular recently, while the solution of augmenting LLMs with retrieval has existed for years. The natural questions are: i) Retrieval-augmentation versus long context window, which one is better for downstream tasks? ii) Can both methods be combined to get the best of both worlds? In this work, we answer these questions by studying both solutions using two state-of-the-art pretrained LLMs, i.e., a proprietary 43B GPT and Llama2-70B. Perhaps surprisingly, we find that LLM with 4K context window using simple retrieval-augmentation at generation can achieve comparable performance to finetuned LLM with 16K context window via positional interpolation on long context tasks, while taking much less computation. More importantly, we demonstrate that retrieval can significantly improve the performance of LLMs regardless of their extended context window sizes. Our best model, retrieval-augmented Llama2-70B with 32K context window, outperforms GPT-3.5-turbo-16k and Davinci003 in terms of average score on nine long context tasks including question answering, query-based summarization, and in-context few-shot learning tasks. It also outperforms its non-retrieval Llama2-70B-32k baseline by a margin, while being much faster at generation. Our study provides general insights on the choice of retrieval-augmentation versus long context extension of LLM for practitioners.",
+      "citation_count": 369,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4412887987",
+        "references:W4414585948"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.968
+    },
+    {
+      "paper_id": "W4415014204",
+      "title": "Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.161",
+      "abstract": "Long-context modeling is critical for a wide range of real-world tasks, including long-context question answering, summarization, and complex reasoning tasks. Recent studies have explored fine-tuning Large Language Models (LLMs) with synthetic data to enhance their long-context capabilities. However, the effectiveness of such approaches is often limited by the low diversity and factual inconsistencies in the generated data. To address these challenges, we propose LongMab, a novel framework that leverages a Multi-Armed Bandit (MAB) rollout strategy to identify the most informative chunks from the given long context for sampling high-quality and diverse responses and constructing preference data pairs for Direct Preference Optimization (DPO) training. Specifically, we treat context chunks as arms of MAB, select chunks based on their expected reward scores to input into LLMs to generate responses, and iteratively update these scores based on reward feedback. Both exploration and exploitation during the rollout process enable the LLM to focus on the most relevant context segments, thereby generating and collecting high-quality and diverse responses. Experimental results on both Llama and Qwen show the effectiveness of LongMab by achieving more than a 4% improvement on long-context reasoning benchmarks. All data and code will be released on https://github.com/NEUIR/LongMab-PO.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7090139269"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Advanced Bandit Algorithms Research",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7166884820",
+      "title": "CoMeT: Collaborative Memory Transformer for Efficient Long Context Modeling",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1779",
+      "abstract": "The quadratic complexity and indefinitely growing key-value (KV) cache of standard Transformers pose a major barrier to longcontext processing. To overcome this, we introduce the Collaborative Memory Transformer (CoMeT), a novel architecture that enables LLMs to handle arbitrarily long sequences with constant memory usage and linear time complexity. Designed as an efficient, plug-in module, CoMeT can be integrated into pre-trained models with only minimal fine-tuning. It operates on sequential data chunks, using a dualmemory system to manage context: a temporary memory on a FIFO queue for recent events, and a global memory with a gated update rule for long-range dependencies. These memories then act as a dynamic soft prompt for the next chunk. To enable efficient finetuning on extremely long contexts, we introduce a novel layer-level pipeline parallelism strategy. The effectiveness of our approach is remarkable: a model equipped with CoMeT and fine-tuned on 32k contexts can accurately retrieve a passkey from any position within a 1M token sequence. On the SCROLLS benchmark, CoMeT surpasses other efficient methods and achieves performance comparable to a fullattention baseline on summarization tasks. Its practical effectiveness is further validated on real-world agent and user behavior QA tasks.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7090139269"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W7160947427",
+      "title": "Beyond Position Bias: Shifting Context Compression from Position-Driven to Semantic-Driven",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.09463",
+      "abstract": "Large Language Models (LLMs) have demonstrated exceptional performance across diverse tasks. However, their deployment in long-context scenarios faces high computational overhead and information redundancy. While soft prompt compression has emerged as a promising way to mitigate these costs by compressing sequences into compact embeddings, existing paradigms remain fundamentally constrained by position bias: they primarily rely on learnable tokens insertion at fixed positions or group tokens according to their physical token layout, thereby inducing performance instability and semantic fragmentation. To overcome this bottleneck, we propose Semantic Consistency Context Compression (SeCo), a method that shifts context compression from position-driven to semantic-driven. Rather than constraint by physical token layout, SeCo dynamically anchors compression directly in the semantic space by selecting query-relevant tokens as semantic centers and aggregating remaining tokens via consistency-weighted merging. This design inherently preserves semantic consistency while eliminating position bias. Extensive experiments on 14 benchmarks across two backbone models demonstrate that SeCo consistently shows superiority in downstream tasks, inference latency, and out-of-domain robustness. The code is available at https://anonymous.4open.science/r/seco-EE5E.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7090139269"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7127378831",
+      "title": "Data Distribution Matters: A Data-Centric Perspective on Context Compression for Large Language Model",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2602.01778",
+      "abstract": "The deployment of Large Language Models (LLMs) in long-context scenarios is hindered by computational inefficiency and significant information redundancy. Although recent advancements have widely adopted context compression to address these challenges, existing research only focus on model-side improvements, the impact of the data distribution itself on context compression remains largely unexplored. To bridge this gap, we are the first to adopt a data-centric perspective to systematically investigate how data distribution impacts compression quality, including two dimensions: input data and intrinsic data (i.e., the model's internal pretrained knowledge). We evaluate the semantic integrity of compressed representations using an autoencoder-based framework to systematically investigate it. Our experimental results reveal that: (1) encoder-measured input entropy negatively correlates with compression quality, while decoder-measured entropy shows no significant relationship under a frozen-decoder setting; and (2) the gap between intrinsic data of the encoder and decoder significantly diminishes compression gains, which is hard to mitigate. Based on these findings, we further present practical guidelines to optimize compression gains.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7090139269"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W4389523718",
+      "title": "Compressing Context to Enhance Inference Efficiency of Large Language Models",
+      "year": 2023,
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.391",
+      "abstract": "Large language models (LLMs) achieved remarkable performance across various tasks. However, they face challenges in managing long documents and extended conversations, due to significantly increased computational requirements, both in memory and inference time, and potential context truncation when the input exceeds the LLM’s fixed context length. This paper proposes a method called Selective Context that enhances the inference efficiency of LLMs by identifying and pruning redundancy in the input context to make the input more compact. We test our approach using common data sources requiring long context processing: arXiv papers, news articles, and long conversations, on tasks of summarisation, question answering, and response generation. Experimental results show that Selective Context significantly reduces memory cost and decreases generation latency while maintaining comparable performance compared to that achieved when full context is used. Specifically, we achieve a 50% reduction in context cost, resulting in a 36% reduction in inference memory usage and a 32% reduction in inference time, while observing only a minor drop of .023 in BERTscore and .038 in faithfulness on four downstream applications, indicating that our method strikes a good balance between efficiency and performance.",
+      "citation_count": 622,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4412887987",
+        "references:W4414585948"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.694
+    }
+  ]
+}

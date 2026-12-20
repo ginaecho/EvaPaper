@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 20, 2026** — Scout Update: 27 papers](#december-20-2026-scout-update)
 - [**December 19, 2026** — Scout Update: 30 papers](#december-19-2026-scout-update)
 - [**December 18, 2026** — Scout Update: 29 papers](#december-18-2026-scout-update)
 - [**December 17, 2026** — Scout Update: 28 papers](#december-17-2026-scout-update)
@@ -119,6 +120,54 @@
 
 
 ---
+
+
+---
+
+## December 20, 2026 Scout Update
+
+New papers discovered: **27** across governance layers.
+
+### Layer 0 (Spec-Level) (2 papers)
+
+- **From Dashboards to Dialogues: Using AI and AI Agents to Build Self-Service Business Intelligence Reports** (2026) — [DOI](https://doi.org/10.5281/zenodo.19801306)
+- **Exploring Cross-Scenario Generality of Agentic Memory Systems: Diagnostics and a Strong Baseline** (2026) — [DOI](https://doi.org/10.18653/2026.aacl-long.211)
+
+### Layer 1 (Runtime-Level) (10 papers)
+
+- **EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.29183)
+- **Authorization assurance for tool-using LLM agents: a structured review of enforcement semantics and effect-level security evidence** (2026) — [DOI](https://doi.org/10.1007/s10207-026-01343-w)
+- **LLM-Based Automated Penetration Testing** (2026) — [arXiv:2612.28153](https://arxiv.org/abs/2612.28153)
+- **LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization** (2026) — [arXiv:2612.25975](https://arxiv.org/abs/2612.25975)
+- **MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge** (2026) — [arXiv:2612.28644](https://arxiv.org/abs/2612.28644)
+- **When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.28341)
+- **Cyber-Capable AI Agents: Vulnerabilities, Evaluation Containment, and Defensive Response** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.25379)
+- **Agentic Data Pipeline Monitoring: A Multi-Agent Architecture for Anomaly Detection in Financial Transaction Systems** (2026) — [DOI](https://doi.org/10.5281/zenodo.20549210)
+- **MA Runtime: Applying Hardware Safety Topology to Autonomous AI Agent Execution** (2026) — [DOI](https://doi.org/10.5281/zenodo.20415645)
+- **Re-executing Coding-Agent Evaluations: Unchanged Decisions and Unresolved Policy Risk** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.14460)
+
+### Layer 2 (Behavioral-Level) (13 papers)
+
+- **The Compaction Cliff in Long-Running AI Agent Memory** (2026) — [DOI](https://doi.org/10.1145/3799682.3840567)
+- **Reliability enhancement of unmanned swarms via physics-guided multi-agent reinforcement learning** (2026) — [DOI](https://doi.org/10.1016/j.ress.2026.114029)
+- **The Judge Protects the Money, the Ban Protects the People: LLM Escrow Judges in Agent-to-Agent Marketplaces** (2026) — [DOI](https://doi.org/10.5281/zenodo.25110780)
+- **Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches** (2026) — [arXiv:2612.23351](https://arxiv.org/abs/2612.23351)
+- **LLM-Judge Behavioral Coding Scheme for Agent Teammate Quality** (2026) — [DOI](https://doi.org/10.1145/3841580.3841596)
+- **Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2509.26354)
+- **LiveResearchBench: A Live Benchmark for User-Centric Deep Research in the Wild** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.14240)
+- **Breaking Agent Backbones: Evaluating the Security of Backbone LLMs in AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.22620)
+- **Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.18063)
+- **From Simple QA to Deep Research: A Verifiable Benchmark Constructed through Iterative Task Evolution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.02163)
+- **MobileCybench: Evaluating Agent Vulnerability Discovery via Executable Probes** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.23980)
+- **AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.04451)
+- **A Safety and Security Framework for Real-World Agentic Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.21990)
+
+### Layer unassigned (2 papers)
+
+- **Agentic AI and cybersecurity, the story so far** (2026) — [DOI](https://doi.org/10.1038/s42256-026-01301-0)
+- **SoK: Security Vulnerabilities in Agentic AI Systems** (2026) — [DOI](https://doi.org/10.1007/978-3-032-35579-9_6)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 19, 2026 Scout Update
 

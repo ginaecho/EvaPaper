@@ -23,6 +23,35 @@
 
 
 
+
+## 2026-12-20 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (23 papers)
+
+### New Papers (Found: 20261220)
+1. **TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation** (arXiv:2612.20909) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.20909v2 — **Level unassigned**
+2. **The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI** (arXiv:2611.08428) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.08428v1 — **Level unassigned**
+3. **Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking** (arXiv:2611.36629) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.36629v1 — **Level unassigned**
+4. **Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.35594 — **Level unassigned**
+5. **Factorizing Sequences for Generative Recommendation** (arXiv:2612.17611) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.17611v1 — **Level unassigned**
+6. **AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations** (arXiv:2611.36217) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2611.36217v2 — **Level unassigned**
+7. **WASP: Continual Weight Adaptation for Streaming LLM Personalization** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2611.30134 — **Level unassigned**
+8. **When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.19334 — **Level unassigned**
+9. **GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.40860 — **Level unassigned**
+10. **Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.03187 — **Level unassigned**
+11. **MatrAIx: Simulating the World with 8.3 Billion Persona Agents** — 2026. Score=6.58, Citations=37. URL: https://doi.org/10.48550/arxiv.2608.04205 — **Level unassigned**
+12. **Rank-GRPO: Training LLM-based Conversational Recommender Systems with Reinforcement Learning** — 2026. Score=6.53, Citations=33. URL: https://doi.org/10.48550/arxiv.2510.20150 — **Level unassigned**
+13. **VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents** — 2026. Score=6.50, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.38270 — **Level unassigned**
+14. **CaptionQA: Is Your Caption as Useful as the Image Itself?** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.1109/cvpr54509.2026.02215 — **Level unassigned**
+15. **The quasi-gods of algorithmic providence: recommender systems and religious frameworks** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.1007/s00146-026-03103-9 — **Level unassigned**
+16. **A General Framework for Multimodal LLM-Based Multimedia Understanding in Large-Scale Recommendation Systems** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3805712.3808431 — **Level unassigned**
+17. **Joint Multi-Modal Multi-Interest Profiling and Preference-Grounded Reasoning for Explainable Recommendation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.24963/ijcai.2026/339 — **Level unassigned**
+18. **Do Personalized LLMs Need the Whole Conversation? Matching the Full History with Only 5% of Its Text via Relevance-Filtered Context** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.14952 — **Level unassigned**
+19. **How Persuasive Are LLMs in the Wild? Assessing Personalized Ads in Real-World Delivery** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1609/icwsm.v20i1.42663 — **Level unassigned**
+20. **Graph-Based Personalized Memory for LLM Agents: Representation, Evolution, Retrieval, and Evaluation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.08599 — **Level unassigned**
+21. **APDMem: Agent-Controlled Progressive Disclosure for Query-Adaptive Long-Term Memory** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.18653/2026.emnlp-industry.81 — **Level unassigned**
+22. **On the Way to LLM Personalization: Learning to Remember User Conversations** — 2025. Score=5.27, Citations=36. URL: https://doi.org/10.18653/v1/2025.l2m2-1.5 — **Level unassigned**
+23. **Multimodal recommender systems: A survey of representation, modeling, and optimization** — 2025. Score=5.23, Citations=33. URL: https://doi.org/10.1016/j.inffus.2025.103991 — **Level unassigned**
+
 ## 2026-12-19 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (11 papers)
 

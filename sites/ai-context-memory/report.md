@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 20, 2026** — 28 newly surfaced papers](#december-20-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 19, 2026** — 24 newly surfaced papers](#december-19-2026-scout-addendum-24-newly-surfaced-papers)
 - [**December 18, 2026** — 26 newly surfaced papers](#december-18-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 17, 2026** — 27 newly surfaced papers](#december-17-2026-scout-addendum-27-newly-surfaced-papers)
@@ -25,6 +26,92 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 20, 2026 scout addendum: 28 newly surfaced papers
+
+1. **Uncovering the Agentic Cost of Low-Rank Compression** (2026) ([arXiv:2612.27611](https://arxiv.org/abs/2612.27611))
+   - 0 citations | Level unassigned
+
+2. **SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents** (2026) ([arXiv:2612.28833](https://arxiv.org/abs/2612.28833))
+   - 0 citations | Level unassigned
+
+3. **MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management** (2026) ([arXiv:2612.29028](https://arxiv.org/abs/2612.29028))
+   - 0 citations | Level unassigned
+
+4. **EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.07317)
+   - 0 citations | Level unassigned
+
+5. **SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads** (2026) ([arXiv:2612.28884](https://arxiv.org/abs/2612.28884))
+   - 0 citations | Level unassigned
+
+6. **Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models** (2026) ([arXiv:2612.27517](https://arxiv.org/abs/2612.27517))
+   - 0 citations | Level unassigned
+
+7. **FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding** (2026) ([arXiv:2612.28739](https://arxiv.org/abs/2612.28739))
+   - 0 citations | Level unassigned
+
+8. **Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech** (2026) ([arXiv:2612.28911](https://arxiv.org/abs/2612.28911))
+   - 0 citations | Level unassigned
+
+9. **Episodic Memory for Artificial Agents** (2026) — [DOI](https://doi.org/10.5445/ir/1000199157)
+   - 0 citations | Level unassigned
+
+10. **What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems** (2026) ([arXiv:2612.28759](https://arxiv.org/abs/2612.28759))
+   - 0 citations | Level unassigned
+
+11. **Human-inspired Episodic Memory for Infinite Context LLMs** (2025) — [DOI](https://doi.org/10.48550/arxiv.2407.09450)
+   - 142 citations | Level unassigned
+
+12. **Structured Uncertainty guided Clarification for LLM Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.2028)
+   - 83 citations | Level unassigned
+
+13. **HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to Ask for Help?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.09408)
+   - 62 citations | Level unassigned
+
+14. **Value of Information: A Framework for Human–Agent Communication** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1987)
+   - 42 citations | Level unassigned
+
+15. **Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.15)
+   - 36 citations | Level unassigned
+
+16. **When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.845)
+   - 29 citations | Level unassigned
+
+17. **SideQuest: Model-Driven KV Cache Management for Long-Horizon Agentic Workloads** (2026) — [DOI](https://doi.org/10.52202/087202-0790)
+   - 25 citations | Level unassigned
+
+18. **Read As Human: Compressing Context via Parallelizable Close Reading and Skimming** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1309)
+   - 15 citations | Level unassigned
+
+19. **Knowing but Not Showing: LLMs Recognize Ambiguity but Rarely Ask Clarifying Questions** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.25284)
+   - 14 citations | Level unassigned
+
+20. **CompressKV: Semantic Retrieval Heads Know What Tokens are Not Important Before Generation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2508.02401)
+   - 15 citations | Level unassigned
+
+21. **One More Turn, Less Regret: A Regret-Based Multi-Turn Benchmark for LLMs' Clarification Policies** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.21143)
+   - 10 citations | Level unassigned
+
+22. **Long Context Compression with Activation Beacon** (2025) — [DOI](https://doi.org/10.48550/arxiv.2401.03462)
+   - 196 citations | Level unassigned
+
+23. **Retrieval meets Long Context Large Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.03025)
+   - 369 citations | Level unassigned
+
+24. **Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.161)
+   - 5 citations | Level unassigned
+
+25. **CoMeT: Collaborative Memory Transformer for Efficient Long Context Modeling** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1779)
+   - 5 citations | Level unassigned
+
+26. **Beyond Position Bias: Shifting Context Compression from Position-Driven to Semantic-Driven** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.09463)
+   - 4 citations | Level unassigned
+
+27. **Data Distribution Matters: A Data-Centric Perspective on Context Compression for Large Language Model** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.01778)
+   - 4 citations | Level unassigned
+
+28. **Compressing Context to Enhance Inference Efficiency of Large Language Models** (2023) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.391)
+   - 622 citations | Level unassigned
 
 ### December 19, 2026 scout addendum: 24 newly surfaced papers
 

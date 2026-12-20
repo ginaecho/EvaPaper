@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 20, 2026** — 23 newly surfaced papers](#december-20-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 19, 2026** — 11 newly surfaced papers](#december-19-2026-scout-addendum-11-newly-surfaced-papers)
 - [**December 18, 2026** — 26 newly surfaced papers](#december-18-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 17, 2026** — 30 newly surfaced papers](#december-17-2026-scout-addendum-30-newly-surfaced-papers)
@@ -26,6 +27,77 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 20, 2026 scout addendum: 23 newly surfaced papers
+
+1. **TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation** (2026) ([arXiv:2612.20909](https://arxiv.org/abs/2612.20909))
+   - 0 citations | Level unassigned
+
+2. **The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI** (2026) ([arXiv:2611.08428](https://arxiv.org/abs/2611.08428))
+   - 0 citations | Level unassigned
+
+3. **Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking** (2026) ([arXiv:2611.36629](https://arxiv.org/abs/2611.36629))
+   - 0 citations | Level unassigned
+
+4. **Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.35594)
+   - 0 citations | Level unassigned
+
+5. **Factorizing Sequences for Generative Recommendation** (2026) ([arXiv:2612.17611](https://arxiv.org/abs/2612.17611))
+   - 0 citations | Level unassigned
+
+6. **AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations** (2026) ([arXiv:2611.36217](https://arxiv.org/abs/2611.36217))
+   - 0 citations | Level unassigned
+
+7. **WASP: Continual Weight Adaptation for Streaming LLM Personalization** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.30134)
+   - 2 citations | Level unassigned
+
+8. **When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.19334)
+   - 0 citations | Level unassigned
+
+9. **GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.40860)
+   - 0 citations | Level unassigned
+
+10. **Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.03187)
+   - 0 citations | Level unassigned
+
+11. **MatrAIx: Simulating the World with 8.3 Billion Persona Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.04205)
+   - 37 citations | Level unassigned
+
+12. **Rank-GRPO: Training LLM-based Conversational Recommender Systems with Reinforcement Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.20150)
+   - 33 citations | Level unassigned
+
+13. **VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.38270)
+   - 1 citations | Level unassigned
+
+14. **CaptionQA: Is Your Caption as Useful as the Image Itself?** (2026) — [DOI](https://doi.org/10.1109/cvpr54509.2026.02215)
+   - 26 citations | Level unassigned
+
+15. **The quasi-gods of algorithmic providence: recommender systems and religious frameworks** (2026) — [DOI](https://doi.org/10.1007/s00146-026-03103-9)
+   - 2 citations | Level unassigned
+
+16. **A General Framework for Multimodal LLM-Based Multimedia Understanding in Large-Scale Recommendation Systems** (2026) — [DOI](https://doi.org/10.1145/3805712.3808431)
+   - 1 citations | Level unassigned
+
+17. **Joint Multi-Modal Multi-Interest Profiling and Preference-Grounded Reasoning for Explainable Recommendation** (2026) — [DOI](https://doi.org/10.24963/ijcai.2026/339)
+   - 1 citations | Level unassigned
+
+18. **Do Personalized LLMs Need the Whole Conversation? Matching the Full History with Only 5% of Its Text via Relevance-Filtered Context** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.14952)
+   - 1 citations | Level unassigned
+
+19. **How Persuasive Are LLMs in the Wild? Assessing Personalized Ads in Real-World Delivery** (2026) — [DOI](https://doi.org/10.1609/icwsm.v20i1.42663)
+   - 1 citations | Level unassigned
+
+20. **Graph-Based Personalized Memory for LLM Agents: Representation, Evolution, Retrieval, and Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.08599)
+   - 1 citations | Level unassigned
+
+21. **APDMem: Agent-Controlled Progressive Disclosure for Query-Adaptive Long-Term Memory** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-industry.81)
+   - 1 citations | Level unassigned
+
+22. **On the Way to LLM Personalization: Learning to Remember User Conversations** (2025) — [DOI](https://doi.org/10.18653/v1/2025.l2m2-1.5)
+   - 36 citations | Level unassigned
+
+23. **Multimodal recommender systems: A survey of representation, modeling, and optimization** (2025) — [DOI](https://doi.org/10.1016/j.inffus.2025.103991)
+   - 33 citations | Level unassigned
 
 ### December 19, 2026 scout addendum: 11 newly surfaced papers
 

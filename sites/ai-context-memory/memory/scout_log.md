@@ -21,6 +21,40 @@
 
 
 
+
+## 2026-12-20 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261220)
+1. **Uncovering the Agentic Cost of Low-Rank Compression** (arXiv:2612.27611) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27611v1 — **Level unassigned**
+2. **SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents** (arXiv:2612.28833) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.28833v1 — **Level unassigned**
+3. **MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management** (arXiv:2612.29028) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.29028v1 — **Level unassigned**
+4. **EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.07317 — **Level unassigned**
+5. **SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads** (arXiv:2612.28884) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.28884v1 — **Level unassigned**
+6. **Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models** (arXiv:2612.27517) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27517v1 — **Level unassigned**
+7. **FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding** (arXiv:2612.28739) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.28739v1 — **Level unassigned**
+8. **Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech** (arXiv:2612.28911) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.28911v1 — **Level unassigned**
+9. **Episodic Memory for Artificial Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5445/ir/1000199157 — **Level unassigned**
+10. **What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems** (arXiv:2612.28759) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.28759v1 — **Level unassigned**
+11. **Human-inspired Episodic Memory for Infinite Context LLMs** — 2025. Score=7.05, Citations=142. URL: https://doi.org/10.48550/arxiv.2407.09450 — **Level unassigned**
+12. **Structured Uncertainty guided Clarification for LLM Agents** — 2026. Score=6.92, Citations=83. URL: https://doi.org/10.18653/v1/2026.findings-acl.2028 — **Level unassigned**
+13. **HiL-Bench (Human-in-Loop Benchmark): Do Agents Know When to Ask for Help?** — 2026. Score=6.80, Citations=62. URL: https://doi.org/10.48550/arxiv.2604.09408 — **Level unassigned**
+14. **Value of Information: A Framework for Human–Agent Communication** — 2026. Score=6.63, Citations=42. URL: https://doi.org/10.18653/v1/2026.acl-long.1987 — **Level unassigned**
+15. **Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents** — 2026. Score=6.57, Citations=36. URL: https://doi.org/10.18653/2026.findings-emnlp.15 — **Level unassigned**
+16. **When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification** — 2026. Score=6.48, Citations=29. URL: https://doi.org/10.18653/v1/2026.findings-acl.845 — **Level unassigned**
+17. **SideQuest: Model-Driven KV Cache Management for Long-Horizon Agentic Workloads** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.52202/087202-0790 — **Level unassigned**
+18. **Read As Human: Compressing Context via Parallelizable Close Reading and Skimming** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.18653/v1/2026.acl-long.1309 — **Level unassigned**
+19. **Knowing but Not Showing: LLMs Recognize Ambiguity but Rarely Ask Clarifying Questions** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.48550/arxiv.2605.25284 — **Level unassigned**
+20. **CompressKV: Semantic Retrieval Heads Know What Tokens are Not Important Before Generation** — 2025. Score=6.10, Citations=15. URL: https://doi.org/10.48550/arxiv.2508.02401 — **Level unassigned**
+21. **One More Turn, Less Regret: A Regret-Based Multi-Turn Benchmark for LLMs' Clarification Policies** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.48550/arxiv.2607.21143 — **Level unassigned**
+22. **Long Context Compression with Activation Beacon** — 2025. Score=5.99, Citations=196. URL: https://doi.org/10.48550/arxiv.2401.03462 — **Level unassigned**
+23. **Retrieval meets Long Context Large Language Models** — 2024. Score=5.97, Citations=369. URL: https://doi.org/10.48550/arxiv.2310.03025 — **Level unassigned**
+24. **Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.18653/v1/2026.acl-long.161 — **Level unassigned**
+25. **CoMeT: Collaborative Memory Transformer for Efficient Long Context Modeling** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.18653/v1/2026.acl-long.1779 — **Level unassigned**
+26. **Beyond Position Bias: Shifting Context Compression from Position-Driven to Semantic-Driven** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2605.09463 — **Level unassigned**
+27. **Data Distribution Matters: A Data-Centric Perspective on Context Compression for Large Language Model** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2602.01778 — **Level unassigned**
+28. **Compressing Context to Enhance Inference Efficiency of Large Language Models** — 2023. Score=5.69, Citations=622. URL: https://doi.org/10.18653/v1/2023.emnlp-main.391 — **Level unassigned**
+
 ## 2026-12-19 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (24 papers)
 
