@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 21, 2026** — Scout Update: 30 papers](#december-21-2026-scout-update)
 - [**December 20, 2026** — Scout Update: 27 papers](#december-20-2026-scout-update)
 - [**December 19, 2026** — Scout Update: 30 papers](#december-19-2026-scout-update)
 - [**December 18, 2026** — Scout Update: 29 papers](#december-18-2026-scout-update)
@@ -123,6 +124,57 @@
 
 
 ---
+
+
+---
+
+## December 21, 2026 Scout Update
+
+New papers discovered: **30** across governance layers.
+
+### Layer 0 (Spec-Level) (3 papers)
+
+- **SafeServe: Securing LLM Agents via Introspective Serving** (2026) — [arXiv:2612.25579](https://arxiv.org/abs/2612.25579)
+- **From Inertia to Objectivity: Improving Deep Research Agents with Noise Isolation** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.1860)
+- **ToolMind Technical Report: A Large-Scale, Reasoning-Enhanced Tool-Use Dataset** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.15718)
+
+### Layer 1 (Runtime-Level) (8 papers)
+
+- **Agentic Proofreading for Live-Cell Microscopy Tracking** (2026) — [arXiv:2612.30657](https://arxiv.org/abs/2612.30657)
+- **Agentic Services Computing** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.24380)
+- **AGENTSAFE: A Unified Framework for Ethical Assurance and Governance in Agentic AI** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.03180)
+- **Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.26553)
+- **Enterprise AI Agent Governance Framework** (2026) — [DOI](https://doi.org/10.5281/zenodo.22916375)
+- **CodeAssay: A Multi-metric Benchmark with Audited Ground Truth for LLM Code Generation** (2026) — [DOI](https://doi.org/10.1007/978-3-032-45954-1_28)
+- **Lessons from Penetration Tests on Large-Scale Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27042)
+- **Specification-based Security Evaluation of Real-World Agents Tool-Calling under Long-Horizon Context Tasks** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.15253)
+
+### Layer 2 (Behavioral-Level) (17 papers)
+
+- **CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies** (2026) — [arXiv:2612.30271](https://arxiv.org/abs/2612.30271)
+- **Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments** (2026) — [arXiv:2612.30753](https://arxiv.org/abs/2612.30753)
+- **Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search** (2026) — [arXiv:2612.30423](https://arxiv.org/abs/2612.30423)
+- **DeeperSWE: Same Repository, Deeper Tasks for Coding Agents** (2026) — [arXiv:2612.30583](https://arxiv.org/abs/2612.30583)
+- **Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents** (2026) — [arXiv:2612.30302](https://arxiv.org/abs/2612.30302)
+- **Canaries in the Harness: Investigating Instruction Compliance in Coding Agents** (2026) — [arXiv:2612.30697](https://arxiv.org/abs/2612.30697)
+- **Structure-Aware Uncertainty in LLM Code Generation: From Error Prediction to Agentic Routing** (2026) — [arXiv:2612.22031](https://arxiv.org/abs/2612.22031)
+- **Holistic Evaluation of Language Models** (2023) — [DOI](https://doi.org/10.1111/nyas.15007)
+- **SWE-Bench++: A Framework for the Scalable Generation of Software Engineering Benchmarks from Open-Source Repositories** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.17419)
+- **AgentShield Bench v2: Evaluating Memory Security, Persistent Jailbreaks, and Cross Session Compromise in Autonomous LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.20756085)
+- **From Intent to Evidence: A Categorical Approach for Structural Evaluation of Deep Research Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.25342)
+- **Multi-Turn Evaluation of Deep Research Agents Under Process-Level Feedback** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.09748)
+- **Paritok-4B: Intent-Conditioned Context Compression for Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.24188)
+- **To Think or Not to Think: Evaluating LLM Reasoning and Agents in Vulnerability Detection** (2026) — [DOI](https://doi.org/10.1145/3832783.3837521)
+- **A Critical Review of LLM Agents for Automated Penetration Testing: Benchmark Realism and Evidence Grading** (2026) — [DOI](https://doi.org/10.71411/dsai.2026.v1i1.1768)
+- **Pwnagent: a knowledge-guided multi-agent system for automatic exploit generation** (2026) — [DOI](https://doi.org/10.1186/s42400-026-00649-5)
+- **Rethinking Verification for LLM Code Generation: From Generation to Testing** (2025) — [DOI](https://doi.org/10.52202/085713-4591)
+
+### Layer unassigned (2 papers)
+
+- **Parallax: Simulating Organizational AI Adoption Across Many Worlds** (2026) — [arXiv:2612.30254](https://arxiv.org/abs/2612.30254)
+- **Implementing Agentic-AI Accountability: A Minimal, From-Scratch Reference Stack Mapped to the IMDA MGF, EU AI Act, NIST, and ISO/IEC 42001** (2026) — [DOI](https://doi.org/10.5281/zenodo.21387486)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 20, 2026 Scout Update
 

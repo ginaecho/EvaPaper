@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 21, 2026** — 26 newly surfaced papers](#december-21-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 20, 2026** — 28 newly surfaced papers](#december-20-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 19, 2026** — 24 newly surfaced papers](#december-19-2026-scout-addendum-24-newly-surfaced-papers)
 - [**December 18, 2026** — 26 newly surfaced papers](#december-18-2026-scout-addendum-26-newly-surfaced-papers)
@@ -26,6 +27,86 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 21, 2026 scout addendum: 26 newly surfaced papers
+
+1. **Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets** (2026) ([arXiv:2612.29781](https://arxiv.org/abs/2612.29781))
+   - 0 citations | Level unassigned
+
+2. **EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding** (2026) ([arXiv:2612.30841](https://arxiv.org/abs/2612.30841))
+   - 0 citations | Level unassigned
+
+3. **IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory** (2026) ([arXiv:2612.30095](https://arxiv.org/abs/2612.30095))
+   - 0 citations | Level unassigned
+
+4. **Are episodic and semantic memory distinct memory systems?** (2026) — [DOI](https://doi.org/10.31234/tnm3h)
+   - 0 citations | Level unassigned
+
+5. **Exact Long-Context Language-Model Inference on AMX-Equipped CPUs: Precision-Gated Kernels, Silent Hardware Faults, and the Limits of Speedup** (2026) — [DOI](https://doi.org/10.5281/zenodo.25324625)
+   - 0 citations | Level unassigned
+
+6. **Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models** (2026) ([arXiv:2612.30686](https://arxiv.org/abs/2612.30686))
+   - 0 citations | Level unassigned
+
+7. **Implicit Neural Tokenizers** (2026) ([arXiv:2612.26601](https://arxiv.org/abs/2612.26601))
+   - 0 citations | Level unassigned
+
+8. **AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression** (2026) ([arXiv:2612.28368](https://arxiv.org/abs/2612.28368))
+   - 0 citations | Level unassigned
+
+9. **Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory** (2026) ([arXiv:2612.21580](https://arxiv.org/abs/2612.21580))
+   - 0 citations | Level unassigned
+
+10. **Learning to Optimize Faster: Multi-timescale Prompt Optimization with Episodic Gradient Memory** (2026) — [DOI](https://doi.org/10.1007/978-981-92-8116-9_8)
+   - 0 citations | Level unassigned
+
+11. **ProMed: Shapley Information Gain Guided Reinforcement Learning for Proactive Medical LLMs** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1500)
+   - 26 citations | Level unassigned
+
+12. **Healthcare agent: eliciting the power of large language models for medical consultation** (2025) — [DOI](https://doi.org/10.1038/s44387-025-00021-x)
+   - 90 citations | Level unassigned
+
+13. **Thinking as Compression: Your Reasoning Model is Secretly a Context Compressor** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.28713)
+   - 3 citations | Level unassigned
+
+14. **PoC: Performance-oriented Context Compression for Large Language Models via Performance Prediction** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.19733)
+   - 3 citations | Level unassigned
+
+15. **AdMem: Advanced Memory for Task-solving Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.06787)
+   - 2 citations | Level unassigned
+
+16. **BMA: Backchain Memory Attacks Create Unauthorized Control Paths in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.32186)
+   - 2 citations | Level unassigned
+
+17. **LaMPE: Length-aware Multi-grained Positional Encoding for Adaptive Long-context Scaling Without Training** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1608)
+   - 2 citations | Level unassigned
+
+18. **RoPE at the End of Its Rope? Theory, Diagnosis, and Mitigation of Long-Context Failures** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.39929)
+   - 2 citations | Level unassigned
+
+19. **Positional Failures in Long-Context LLMs: A Blind Spot in Reasoning Benchmarks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.23170)
+   - 2 citations | Level unassigned
+
+20. **MMLongEmbed: Benchmarking Multimodal Embedding Models in Long-Context Scenarios** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.2586)
+   - 2 citations | Level unassigned
+
+21. **YaRN: Efficient Context Window Extension of Large Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2309.00071)
+   - 1302 citations | Level unassigned
+
+22. **ATACompressor: Adaptive Task-Aware Compression for Efficient Long-Context Processing in LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.03226)
+   - 1 citations | Level unassigned
+
+23. **KVFetch: Temporal Prefetching for the Missing Half of KV Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.08811)
+   - 1 citations | Level unassigned
+
+24. **RIFT: KV Cache Compression for Draft Models with Complementary Compressibility Training** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.31098)
+   - 1 citations | Level unassigned
+
+25. **CASK: Core-Aware Selective KV Compression for Reasoning Traces** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.10900)
+   - 1 citations | Level unassigned
+
+26. **Sequential KV Cache Compression via Probabilistic Language Tries: Beyond the Per-Vector Shannon Limit** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.15356)
+   - 1 citations | Level unassigned
 
 ### December 20, 2026 scout addendum: 28 newly surfaced papers
 

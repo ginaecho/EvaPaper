@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 552,
-    "academic_paper_count": 545,
-    "scope_note": "Automated review of the 411 in-scope entries among 549 deduplicated dashboard entries through the 2026-12-20 scout (138 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 402 entries. 545 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 20,
-    "latest_scout": "2026-12-20",
-    "graph_nodes": 549,
-    "graph_edges": 1052,
-    "corpus_fingerprint": "ea37a908f1fb58b2c478c80a2e58c5abea201b4d979e0e1dea7d26b6a0e04185"
+    "source_record_count": 578,
+    "academic_paper_count": 571,
+    "scope_note": "Automated review of the 430 in-scope entries among 575 deduplicated dashboard entries through the 2026-12-21 scout (145 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 421 entries. 571 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 21,
+    "latest_scout": "2026-12-21",
+    "graph_nodes": 575,
+    "graph_edges": 1099,
+    "corpus_fingerprint": "3d9a5149935c2f94c6a5fd47e67979f4627d20d08b4d78d46a339704dc0ff386"
   },
-  "summary": "The index holds 549 entries, 411 of them in scope, and context compression is still the largest topic with 148. The 18 entries added on 2026-12-20 support the earlier pattern: methods report the saving they target, while full session cost, hidden failures, the loss of where content came from, and whether stored memory changes behaviour are each measured only in part. One new entry, SkillZip Pro Max, prices cached and uncached tokens separately, but only for agent skill files. EM-LLM's claim that an event-based memory beats full context adds a counterpoint to the earlier finding that human-inspired designs perform no better than plain retrieval. Every judgement here comes from abstracts or stored summaries, not full papers.",
+  "summary": "The index holds 575 entries, 430 of them in scope. Context compression is still the largest topic, with 155. Methods keep reporting the saving they target, while full session cost, failures that averages hide, the loss of where content came from, and whether stored memory changes behaviour are each measured only in part. Of the 19 newest entries (2026-12-21), KVFetch shows a copying failure that LongBench never exercises, BMA reports that source-bound authorization blocks memory attacks, and an audit of long-context benchmarks prompted a new item on whether long contexts work for reasoning at all. To make room, the previous item on re-ranking memory systems was folded out. The corpus still supports it. All judgements here come from abstracts or stored summaries, not full papers.",
   "opportunities": [
     {
       "rank": 1,
@@ -19,16 +19,16 @@
       "gap_type": "evidence_gap",
       "priority_score": 88,
       "confidence": "medium",
-      "scope": "Run five strategies on CompactionBench, a benchmark of multi-turn coding sessions:\n- full long context\n- summarising compaction (APEC; MEMENTO, a model trained to summarise its own context)\n- drop-only compaction (CliffCompaction)\n- recall-on-demand (LulawiCode, which re-reads old history only when needed)\n- a memory store that writes without calling an LLM (PyRAMIND)\n\nFor each session, record:\n- task success\n- price per token, which can rise with position in the context\n- prompt-cache hit rate, audited with KVBytePack, a tool that finds byte changes that break the cache\n- cached and uncached tokens charged separately, as SkillZip Pro Max does for skill files\n- extra output tokens\n- overhead of the compressor or memory\n- repeat questions caused by lost facts\n- latency\n- billed cost",
+      "scope": "Run five strategies on CompactionBench, a benchmark of multi-turn coding sessions:\n- full long context\n- summarising compaction (APEC; MEMENTO, a model trained to summarise its own context)\n- drop-only compaction (CliffCompaction)\n- recall-on-demand (LulawiCode, which re-reads old history only when needed)\n- a memory store that writes without calling an LLM (PyRAMIND)\n\nFor each session, record:\n- task success\n- price per token, which can rise with position in the context\n- prompt-cache hit rate, audited with KVBytePack (a tool that finds byte changes that break the cache)\n- cached and uncached tokens charged separately, as SkillZip Pro Max does for skill files\n- extra output tokens\n- overhead of the compressor or memory, including memory built only when first needed (Build on Recall)\n- repeat questions caused by lost facts\n- latency\n- billed cost",
       "scope_relevance": "This tests the main economic claim of the subject: that putting less into the context window saves money without hurting answers. The gap is broad, because compaction, compressing the model's attention cache (KV cache), external memory and long-context serving each report savings in different units.",
-      "why_missing": "Each cost component is measured somewhere in the index, but separately. A literature review finds no study that compares actually billed costs. The newest entry, SkillZip Pro Max, accounts for cache reuse only when compressing skill files, not across whole sessions or competing strategies.",
+      "why_missing": "Each cost component is measured somewhere in the index, but separately. A literature review finds no study that compares actually billed costs. Cache-aware accounting appears only for skill files (SkillZip Pro Max). Newer entries add further units, such as on-device energy and transfer-versus-recompute time, without combining them.",
       "evidence": [
         {
           "observation": "Cost optimization review: none of the reviewed studies compares actual billed costs with and without an optimization. Overhead such as a separate compression model can reduce net savings.",
           "source": "https://www.utupub.fi/handle/11111/65704"
         },
         {
-          "observation": "SkillZip Pro Max (12-20): fewer tokens do not always mean lower billing cost. It charges cached and uncached tokens separately and recompresses only when expected savings outweigh the cost of losing cached input.",
+          "observation": "SkillZip Pro Max: fewer tokens do not always mean lower billed cost. It charges cached and uncached tokens separately.",
           "source": "http://arxiv.org/abs/2612.28833v1"
         },
         {
@@ -40,23 +40,23 @@
           "source": "https://doi.org/10.5281/zenodo.25215432"
         },
         {
-          "observation": "ReCo: a smaller KV cache leads the model to generate more tokens, which partly cancels the saving.",
-          "source": "https://doi.org/10.48550/arxiv.2608.04771"
+          "observation": "You don't need long context: later tokens cost up to 7x more to generate than earlier ones on open-weight models, which favours compaction.",
+          "source": "https://doi.org/10.48550/arxiv.2611.05306"
         },
         {
-          "observation": "PyRAMIND spends 1.4k LLM tokens per turn on memory upkeep, against 3.1k for Mem0 and 4.2k for Zep.",
-          "source": "https://doi.org/10.1145/3799682.3840047"
+          "observation": "Build on Recall (12-21): building memory only when a query first needs it, and reusing the KV cache, cuts construction cost on devices. Construction cost is a component that most comparisons leave out.",
+          "source": "http://arxiv.org/abs/2612.21580v1"
         }
       ],
-      "llm_reasoning": "Prices that rise with token position favour compaction. Cache breaks, longer outputs, compressor overhead and repeat questions work against it. SkillZip Pro Max shows that cache-aware accounting changes which choice is best, at least for skill files. The net ranking of strategies therefore cannot be read from retained-token counts. This is wrong if the strategies rank the same under retained tokens and under full billed cost.",
-      "uncertainty": "Prices differ by provider. LulawiCode's test plants only 22 details. Methods that work on the KV cache need serving access that API users lack. SkillZip Pro Max has 0 citations and has not been independently checked. All entries were reviewed from abstracts only.",
+      "llm_reasoning": "Prices that rise with token position favour compaction. Cache breaks, longer outputs, compressor overhead, memory-construction cost and repeat questions work against it. The net ranking of strategies therefore cannot be read from retained-token counts. This is wrong if the strategies rank the same under retained tokens and under full billed cost.",
+      "uncertainty": "Prices differ by provider. LulawiCode plants only 22 details. Methods that work on the KV cache need serving access that API users lack. SkillZip Pro Max and Build on Recall have 0 citations. All entries were reviewed from abstracts only.",
       "coverage_check": {
         "query_terms": [
           "billed cost",
           "cache-aware compression",
           "compaction cost",
           "prompt cache",
-          "memory maintenance tokens",
+          "memory construction cost",
           "position-dependent pricing"
         ],
         "matched_titles": [
@@ -64,13 +64,13 @@
           "Cost Optimization of LLM-Based Applications: A Literature Review of Semantic Caching, Model Routing, and Context Compression",
           "Benchmarking Long-Horizon Agent Context Compaction with CompactionBench",
           "LulawiCode: Recall, Don't Summarize. Extending an LLM Agent's Context Window and Memory Using Need-Guided MapReduce, Without Changing the Model",
-          "Fewer Tokens, Smaller Cache: Reward-Coordinated Efficient Reasoning",
           "You don't need long context",
-          "PyRAMIND: Auditable Deterministic Pyramid Memory for Long-Running LLM Agents",
+          "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
           "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
-          "Measuring and Charging for Retained Context in Long-Context LLM Services"
+          "Measuring and Charging for Retained Context in Long-Context LLM Services",
+          "The Efficiency Frontier: A Unified Framework for Cost–Performance Optimization in LLM Context Management"
         ],
-        "interpretation": "Every cost component is documented somewhere, and one entry now does billing-aware compression for skill files. No entry compares strategies across designs on full billed session cost."
+        "interpretation": "Every cost component is documented somewhere. No entry compares strategies of different designs on full billed session cost."
       },
       "research_questions": [
         "Does the cost ranking of five context strategies change (Kendall tau below 0.6) when you switch from counting retained tokens to counting full billed session cost, including overhead?",
@@ -92,72 +92,72 @@
       "rank": 2,
       "title": "Find out which failures of compression average scores hide, and whether cheap checks can catch them before the system answers",
       "gap_type": "evidence_gap",
-      "priority_score": 84,
+      "priority_score": 85,
       "confidence": "medium",
-      "scope": "Re-test these compressors at matched budgets:\n- KVzip (KV-cache compression that does not depend on the question)\n- LORE-KV (eviction that looks ahead at likely answers)\n- SideQuest (the model itself decides which cached tokens to drop)\n- summarising compaction\n\nUse four probes:\n- KVDiagnosis cases where the full cache answers correctly and the compressed cache does not\n- retrieval accuracy by position within each compression window, where performance can vary periodically (phase sensitivity)\n- aggregation tasks that need every chunk (Oolong)\n- fact completeness after compaction (LoCoMo observation lists)\n\nThen test whether three checks flag those cases or refuse compression in time:\n- VerKV's (ε,δ) attention-error bound, a statistical guarantee\n- RAVEL-KV's per-request risk predictor\n- QCF quality gating",
-      "scope_relevance": "Most compression and compaction entries claim to be 'near-lossless' on the basis of average benchmark scores. If those averages hide systematic, undetected failures, claims across both context compression and long-term memory are weakened. The gap is broad.",
-      "why_missing": "The index now has dedicated entries both for hidden failures and for failure detectors, but no entry runs the detectors against the failure cases the probes find, across both KV-cache and text compression.",
+      "scope": "Re-test these compressors at matched budgets:\n- KVzip (KV-cache compression that does not depend on the question)\n- LORE-KV (eviction that looks ahead at likely answers)\n- SideQuest (the model itself decides which cached tokens to drop)\n- summarising compaction\n\nUse five probes:\n- KVDiagnosis cases where the full cache answers correctly and the compressed cache does not\n- verbatim copying of long identifiers, where KVFetch reports that eviction breaks copying partway through\n- retrieval accuracy by position within each compression window (phase sensitivity)\n- aggregation tasks that need every chunk (Oolong)\n- fact completeness after compaction (LoCoMo observation lists)\n\nThen test whether these checks flag the failure cases or refuse compression in time:\n- VerKV's (ε,δ) attention-error bound, a statistical guarantee\n- RAVEL-KV's per-request risk predictor\n- PoC's performance predictor\n- QCF quality gating",
+      "scope_relevance": "Most compression and compaction entries claim to be 'near-lossless' on the basis of average benchmark scores. If those averages hide systematic failures, claims across both context compression and long-term memory are weakened. The gap is broad.",
+      "why_missing": "The index has dedicated entries both for hidden failures and for failure predictors. No entry runs the predictors against the failure cases the other probes find, or extends them to text compaction.",
       "evidence": [
         {
-          "observation": "KVDiagnosis found 12,520 cases where the full cache was right and the compressed cache wrong. Ten diagnostics separate failed from successful compression at AUROC 0.684-0.871.",
+          "observation": "KVFetch (12-21): when eviction breaks verbatim copying partway through, this is the dominant remaining source of quality loss. It appears on RULER but not on LongBench, where no task requires sequential access.",
+          "source": "https://doi.org/10.48550/arxiv.2610.08811"
+        },
+        {
+          "observation": "KVDiagnosis found 12,520 cases where the full cache was right and the compressed cache wrong. Its diagnostics separate failed from successful compression at AUROC 0.684-0.871.",
           "source": "https://doi.org/10.48550/arxiv.2608.09412"
         },
         {
-          "observation": "Periodic Weak Spots: retrieval accuracy can differ by up to 40 points depending on where a token falls relative to the compression window, which average scores can hide.",
+          "observation": "Periodic Weak Spots: retrieval accuracy differs by up to 40 points depending on where a token falls relative to the compression window.",
           "source": "https://doi.org/10.48550/arxiv.2609.36322"
         },
         {
-          "observation": "SideQuest (12-20): existing heuristic KV-cache compression methods fail to support multi-step reasoning models.",
-          "source": "https://doi.org/10.52202/087202-0790"
-        },
-        {
-          "observation": "LORE-KV: average gains 'coexist with task-level regressions'.",
-          "source": "https://doi.org/10.48550/arxiv.2610.07643"
-        },
-        {
-          "observation": "It Is Not All There: after compaction, assistants declared recall complete while 9-41 gold facts were still missing.",
+          "observation": "It Is Not All There: after compaction, assistants declared their recall complete while 9-41 gold facts were still missing.",
           "source": "https://doi.org/10.5281/zenodo.25192343"
         },
         {
-          "observation": "VerKV estimates attention error against a user tolerance and fetches more tokens when the tolerance is not met, reaching 90-100% of dense quality.",
-          "source": "https://doi.org/10.48550/arxiv.2611.11319"
+          "observation": "Amnesic Orchestration (12-21): auto-compaction copies dead choices and unproved claims into every restart.",
+          "source": "http://arxiv.org/abs/2612.29781v1"
         },
         {
-          "observation": "RAVEL-KV: 16.26% of compressed request-configuration pairs exceed a 0.10 quality-loss tolerance.",
+          "observation": "RAVEL-KV: 16.26% of compressed request-configuration pairs exceed a 0.10 quality-loss tolerance. PoC instead predicts the most aggressive compression ratio that keeps performance above a floor.",
           "source": "https://doi.org/10.48550/arxiv.2611.39925"
+        },
+        {
+          "observation": "PoC: a context-aware performance predictor achieves lower prediction error than a context-agnostic one.",
+          "source": "https://doi.org/10.48550/arxiv.2603.19733"
         }
       ],
-      "llm_reasoning": "Independent probes find large hidden failures, and models do not notice their own losses. Detectors with error bounds or predictors exist but have been checked only on their own test sets. This is wrong if hidden failures are small for the strongest compressors, or if existing detectors already catch them across probe types.",
-      "uncertainty": "The probes use different models and budgets. VerKV's guarantee covers attention error, not task error. Some model names in entries cannot be verified. All entries were reviewed from abstracts only.",
+      "llm_reasoning": "Independent probes keep finding failures that a single average misses, and models do not notice their own losses. Predictors and error bounds exist, but each has been checked only on its own test set. This is wrong if hidden failures are small for the strongest compressors, or if existing predictors already catch them across probe types.",
+      "uncertainty": "The probes use different models and budgets. VerKV bounds attention error, not task error. Amnesic Orchestration is an unusual preprint whose model names cannot be verified. All entries were reviewed from abstracts only.",
       "coverage_check": {
         "query_terms": [
           "diagnostic KV benchmark",
+          "sequential forgetting",
           "error-bounded compression",
-          "request-level failure",
-          "phase sensitivity",
+          "performance-floor compression",
           "fact loss after compaction"
         ],
         "matched_titles": [
+          "KVFetch: Temporal Prefetching for the Missing Half of KV Cache Compression",
           "KVDiagnosis: A Diagnostic Benchmark for KV-Cache Compression in Long-Context Language Models",
           "Verify Before You Fetch: Reliable KV Cache Compression for LLM Inference",
           "Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression",
-          "SideQuest: Model-Driven KV Cache Management for Long-Horizon Agentic Workloads",
-          "Monte Carlo Estimation for KV Cache Eviction",
-          "It Is Not All There: LLM Assistants Declare Their Recall of a User's History Complete Too Early",
+          "PoC: Performance-oriented Context Compression for Large Language Models via Performance Prediction",
           "RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression",
-          "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
-          "Oolong: Evaluating Long Context Reasoning and Aggregation Capabilities"
+          "It Is Not All There: LLM Assistants Declare Their Recall of a User's History Complete Too Early",
+          "Oolong: Evaluating Long Context Reasoning and Aggregation Capabilities",
+          "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets"
         ],
-        "interpretation": "Probes and detectors are both well documented. This index has no study that tests the detectors on other probes' failure cases, and none that extends them to text compaction."
+        "interpretation": "Probes and predictors are both well documented. No study in this index tests predictors on other probes' failure cases."
       },
       "research_questions": [
-        "At a 20% budget, does any compressor within 2 points of full cache on LongBench lose more than 10 points on Oolong, at its worst compression-window position, or on post-compaction fact completeness?",
-        "Does VerKV's error estimate or RAVEL-KV's predictor flag Oolong and phase-position failures with AUROC above 0.8?"
+        "At a 20% budget, does any compressor within 2 points of the full cache on LongBench lose more than 10 points on verbatim copying, Oolong aggregation or post-compaction fact completeness?",
+        "Do VerKV, RAVEL-KV or PoC predictors flag copying and phase-position failures with AUROC above 0.8?"
       ],
       "scout_queries": [
         "error-bounded KV cache compression task failure detection",
-        "context compaction fact loss recall completeness",
-        "KV cache compression hidden failures diagnostic"
+        "verbatim copying failure KV cache eviction",
+        "context compaction fact loss recall completeness"
       ],
       "related_topics": [
         "evaluation",
@@ -168,24 +168,101 @@
     },
     {
       "rank": 3,
+      "title": "Test whether long context windows actually support reasoning when the position of the task and the distracting text are controlled, before relying on them instead of compression",
+      "gap_type": "evidence_gap",
+      "priority_score": 79,
+      "confidence": "medium",
+      "scope": "Use Context Rot Evaluation (CRE), a framework that varies task position, filler text and context length together, on reasoning tasks (GSM8K math, ARC science questions) from 8K to 128K tokens. Compare:\n- the unmodified model\n- training-free position fixes: RoPE Profiler's high-frequency rescaling, Found-in-the-middle attention calibration, Ms-PoE multi-scale position encoding\n- ExSD, a fine-tuning recipe that removes position bias\n- a short-context alternative: retrieval into 4K tokens, or frequent compaction\n\nReport the context length at which each short-context alternative overtakes full long context.",
+      "scope_relevance": "Whether models use long windows reliably decides how much compression and external memory are needed at all, so this gap bears on every part of the subject. It is broad.",
+      "why_missing": "Benchmarks control position for retrieval, but mainstream reasoning benchmarks do not, and vendor releases omit position-controlled results. Position fixes are evaluated mostly on retrieval-style tasks. Studies comparing long context with retrieval or compaction rarely control position.",
+      "evidence": [
+        {
+          "observation": "Positional Failures (12-21): none of 11 long-context benchmarks controls task position, filler and length together for reasoning. Accuracy can drop 88 points when the task sits in the middle of 64K tokens.",
+          "source": "https://doi.org/10.48550/arxiv.2605.23170"
+        },
+        {
+          "observation": "RoPE at the End of Its Rope (12-21): reasoning tasks mainly suffer when the model reverses which tokens it treats as relevant, while retrieval tasks mainly suffer when the model cannot tell nearby positions apart. Targeted rescaling adds up to 25 points without training.",
+          "source": "https://doi.org/10.48550/arxiv.2609.39929"
+        },
+        {
+          "observation": "Amnesic Orchestration (12-21) reports that exact file-edit recall stays flat up to 510k prompt tokens, a counterpoint to findings that context degrades with length.",
+          "source": "http://arxiv.org/abs/2612.29781v1"
+        },
+        {
+          "observation": "You don't need long context: frequent compaction costs little to no task accuracy across long-horizon tasks.",
+          "source": "https://doi.org/10.48550/arxiv.2611.05306"
+        },
+        {
+          "observation": "Equal Predictive Information: how the evidence is structured predicts the gap between available and used context better than context length does (RMSE 63% lower than length alone).",
+          "source": "https://doi.org/10.48550/arxiv.2612.07339"
+        },
+        {
+          "observation": "long_context_models holds 54 and evaluation 51 of 430 in-scope entries.",
+          "source": "data/dashboard.json"
+        }
+      ],
+      "llm_reasoning": "Fixes and diagnoses exist, but they are tested on uncontrolled reasoning benchmarks or on retrieval. Claims that long context can replace compression, or the reverse, therefore rest on evidence that is confounded by position. This is wrong if newer models show negligible middle-position drops for reasoning, as some vendor releases in the audit suggest.",
+      "uncertainty": "The positional audit uses two simple reasoning datasets. The newest model generations narrow the drops. Amnesic Orchestration's numbers are unverified. All entries were reviewed from abstracts only.",
+      "coverage_check": {
+        "query_terms": [
+          "position-controlled reasoning",
+          "lost in the middle",
+          "RoPE failure diagnosis",
+          "long context versus compaction",
+          "effective context"
+        ],
+        "matched_titles": [
+          "Positional Failures in Long-Context LLMs: A Blind Spot in Reasoning Benchmarks",
+          "RoPE at the End of Its Rope? Theory, Diagnosis, and Mitigation of Long-Context Failures",
+          "Found in the middle: Calibrating Positional Attention Bias Improves Long Context Utilization",
+          "Make Position Uninformative: Exchangeable Self-Distillation Flattens the Lost-in-the-Middle Curve",
+          "You don't need long context",
+          "Retrieval meets Long Context Large Language Models",
+          "Equal Predictive Information, Unequal Context Utilization: Evidence Structure in Long-Context Language Models",
+          "Lost in the Middle: How Language Models Use Long Contexts"
+        ],
+        "interpretation": "Diagnoses and fixes are well represented. No entry evaluates the fixes against short-context alternatives on reasoning with position controlled."
+      },
+      "research_questions": [
+        "Do training-free position fixes reduce the middle-position reasoning drop under CRE by more than half at 64K across at least three model families?",
+        "Under controlled position, at what context length does retrieval into 4K tokens or frequent compaction overtake full long context on reasoning accuracy?"
+      ],
+      "scout_queries": [
+        "position-controlled long-context reasoning evaluation",
+        "lost in the middle mitigation reasoning tasks",
+        "long context versus retrieval versus compaction controlled comparison"
+      ],
+      "related_topics": [
+        "long_context_models",
+        "evaluation",
+        "context_compression"
+      ],
+      "related_layers": []
+    },
+    {
+      "rank": 4,
       "title": "Carry a record of where each piece of content came from through compaction, cache reuse and memory, so that rules, trust and invalidations survive",
       "gap_type": "evidence_gap",
-      "priority_score": 78,
+      "priority_score": 76,
       "confidence": "medium",
-      "scope": "Attach one lineage tag (source, authority, dependencies) to content and carry it through three paths:\n- text compaction and summarisation\n- KV-cache eviction and reuse of one model's cache by another\n- memory consolidation\n\nCompare:\n- per-path fixes: Constraint Pinning, which keeps rules out of summaries; AuthorityKV, which protects higher-authority instructions during eviction; VReparo, which realigns reused caches; sanitising content before it is summarised\n- the shared lineage tag\n- no protection\n\nTest on:\n- ConstraintRot, safety rules surviving compaction\n- AuthorityKV reversals\n- Fallout, invalidation of facts whose premises have failed (from Tether)\n- Bemula, user-requested deletion",
+      "scope": "Attach one lineage tag (source, authority, dependencies) to content and carry it through three paths:\n- text compaction and summarisation\n- KV-cache eviction, and reuse of one model's cache by another\n- memory consolidation\n\nCompare:\n- per-path fixes: Constraint Pinning, which keeps rules out of summaries; AuthorityKV, which protects higher-authority instructions during eviction; VReparo, which realigns reused caches; source-bound authorization from BMA\n- the shared lineage tag\n- no protection\n\nTest on:\n- ConstraintRot, safety rules surviving compaction\n- AuthorityKV reversals\n- BMA's attacks that route edited evidence through memory into a protected action\n- Fallout, invalidation of facts whose premises have failed (from Tether)\n- Bemula, user-requested deletion",
       "scope_relevance": "Compression, cache reuse and long-term memory can each erase where content came from. That determines which rules the model obeys, which stored facts it trusts, and whether data can be withdrawn. The gap is broad across compression and memory.",
-      "why_missing": "Each path now has its own measured failure and its own fix. No entry tests one lineage mechanism across all paths, or against deletion requests.",
+      "why_missing": "Each path has its own measured failure and its own fix, and BMA now shows source-bound authorization working for memory. No entry tests one lineage mechanism across all paths, or against deletion requests.",
       "evidence": [
         {
           "observation": "Governance Decay: rule violations rise from 0% with the full context to 30% after compaction, up to 59% for some models. Constraint Pinning restores 0%.",
           "source": "https://doi.org/10.48550/arxiv.2606.22528"
         },
         {
-          "observation": "State Contamination: toxic context compressed into memory summaries can pass toxicity detectors yet still raise later toxicity. Sanitising before summarisation works; cleaning the finished summary does not.",
-          "source": "https://doi.org/10.48550/arxiv.2605.16746"
+          "observation": "BMA (12-21): memory-side controls leave 11.0% certified attack success. Source-bound authorization reduces it to 2.0% while keeping 92.1% of legitimate actions.",
+          "source": "https://doi.org/10.48550/arxiv.2609.32186"
         },
         {
-          "observation": "Tether: an agent reading isolated-fact memory publishes 62% of objects whose failure lies upstream. Tether publishes 0.3%, but this rises to 9.4-22.1% when dependencies arrive in separate sessions.",
+          "observation": "AuthorityKV: three compressors reverse 2,055 of 7,200 decisions that the uncompressed models got right.",
+          "source": "https://arxiv.org/abs/2612.14376"
+        },
+        {
+          "observation": "Tether: isolated-fact memory publishes 62% of objects whose failure lies upstream, against 0.3% for Tether. This rises to 9.4-22.1% when dependencies arrive in separate sessions.",
           "source": "https://doi.org/10.48550/arxiv.2610.25123"
         },
         {
@@ -193,44 +270,40 @@
           "source": "https://doi.org/10.48550/arxiv.2610.15721"
         },
         {
-          "observation": "AuthorityKV: three compressors reverse 2,055 of 7,200 correct decisions.",
-          "source": "https://arxiv.org/abs/2612.14376"
-        },
-        {
           "observation": "Bemula: no memory system passes more than 1.5% of forget requests end to end.",
           "source": "https://doi.org/10.48550/arxiv.2610.18052"
         }
       ],
-      "llm_reasoning": "The same failure, losing where content came from, recurs in every path, and each fix covers only its own path. A shared lineage record should transfer between paths. This is wrong if the per-path fixes already match it everywhere, or if capturing the lineage itself fails, as Tether's drop across sessions suggests it might.",
-      "uncertainty": "Several entries are unreviewed preprints that build their own scenarios. Production harnesses may already pin system prompts. All entries were reviewed from abstracts only.",
+      "llm_reasoning": "The same failure, losing where content came from, recurs in every path, and source-bound fixes work locally. A shared lineage record should transfer between paths. This is wrong if the per-path fixes already match it everywhere, or if capturing lineage fails across sessions, as Tether's results suggest it might.",
+      "uncertainty": "Several entries are unreviewed preprints that build their own scenarios. Production systems may already pin system prompts. All entries were reviewed from abstracts only.",
       "coverage_check": {
         "query_terms": [
           "governance decay",
           "authority reversal",
-          "memory laundering",
+          "provenance-bound authorization",
           "dependency invalidation",
           "cross-model KV reuse safety",
           "memory unlearning"
         ],
         "matched_titles": [
           "Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents",
-          "State Contamination in Memory-Augmented LLM Agents",
+          "BMA: Backchain Memory Attacks Create Unauthorized Control Paths in LLM Agents",
+          "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
           "Memories That Outlive Their Reasons: Dependency-Tethered Memory for Tool-Using LLM Agents",
           "To Cache or Not to Cache: Understanding and Mitigating Safety Incompatibility in Cross-Model KV Cache Reuse",
-          "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
           "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
-          "Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory",
-          "The LLM Proposes, a Deterministic Gate Decides: Verbatim-Grounded Memory for LLM Agents"
+          "State Contamination in Memory-Augmented LLM Agents",
+          "Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory"
         ],
-        "interpretation": "Each path has a measured failure and a local fix. No entry evaluates one lineage mechanism across the paths."
+        "interpretation": "Each path has a measured failure and a local, often source-based, fix. No entry evaluates one lineage mechanism across the paths."
       },
       "research_questions": [
-        "Does one lineage tag keep ConstraintRot violations below 2% and AuthorityKV reversals below 3% while matching task success within 2 points?",
+        "Does one lineage tag keep ConstraintRot violations below 2%, AuthorityKV reversals below 3% and BMA certified attack success below 3%, while matching task success within 2 points?",
         "Does dependency lineage raise Bemula's end-to-end forget pass rate above 30% without deleting more than 5% of unrelated memories?"
       ],
       "scout_queries": [
         "provenance tracking context compaction safety constraints",
-        "dependency invalidation agent memory lineage",
+        "provenance-bound authorization agent memory",
         "instruction hierarchy KV cache reuse safety"
       ],
       "related_topics": [
@@ -241,14 +314,14 @@
       "related_layers": []
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Measure whether what an agent remembers actually changes what it does next, rather than only whether it can recall it",
       "gap_type": "evidence_gap",
-      "priority_score": 72,
+      "priority_score": 70,
       "confidence": "medium",
-      "scope": "Freeze the memory state after interactions in which the user gave corrections or updates, then score later behaviour.\n\nSystems:\n- Mem0\n- MemMachine, which stores whole episodes\n- MemDirector, which learns a memory-management policy for each case\n- TellOnce, which turns corrections into rules\n- StateAuditor, which audits drafts against updated memory\n\nScoring:\n- preference violations on ClawArena, a preference benchmark\n- stale-dependency errors on STALE, a benchmark of outdated user state\n- unprompted long-range tasks on LifeArcBench, a personal-agent benchmark\n\nFor each failure, decide whether the information was missing from memory, present but not retrieved, or retrieved but not applied. Do this by handing the agent the source records, as LifeArcBench does.",
-      "scope_relevance": "Long-term memory matters to the subject only if it improves later responses. Most memory benchmarks score recall through question answering, so this gap is broad within long-term memory.",
-      "why_missing": "Recall-oriented benchmarks dominate the index, and new systems such as MemDirector still report question-answering scores. Several entries report that stored information goes unused, but none breaks failures down into missing, not retrieved and not applied across systems.",
+      "scope": "Freeze the memory state after interactions in which the user gave corrections or updates, then score later behaviour.\n\nSystems:\n- Mem0, a widely used memory layer\n- MemMachine, which stores whole episodes\n- IMPRINT, which looks memories up by rare user-specific words instead of dense embeddings\n- TellOnce, which turns corrections into rules\n- StateAuditor, which audits drafts against updated memory\n\nScoring:\n- preference violations on ClawArena, a preference benchmark\n- stale-dependency errors on STALE, a benchmark of outdated user state\n- unprompted long-range tasks on LifeArcBench, a personal-agent benchmark\n\nFor each failure, decide whether the information was missing from memory, present but not retrieved, or retrieved but not applied. Do this by handing the agent the source records, as LifeArcBench does.",
+      "scope_relevance": "Long-term memory matters to the subject only if it improves later responses. Most memory benchmarks score recall through question answering, so the gap is broad within long-term memory.",
+      "why_missing": "Recall-oriented benchmarks dominate the index. New systems such as IMPRINT and AdMem still report recall or task scores. Several entries report that stored information goes unused, but none attributes failures to storage, retrieval or application across systems.",
       "evidence": [
         {
           "observation": "TellOnce: agents using Mem0 still violate 57.5% of applicable preference checks.",
@@ -259,42 +332,42 @@
           "source": "http://arxiv.org/abs/2612.26010v1"
         },
         {
+          "observation": "IMPRINT (12-21): dense embedding retrieval averages away the rare user-specific identifiers that personal recall depends on. Exact matching weighted by rarity beats prior memory systems by up to 15.8 Recall@3. This locates failures at the retrieval step, not storage.",
+          "source": "http://arxiv.org/abs/2612.30095v1"
+        },
+        {
           "observation": "StateAuditor: agents know that stored state is outdated and still plan around the old value.",
           "source": "https://doi.org/10.48550/arxiv.2608.01619"
         },
         {
-          "observation": "Preference applicability study: retrieval guided by the current setting raises precision but lowers recall, so choosing which memory applies is itself a trade-off.",
+          "observation": "Preference applicability study: retrieval guided by the current setting raises precision but lowers recall.",
           "source": "http://arxiv.org/abs/2612.10557v1"
-        },
-        {
-          "observation": "MemDirector (12-20) is optimised and evaluated on question-answering utility on MemoryAgentBench, not on later behaviour.",
-          "source": "http://arxiv.org/abs/2612.29028v1"
         }
       ],
-      "llm_reasoning": "Success roughly doubles to triples when source records are handed over, and stored corrections are still violated. Together these point to retrieval planning and application, not storage, as the limit. This is wrong if most failures turn out to be information that was never stored.",
-      "uncertainty": "Preference checks and judge-based scoring differ across benchmarks. TellOnce's diagnostic draws on interactions it collected itself. All entries were reviewed from abstracts only.",
+      "llm_reasoning": "Success roughly doubles to triples when source records are handed over, and a change to the retrieval method alone gives large gains. Both point to retrieval and application, not storage, as the limit. This is wrong if most failures turn out to be information that was never stored.",
+      "uncertainty": "Preference checks and judge-based scoring differ across benchmarks. IMPRINT has 0 citations. All entries were reviewed from abstracts only.",
       "coverage_check": {
         "query_terms": [
           "memory to behavior",
           "preference violation",
           "stale dependency",
-          "proactive retrieval",
+          "sparse retrieval personal memory",
           "memory application"
         ],
         "matched_titles": [
           "TellOnce: Correcting Coding Agents Once, Improving Their Future Actions",
           "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+          "IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory",
           "When Memory Updates but Behavior Does Not: Repairing Implicit Stale Dependencies in Personalized Agent Responses",
           "Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents",
-          "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
-          "ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?",
-          "MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents"
+          "MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents",
+          "ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?"
         ],
-        "interpretation": "Several entries report that stored information fails to change behaviour. This index has no breakdown across systems of where in the pipeline that failure happens."
+        "interpretation": "Entries report that stored information fails to change behaviour and that retrieval is a bottleneck. No entry breaks failures down across systems by where in the pipeline they occur."
       },
       "research_questions": [
         "Across four memory systems, are more than half of preference violations cases where the needed record was stored but not retrieved or not applied?",
-        "Does adding a query-planning step close more of LifeArcBench's gap to the setting where source records are handed over than improving the memory store does?"
+        "Does rarity-weighted sparse retrieval or a query-planning step close more of LifeArcBench's gap to the setting where source records are handed over than improving the memory store does?"
       ],
       "scout_queries": [
         "agent memory preference adherence behavior change",
@@ -309,90 +382,17 @@
       "related_layers": []
     },
     {
-      "rank": 5,
-      "title": "Re-rank long-term memory systems using full cost, several scoring methods, different underlying models and more than one benchmark",
-      "gap_type": "evidence_gap",
-      "priority_score": 64,
-      "confidence": "high",
-      "scope": "Rescore these systems on LongMemEval and LoCoMo, two long-conversation memory benchmarks:\n- PyRAMIND\n- LongMemOS and ALICE Memory Fast, memory that writes without calling an LLM\n- MemMachine\n- MemDirector\n- plain retrieval\n\nScore with:\n- token-F1, word overlap with the reference answer\n- two LLM judges\n- a reward-model judge\n\nAlso vary:\n- the answering model (two backbones)\n- prompt tuning\n- query volume (three levels), to spread write cost over queries\n\nCheck whether the rankings hold on DreamBench-SWE, which scores memory with executable tests.",
-      "scope_relevance": "Most long-term memory entries rest their claims on two judge-scored benchmarks. If the rankings are unstable, that affects the whole agent-memory literature, so the gap is broad within that topic.",
-      "why_missing": "Systems report accuracy or cost, rarely both. Scores move by many points with the metric, the benchmark or the underlying model. Executable scoring exists but has not been compared with the judge-scored leaderboards.",
-      "evidence": [
-        {
-          "observation": "PyRAMIND scores 0.93 on LongMemEval-S but 0.62 on LoCoMo.",
-          "source": "https://doi.org/10.1145/3799682.3840047"
-        },
-        {
-          "observation": "ALICE (12-20): the same memory scores 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini, so the answering model moves the score by about 4 points.",
-          "source": "http://arxiv.org/abs/2612.28911v1"
-        },
-        {
-          "observation": "MemMachine: retrieval tuning alone adds up to 4.2 points, and GPT-5-mini with tuned prompts beats GPT-5 by 2.6 points.",
-          "source": "https://doi.org/10.48550/arxiv.2604.04853"
-        },
-        {
-          "observation": "Nous: token-F1 and LLM-judge scores differ by 27.5 points on identical outputs.",
-          "source": "https://doi.org/10.48550/arxiv.2606.22030"
-        },
-        {
-          "observation": "DreamBench-SWE: the preregistered comparison between memory designs found no difference (95/180 vs 89/180).",
-          "source": "https://doi.org/10.48550/arxiv.2608.20664"
-        },
-        {
-          "observation": "MemDirector (12-20) reports its main result on a 120-row test set, a small sample for ranking systems.",
-          "source": "http://arxiv.org/abs/2612.29028v1"
-        }
-      ],
-      "llm_reasoning": "The judge, the benchmark, the answering model, prompt tuning and the query volume used for cost can each move scores by several points or more. Leaderboard gaps between memory systems may therefore not be robust. This is wrong if rankings hold across all of these.",
-      "uncertainty": "The full papers may contain sweeps that the abstracts omit. DreamBench-SWE covers coding only. All entries were reviewed from abstracts only.",
-      "coverage_check": {
-        "query_terms": [
-          "LLM-as-judge",
-          "benchmark disagreement",
-          "backbone dependence",
-          "amortized cost",
-          "executable oracle"
-        ],
-        "matched_titles": [
-          "PyRAMIND: Auditable Deterministic Pyramid Memory for Long-Running LLM Agents",
-          "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-          "MemMachine: A Ground-Truth-Preserving Memory System for Personalized AI Agents",
-          "When Does Belief-Based Agent Memory Help? Reliability-Conditional Updating and Provenance-Capped Poisoning Defense",
-          "DreamBench-SWE: A Multi-Session Memory-Hygiene Benchmark for Software Agents",
-          "MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models",
-          "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-          "Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations"
-        ],
-        "interpretation": "Sensitivity to the metric, the benchmark, the answering model and the prompts is documented. No entry re-ranks memory systems with all of these varied together."
-      },
-      "research_questions": [
-        "Across token-F1, two LLM judges, two answering models and two benchmarks, do rankings of five memory systems correlate with Kendall tau below 0.5?",
-        "At 10 queries per conversation history, does a memory that writes without an LLM beat LLM-writing systems on cost per correct answer?"
-      ],
-      "scout_queries": [
-        "LLM-as-judge reliability conversational memory benchmark",
-        "amortized cost long-term agent memory evaluation",
-        "backbone sensitivity agent memory benchmark"
-      ],
-      "related_topics": [
-        "evaluation",
-        "agent_long_term_memory",
-        "memory_economics"
-      ],
-      "related_layers": []
-    },
-    {
       "rank": 6,
       "title": "Test whether human memory mechanisms built into AI systems help beyond plain retrieval, and how many old facts consolidation costs",
       "gap_type": "evidence_gap",
-      "priority_score": 57,
+      "priority_score": 56,
       "confidence": "medium",
       "scope": "Remove one mechanism at a time from human-inspired systems:\n- event segmentation by surprise (EM-LLM, which splits context into events where the next token is unexpected)\n- gating and replay (CraniMem)\n- sleep-style consolidation\n- interference-based forgetting\n- strengthening through co-activation (HeLa-Mem)\n\nCompare each with raw retrieval and full context at equal token budgets on EvolMem, a benchmark grounded in cognitive psychology, and on LongBench. For systems that store episodes in small per-episode weight adapters (LoRA) and later merge them into the model, count old facts lost per consolidation round.",
       "scope_relevance": "This tests the human-like memory part of the subject: whether borrowing from cognitive science improves responses or only renames ordinary engineering. The gap is moderately broad, covering one topic plus agent-memory designs that cite cognitive models.",
-      "why_missing": "Cognitive designs report gains against whole baselines such as RAG or InfLLM, not ablations of single mechanisms. The one matched comparison in the index shows parity, while EM-LLM reports beating full context, so the evidence conflicts.",
+      "why_missing": "Cognitive designs report gains against whole baselines, not ablations of single mechanisms. The one matched comparison in the index shows no difference from plain retrieval, while EM-LLM reports beating full context, so the evidence conflicts.",
       "evidence": [
         {
-          "observation": "EM-LLM (12-20): an event-segmentation memory outperforms InfLLM and RAG and surpasses full-context models on most tasks, but it is compared against whole systems.",
+          "observation": "EM-LLM: an event-segmentation memory outperforms InfLLM and RAG and surpasses full-context models on most tasks, but it is compared against whole systems.",
           "source": "https://doi.org/10.48550/arxiv.2407.09450"
         },
         {
@@ -400,27 +400,22 @@
           "source": "https://doi.org/10.48550/arxiv.2605.08538"
         },
         {
-          "observation": "CraniMem is more robust than vanilla retrieval and Mem0 under noise, but compares whole systems rather than individual mechanisms.",
-          "source": "https://doi.org/10.48550/arxiv.2603.15642"
-        },
-        {
           "observation": "Pebbles: nightly self-distillation erodes previously learned facts under every method tried.",
           "source": "https://doi.org/10.5281/zenodo.24843306"
         },
         {
-          "observation": "human_like_memory holds 34 of 411 in-scope entries. Four of these are eLife reviewer or assessment records for a single paper, not separate studies.",
+          "observation": "human_like_memory holds 34 of 430 in-scope entries, and none was added on 2026-12-21. Four are eLife reviewer or assessment records for a single paper.",
           "source": "data/dashboard.json"
         }
       ],
-      "llm_reasoning": "If the cognitive mechanisms mattered, removing any one should cost accuracy at a fixed budget. The evidence instead conflicts: one system shows parity, EM-LLM shows gains over full context, and consolidation into weights causes forgetting. Single-mechanism ablations would settle this. This is wrong if the full papers already contain such ablations showing clear gains.",
-      "uncertainty": "Pebbles uses a 30M-parameter model in a report that is not peer reviewed. Being human-like may matter for user simulation even without accuracy gains. The topic labels come from a classifier and are noisy. All entries were reviewed from abstracts only.",
+      "llm_reasoning": "If the cognitive mechanisms mattered, removing any one should cost accuracy at a fixed budget. Instead, one system shows parity, another shows gains, and consolidation into weights causes forgetting. Single-mechanism ablations would settle this. This is wrong if the full papers already contain such ablations showing clear gains.",
+      "uncertainty": "Pebbles uses a 30M-parameter model in a report that is not peer reviewed. Being human-like may matter for user simulation even without accuracy gains. Topic labels are noisy. All entries were reviewed from abstracts only.",
       "coverage_check": {
         "query_terms": [
           "human-inspired memory",
           "event segmentation",
           "consolidation ablation",
-          "forgetting after consolidation",
-          "episodic adapter capacity"
+          "forgetting after consolidation"
         ],
         "matched_titles": [
           "Human-inspired Episodic Memory for Infinite Context LLMs",
@@ -429,10 +424,9 @@
           "Pebbles by day, habit by night: pre-registered tests of an episodic memory and nightly self-distillation in a 30M-parameter language model, and what failed",
           "HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents",
           "EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory",
-          "A complementary learning system for continual episodic memory in large language models",
-          "Read As Human: Compressing Context via Parallelizable Close Reading and Skimming"
+          "A complementary learning system for continual episodic memory in large language models"
         ],
-        "interpretation": "The index contains cognitive designs, capacity theory and results that point in opposite directions. Single-mechanism ablations at matched budgets are thin."
+        "interpretation": "The index contains cognitive designs and results that point in opposite directions. Single-mechanism ablations at matched budgets are thin."
       },
       "research_questions": [
         "At equal token budgets, does removing any single cognitive mechanism lower EvolMem or LongMemEval accuracy by more than 2 points?",

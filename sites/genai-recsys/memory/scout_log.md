@@ -24,6 +24,34 @@
 
 
 
+
+## 2026-12-21 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (22 papers)
+
+### New Papers (Found: 20261221)
+1. **SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation** (arXiv:2612.30909) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30909v1 — **Level unassigned**
+2. **Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval** (arXiv:2612.29693) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.29693 — **Level unassigned**
+3. **Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression** (arXiv:2612.31030) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.31030v1 — **Level unassigned**
+4. **Language Guided Triplet Learning for Personalized Radiation Therapy** (arXiv:2612.29684) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.29684v1 — **Level unassigned**
+5. **Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation** (arXiv:2612.30538) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30538v1 — **Level unassigned**
+6. **Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead** (arXiv:2612.29876) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.29876v1 — **Level unassigned**
+7. **Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research** (arXiv:2612.30146) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30146v1 — **Level unassigned**
+8. **S 2 GR: Stepwise Semantic-Guided Reasoning in Latent Space for Generative Recommendation** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.1145/3770855.3817720 — **Level unassigned**
+9. **Masked Diffusion for Generative Recommendation** — 2025. Score=6.05, Citations=13. URL: https://doi.org/10.48550/arxiv.2511.23021 — **Level unassigned**
+10. **Unifying Search and Recommendation in LLMs via Gradient Multi-Subspace Tuning** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.1145/3805712.3809719 — **Level unassigned**
+11. **Variable-Length Semantic IDs for Recommender Systems** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.48550/arxiv.2602.16375 — **Level unassigned**
+12. **GeoGR: Enabling Spatio-Temporal Aware Industrial-scale Generative POI Recommendations** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2602.10411 — **Level unassigned**
+13. **Personalized Human-Computer Interaction / Augstein, Mirjam ; Herder, Eelco ; Wörndl, Wolfgang / Explanations and user control in recommender systems in the age of generative AI : from explanations to interaction** — 2027. Score=5.50, Citations=0. URL: https://doi.org/10.48415/ay7g-fx48 — **Level unassigned**
+14. **Personalized Recommendation Models in Federated Settings: A Survey** — 2025. Score=5.22, Citations=32. URL: https://doi.org/10.1109/tkde.2025.3606643 — **Level unassigned**
+15. **Efficiency Unleashed: Inference Acceleration for LLM-based Recommender Systems with Speculative Decoding** — 2025. Score=5.21, Citations=31. URL: https://doi.org/10.1145/3726302.3729961 — **Level unassigned**
+16. **Large Language Models for Structured and Semi-Structured Data, Recommender Systems and Knowledge Base Engineering: A Survey of Recent Techniques and Architectures** — 2025. Score=5.21, Citations=31. URL: https://doi.org/10.3390/electronics14153153 — **Level unassigned**
+17. **Graph Retrieval-Augmented LLM for Conversational Recommendation Systems** — 2025. Score=5.18, Citations=29. URL: https://doi.org/10.1007/978-981-96-8180-8_27 — **Level unassigned**
+18. **RALLRec+: Retrieval augmented large language model recommendation with reasoning** — 2025. Score=5.18, Citations=29. URL: https://doi.org/10.1016/j.eswa.2025.129508 — **Level unassigned**
+19. **Leveraging multimodal large language model for multimodal sequential recommendation** — 2025. Score=5.15, Citations=27. URL: https://doi.org/10.1038/s41598-025-14251-1 — **Level unassigned**
+20. **Memoria: A Scalable Agentic Memory Framework for Personalized Conversational AI** — 2025. Score=5.15, Citations=27. URL: https://doi.org/10.1109/aimlsystems67835.2025.11330332 — **Level unassigned**
+21. **MetricMate: An Interactive Tool for Generating Evaluation Criteria for LLM-as-a-Judge Workflow** — 2025. Score=5.13, Citations=26. URL: https://doi.org/10.1145/3729176.3729199 — **Level unassigned**
+22. **MUSE: A Multimodal Conversational Recommendation Dataset with Scenario-Grounded User Profiles** — 2025. Score=5.13, Citations=26. URL: https://doi.org/10.18653/v1/2025.findings-acl.58 — **Level unassigned**
+
 ## 2026-12-20 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (23 papers)
 

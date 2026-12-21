@@ -22,6 +22,38 @@
 
 
 
+
+## 2026-12-21 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (26 papers)
+
+### New Papers (Found: 20261221)
+1. **Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets** (arXiv:2612.29781) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.29781v1 — **Level unassigned**
+2. **EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding** (arXiv:2612.30841) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30841v1 — **Level unassigned**
+3. **IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory** (arXiv:2612.30095) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30095v1 — **Level unassigned**
+4. **Are episodic and semantic memory distinct memory systems?** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.31234/tnm3h — **Level unassigned**
+5. **Exact Long-Context Language-Model Inference on AMX-Equipped CPUs: Precision-Gated Kernels, Silent Hardware Faults, and the Limits of Speedup** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25324625 — **Level unassigned**
+6. **Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models** (arXiv:2612.30686) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30686v1 — **Level unassigned**
+7. **Implicit Neural Tokenizers** (arXiv:2612.26601) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.26601v1 — **Level unassigned**
+8. **AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression** (arXiv:2612.28368) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.28368v1 — **Level unassigned**
+9. **Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory** (arXiv:2612.21580) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.21580v1 — **Level unassigned**
+10. **Learning to Optimize Faster: Multi-timescale Prompt Optimization with Episodic Gradient Memory** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/978-981-92-8116-9_8 — **Level unassigned**
+11. **ProMed: Shapley Information Gain Guided Reinforcement Learning for Proactive Medical LLMs** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.18653/v1/2026.acl-long.1500 — **Level unassigned**
+12. **Healthcare agent: eliciting the power of large language models for medical consultation** — 2025. Score=5.66, Citations=90. URL: https://doi.org/10.1038/s44387-025-00021-x — **Level unassigned**
+13. **Thinking as Compression: Your Reasoning Model is Secretly a Context Compressor** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2605.28713 — **Level unassigned**
+14. **PoC: Performance-oriented Context Compression for Large Language Models via Performance Prediction** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2603.19733 — **Level unassigned**
+15. **AdMem: Advanced Memory for Task-solving Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2606.06787 — **Level unassigned**
+16. **BMA: Backchain Memory Attacks Create Unauthorized Control Paths in LLM Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.32186 — **Level unassigned**
+17. **LaMPE: Length-aware Multi-grained Positional Encoding for Adaptive Long-context Scaling Without Training** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.18653/v1/2026.findings-acl.1608 — **Level unassigned**
+18. **RoPE at the End of Its Rope? Theory, Diagnosis, and Mitigation of Long-Context Failures** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2609.39929 — **Level unassigned**
+19. **Positional Failures in Long-Context LLMs: A Blind Spot in Reasoning Benchmarks** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2605.23170 — **Level unassigned**
+20. **MMLongEmbed: Benchmarking Multimodal Embedding Models in Long-Context Scenarios** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.18653/2026.emnlp-main.2586 — **Level unassigned**
+21. **YaRN: Efficient Context Window Extension of Large Language Models** — 2024. Score=5.32, Citations=1302. URL: https://doi.org/10.48550/arxiv.2309.00071 — **Level unassigned**
+22. **ATACompressor: Adaptive Task-Aware Compression for Efficient Long-Context Processing in LLMs** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2602.03226 — **Level unassigned**
+23. **KVFetch: Temporal Prefetching for the Missing Half of KV Cache Compression** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.08811 — **Level unassigned**
+24. **RIFT: KV Cache Compression for Draft Models with Complementary Compressibility Training** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.31098 — **Level unassigned**
+25. **CASK: Core-Aware Selective KV Compression for Reasoning Traces** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2604.10900 — **Level unassigned**
+26. **Sequential KV Cache Compression via Probabilistic Language Tries: Beyond the Per-Vector Shannon Limit** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2604.15356 — **Level unassigned**
+
 ## 2026-12-20 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 
