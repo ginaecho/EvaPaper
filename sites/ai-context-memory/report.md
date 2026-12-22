@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 22, 2026** — 26 newly surfaced papers](#december-22-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 21, 2026** — 26 newly surfaced papers](#december-21-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 20, 2026** — 28 newly surfaced papers](#december-20-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 19, 2026** — 24 newly surfaced papers](#december-19-2026-scout-addendum-24-newly-surfaced-papers)
@@ -27,6 +28,86 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 22, 2026 scout addendum: 26 newly surfaced papers
+
+1. **EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback** (2026) ([arXiv:2612.24603](https://arxiv.org/abs/2612.24603))
+   - 0 citations | Level unassigned
+
+2. **Healing Unlocks Deep Cross-Layer KV Cache Compression** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.15818)
+   - 1 citations | Level unassigned
+
+3. **MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents** (2026) — [DOI](https://doi.org/10.1145/3830454.3846674)
+   - 13 citations | Level unassigned
+
+4. **Does Claude possess a conscious global workspace? A commentary on "Verbalizable Representations Form a Global Workspace in Language Models" (Gurnee et al., Anthropic)** (2026) ([arXiv:2612.30393](https://arxiv.org/abs/2612.30393))
+   - 0 citations | Level unassigned
+
+5. **Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging** (2026) ([arXiv:2612.30355](https://arxiv.org/abs/2612.30355))
+   - 0 citations | Level unassigned
+
+6. **Auditing and Adapting kNNGuard for Long-Context Prompts** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.27084)
+   - 0 citations | Level unassigned
+
+7. **An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems** (2026) ([arXiv:2612.22815](https://arxiv.org/abs/2612.22815))
+   - 0 citations | Level unassigned
+
+8. **Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs** (2026) ([arXiv:2612.27979](https://arxiv.org/abs/2612.27979))
+   - 0 citations | Level unassigned
+
+9. **Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.10320)
+   - 0 citations | Level unassigned
+
+10. **LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation** (2026) ([arXiv:2612.30051](https://arxiv.org/abs/2612.30051))
+   - 0 citations | Level unassigned
+
+11. **Sharp Support and Memory Bounds for Weighted Softmax Attention** (2026) — [DOI](https://doi.org/10.5281/zenodo.25112267)
+   - 1 citations | Level unassigned
+
+12. **Value-Driven Memory-Augmented Generation for Agentic LLMs: Towards Structured and Adaptive Knowledge Utilization** (2026) — [DOI](https://doi.org/10.1609/aaai.v40i48.42170)
+   - 1 citations | Level unassigned
+
+13. **EMA: An Episodic Memory Agent for Efficient and Selective Memory** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.250)
+   - 1 citations | Level unassigned
+
+14. **GSMultiAgent: A Multi-Agent Loop Framework atop Hermes Agent for Intelligent Design of Guidance Systems** (2026) — [DOI](https://doi.org/10.3390/aerospace13090789)
+   - 1 citations | Level unassigned
+
+15. **Compositional Reasoning Depth Predicts Clinical AI Failure: Empirical Evidence Consistent with Transformer Compositionality Limits in Electronic Health Record Question Answering** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.16890)
+   - 1 citations | Level unassigned
+
+16. **Alleviating Contextual Misguidance: Response-Aware Prompt Compression for Long-Context Question Answering** (2026) — [DOI](https://doi.org/10.1109/taslpro.2026.3675784)
+   - 1 citations | Level unassigned
+
+17. **Try, Check and Retry: A Divide-and-Conquer Framework for Boosting Long-context Tool-Calling Performance of LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.11495)
+   - 1 citations | Level unassigned
+
+18. **WildTrace: Benchmarking Natural Evidence Trails in Long-Context Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.09328)
+   - 1 citations | Level unassigned
+
+19. **A Systematic Survey of LLM-Based Agentic AI Frameworks for Multi-Agent Coordination and Interoperability** (2026) — [DOI](https://doi.org/10.66279/y29vex64)
+   - 1 citations | Level unassigned
+
+20. **LinguaShrink: Reducing Token Overhead With Psycholinguistics** (2024) — [DOI](https://doi.org/10.1109/access.2024.3470512)
+   - 4 citations | Level unassigned
+
+21. **MemGPT: Towards LLMs as Operating Systems** (2023) — [DOI](https://doi.org/10.48550/arxiv.2310.08560)
+   - 3915 citations | Level unassigned
+
+22. **One ruler to measure them all: Benchmarking multilingual long-context language models** (2025) — [DOI](https://doi.org/10.52202/087201-0119)
+   - 38 citations | Level unassigned
+
+23. **LongRoPE2: Near-Lossless LLM Context Window Scaling** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.20082)
+   - 38 citations | Level unassigned
+
+24. **Fine-tuning medical language models for enhanced long-contextual understanding and domain expertise** (2025) — [DOI](https://doi.org/10.21037/qims-2024-2655)
+   - 38 citations | Level unassigned
+
+25. **Perception Compressor: A Training-Free Prompt Compression Framework in Long Context Scenarios** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-naacl.229)
+   - 37 citations | Level unassigned
+
+26. **RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval** (2024) — [DOI](https://doi.org/10.48550/arxiv.2401.18059)
+   - 1163 citations | Level unassigned
 
 ### December 21, 2026 scout addendum: 26 newly surfaced papers
 

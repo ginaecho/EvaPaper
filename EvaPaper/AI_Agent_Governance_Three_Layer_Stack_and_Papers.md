@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 22, 2026** — 27 newly surfaced papers](#december-22-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 21, 2026** — 30 newly surfaced papers](#december-21-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 20, 2026** — 27 newly surfaced papers](#december-20-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 19, 2026** — 30 newly surfaced papers](#december-19-2026-scout-addendum-30-newly-surfaced-papers)
@@ -47,6 +48,89 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 22, 2026 scout addendum: 27 newly surfaced papers
+
+1. **Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation** (2026) ([arXiv:2612.25038](https://arxiv.org/abs/2612.25038))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+2. **PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.36134)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+3. **THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules** (2026) ([arXiv:2612.30616](https://arxiv.org/abs/2612.30616))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+4. **When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving** (2026) ([arXiv:2612.29683](https://arxiv.org/abs/2612.29683))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs** (2026) ([arXiv:2612.30197](https://arxiv.org/abs/2612.30197))
+   - 0 citations | Layer 0 (Spec-Level)
+
+6. **Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine** (2026) ([arXiv:2612.30233](https://arxiv.org/abs/2612.30233))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents** (2026) ([arXiv:2612.26660](https://arxiv.org/abs/2612.26660))
+   - 0 citations | Layer 0 (Spec-Level)
+
+8. **AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents** (2026) ([arXiv:2612.29904](https://arxiv.org/abs/2612.29904))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+9. **SoK: A Claim-Level Evidence Map of LLM-Assisted Vulnerability Discovery and Its Transfer Limits** (2026) ([arXiv:2612.26154](https://arxiv.org/abs/2612.26154))
+   - 0 citations | Layer 0 (Spec-Level)
+
+10. **VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents** (2026) ([arXiv:2612.30006](https://arxiv.org/abs/2612.30006))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+11. **How Effective are LLMs for Data Science Coding? A Controlled Experiment** (2025) — [DOI](https://doi.org/10.1109/msr66628.2025.00041)
+   - 34 citations | Layer 1 (Runtime-Level)
+
+12. **Executable Code Actions Elicit Better LLM Agents** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.01030)
+   - 1081 citations | Layer 1 (Runtime-Level)
+
+13. **Beyond Accuracy: A Multi-Dimensional Framework for Evaluating Enterprise Agentic AI Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.14136)
+   - 33 citations | Layer 2 (Behavioral-Level)
+
+14. **Safe RLHF: Safe Reinforcement Learning from Human Feedback** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.12773)
+   - 1068 citations | Layer 2 (Behavioral-Level)
+
+15. **AutoCodeRover: Autonomous Program Improvement** (2024) — [DOI](https://doi.org/10.1145/3650212.3680384)
+   - 1041 citations | Layer unassigned
+
+16. **Formalizing and Benchmarking Prompt Injection Attacks and Defenses** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.12815)
+   - 1030 citations | Layer 2 (Behavioral-Level)
+
+17. **Sentiment Analysis in the Era of Large Language Models: A Reality Check** (2024) — [DOI](https://doi.org/10.18653/v1/2024.findings-naacl.246)
+   - 1013 citations | Layer 2 (Behavioral-Level)
+
+18. **Crowd Comparative Reasoning: Unlocking Comprehensive Evaluations for LLM-as-a-Judge** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.252)
+   - 31 citations | Layer 2 (Behavioral-Level)
+
+19. **On the Use of LLMs for GIS-Based Spatial Analysis** (2025) — [DOI](https://doi.org/10.3390/ijgi14100401)
+   - 30 citations | Layer 2 (Behavioral-Level)
+
+20. **LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods** (2024) — [DOI](https://doi.org/10.48550/arxiv.2412.05579)
+   - 974 citations | Layer 2 (Behavioral-Level)
+
+21. **AgentGit: A Version Control Framework for Reliable and Scalable LLM-Powered Multi-Agent Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.00628)
+   - 28 citations | Layer 1 (Runtime-Level)
+
+22. **LLM Agent Meets Agentic AI: Can LLM Agents Simulate Customers to Evaluate Agentic-AI-based Shopping Assistants?** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.21501)
+   - 28 citations | Layer 2 (Behavioral-Level)
+
+23. **Does SWE-Bench-Verified Test Agent Ability or Model Memory?** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.10218)
+   - 26 citations | Layer 2 (Behavioral-Level)
+
+24. **GPT-4V(ision) is a Generalist Web Agent, if Grounded** (2024) — [DOI](https://doi.org/10.48550/arxiv.2401.01614)
+   - 827 citations | Layer 2 (Behavioral-Level)
+
+25. **RecGPT-V2 Technical Report** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.14503)
+   - 25 citations | Layer 2 (Behavioral-Level)
+
+26. **AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents** (2024) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.850)
+   - 809 citations | Layer 2 (Behavioral-Level)
+
+27. **SocialEval: Evaluating Social Intelligence of Large Language Models** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1496)
+   - 24 citations | Layer 2 (Behavioral-Level)
 
 ### December 21, 2026 scout addendum: 30 newly surfaced papers
 

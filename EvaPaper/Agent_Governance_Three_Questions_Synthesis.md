@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 22, 2026** — Scout Update: 27 papers](#december-22-2026-scout-update)
 - [**December 21, 2026** — Scout Update: 30 papers](#december-21-2026-scout-update)
 - [**December 20, 2026** — Scout Update: 27 papers](#december-20-2026-scout-update)
 - [**December 19, 2026** — Scout Update: 30 papers](#december-19-2026-scout-update)
@@ -127,6 +128,54 @@
 
 
 ---
+
+
+---
+
+## December 22, 2026 Scout Update
+
+New papers discovered: **27** across governance layers.
+
+### Layer 0 (Spec-Level) (3 papers)
+
+- **Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs** (2026) — [arXiv:2612.30197](https://arxiv.org/abs/2612.30197)
+- **AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents** (2026) — [arXiv:2612.26660](https://arxiv.org/abs/2612.26660)
+- **SoK: A Claim-Level Evidence Map of LLM-Assisted Vulnerability Discovery and Its Transfer Limits** (2026) — [arXiv:2612.26154](https://arxiv.org/abs/2612.26154)
+
+### Layer 1 (Runtime-Level) (8 papers)
+
+- **Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation** (2026) — [arXiv:2612.25038](https://arxiv.org/abs/2612.25038)
+- **PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.36134)
+- **THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules** (2026) — [arXiv:2612.30616](https://arxiv.org/abs/2612.30616)
+- **AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents** (2026) — [arXiv:2612.29904](https://arxiv.org/abs/2612.29904)
+- **VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents** (2026) — [arXiv:2612.30006](https://arxiv.org/abs/2612.30006)
+- **How Effective are LLMs for Data Science Coding? A Controlled Experiment** (2025) — [DOI](https://doi.org/10.1109/msr66628.2025.00041)
+- **Executable Code Actions Elicit Better LLM Agents** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.01030)
+- **AgentGit: A Version Control Framework for Reliable and Scalable LLM-Powered Multi-Agent Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.00628)
+
+### Layer 2 (Behavioral-Level) (15 papers)
+
+- **When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving** (2026) — [arXiv:2612.29683](https://arxiv.org/abs/2612.29683)
+- **Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine** (2026) — [arXiv:2612.30233](https://arxiv.org/abs/2612.30233)
+- **Beyond Accuracy: A Multi-Dimensional Framework for Evaluating Enterprise Agentic AI Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2511.14136)
+- **Safe RLHF: Safe Reinforcement Learning from Human Feedback** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.12773)
+- **Formalizing and Benchmarking Prompt Injection Attacks and Defenses** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.12815)
+- **Sentiment Analysis in the Era of Large Language Models: A Reality Check** (2024) — [DOI](https://doi.org/10.18653/v1/2024.findings-naacl.246)
+- **Crowd Comparative Reasoning: Unlocking Comprehensive Evaluations for LLM-as-a-Judge** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.252)
+- **On the Use of LLMs for GIS-Based Spatial Analysis** (2025) — [DOI](https://doi.org/10.3390/ijgi14100401)
+- **LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods** (2024) — [DOI](https://doi.org/10.48550/arxiv.2412.05579)
+- **LLM Agent Meets Agentic AI: Can LLM Agents Simulate Customers to Evaluate Agentic-AI-based Shopping Assistants?** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.21501)
+- **Does SWE-Bench-Verified Test Agent Ability or Model Memory?** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.10218)
+- **GPT-4V(ision) is a Generalist Web Agent, if Grounded** (2024) — [DOI](https://doi.org/10.48550/arxiv.2401.01614)
+- **RecGPT-V2 Technical Report** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.14503)
+- **AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents** (2024) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.850)
+- **SocialEval: Evaluating Social Intelligence of Large Language Models** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1496)
+
+### Layer unassigned (1 papers)
+
+- **AutoCodeRover: Autonomous Program Improvement** (2024) — [DOI](https://doi.org/10.1145/3650212.3680384)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 21, 2026 Scout Update
 

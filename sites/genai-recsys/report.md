@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 22, 2026** — 28 newly surfaced papers](#december-22-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 21, 2026** — 22 newly surfaced papers](#december-21-2026-scout-addendum-22-newly-surfaced-papers)
 - [**December 20, 2026** — 23 newly surfaced papers](#december-20-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 19, 2026** — 11 newly surfaced papers](#december-19-2026-scout-addendum-11-newly-surfaced-papers)
@@ -28,6 +29,92 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 22, 2026 scout addendum: 28 newly surfaced papers
+
+1. **Generative AI and Large Language Models in Moroccan Higher Education: A Scoping Review Protocol** (2026) — [DOI](https://doi.org/10.17605/osf.io/k3md8)
+   - 0 citations | Level unassigned
+
+2. **Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.01219)
+   - 0 citations | Level unassigned
+
+3. **Cluster-Guided Decoding with Trust-Region Constraints for Personalized Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.22163)
+   - 0 citations | Level unassigned
+
+4. **HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.21573)
+   - 0 citations | Level unassigned
+
+5. **Adaptive Knowledge Graph Game: A Large Language Model-Driven Framework for Personalized E-Learning** (2026) — [DOI](https://doi.org/10.3390/computation14110287)
+   - 0 citations | Level unassigned
+
+6. **Exploration of Reinforcement Learning in Generative Recommendation Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.19742)
+   - 0 citations | Level unassigned
+
+7. **Personalized Visual Representation Alignment for Generative Multimodal Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.21787)
+   - 0 citations | Level unassigned
+
+8. **An External Bayesian Controller for Environment-Isolated LLM Response Preference** (2026) — [DOI](https://doi.org/10.5281/zenodo.24039994)
+   - 0 citations | Level unassigned
+
+9. **Large language models tailor political information to users' stated and inferred beliefs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.29217)
+   - 0 citations | Level unassigned
+
+10. **MultiConIR: Towards Multi-Condition Information Retrieval** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.726)
+   - 24 citations | Level unassigned
+
+11. **PersonaFeedback: A Large-scale Human-annotated Benchmark For Personalization** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.12915)
+   - 24 citations | Level unassigned
+
+12. **Generative recommender systems: A comprehensive survey on model, framework, and application** (2025) — [DOI](https://doi.org/10.1016/j.inffus.2025.103919)
+   - 23 citations | Level unassigned
+
+13. **LLM-based Conversational Recommendation Agents with Collaborative Verbalized Experience** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.119)
+   - 23 citations | Level unassigned
+
+14. **Research on Personalized Financial Product Recommendation by Integrating Large Language Models and Graph Neural Networks** (2025) — [DOI](https://doi.org/10.1145/3747912.3747920)
+   - 23 citations | Level unassigned
+
+15. **Reasoning Over User Preferences: Knowledge Graph-Augmented LLMs for Explainable Conversational Recommendations** (2025) — [DOI](https://doi.org/10.1109/icdm65498.2025.00159)
+   - 21 citations | Level unassigned
+
+16. **Can LLMs Outshine Conventional Recommenders? A Comparative Evaluation** (2025) — [DOI](https://doi.org/10.52202/085713-0424)
+   - 20 citations | Level unassigned
+
+17. **IGD: Token Decisiveness Modeling via Information Gain in LLMs for Personalized Recommendation** (2025) — [DOI](https://doi.org/10.52202/085713-2615)
+   - 20 citations | Level unassigned
+
+18. **Meta-Learning for Cold-Start Personalization in Prompt-Tuned LLMs** (2025) — [DOI](https://doi.org/10.1109/cbase67452.2025.11335518)
+   - 20 citations | Level unassigned
+
+19. **LLMRec: Large Language Models with Graph Augmentation for Recommendation** (2024) — [DOI](https://doi.org/10.1145/3616855.3635853)
+   - 650 citations | Level unassigned
+
+20. **GenSAR: Unifying Balanced Search and Recommendation with Generative Retrieval** (2025) — [DOI](https://doi.org/10.1145/3705328.3748071)
+   - 19 citations | Level unassigned
+
+21. **Enhancing Recommendation with Multimodal Perception Weights in Large Language Models** (2026) — [DOI](https://doi.org/10.1109/aetcse69203.2026.11504306)
+   - 0 citations | Level unassigned
+
+22. **MM-VeriRec: Failure-Guided Fusion for Verifiable Agentic Multimodal Recommendation** (2026) — [DOI](https://doi.org/10.1145/3841452.3841492)
+   - 0 citations | Level unassigned
+
+23. **Multimodal Decoupling for Diversified Recommendation through Semantic and Structural Shaping** (2026) — [DOI](https://doi.org/10.1145/3767308.3835957)
+   - 0 citations | Level unassigned
+
+24. **Toward Explainability in Multimodal Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.15484)
+   - 0 citations | Level unassigned
+
+25. **Research on the Application of Large Language Models in Recommendation Systems** (2026) — [DOI](https://doi.org/10.62517/jes.202602113)
+   - 0 citations | Level unassigned
+
+26. **SETRec++: Scaling Order-agnostic Identifier for Large Language Model-based Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3838805)
+   - 0 citations | Level unassigned
+
+27. **Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer** (2026) ([arXiv:2612.29601](https://arxiv.org/abs/2612.29601))
+   - 0 citations | Level unassigned
+
+28. **Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.01649)
+   - 0 citations | Level unassigned
 
 ### December 21, 2026 scout addendum: 22 newly surfaced papers
 

@@ -23,6 +23,38 @@
 
 
 
+
+## 2026-12-22 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (26 papers)
+
+### New Papers (Found: 20261222)
+1. **EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback** (arXiv:2612.24603) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.24603v1 — **Level unassigned**
+2. **Healing Unlocks Deep Cross-Layer KV Cache Compression** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2612.15818 — **Level unassigned**
+3. **MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.1145/3830454.3846674 — **Level unassigned**
+4. **Does Claude possess a conscious global workspace? A commentary on "Verbalizable Representations Form a Global Workspace in Language Models" (Gurnee et al., Anthropic)** (arXiv:2612.30393) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30393v1 — **Level unassigned**
+5. **Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging** (arXiv:2612.30355) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30355v1 — **Level unassigned**
+6. **Auditing and Adapting kNNGuard for Long-Context Prompts** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.27084 — **Level unassigned**
+7. **An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems** (arXiv:2612.22815) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.22815v1 — **Level unassigned**
+8. **Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs** (arXiv:2612.27979) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.27979v1 — **Level unassigned**
+9. **Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.10320 — **Level unassigned**
+10. **LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation** (arXiv:2612.30051) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.30051v1 — **Level unassigned**
+11. **Sharp Support and Memory Bounds for Weighted Softmax Attention** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.5281/zenodo.25112267 — **Level unassigned**
+12. **Value-Driven Memory-Augmented Generation for Agentic LLMs: Towards Structured and Adaptive Knowledge Utilization** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1609/aaai.v40i48.42170 — **Level unassigned**
+13. **EMA: An Episodic Memory Agent for Efficient and Selective Memory** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.18653/v1/2026.findings-acl.250 — **Level unassigned**
+14. **GSMultiAgent: A Multi-Agent Loop Framework atop Hermes Agent for Intelligent Design of Guidance Systems** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.3390/aerospace13090789 — **Level unassigned**
+15. **Compositional Reasoning Depth Predicts Clinical AI Failure: Empirical Evidence Consistent with Transformer Compositionality Limits in Electronic Health Record Question Answering** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2606.16890 — **Level unassigned**
+16. **Alleviating Contextual Misguidance: Response-Aware Prompt Compression for Long-Context Question Answering** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1109/taslpro.2026.3675784 — **Level unassigned**
+17. **Try, Check and Retry: A Divide-and-Conquer Framework for Boosting Long-context Tool-Calling Performance of LLMs** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2603.11495 — **Level unassigned**
+18. **WildTrace: Benchmarking Natural Evidence Trails in Long-Context Reasoning** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2607.09328 — **Level unassigned**
+19. **A Systematic Survey of LLM-Based Agentic AI Frameworks for Multi-Agent Coordination and Interoperability** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.66279/y29vex64 — **Level unassigned**
+20. **LinguaShrink: Reducing Token Overhead With Psycholinguistics** — 2024. Score=5.30, Citations=4. URL: https://doi.org/10.1109/access.2024.3470512 — **Level unassigned**
+21. **MemGPT: Towards LLMs as Operating Systems** — 2023. Score=5.29, Citations=3915. URL: https://doi.org/10.48550/arxiv.2310.08560 — **Level unassigned**
+22. **One ruler to measure them all: Benchmarking multilingual long-context language models** — 2025. Score=5.29, Citations=38. URL: https://doi.org/10.52202/087201-0119 — **Level unassigned**
+23. **LongRoPE2: Near-Lossless LLM Context Window Scaling** — 2025. Score=5.29, Citations=38. URL: https://doi.org/10.48550/arxiv.2502.20082 — **Level unassigned**
+24. **Fine-tuning medical language models for enhanced long-contextual understanding and domain expertise** — 2025. Score=5.29, Citations=38. URL: https://doi.org/10.21037/qims-2024-2655 — **Level unassigned**
+25. **Perception Compressor: A Training-Free Prompt Compression Framework in Long Context Scenarios** — 2025. Score=5.28, Citations=37. URL: https://doi.org/10.18653/v1/2025.findings-naacl.229 — **Level unassigned**
+26. **RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval** — 2024. Score=5.27, Citations=1163. URL: https://doi.org/10.48550/arxiv.2401.18059 — **Level unassigned**
+
 ## 2026-12-21 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (26 papers)
 
