@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 23, 2026** — 29 newly surfaced papers](#december-23-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 22, 2026** — 27 newly surfaced papers](#december-22-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 21, 2026** — 30 newly surfaced papers](#december-21-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 20, 2026** — 27 newly surfaced papers](#december-20-2026-scout-addendum-27-newly-surfaced-papers)
@@ -48,6 +49,95 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 23, 2026 scout addendum: 29 newly surfaced papers
+
+1. **Too Late to Warn: Evaluating Guardrails for AI Agent Safety** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.21520)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+2. **CatPaw: an agentic system for computational catalysis through graph engineering** (2026) ([arXiv:2612.37106](https://arxiv.org/abs/2612.37106))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+3. **Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions** (2026) ([arXiv:2612.37726](https://arxiv.org/abs/2612.37726))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+4. **Towards Self-Improving Multi-Agent Orchestration in LangGraph: A Case Study on Deep Research Agents with Lesson Extraction and Reflective Feedback** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-12179422/v1)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible** (2026) ([arXiv:2612.37566](https://arxiv.org/abs/2612.37566))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+6. **Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.35119)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **SECURING THE DEFENDERS: A COMPREHENSIVE REVIEW OF VULNERABILITIES IN AGENTIC AI CYBER THREAT DETECTION AND AN ADVERSARIAL EVALUATION FRAMEWORK** (2026) — [DOI](https://doi.org/10.84066/ijarv3i82026300)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+8. **From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift** (2026) ([arXiv:2612.31817](https://arxiv.org/abs/2612.31817))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+9. **Use, but Verify: The Promise and Limits of AI in Psychological Research** (2026) ([arXiv:2612.36309](https://arxiv.org/abs/2612.36309))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+10. **Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning** (2026) ([arXiv:2612.37604](https://arxiv.org/abs/2612.37604))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+11. **Many AI analysts, one dataset: Navigating the agentic data science multiverse** (2026) — [DOI](https://doi.org/10.1073/pnas.2606495123)
+   - 43 citations | Layer 0 (Spec-Level)
+
+12. **SecureWebArena: A Holistic Security Evaluation Benchmark for LVLM-based Web Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.582)
+   - 26 citations | Layer 2 (Behavioral-Level)
+
+13. **WAREX: Web Agent Reliability Evaluation on Existing Benchmarks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.03285)
+   - 21 citations | Layer 2 (Behavioral-Level)
+
+14. **The BrowserGym Ecosystem for Web Agent Research** (2025) — [DOI](https://doi.org/10.48550/arxiv.2412.05467)
+   - 310 citations | Layer 2 (Behavioral-Level)
+
+15. **Large Language Model-Brained GUI Agents: A Survey** (2025) — [DOI](https://doi.org/10.48550/arxiv.2411.18279)
+   - 287 citations | Layer 2 (Behavioral-Level)
+
+16. **ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning** (2025) — [DOI](https://doi.org/10.48550/arxiv.2503.22738)
+   - 267 citations | Layer 2 (Behavioral-Level)
+
+17. **Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1009)
+   - 9 citations | Layer 2 (Behavioral-Level)
+
+18. **AgentRewardBench: Evaluating Automatic Evaluations of Web Agent Trajectories** (2025) — [DOI](https://doi.org/10.52202/087201-0378)
+   - 190 citations | Layer 2 (Behavioral-Level)
+
+19. **A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models** (2025) — [DOI](https://doi.org/10.1145/3711896.3736555)
+   - 173 citations | Layer 2 (Behavioral-Level)
+
+20. **Emergence WebVoyager: Toward Consistent and Transparent Evaluation of (Web) Agents in The Wild** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.29020)
+   - 6 citations | Layer 2 (Behavioral-Level)
+
+21. **WebTrap Park: An Automated Platform for Systematic Security Evaluation of Web Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2601.08406)
+   - 2 citations | Layer 2 (Behavioral-Level)
+
+22. **Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training** (2024) — [DOI](https://doi.org/10.48550/arxiv.2401.05566)
+   - 1381 citations | Layer 2 (Behavioral-Level)
+
+23. **Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.21511)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+24. **From Assistants to Coworkers: AI Agents in the Enterprise** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.27320)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+25. **Real-Time Trust Verification for Safe Agentic Actions using TrustBench** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.09157)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+26. **WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks** (2026) — [DOI](https://doi.org/10.56553/popets-2026-0140)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+27. **ADeptS-Bench: Measuring the Trustworthiness of Computer Use Agents Across Devices** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.26204)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+28. **LiveSearch: Questions as Executable Verifier Code for a Live Benchmark of Professional-Source Financial Search Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.37166)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+29. **Interaction as Intelligence: A Transparent, Fine-Grained Multi-Agent Deep Research System for Human-Agent Collaboration** (2026) — [DOI](https://doi.org/10.1145/3772363.3798906)
+   - 1 citations | Layer 1 (Runtime-Level)
 
 ### December 22, 2026 scout addendum: 27 newly surfaced papers
 

@@ -26,6 +26,41 @@
 
 
 
+
+## 2026-12-23 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261223)
+1. **GaCLLM: Large Language Model with Graph Convolution for Recommendation** — 2026. Score=6.57, Citations=36. URL: https://doi.org/10.1145/3857345 — **Level unassigned**
+2. **Exploiting Complementary Item Information for Generative Recommendation** (arXiv:2612.35385) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.35385v1 — **Level unassigned**
+3. **Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule** (arXiv:2612.36359) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.36359v1 — **Level unassigned**
+4. **MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models** (arXiv:2612.35017) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.35017v1 — **Level unassigned**
+5. **Preference Optimization for LLM-Native Music Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.34227 — **Level unassigned**
+6. **Personalization in the Age of Large Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.33295 — **Level unassigned**
+7. **Retrieval Augmented Generation for Relative Distance-based Spatial Reasoning** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3843220 — **Level unassigned**
+8. **Do Neurons Stay Clean When a Language Model Becomes a Retriever?** (arXiv:2612.36120) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.36120v1 — **Level unassigned**
+9. **DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation** (arXiv:2612.34367) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.34367v1 — **Level unassigned**
+10. **Real-Time Adaptive Tour Recommendation with Agentic AI** (arXiv:2612.34647) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.34647v1 — **Level unassigned**
+11. **Learning to Reason with Predictive Gains for Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.21441 — **Level unassigned**
+12. **OneLatent: Latent Reasoning for Efficient Foundation Recommendation Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.30675 — **Level unassigned**
+13. **CogRec: Structure-Cognitive Fast-and-Slow Reasoning for Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2607.24402 — **Level unassigned**
+14. **Are Generative Recommenders Truly Fair? Auditing Bias with Conformal Calibration** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/978-981-92-3444-8_22 — **Level unassigned**
+15. **LIFT: A Learning-aware Intervention Framework for Cold-Start Recommendation on TikTok Live** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3840142 — **Level unassigned**
+16. **HCC-MBR: Escaping the quantity-over-quality trap via hierarchical and counterfactual calibration for multi-Behavior recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.eswa.2026.132849 — **Level unassigned**
+17. **Fuzzy topic modeling with learnable thresholds for aspect personalized video recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/s10115-026-02750-0 — **Level unassigned**
+18. **Large Language Model Empowered Recommender Systems: A Survey on Functional Paradigms and Architectural Transformation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2139/ssrn.6629593 — **Level unassigned**
+19. **LIGE-GR: A Smooth Leap from Ranking to Generative Recommendation in the LLM Era** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.18148 — **Level unassigned**
+20. **PLAIN: An Explainable Generative Search System Enhanced by Multi-granularity Semantic Alignment** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3773078.3831884 — **Level unassigned**
+21. **Generative Learning on Dynamic Text-Attributed Graphs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.06458 — **Level unassigned**
+22. **SemAlignRec: A Large Language Model-Driven Cross-Modal Collaborative–Semantic Recommendation Framework** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/tcss.2025.3640149 — **Level unassigned**
+23. **RankID: A Unified Semantic ID Learned through Multi-Stage Semantic Alignment of Multimodal Features** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3773966.3784971 — **Level unassigned**
+24. **LLM-based Semantic and ID Representations for Sequential Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3805712.3809874 — **Level unassigned**
+25. **Grevo: A Unified Generative Recommendation Framework with Evolutionary Item Indexing** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2607.25329 — **Level unassigned**
+26. **HPG-Rec: Hybrid Popularity-Guided Recommendation with Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-10281649/v1 — **Level unassigned**
+27. **Hybrid Graph Retrieval-Augmented Language Agents for Collaborative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.3390/ai7090380 — **Level unassigned**
+28. **Drifting with Intent: Generative Interest Trajectories for Multimodal Web Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3774904.3792375 — **Level unassigned**
+29. **GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.22274 — **Level unassigned**
+
 ## 2026-12-22 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

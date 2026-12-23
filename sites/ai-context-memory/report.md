@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 23, 2026** — 23 newly surfaced papers](#december-23-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 22, 2026** — 26 newly surfaced papers](#december-22-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 21, 2026** — 26 newly surfaced papers](#december-21-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 20, 2026** — 28 newly surfaced papers](#december-20-2026-scout-addendum-28-newly-surfaced-papers)
@@ -28,6 +29,77 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 23, 2026 scout addendum: 23 newly surfaced papers
+
+1. **Agentic Optimization for Hardware-Aware Large Language Model Compression** (2026) ([arXiv:2612.36110](https://arxiv.org/abs/2612.36110))
+   - 0 citations | Level unassigned
+
+2. **HyCo 2: Hybrid Context Compression with Global Semantics and Local Evidence** (2026) — [DOI](https://doi.org/10.1145/3859881)
+   - 0 citations | Level unassigned
+
+3. **Video KV Cache Compression via Coverage-Aware Selection** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.31482)
+   - 0 citations | Level unassigned
+
+4. **T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.34037)
+   - 0 citations | Level unassigned
+
+5. **Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams** (2026) ([arXiv:2612.37485](https://arxiv.org/abs/2612.37485))
+   - 0 citations | Level unassigned
+
+6. **CertK: Distributed Certified Indexing for Sharded Sparse Attention in Long-Context Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.31652)
+   - 0 citations | Level unassigned
+
+7. **Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.01681)
+   - 0 citations | Level unassigned
+
+8. **DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?** (2026) ([arXiv:2612.37611](https://arxiv.org/abs/2612.37611))
+   - 0 citations | Level unassigned
+
+9. **YatCC-AI: LLM Empowered Computer Education Platform and Practice** (2026) ([arXiv:2612.34010](https://arxiv.org/abs/2612.34010))
+   - 0 citations | Level unassigned
+
+10. **SPOTCAP: Unified End-to-End Event Spotting and Captioning for Tennis Videos** (2026) ([arXiv:2612.37121](https://arxiv.org/abs/2612.37121))
+   - 0 citations | Level unassigned
+
+11. **LookaheadKV: Fast and Accurate KV Cache Eviction by Glimpsing into the Future without Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.10899)
+   - 25 citations | Level unassigned
+
+12. **MiniMax-M4: Scaling Model Intelligence Under Compute Constraints** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.11484)
+   - 11 citations | Level unassigned
+
+13. **Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.26841)
+   - 11 citations | Level unassigned
+
+14. **From REST to MCP: An Empirical Study of API Wrapping and Automated Server Generation for LLM Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.16044)
+   - 35 citations | Level unassigned
+
+15. **A Silver Bullet or a Compromise for Full Attention? A Comprehensive Study of Gist Token-based Context Compression** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.241)
+   - 33 citations | Level unassigned
+
+16. **DAST: Context-Aware Compression in LLMs via Dynamic Allocation of Soft Tokens** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.1055)
+   - 31 citations | Level unassigned
+
+17. **GPT-C: Generative PrompT Compression** (2025) — [DOI](https://doi.org/10.1109/icassp49660.2025.10888801)
+   - 1 citations | Level unassigned
+
+18. **A Controlled Study on Long Context Extension and Generalization in LLMs** (2025) — [DOI](https://doi.org/10.52202/087201-0170)
+   - 30 citations | Level unassigned
+
+19. **Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.04406)
+   - 940 citations | Level unassigned
+
+20. **Efficient Prompt Compression with Evaluator Heads for Long-Context Transformer Inference** (2025) — [DOI](https://doi.org/10.52202/085713-5171)
+   - 28 citations | Level unassigned
+
+21. **Beyond Exponential Decay: Rethinking Error Accumulation in Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.24187)
+   - 28 citations | Level unassigned
+
+22. **RefreshKV: Updating Small KV Cache During Long-form Generation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1211)
+   - 28 citations | Level unassigned
+
+23. **Structured Packing in LLM Training Improves Long Context Utilization** (2025) — [DOI](https://doi.org/10.1609/aaai.v39i24.34706)
+   - 28 citations | Level unassigned
 
 ### December 22, 2026 scout addendum: 26 newly surfaced papers
 

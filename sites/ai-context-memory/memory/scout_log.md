@@ -24,6 +24,35 @@
 
 
 
+
+## 2026-12-23 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (23 papers)
+
+### New Papers (Found: 20261223)
+1. **Agentic Optimization for Hardware-Aware Large Language Model Compression** (arXiv:2612.36110) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.36110 — **Level unassigned**
+2. **HyCo 2: Hybrid Context Compression with Global Semantics and Local Evidence** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3859881 — **Level unassigned**
+3. **Video KV Cache Compression via Coverage-Aware Selection** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.31482 — **Level unassigned**
+4. **T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.34037 — **Level unassigned**
+5. **Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams** (arXiv:2612.37485) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37485v1 — **Level unassigned**
+6. **CertK: Distributed Certified Indexing for Sharded Sparse Attention in Long-Context Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.31652 — **Level unassigned**
+7. **Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.01681 — **Level unassigned**
+8. **DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?** (arXiv:2612.37611) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37611v1 — **Level unassigned**
+9. **YatCC-AI: LLM Empowered Computer Education Platform and Practice** (arXiv:2612.34010) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.34010v1 — **Level unassigned**
+10. **SPOTCAP: Unified End-to-End Event Spotting and Captioning for Tennis Videos** (arXiv:2612.37121) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37121v1 — **Level unassigned**
+11. **LookaheadKV: Fast and Accurate KV Cache Eviction by Glimpsing into the Future without Generation** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.48550/arxiv.2603.10899 — **Level unassigned**
+12. **MiniMax-M4: Scaling Model Intelligence Under Compute Constraints** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.48550/arxiv.2612.11484 — **Level unassigned**
+13. **Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models** — 2026. Score=6.08, Citations=11. URL: https://doi.org/10.48550/arxiv.2611.26841 — **Level unassigned**
+14. **From REST to MCP: An Empirical Study of API Wrapping and Automated Server Generation for LLM Agents** — 2025. Score=5.26, Citations=35. URL: https://doi.org/10.48550/arxiv.2507.16044 — **Level unassigned**
+15. **A Silver Bullet or a Compromise for Full Attention? A Comprehensive Study of Gist Token-based Context Compression** — 2025. Score=5.23, Citations=33. URL: https://doi.org/10.18653/v1/2025.acl-long.241 — **Level unassigned**
+16. **DAST: Context-Aware Compression in LLMs via Dynamic Allocation of Soft Tokens** — 2025. Score=5.21, Citations=31. URL: https://doi.org/10.18653/v1/2025.findings-acl.1055 — **Level unassigned**
+17. **GPT-C: Generative PrompT Compression** — 2025. Score=5.20, Citations=1. URL: https://doi.org/10.1109/icassp49660.2025.10888801 — **Level unassigned**
+18. **A Controlled Study on Long Context Extension and Generalization in LLMs** — 2025. Score=5.19, Citations=30. URL: https://doi.org/10.52202/087201-0170 — **Level unassigned**
+19. **Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models** — 2024. Score=5.17, Citations=940. URL: https://doi.org/10.48550/arxiv.2310.04406 — **Level unassigned**
+20. **Efficient Prompt Compression with Evaluator Heads for Long-Context Transformer Inference** — 2025. Score=5.16, Citations=28. URL: https://doi.org/10.52202/085713-5171 — **Level unassigned**
+21. **Beyond Exponential Decay: Rethinking Error Accumulation in Large Language Models** — 2025. Score=5.16, Citations=28. URL: https://doi.org/10.48550/arxiv.2505.24187 — **Level unassigned**
+22. **RefreshKV: Updating Small KV Cache During Long-form Generation** — 2025. Score=5.16, Citations=28. URL: https://doi.org/10.18653/v1/2025.acl-long.1211 — **Level unassigned**
+23. **Structured Packing in LLM Training Improves Long Context Utilization** — 2025. Score=5.16, Citations=28. URL: https://doi.org/10.1609/aaai.v39i24.34706 — **Level unassigned**
+
 ## 2026-12-22 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (26 papers)
 

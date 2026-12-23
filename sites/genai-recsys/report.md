@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 23, 2026** — 29 newly surfaced papers](#december-23-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 22, 2026** — 28 newly surfaced papers](#december-22-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 21, 2026** — 22 newly surfaced papers](#december-21-2026-scout-addendum-22-newly-surfaced-papers)
 - [**December 20, 2026** — 23 newly surfaced papers](#december-20-2026-scout-addendum-23-newly-surfaced-papers)
@@ -29,6 +30,95 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 23, 2026 scout addendum: 29 newly surfaced papers
+
+1. **GaCLLM: Large Language Model with Graph Convolution for Recommendation** (2026) — [DOI](https://doi.org/10.1145/3857345)
+   - 36 citations | Level unassigned
+
+2. **Exploiting Complementary Item Information for Generative Recommendation** (2026) ([arXiv:2612.35385](https://arxiv.org/abs/2612.35385))
+   - 0 citations | Level unassigned
+
+3. **Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule** (2026) ([arXiv:2612.36359](https://arxiv.org/abs/2612.36359))
+   - 0 citations | Level unassigned
+
+4. **MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models** (2026) ([arXiv:2612.35017](https://arxiv.org/abs/2612.35017))
+   - 0 citations | Level unassigned
+
+5. **Preference Optimization for LLM-Native Music Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.34227)
+   - 0 citations | Level unassigned
+
+6. **Personalization in the Age of Large Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.33295)
+   - 0 citations | Level unassigned
+
+7. **Retrieval Augmented Generation for Relative Distance-based Spatial Reasoning** (2026) — [DOI](https://doi.org/10.1145/3843220)
+   - 1 citations | Level unassigned
+
+8. **Do Neurons Stay Clean When a Language Model Becomes a Retriever?** (2026) ([arXiv:2612.36120](https://arxiv.org/abs/2612.36120))
+   - 0 citations | Level unassigned
+
+9. **DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation** (2026) ([arXiv:2612.34367](https://arxiv.org/abs/2612.34367))
+   - 0 citations | Level unassigned
+
+10. **Real-Time Adaptive Tour Recommendation with Agentic AI** (2026) ([arXiv:2612.34647](https://arxiv.org/abs/2612.34647))
+   - 0 citations | Level unassigned
+
+11. **Learning to Reason with Predictive Gains for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.21441)
+   - 0 citations | Level unassigned
+
+12. **OneLatent: Latent Reasoning for Efficient Foundation Recommendation Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.30675)
+   - 0 citations | Level unassigned
+
+13. **CogRec: Structure-Cognitive Fast-and-Slow Reasoning for Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.24402)
+   - 0 citations | Level unassigned
+
+14. **Are Generative Recommenders Truly Fair? Auditing Bias with Conformal Calibration** (2026) — [DOI](https://doi.org/10.1007/978-981-92-3444-8_22)
+   - 0 citations | Level unassigned
+
+15. **LIFT: A Learning-aware Intervention Framework for Cold-Start Recommendation on TikTok Live** (2026) — [DOI](https://doi.org/10.1145/3799682.3840142)
+   - 0 citations | Level unassigned
+
+16. **HCC-MBR: Escaping the quantity-over-quality trap via hierarchical and counterfactual calibration for multi-Behavior recommendation** (2026) — [DOI](https://doi.org/10.1016/j.eswa.2026.132849)
+   - 0 citations | Level unassigned
+
+17. **Fuzzy topic modeling with learnable thresholds for aspect personalized video recommendation** (2026) — [DOI](https://doi.org/10.1007/s10115-026-02750-0)
+   - 0 citations | Level unassigned
+
+18. **Large Language Model Empowered Recommender Systems: A Survey on Functional Paradigms and Architectural Transformation** (2026) — [DOI](https://doi.org/10.2139/ssrn.6629593)
+   - 0 citations | Level unassigned
+
+19. **LIGE-GR: A Smooth Leap from Ranking to Generative Recommendation in the LLM Era** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.18148)
+   - 0 citations | Level unassigned
+
+20. **PLAIN: An Explainable Generative Search System Enhanced by Multi-granularity Semantic Alignment** (2026) — [DOI](https://doi.org/10.1145/3773078.3831884)
+   - 0 citations | Level unassigned
+
+21. **Generative Learning on Dynamic Text-Attributed Graphs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.06458)
+   - 0 citations | Level unassigned
+
+22. **SemAlignRec: A Large Language Model-Driven Cross-Modal Collaborative–Semantic Recommendation Framework** (2026) — [DOI](https://doi.org/10.1109/tcss.2025.3640149)
+   - 0 citations | Level unassigned
+
+23. **RankID: A Unified Semantic ID Learned through Multi-Stage Semantic Alignment of Multimodal Features** (2026) — [DOI](https://doi.org/10.1145/3773966.3784971)
+   - 0 citations | Level unassigned
+
+24. **LLM-based Semantic and ID Representations for Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809874)
+   - 0 citations | Level unassigned
+
+25. **Grevo: A Unified Generative Recommendation Framework with Evolutionary Item Indexing** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.25329)
+   - 0 citations | Level unassigned
+
+26. **HPG-Rec: Hybrid Popularity-Guided Recommendation with Large Language Models** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-10281649/v1)
+   - 0 citations | Level unassigned
+
+27. **Hybrid Graph Retrieval-Augmented Language Agents for Collaborative Recommendation** (2026) — [DOI](https://doi.org/10.3390/ai7090380)
+   - 0 citations | Level unassigned
+
+28. **Drifting with Intent: Generative Interest Trajectories for Multimodal Web Recommendation** (2026) — [DOI](https://doi.org/10.1145/3774904.3792375)
+   - 0 citations | Level unassigned
+
+29. **GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.22274)
+   - 0 citations | Level unassigned
 
 ### December 22, 2026 scout addendum: 28 newly surfaced papers
 

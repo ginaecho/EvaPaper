@@ -32,6 +32,41 @@
 
 
 
+
+## 2026-12-23 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261223)
+1. **Too Late to Warn: Evaluating Guardrails for AI Agent Safety** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.21520 — **Layer 2 (Behavioral-Level)**
+2. **CatPaw: an agentic system for computational catalysis through graph engineering** (arXiv:2612.37106) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37106v1 — **Layer 2 (Behavioral-Level)**
+3. **Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions** (arXiv:2612.37726) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37726v1 — **Layer 1 (Runtime-Level)**
+4. **Towards Self-Improving Multi-Agent Orchestration in LangGraph: A Case Study on Deep Research Agents with Lesson Extraction and Reflective Feedback** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-12179422/v1 — **Layer 2 (Behavioral-Level)**
+5. **Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible** (arXiv:2612.37566) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37566v1 — **Layer 2 (Behavioral-Level)**
+6. **Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.35119 — **Layer 2 (Behavioral-Level)**
+7. **SECURING THE DEFENDERS: A COMPREHENSIVE REVIEW OF VULNERABILITIES IN AGENTIC AI CYBER THREAT DETECTION AND AN ADVERSARIAL EVALUATION FRAMEWORK** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.84066/ijarv3i82026300 — **Layer 2 (Behavioral-Level)**
+8. **From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift** (arXiv:2612.31817) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.31817v2 — **Layer 2 (Behavioral-Level)**
+9. **Use, but Verify: The Promise and Limits of AI in Psychological Research** (arXiv:2612.36309) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.36309v1 — **Layer 2 (Behavioral-Level)**
+10. **Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning** (arXiv:2612.37604) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37604v1 — **Layer 2 (Behavioral-Level)**
+11. **Many AI analysts, one dataset: Navigating the agentic data science multiverse** — 2026. Score=6.64, Citations=43. URL: https://doi.org/10.1073/pnas.2606495123 — **Layer 0 (Spec-Level)**
+12. **SecureWebArena: A Holistic Security Evaluation Benchmark for LVLM-based Web Agents** — 2026. Score=6.43, Citations=26. URL: https://doi.org/10.18653/v1/2026.findings-acl.582 — **Layer 2 (Behavioral-Level)**
+13. **WAREX: Web Agent Reliability Evaluation on Existing Benchmarks** — 2026. Score=6.34, Citations=21. URL: https://doi.org/10.48550/arxiv.2510.03285 — **Layer 2 (Behavioral-Level)**
+14. **The BrowserGym Ecosystem for Web Agent Research** — 2025. Score=6.19, Citations=310. URL: https://doi.org/10.48550/arxiv.2412.05467 — **Layer 2 (Behavioral-Level)**
+15. **Large Language Model-Brained GUI Agents: A Survey** — 2025. Score=6.16, Citations=287. URL: https://doi.org/10.48550/arxiv.2411.18279 — **Layer 2 (Behavioral-Level)**
+16. **ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning** — 2025. Score=6.13, Citations=267. URL: https://doi.org/10.48550/arxiv.2503.22738 — **Layer 2 (Behavioral-Level)**
+17. **Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.18653/v1/2026.acl-long.1009 — **Layer 2 (Behavioral-Level)**
+18. **AgentRewardBench: Evaluating Automatic Evaluations of Web Agent Trajectories** — 2025. Score=5.98, Citations=190. URL: https://doi.org/10.52202/087201-0378 — **Layer 2 (Behavioral-Level)**
+19. **A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models** — 2025. Score=5.94, Citations=173. URL: https://doi.org/10.1145/3711896.3736555 — **Layer 2 (Behavioral-Level)**
+20. **Emergence WebVoyager: Toward Consistent and Transparent Evaluation of (Web) Agents in The Wild** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2603.29020 — **Layer 2 (Behavioral-Level)**
+21. **WebTrap Park: An Automated Platform for Systematic Security Evaluation of Web Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2601.08406 — **Layer 2 (Behavioral-Level)**
+22. **Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training** — 2024. Score=5.34, Citations=1381. URL: https://doi.org/10.48550/arxiv.2401.05566 — **Layer 2 (Behavioral-Level)**
+23. **Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2612.21511 — **Layer 1 (Runtime-Level)**
+24. **From Assistants to Coworkers: AI Agents in the Enterprise** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2612.27320 — **Layer 2 (Behavioral-Level)**
+25. **Real-Time Trust Verification for Safe Agentic Actions using TrustBench** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2603.09157 — **Layer 2 (Behavioral-Level)**
+26. **WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.56553/popets-2026-0140 — **Layer 2 (Behavioral-Level)**
+27. **ADeptS-Bench: Measuring the Trustworthiness of Computer Use Agents Across Devices** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2608.26204 — **Layer 2 (Behavioral-Level)**
+28. **LiveSearch: Questions as Executable Verifier Code for a Live Benchmark of Professional-Source Financial Search Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.37166 — **Layer 2 (Behavioral-Level)**
+29. **Interaction as Intelligence: A Transparent, Fine-Grained Multi-Agent Deep Research System for Human-Agent Collaboration** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3772363.3798906 — **Layer 1 (Runtime-Level)**
+
 ## 2026-12-22 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 
