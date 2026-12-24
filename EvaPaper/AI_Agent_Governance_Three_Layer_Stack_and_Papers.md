@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 24, 2026** — 30 newly surfaced papers](#december-24-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 23, 2026** — 29 newly surfaced papers](#december-23-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 22, 2026** — 27 newly surfaced papers](#december-22-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 21, 2026** — 30 newly surfaced papers](#december-21-2026-scout-addendum-30-newly-surfaced-papers)
@@ -49,6 +50,98 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 24, 2026 scout addendum: 30 newly surfaced papers
+
+1. **Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence** (2026) ([arXiv:2612.39625](https://arxiv.org/abs/2612.39625))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+2. **Coordination Reliability in LLM Multi-Agent Systems: Progress, Failure Detection, Recovery, and Termination** (2026) — [DOI](https://doi.org/10.5281/zenodo.25222581)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+3. **Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies** (2026) ([arXiv:2612.39241](https://arxiv.org/abs/2612.39241))
+   - 0 citations | Layer 0 (Spec-Level)
+
+4. **Ichnia: From General to Medical Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.34550)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation** (2026) ([arXiv:2612.39734](https://arxiv.org/abs/2612.39734))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+6. **SMASH: Structured Memory from Agent Session Hypergraphs** (2026) ([arXiv:2612.38062](https://arxiv.org/abs/2612.38062))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+7. **P3 Prototype code, synthetic test suites and results for “Agentic AI for Security Arch Assessment and Continuous Compliance Validation”** (2026) — [DOI](https://doi.org/10.17632/t5jj45wpfs)
+   - 0 citations | Layer 0 (Spec-Level)
+
+8. **Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games** (2026) ([arXiv:2612.38043](https://arxiv.org/abs/2612.38043))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+9. **CAMSPER: a governed agentic AI platform for data-intensive science** (2026) ([arXiv:2612.39236](https://arxiv.org/abs/2612.39236))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+10. **Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning** (2026) ([arXiv:2612.37570](https://arxiv.org/abs/2612.37570))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+11. **Reliable Weak-to-Strong Monitoring of LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2508.19461)
+   - 90 citations | Layer 1 (Runtime-Level)
+
+12. **SafeClawBench: Separating Semantic, Audit-Evidence, and Sandbox Harm in Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.18356)
+   - 5 citations | Layer 1 (Runtime-Level)
+
+13. **HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.04249)
+   - 2499 citations | Layer 2 (Behavioral-Level)
+
+14. **MiniScope: Authorizing Agents with Least-Privilege Permissions** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.11147)
+   - 71 citations | Layer 1 (Runtime-Level)
+
+15. **RiOSWorld: Benchmarking the Risk of Multimodal Computer-Use Agents** (2025) — [DOI](https://doi.org/10.52202/085713-0286)
+   - 61 citations | Layer 2 (Behavioral-Level)
+
+16. **Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.26529)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+17. **TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.28863)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+18. **Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations** (2023) — [DOI](https://doi.org/10.48550/arxiv.2312.06674)
+   - 2520 citations | Layer 2 (Behavioral-Level)
+
+19. **LLM2Vec: Large Language Models Are Secretly Powerful Text Encoders** (2024) — [DOI](https://doi.org/10.52202/087200-0086)
+   - 786 citations | Layer 2 (Behavioral-Level)
+
+20. **Agentic Workflows for Economic Research: Design, Implementation, and Evaluation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.09736)
+   - 22 citations | Layer 1 (Runtime-Level)
+
+21. **StarCoder: may the source be with you!** (2023) — [DOI](https://doi.org/10.48550/arxiv.2305.06161)
+   - 2245 citations | Layer 2 (Behavioral-Level)
+
+22. **FinGAIA: A Chinese Benchmark for AI Agents in Real-World Financial Domain** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.17186)
+   - 20 citations | Layer 2 (Behavioral-Level)
+
+23. **UniPar: A Unified LLM-Based Framework for Parallel and Accelerated Code Translation in HPC** (2025) — [DOI](https://doi.org/10.1109/hpec67600.2025.11196677)
+   - 19 citations | Layer 2 (Behavioral-Level)
+
+24. **SPAR: Scholar Paper Retrieval with LLM-based Agents for Enhanced Academic Search** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.15245)
+   - 19 citations | Layer 2 (Behavioral-Level)
+
+25. **A Benchmark Framework for Evaluating Agentic AI Systems in Real-World Tasks** (2026) — [DOI](https://doi.org/10.5281/zenodo.19995522)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+26. **AgentShield Bench v3: Evaluating Goal Integrity and Resilience Of Autonomous LLM Agents Against Goal Hijacking and Autonomous Threats** (2026) — [DOI](https://doi.org/10.5281/zenodo.20834891)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+27. **ECLIPSE: Self-Evolving Stealthy Prompt Injection Attack against Long-Horizon Agentic Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.30441)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+28. **SCOUT: Synergizing Reasoning and Tool-Use for Computer-Use Safety** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.36201)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+29. **Governable AI Skill Execution under Operational Constraint: Encrypted Skill Packs, Trusted Execution Environments, and Executable Attestation** (2026) — [DOI](https://doi.org/10.2139/ssrn.6306498)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+30. **From Shadow AI to Agent Inventory: Building a Risk-Driven Governance Model for Enterprise AI Agents** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.20476.09602)
+   - 0 citations | Layer unassigned
 
 ### December 23, 2026 scout addendum: 29 newly surfaced papers
 

@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 24, 2026** — 24 newly surfaced papers](#december-24-2026-scout-addendum-24-newly-surfaced-papers)
 - [**December 23, 2026** — 29 newly surfaced papers](#december-23-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 22, 2026** — 28 newly surfaced papers](#december-22-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 21, 2026** — 22 newly surfaced papers](#december-21-2026-scout-addendum-22-newly-surfaced-papers)
@@ -30,6 +31,80 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 24, 2026 scout addendum: 24 newly surfaced papers
+
+1. **SPRINTing ahead: Practical guidance for readying public data for longitudinal analyses** (2026) ([arXiv:2612.39176](https://arxiv.org/abs/2612.39176))
+   - 0 citations | Level unassigned
+
+2. **Diffusion Generative Retrieval of Ordered Slates** (2026) ([arXiv:2612.31790](https://arxiv.org/abs/2612.31790))
+   - 0 citations | Level unassigned
+
+3. **Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production** (2026) ([arXiv:2612.38007](https://arxiv.org/abs/2612.38007))
+   - 0 citations | Level unassigned
+
+4. **Look Where, Not Again: What Test-Time Zoom Buys Multimodal Models and Zoom Agents** (2026) ([arXiv:2612.32742](https://arxiv.org/abs/2612.32742))
+   - 0 citations | Level unassigned
+
+5. **MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.34311)
+   - 0 citations | Level unassigned
+
+6. **Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development** (2026) ([arXiv:2612.38522](https://arxiv.org/abs/2612.38522))
+   - 0 citations | Level unassigned
+
+7. **MedBiasBench: Medical Question Benchmark for LLM Bias Estimation** (2026) ([arXiv:2612.32087](https://arxiv.org/abs/2612.32087))
+   - 0 citations | Level unassigned
+
+8. **Do Learned Correctness Evaluators Improve Cross-Generator Code Selection?** (2026) ([arXiv:2612.31789](https://arxiv.org/abs/2612.31789))
+   - 0 citations | Level unassigned
+
+9. **Large Language Model Companion for Real-Time Transmission System Security Management** (2026) ([arXiv:2612.31447](https://arxiv.org/abs/2612.31447))
+   - 0 citations | Level unassigned
+
+10. **Revisiting Prompt Engineering: A Comprehensive Evaluation for LLM-based Personalized Recommendation** (2025) — [DOI](https://doi.org/10.1145/3705328.3748159)
+   - 19 citations | Level unassigned
+
+11. **AgentcfPro: Community-Aware Multi-agent Cross-Domain Recommendation with Overlapped Item Bridging** (2026) — [DOI](https://doi.org/10.1007/978-981-92-6916-7_6)
+   - 0 citations | Level unassigned
+
+12. **AutoRecLab Reproduced: Evaluating an Autonomous Agent for Recommender Systems Research** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.34646.82247)
+   - 0 citations | Level unassigned
+
+13. **Prompt Optimization for User Simulation in Conversational Recommender Systems: A Multi-Objective Framework** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.00010)
+   - 0 citations | Level unassigned
+
+14. **Proactive Hybrid Recommendation Advertising: A Novel Advertising Format for Generative AI Based on AI-Initiated Lists of Organic and Sponsored Recommendations** (2026) — [DOI](https://doi.org/10.5281/zenodo.24099525)
+   - 0 citations | Level unassigned
+
+15. **Knowledge-Based Conversational Recommendation with Large Language Models** (2026) — [DOI](https://doi.org/10.1007/978-3-032-39823-9_27)
+   - 0 citations | Level unassigned
+
+16. **A Knowledge-Based Conversational Recommender System for Digital Television Content Using Bayesian Networks and Large Language Model** (2026) — [DOI](https://doi.org/10.2139/ssrn.7206475)
+   - 0 citations | Level unassigned
+
+17. **Evaluating LLM-based conversational recommenders with semantic and genre-aware metrics** (2026) — [DOI](https://doi.org/10.1016/j.patrec.2026.08.012)
+   - 0 citations | Level unassigned
+
+18. **LLM-Driven Search for Information Retrieval and Recommendation: An Active Learning Perspective** (2026) — [Link](https://hdl.handle.net/1807/155548)
+   - 0 citations | Level unassigned
+
+19. **The First Unified Auto-Entering Multimodal Discovery Feed for Large Language Models: A New Paradigm for Swipe-Based AI Experiences** (2026) — [DOI](https://doi.org/10.5281/zenodo.25031148)
+   - 0 citations | Level unassigned
+
+20. **Bidirectional Communication Preference Management for Generative AI Systems: A Unified Framework for Language, Interaction Timing, and Communication Modality Adaptation** (2026) — [DOI](https://doi.org/10.5281/zenodo.24280885)
+   - 0 citations | Level unassigned
+
+21. **A real-time multimodal digital human interaction system via cross-attention fusion of LLaMA and CLIP models** (2026) — [DOI](https://doi.org/10.1007/s44163-026-02107-0)
+   - 0 citations | Level unassigned
+
+22. **Revealing how learning strategies emerge: a human-centered reinforcement learning perspective** (2026) — [DOI](https://doi.org/10.1080/10494820.2026.2690106)
+   - 0 citations | Level unassigned
+
+23. **Federated Semantic Residuals for Multimodal Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.15505)
+   - 0 citations | Level unassigned
+
+24. **FusionNet: A Supervised Multi-Modal Deep Learning Framework for Enhanced Product Recommendation Using SBERT and MobileNetV2** (2026) — [DOI](https://doi.org/10.5281/zenodo.24416743)
+   - 0 citations | Level unassigned
 
 ### December 23, 2026 scout addendum: 29 newly surfaced papers
 

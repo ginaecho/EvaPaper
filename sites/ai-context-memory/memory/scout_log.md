@@ -25,6 +25,37 @@
 
 
 
+
+## 2026-12-24 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (25 papers)
+
+### New Papers (Found: 20261224)
+1. **From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations** (arXiv:2612.31460) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.31460v1 — **Level unassigned**
+2. **Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation** (arXiv:2612.39037) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39037v1 — **Level unassigned**
+3. **Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding** (arXiv:2612.39466) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39466v1 — **Level unassigned**
+4. **MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates** (arXiv:2612.32931) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.32931 — **Level unassigned**
+5. **Database-Free Episodic Memory Retrieval for Local Language Models Using Binary Locality-Sensitive Hashing** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.30871/jaic.v10i6.14477 — **Level unassigned**
+6. **Session Master Kit: Running a Long-Lived Autonomous Loop** (arXiv:2612.39690) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39690v1 — **Level unassigned**
+7. **Do Benchmarks Underestimate LLM Performance? Evaluating Hallucination Detection With LLM-First Human-Adjudicated Assessment** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.14236/ewic/romcir2026.6 — **Level unassigned**
+8. **EviCompose: Budget-Constrained Evidence Composition for Weak-Signal Risk Discovery over Long-Span, Cross-Session Histories** (arXiv:2612.38643) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38643v1 — **Level unassigned**
+9. **BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models** (arXiv:2612.39449) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39449v1 — **Level unassigned**
+10. **SIRA: Visibility-Coupled Memory for Grounded Reasoning in Long-Term Indoor Video** (arXiv:2612.37863) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37863v1 — **Level unassigned**
+11. **When Users Change Their Mind: Evaluating Interruptible Agents in Long-Horizon Web Navigation** — 2026. Score=6.54, Citations=34. URL: https://doi.org/10.48550/arxiv.2604.00892 — **Level unassigned**
+12. **Position: Uncertainty Quantification Needs Reassessment for Large-language Model Agents** — 2025. Score=5.58, Citations=74. URL: https://doi.org/10.48550/arxiv.2505.22655 — **Level unassigned**
+13. **When and How Should an Agent Clarify? CIGAsk: Teaching LLMs to Clarify via Counterfactual Information Gain** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.18653/2026.findings-emnlp.314 — **Level unassigned**
+14. **Contextualized Evaluations: Judging Language Model Responses to Underspecified Queries** — 2025. Score=5.29, Citations=38. URL: https://doi.org/10.1162/tacl.a.24 — **Level unassigned**
+15. **ClarifyMT-Bench: Benchmarking and Improving Multi-Turn Clarification for Conversational Large Language Models** — 2025. Score=5.15, Citations=27. URL: https://doi.org/10.48550/arxiv.2512.21120 — **Level unassigned**
+16. **On Many-Shot In-Context Learning for Long-Context Evaluation** — 2025. Score=5.13, Citations=26. URL: https://doi.org/10.18653/v1/2025.acl-long.1245 — **Level unassigned**
+17. **Large Language Models for Lossless Image Compression: Next-Pixel Prediction in Language Space is All You Need** — 2025. Score=5.12, Citations=25. URL: https://doi.org/10.52202/085713-5264 — **Level unassigned**
+18. **MAPLE: Many-Shot Adaptive Pseudo-Labeling for In-Context Learning** — 2025. Score=5.08, Citations=23. URL: https://doi.org/10.48550/arxiv.2505.16225 — **Level unassigned**
+19. **EHR-MCP: Real-world Evaluation of Clinical Information Retrieval by Large Language Models via Model Context Protocol** — 2025. Score=5.08, Citations=23. URL: https://doi.org/10.48550/arxiv.2509.15957 — **Level unassigned**
+20. **LADM: Long-context Training Data Selection with Attention-based Dependency Measurement for LLMs** — 2025. Score=5.08, Citations=23. URL: https://doi.org/10.18653/v1/2025.acl-long.154 — **Level unassigned**
+21. **Mitigate Position Bias in LLMs via Scaling a Single Hidden States Channel** — 2025. Score=5.08, Citations=23. URL: https://doi.org/10.18653/v1/2025.findings-acl.316 — **Level unassigned**
+22. **L-CiteEval: A Suite for Evaluating Fidelity of Long-context Models** — 2025. Score=5.06, Citations=22. URL: https://doi.org/10.18653/v1/2025.acl-long.263 — **Level unassigned**
+23. **M4LE: A Multi-Ability Multi-Range Multi-Task Multi-Domain Long-Context Evaluation Benchmark for Large Language Models** — 2024. Score=5.04, Citations=43. URL: https://doi.org/10.18653/v1/2024.acl-long.832 — **Level unassigned**
+24. **Leveraging Attention to Effectively Compress Prompts for Long-Context LLMs** — 2025. Score=5.04, Citations=21. URL: https://doi.org/10.1609/aaai.v39i24.34800 — **Level unassigned**
+25. **LLMLingua-2: Data Distillation for Efficient and Faithful Task-Agnostic Prompt Compression** — 2024. Score=5.04, Citations=689. URL: https://doi.org/10.18653/v1/2024.findings-acl.57 — **Level unassigned**
+
 ## 2026-12-23 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (23 papers)
 

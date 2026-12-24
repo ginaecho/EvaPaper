@@ -27,6 +27,36 @@
 
 
 
+
+## 2026-12-24 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (24 papers)
+
+### New Papers (Found: 20261224)
+1. **SPRINTing ahead: Practical guidance for readying public data for longitudinal analyses** (arXiv:2612.39176) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39176v1 — **Level unassigned**
+2. **Diffusion Generative Retrieval of Ordered Slates** (arXiv:2612.31790) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.31790v1 — **Level unassigned**
+3. **Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production** (arXiv:2612.38007) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38007v1 — **Level unassigned**
+4. **Look Where, Not Again: What Test-Time Zoom Buys Multimodal Models and Zoom Agents** (arXiv:2612.32742) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.32742v1 — **Level unassigned**
+5. **MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.34311 — **Level unassigned**
+6. **Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development** (arXiv:2612.38522) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38522v1 — **Level unassigned**
+7. **MedBiasBench: Medical Question Benchmark for LLM Bias Estimation** (arXiv:2612.32087) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.32087v1 — **Level unassigned**
+8. **Do Learned Correctness Evaluators Improve Cross-Generator Code Selection?** (arXiv:2612.31789) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.31789v1 — **Level unassigned**
+9. **Large Language Model Companion for Real-Time Transmission System Security Management** (arXiv:2612.31447) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.31447v1 — **Level unassigned**
+10. **Revisiting Prompt Engineering: A Comprehensive Evaluation for LLM-based Personalized Recommendation** — 2025. Score=5.00, Citations=19. URL: https://doi.org/10.1145/3705328.3748159 — **Level unassigned**
+11. **AgentcfPro: Community-Aware Multi-agent Cross-Domain Recommendation with Overlapped Item Bridging** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/978-981-92-6916-7_6 — **Level unassigned**
+12. **AutoRecLab Reproduced: Evaluating an Autonomous Agent for Recommender Systems Research** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.13140/rg.2.2.34646.82247 — **Level unassigned**
+13. **Prompt Optimization for User Simulation in Conversational Recommender Systems: A Multi-Objective Framework** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2607.00010 — **Level unassigned**
+14. **Proactive Hybrid Recommendation Advertising: A Novel Advertising Format for Generative AI Based on AI-Initiated Lists of Organic and Sponsored Recommendations** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24099525 — **Level unassigned**
+15. **Knowledge-Based Conversational Recommendation with Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/978-3-032-39823-9_27 — **Level unassigned**
+16. **A Knowledge-Based Conversational Recommender System for Digital Television Content Using Bayesian Networks and Large Language Model** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2139/ssrn.7206475 — **Level unassigned**
+17. **Evaluating LLM-based conversational recommenders with semantic and genre-aware metrics** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.patrec.2026.08.012 — **Level unassigned**
+18. **LLM-Driven Search for Information Retrieval and Recommendation: An Active Learning Perspective** — 2026. Score=5.00, Citations=0. URL: https://hdl.handle.net/1807/155548 — **Level unassigned**
+19. **The First Unified Auto-Entering Multimodal Discovery Feed for Large Language Models: A New Paradigm for Swipe-Based AI Experiences** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25031148 — **Level unassigned**
+20. **Bidirectional Communication Preference Management for Generative AI Systems: A Unified Framework for Language, Interaction Timing, and Communication Modality Adaptation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24280885 — **Level unassigned**
+21. **A real-time multimodal digital human interaction system via cross-attention fusion of LLaMA and CLIP models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/s44163-026-02107-0 — **Level unassigned**
+22. **Revealing how learning strategies emerge: a human-centered reinforcement learning perspective** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1080/10494820.2026.2690106 — **Level unassigned**
+23. **Federated Semantic Residuals for Multimodal Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.15505 — **Level unassigned**
+24. **FusionNet: A Supervised Multi-Modal Deep Learning Framework for Enhanced Product Recommendation Using SBERT and MobileNetV2** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24416743 — **Level unassigned**
+
 ## 2026-12-23 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

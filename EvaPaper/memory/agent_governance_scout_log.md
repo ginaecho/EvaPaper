@@ -33,6 +33,42 @@
 
 
 
+
+## 2026-12-24 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261224)
+1. **Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence** (arXiv:2612.39625) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39625v1 — **Layer 1 (Runtime-Level)**
+2. **Coordination Reliability in LLM Multi-Agent Systems: Progress, Failure Detection, Recovery, and Termination** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25222581 — **Layer 1 (Runtime-Level)**
+3. **Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies** (arXiv:2612.39241) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39241v1 — **Layer 0 (Spec-Level)**
+4. **Ichnia: From General to Medical Deep Research** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.34550 — **Layer 2 (Behavioral-Level)**
+5. **Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation** (arXiv:2612.39734) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39734v1 — **Layer 1 (Runtime-Level)**
+6. **SMASH: Structured Memory from Agent Session Hypergraphs** (arXiv:2612.38062) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38062v1 — **Layer 1 (Runtime-Level)**
+7. **P3 Prototype code, synthetic test suites and results for “Agentic AI for Security Arch Assessment and Continuous Compliance Validation”** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.17632/t5jj45wpfs — **Layer 0 (Spec-Level)**
+8. **Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games** (arXiv:2612.38043) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38043v1 — **Layer 2 (Behavioral-Level)**
+9. **CAMSPER: a governed agentic AI platform for data-intensive science** (arXiv:2612.39236) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39236v1 — **Layer 2 (Behavioral-Level)**
+10. **Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning** (arXiv:2612.37570) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37570v1 — **Layer 2 (Behavioral-Level)**
+11. **Reliable Weak-to-Strong Monitoring of LLM Agents** — 2026. Score=6.96, Citations=90. URL: https://doi.org/10.48550/arxiv.2508.19461 — **Layer 1 (Runtime-Level)**
+12. **SafeClawBench: Separating Semantic, Audit-Evidence, and Sandbox Harm in Tool-Using LLM Agents** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2606.18356 — **Layer 1 (Runtime-Level)**
+13. **HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal** — 2024. Score=5.60, Citations=2499. URL: https://doi.org/10.48550/arxiv.2402.04249 — **Layer 2 (Behavioral-Level)**
+14. **MiniScope: Authorizing Agents with Least-Privilege Permissions** — 2025. Score=5.56, Citations=71. URL: https://doi.org/10.48550/arxiv.2512.11147 — **Layer 1 (Runtime-Level)**
+15. **RiOSWorld: Benchmarking the Risk of Multimodal Computer-Use Agents** — 2025. Score=5.49, Citations=61. URL: https://doi.org/10.52202/085713-0286 — **Layer 2 (Behavioral-Level)**
+16. **Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2612.26529 — **Layer 2 (Behavioral-Level)**
+17. **TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2612.28863 — **Layer 1 (Runtime-Level)**
+18. **Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations** — 2023. Score=5.10, Citations=2520. URL: https://doi.org/10.48550/arxiv.2312.06674 — **Layer 2 (Behavioral-Level)**
+19. **LLM2Vec: Large Language Models Are Secretly Powerful Text Encoders** — 2024. Score=5.10, Citations=786. URL: https://doi.org/10.52202/087200-0086 — **Layer 2 (Behavioral-Level)**
+20. **Agentic Workflows for Economic Research: Design, Implementation, and Evaluation** — 2025. Score=5.06, Citations=22. URL: https://doi.org/10.48550/arxiv.2504.09736 — **Layer 1 (Runtime-Level)**
+21. **StarCoder: may the source be with you!** — 2023. Score=5.05, Citations=2245. URL: https://doi.org/10.48550/arxiv.2305.06161 — **Layer 2 (Behavioral-Level)**
+22. **FinGAIA: A Chinese Benchmark for AI Agents in Real-World Financial Domain** — 2025. Score=5.02, Citations=20. URL: https://doi.org/10.48550/arxiv.2507.17186 — **Layer 2 (Behavioral-Level)**
+23. **UniPar: A Unified LLM-Based Framework for Parallel and Accelerated Code Translation in HPC** — 2025. Score=5.00, Citations=19. URL: https://doi.org/10.1109/hpec67600.2025.11196677 — **Layer 2 (Behavioral-Level)**
+24. **SPAR: Scholar Paper Retrieval with LLM-based Agents for Enhanced Academic Search** — 2025. Score=5.00, Citations=19. URL: https://doi.org/10.48550/arxiv.2507.15245 — **Layer 2 (Behavioral-Level)**
+25. **A Benchmark Framework for Evaluating Agentic AI Systems in Real-World Tasks** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.19995522 — **Layer 2 (Behavioral-Level)**
+26. **AgentShield Bench v3: Evaluating Goal Integrity and Resilience Of Autonomous LLM Agents Against Goal Hijacking and Autonomous Threats** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.20834891 — **Layer 2 (Behavioral-Level)**
+27. **ECLIPSE: Self-Evolving Stealthy Prompt Injection Attack against Long-Horizon Agentic Systems** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2608.30441 — **Layer 2 (Behavioral-Level)**
+28. **SCOUT: Synergizing Reasoning and Tool-Use for Computer-Use Safety** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.36201 — **Layer 2 (Behavioral-Level)**
+29. **Governable AI Skill Execution under Operational Constraint: Encrypted Skill Packs, Trusted Execution Environments, and Executable Attestation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2139/ssrn.6306498 — **Layer 1 (Runtime-Level)**
+30. **From Shadow AI to Agent Inventory: Building a Risk-Driven Governance Model for Enterprise AI Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.13140/rg.2.2.20476.09602 — **Layer unassigned**
+
 ## 2026-12-23 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

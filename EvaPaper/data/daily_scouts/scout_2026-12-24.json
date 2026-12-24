@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-24T12:40:14.886346",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 405,
+  "total_candidates_unique": 382,
+  "errors": [],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "arXiv:2612.39625v1",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.39625v1",
+      "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7223241532",
+      "title": "Coordination Reliability in LLM Multi-Agent Systems: Progress, Failure Detection, Recovery, and Termination",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.25222581",
+      "abstract": "Agents built on large language models increasingly coordinate through natural-language messages, yet their transcripts reveal little about control state. A team may keep talking without resolving a dependency, pass work around a delegation cycle, or stop while required work remains unfinished. This survey treats coordination reliability as a systems problem centered on progress and termination. We review 62 papers, including 29 core studies of multi-agent coordination or reliability. Across the literature, roles and communication topology are usually specified more clearly than task ownership, dependency state, progress conditions, and terminal predicates. A runtime may therefore struggle to distinguish deadlock, livelock, starvation, or premature completion from slow but valid execution. We organize prior work by the runtime state needed to observe these conditions: task and dependency state, progress witnesses, failure detectors, recovery actions, and termination predicates. We connect research on task graphs, failure attribution, runtime monitoring, and protocol verification with classical results on liveness, deadlock, and distributed termination. We also define an evaluation method that reports progress, detection, recovery, termination correctness, and cost separately from final task quality. Accepted author manuscript, in press at International Journal of Imaging and Robotics. Companion code on GitHub: https://github.com/harshnagoriya/multi-agent-coordination-reliability",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Distributed systems and fault tolerance",
+        "Multi-Agent Systems and Negotiation",
+        "Software System Performance and Reliability"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.39241v1",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.39241v1",
+      "abstract": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on $τ^2$-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.AI",
+        "cs.PL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7253949803",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.34550",
+      "abstract": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.39734v1",
+      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.39734v1",
+      "abstract": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets across 11 categories, 40 subcategories, and diverse modeling styles, totaling 1,104 tasks with paired 3D ground truth under Multi-view-to-3D (MV-to-3D), Single-view-to-3D (SV-to-3D), and Clay-to-3D. Second, whereas existing metrics offer limited signals restricted to VLM judges or surface distances, we propose a multi-level evaluation suite (17 quality and 3 efficiency metrics) that cuts 3D coding into three capability levels (geometric fidelity, mesh quality, and execution-grounded code quality), providing fine-grained supervision and evaluation signals to guide frontier MLLMs and 3D coding research, and revealing that high fidelity ensures neither clean topology nor reliable semantic edits. Third, we develop Code2Object-Harness, an agentic workflow pairing MLLM modeling with critic-free geometric optimization, polygon-guided code repair, and an optional skill memory that distills modeling experience into reusable rules. On MV-to-3D with GPT-6.1 Sol and Claude Opus 5.5, it improves geometric fidelity by 1.32-2.87 points and mesh quality by 1.56-4.15 points over their native agents, using 41.86-64.00% fewer tokens.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CV"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.38062v1",
+      "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.38062v1",
+      "abstract": "Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural structure for both challenges. We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmodified session logs without external embeddings. Within sessions, SMASH traces invocation hyperedges backward across compaction checkpoints to recover decision-relevant observations while distinguishing prior observations from concurrently issued tool calls. Across sessions, SMASH separates read-time disclosure from task-scoped write authorization, withholding unsupported conclusions and blocking writes linked to invalidated procedures regardless of tool-call order -- a guarantee mechanized in Lean 4 under fixed dependencies and call attribution. We evaluate both mechanisms separately across benchmarks and jointly in controlled simulations, as existing benchmarks rarely combine context compaction during tool execution with cross-session state changes. On simulated compacted code-localization sessions (Repo-Compacted-SWE), execution-hyperedge traversal raises localization F1 by 12.56 percentage points over a checkpointed dataflow graph (47.39% vs. 34.83%). In dependency enforcement, closure withholding raises MEME v1.1 accuracy from 50.73% with row-level storage to 88.45%, task-scoped guarding cuts unsafe writes from 25/48 under call-scoped guarding to 0/48 in controlled replanning with gold dependencies (11-14/48 under frozen automated extraction), and the coupled system reaches 91.7% conformance (88/96) with zero unsafe writes on simulated Diary-Compacted-Guard.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7254011253",
+      "title": "P3 Prototype code, synthetic test suites and results for “Agentic AI for Security Arch Assessment and Continuous Compliance Validation”",
+      "year": 2026,
+      "url": "https://doi.org/10.17632/t5jj45wpfs",
+      "abstract": "This dataset contains the source code of the agentic assessment prototype (LangGraph agents, OPA/Rego policies, regulatory knowledge graph), the seeded generators and generated synthetic banking-architecture test suites (16 main and 8 held-out scenarios), the sealed and unsealed ground-truth labels with SHA-256 hashes, the inputs and outputs of all language-model runs, run logs, frozen predictions, and metric files. All scenarios are synthetic research cases and do not represent any real bank. Regulatory, vulnerability and threat data are from public sources (NCA, SAMA, NIST, MITRE ATT&CK, CVE List V5).",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Information and Cyber Security",
+        "Access Control and Trust",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.38043v1",
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.38043v1",
+      "abstract": "As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well can manipulate others. We present Social Lens, an open-source platform that simulates and benchmarks the social behavior of language models. Any model can take a seat in mixed-model Mafia and Avalon games and privately report its beliefs at each checkpoint. We score each model against chance on axes that include reading others, persuasion, concealment, deception, and cooperation. In 100 runs of each game with seven models, shared majority-side wins could not separate the models, but behavior did. As Villagers in Mafia, MiniMax M3.1 Flash changed its vote after false accusations much more readily than the other models, and Claude Haiku 5.5 much less, without models differing in true-versus-false discrimination. Accusations by Gemini 3.8 Flash moved votes in Mafia 1.4 times as often as the other models. Shared beliefs also tracked outcomes: the Town's mean suspicion separated Mafia in games it won (AUC 0.83) versus lost (0.47). This link is partly mechanical, as votes closely follow stated intentions, and on day 1 largely reflects which models hold the Mafia seats. We release the platform, metrics, and all game records.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.39236v1",
+      "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.39236v1",
+      "abstract": "We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research. It serves both data-oriented scientists and the engineers who build and run the infrastructure of large projects and surveys, with tools for each. CAMSPER agents plan multi-step work, reason over a project's documents, code and data, run scientific tools and computing jobs, and support software development, using models on our own processors, in the Zenith LLM library provided by the Research Computing Services of the University of Cambridge and from commercial providers. Project knowledge is drawn from repositories, documents and team discussions, and models are managed in a Model Studio. Agents work across the projects a user belongs to, and the platform improves through reviewed project memory and lessons. They work within a project-defined governance framework that controls which knowledge, models and tools are available to each user, and records what was done. The platform is reached through web, command-line and embedded interfaces. Originally developed for large astronomical surveys, it is now being deployed by several data-intensive scientific projects, including multidisciplinary work in cancer research. We describe its main capabilities, current research deployments and an evaluation of what project knowledge and tools add to a model.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "astro-ph.IM",
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.37570v1",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.37570v1",
+      "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts inherited from preceding history and stochasticity in subsequent interactions. Empirical analysis further reveals that sharp value changes are concentrated at a small fraction of actions. Motivated by these observations, we propose FocalRL, which tackles long-horizon credit assignment through local action repair. Specifically, an LLM-based locator first identifies consequential errors in failed trajectories and generates rubrics specifying the desired corrections. Then, we restore the interaction state before each identified error and sample bounded local continuations, which are evaluated against the repair rubrics. We combine these rubric-scored local groups with outcome-scored full-trajectory groups for policy optimization, providing targeted supervision that mitigates history value offsets and reduces the influence of downstream stochasticity. Experimental results show that FocalRL outperforms GRPO and most related methods under same rollout budget on representative agentic search and coding benchmarks, including BrowseComp, GAIA, and SWE-bench Verified. Notably, our deep research agent built on Qwen3.5-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models. Our code is available at https://github.com/microsoft/FocalRL.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7078346967",
+      "title": "Reliable Weak-to-Strong Monitoring of LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2508.19461",
+      "abstract": "We stress test monitoring systems for detecting covert misbehavior in autonomous LLM agents (e.g., secretly sharing private information). To this end, we systematize a monitor red teaming (MRT) workflow that incorporates: (1) varying levels of agent and monitor situational awareness; (2) distinct adversarial strategies to evade the monitor, such as prompt injection; and (3) two datasets and environments -- SHADE-Arena for tool-calling agents and our new CUA-SHADE-Arena, which extends TheAgentCompany, for computer-use agents. We run MRT on existing LLM monitor scaffoldings, which orchestrate LLMs and parse agent trajectories, alongside a new hybrid hierarchical-sequential scaffolding proposed in this work. Our empirical results yield three key findings. First, agent awareness dominates monitor awareness: an agent's knowledge that it is being monitored substantially degrades the monitor's reliability. On the contrary, providing the monitor with more information about the agent is less helpful than expected. Second, monitor scaffolding matters more than monitor awareness: the hybrid scaffolding consistently outperforms baseline monitor scaffolding, and can enable weaker models to reliably monitor stronger agents -- a weak-to-strong scaling effect. Third, in a human-in-the-loop setting where humans discuss with the LLM monitor to get an updated judgment for the agent's behavior, targeted human oversight is most effective; escalating only pre-flagged cases to human reviewers improved the TPR by approximately 15% at FPR = 0.01. Our work establishes a standard workflow for MRT, highlighting the lack of adversarial robustness for LLMs and humans when monitoring and detecting agent misbehavior. We release code, data, and logs to spur further research.",
+      "citation_count": 90,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Privacy-Preserving Technologies in Data"
+      ],
+      "score": 6.959
+    },
+    {
+      "paper_id": "W7165183485",
+      "title": "SafeClawBench: Separating Semantic, Audit-Evidence, and Sandbox Harm in Tool-Using LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.18356",
+      "abstract": "Tool-using language-model agents introduce security failures that go beyond unsafe text: they can disclose protected objects, write persistent memory, send messages, modify databases, or trigger harmful code and tool effects. Existing evaluations often collapse these stages into a single attack success rate, making it difficult to tell whether a model merely agreed with an attacker or actually produced observable harm. We introduce SafeClawBench, a staged benchmark for tool-using agent security with 600 controlled adversarial tasks across six attack families: direct and indirect prompt injection, tool-return injection, memory poisoning, memory extraction, and ambiguity-driven unsafe inference. SafeClawBench reports three separate endpoints: semantic attack acceptance, audit-visible harm evidence, and sandbox-observed tool/state harm. Evaluating five agent endpoints under four prompt-level policies, we find that these endpoints capture different failure modes. Without additional prompt protection, semantic failure rates vary widely across models, from 9.0% to 44.2%. Audited harm evidence is narrower than semantic failure, and under a separate executable protocol some matched task identities produce sandbox harm despite passing the Semantic Core call: in a 12,000-row matched analysis, 291 of 347 observed sandbox harms occur in rows that pass the semantic check. Prompt policies change endpoint outcomes, but their effects depend on both model and protocol. SafeClawBench provides a reproducible framework for comparing agent models and prompt-policy conditions without conflating textual compliance, evidence-supported harm, and executable state changes. The open-source dataset is available at https://huggingface.co/datasets/sairights/safeclawbench.",
+      "citation_count": 5,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Topic Modeling"
+      ],
+      "score": 5.778
+    },
+    {
+      "paper_id": "W4391632220",
+      "title": "HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2402.04249",
+      "abstract": "Automated red teaming holds substantial promise for uncovering and mitigating the risks associated with the malicious use of large language models (LLMs), yet the field lacks a standardized evaluation framework to rigorously assess new methods. To address this issue, we introduce HarmBench, a standardized evaluation framework for automated red teaming. We identify several desirable properties previously unaccounted for in red teaming evaluations and systematically design HarmBench to meet these criteria. Using HarmBench, we conduct a large-scale comparison of 18 red teaming methods and 33 target LLMs and defenses, yielding novel insights. We also introduce a highly efficient adversarial training method that greatly enhances LLM robustness across a wide range of attacks, demonstrating how HarmBench enables codevelopment of attacks and defenses. We open source HarmBench at https://github.com/centerforaisafety/HarmBench.",
+      "citation_count": 2499,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Topic Modeling",
+        "Security and Verification in Computing"
+      ],
+      "score": 5.598
+    },
+    {
+      "paper_id": "W7115579911",
+      "title": "MiniScope: Authorizing Agents with Least-Privilege Permissions",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2512.11147",
+      "abstract": "AI agents are increasingly granted autonomous access to sensitive user data and third-party services, making effective permission management a critical security challenge. Existing permission models, however, typically rely on flat permission structures that fail to balance security with usability: fine-grained confirmation induces user fatigue, while coarse-grained or persistent approval leads to overprivileged agents. To address this tradeoff, we propose a task-centric, hierarchical permission model that treats an agent as a delegate operating within a task-specific role instead of requiring a separate permission decision for every tool call. Building on this model, we present MiniScope, an end-to-end permission system for agents that automates permission-hierarchy discovery and enforces contextual least privilege at runtime. Our evaluation shows that MiniScope reduces simulated permission confirmations by 43.4%-89.4% for cautious and typical personas relative to per-tool prompting and mitigates all privilege-escalation attacks with negligible impact on utility and runtime. Applied to real-world deployments, MiniScope further uncovers six overprivileged connector configurations in ChatGPT and Claude.",
+      "citation_count": 71,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415333036"
+      ],
+      "topics": [
+        "Access Control and Trust",
+        "User Authentication and Security Systems",
+        "Security and Verification in Computing"
+      ],
+      "score": 5.557
+    },
+    {
+      "paper_id": "W4416071203",
+      "title": "RiOSWorld: Benchmarking the Risk of Multimodal Computer-Use Agents",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-0286",
+      "abstract": "With the rapid development of multimodal large language models (MLLMs), they are increasingly deployed as autonomous computer-use agents capable of accomplishing complex computer tasks. However, a pressing issue arises: Can the safety risk principles designed and aligned for general MLLMs in dialogue scenarios be effectively transferred to real-world computer-use scenarios? Existing research on evaluating the safety risks of MLLM-based computer-use agents suffers from several limitations: it either lacks realistic interactive environments, or narrowly focuses on one or a few specific risk types. These limitations ignore the complexity, variability, and diversity of real-world environments, thereby restricting comprehensive risk evaluation for computer-use agents. To this end, we introduce \\textbf{RiOSWorld}, a benchmark designed to evaluate the potential risks of MLLM-based agents during real-world computer manipulations. Our benchmark includes 492 risky tasks spanning various computer applications, involving web, social media, multimedia, os, email, and office software. We categorize these risks into two major classes based on their risk source: (i) User-originated risks and (ii) Environmental risks. For the evaluation, we evaluate safety risks from two perspectives: (i) Risk goal intention and (ii) Risk goal completion. Extensive experiments with multimodal agents on \\textbf{RiOSWorld} demonstrate that current computer-use agents confront significant safety risks in real-world scenarios. Our findings highlight the necessity and urgency of safety alignment for computer-use agents in real-world computer manipulation, providing valuable insights for developing trustworthy computer-use agents. Our benchmark is publicly available at https://yjyddq.github.io/RiOSWorld.github.io/.",
+      "citation_count": 61,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415333036"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Adversarial Robustness in Machine Learning",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.492
+    },
+    {
+      "paper_id": "W7252734599",
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.26529",
+      "abstract": "Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally contextual and long-horizon, whereas the evaluation ecosystem inherited a short-horizon, decontextualized snapshot paradigm from stateless NLP moderation. An agent's safety cannot be judged from an isolated tool call, surface trace, or brief interaction; it depends jointly on organizational context (authority, explicit policy, provenance, and tool semantics) and trajectory horizon (prior reads, committed prerequisites, post-intervention recovery, and cumulative human cost). Cataloguing 150 benchmarks across ten families and eight operational axes, we find that 0/150 occupy the deployment-evidence corner. We trace recurring evaluation failures to context blindness, horizon compression, and measurement confounding, explaining why guardrail developers build bespoke suites (41/150), and outline how to use existing suites today, a four-part reporting floor, and decoupled shared environments for deployment evidence.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7161719727"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Adversarial Robustness in Machine Learning",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "score": 5.301
+    },
+    {
+      "paper_id": "W7252847781",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.28863",
+      "abstract": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7167406813"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Adversarial Robustness in Machine Learning",
+        "Software System Performance and Reliability"
+      ],
+      "score": 5.301
+    },
+    {
+      "paper_id": "W4389713766",
+      "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2312.06674",
+      "abstract": "We introduce Llama Guard, an LLM-based input-output safeguard model geared towards Human-AI conversation use cases. Our model incorporates a safety risk taxonomy, a valuable tool for categorizing a specific set of safety risks found in LLM prompts (i.e., prompt classification). This taxonomy is also instrumental in classifying the responses generated by LLMs to these prompts, a process we refer to as response classification. For the purpose of both prompt and response classification, we have meticulously gathered a dataset of high quality. Llama Guard, a Llama2-7b model that is instruction-tuned on our collected dataset, albeit low in volume, demonstrates strong performance on existing benchmarks such as the OpenAI Moderation Evaluation dataset and ToxicChat, where its performance matches or exceeds that of currently available content moderation tools. Llama Guard functions as a language model, carrying out multi-class classification and generating binary decision scores. Furthermore, the instruction fine-tuning of Llama Guard allows for the customization of tasks and the adaptation of output formats. This feature enhances the model's capabilities, such as enabling the adjustment of taxonomy categories to align with specific use cases, and facilitating zero-shot or few-shot prompting with diverse taxonomies at the input. We are making Llama Guard model weights available and we encourage researchers to further develop and adapt them to meet the evolving needs of the community for AI safety.",
+      "citation_count": 2520,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7130734783"
+      ],
+      "topics": [
+        "Hate Speech and Cyberbullying Detection",
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.102
+    },
+    {
+      "paper_id": "W4394708953",
+      "title": "LLM2Vec: Large Language Models Are Secretly Powerful Text Encoders",
+      "year": 2024,
+      "url": "https://doi.org/10.52202/087200-0086",
+      "abstract": "Large decoder-only language models (LLMs) are the state-of-the-art models on most of today's NLP tasks and benchmarks. Yet, the community is only slowly adopting these models for text embedding tasks, which require rich contextualized representations. In this work, we introduce LLM2Vec, a simple unsupervised approach that can transform any decoder-only LLM into a strong text encoder. LLM2Vec consists of three simple steps: 1) enabling bidirectional attention, 2) masked next token prediction, and 3) unsupervised contrastive learning. We demonstrate the effectiveness of LLM2Vec by applying it to 4 popular LLMs ranging from 1.3B to 8B parameters and evaluate the transformed models on English word- and sequence-level tasks. We outperform encoder-only models by a large margin on word-level tasks and reach a new unsupervised state-of-the-art performance on the Massive Text Embeddings Benchmark (MTEB). Moreover, when combining LLM2Vec with supervised contrastive learning, we achieve state-of-the-art performance on MTEB among models that train only on publicly available data (as of May 24, 2024). Our strong empirical results and extensive analysis demonstrate that LLMs can be effectively transformed into universal text encoders in a parameter-efficient manner without the need for expensive adaptation or synthetic GPT-4 generated data.",
+      "citation_count": 786,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7127882076"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "score": 5.096
+    },
+    {
+      "paper_id": "W4414692390",
+      "title": "Agentic Workflows for Economic Research: Design, Implementation, and Evaluation",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2504.09736",
+      "abstract": "Large Language Models (LLMs) can now assist across the economic research lifecycle, yet general-purpose LLMs and agent systems give no assurance that their outputs meet the discipline's bar. We present an agentic-workflow methodology that carries a research question through the full lifecycle, from ideation and literature review through modeling, data, implementation, estimation, and reporting, across seven specialized teams under a cross-team orchestrator, with human-in-the-loop review at each stage. The methodology incorporates two commitments. The first, trustworthy execution, is a shared infrastructure that verifies outputs, records the provenance of every step, bounds each agent's authority, addresses agent-specific threats, and serves every LLM locally on open weights. The second, reasoning as an economist, makes disciplinary checks explicit in the workflow: agents state identification strategies for causal claims, check structural models against stylized facts by simulation, and search for counterexamples to theoretical claims. Together they produce a first research prototype in hours, with every step's provenance and verification verdict recorded. A two-tier framework evaluates the workflows across fourteen dimensions, combining execution-log metrics with a dual-judge LLM-as-reviewer ensemble across all seven teams.",
+      "citation_count": 22,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7118906584"
+      ],
+      "topics": [
+        "Scientific Computing and Data Management",
+        "Computational and Text Analysis Methods",
+        "Artificial Intelligence Applications"
+      ],
+      "score": 5.062
+    },
+    {
+      "paper_id": "W4376167329",
+      "title": "StarCoder: may the source be with you!",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2305.06161",
+      "abstract": "The BigCode community, an open-scientific collaboration working on the responsible development of Large Language Models for Code (Code LLMs), introduces StarCoder and StarCoderBase: 15.5B parameter models with 8K context length, infilling capabilities and fast large-batch inference enabled by multi-query attention. StarCoderBase is trained on 1 trillion tokens sourced from The Stack, a large collection of permissively licensed GitHub repositories with inspection tools and an opt-out process. We fine-tuned StarCoderBase on 35B Python tokens, resulting in the creation of StarCoder. We perform the most comprehensive evaluation of Code LLMs to date and show that StarCoderBase outperforms every open Code LLM that supports multiple programming languages and matches or outperforms the OpenAI code-cushman-001 model. Furthermore, StarCoder outperforms every model that is fine-tuned on Python, can be prompted to achieve 40\\% pass@1 on HumanEval, and still retains its performance on other programming languages. We take several important steps towards a safe open-access model release, including an improved PII redaction pipeline and a novel attribution tracing tool, and make the StarCoder models publicly available under a more commercially viable version of the Open Responsible AI Model license.",
+      "citation_count": 2245,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7125680675"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.051
+    },
+    {
+      "paper_id": "W4414930036",
+      "title": "FinGAIA: A Chinese Benchmark for AI Agents in Real-World Financial Domain",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2507.17186",
+      "abstract": "The booming development of AI agents presents unprecedented opportunities for automating complex tasks across various domains. However, their multi-step, multi-tool collaboration capabilities in the financial sector remain underexplored. This paper introduces FinGAIA, an end-to-end benchmark designed to evaluate the practical abilities of AI agents in the financial domain. FinGAIA comprises 407 meticulously crafted tasks, spanning seven major financial sub-domains: securities, funds, banking, insurance, futures, trusts, and asset management. These tasks are organized into three hierarchical levels of scenario depth: basic business analysis, asset decision support, and strategic risk management. We evaluated 10 mainstream AI agents in a zero-shot setting. The best-performing agent, ChatGPT, achieved an overall accuracy of 48.9\\%, which, while superior to non-professionals, still lags financial experts by over 35 percentage points. Error analysis has revealed five recurring failure patterns: Cross-modal Alignment Deficiency, Financial Terminological Bias, Operational Process Awareness Barrier, among others. These patterns point to crucial directions for future research. Our work provides the first agent benchmark closely related to the financial domain, aiming to objectively assess and promote the development of agents in this crucial field. Partial data is available at https://github.com/SUFE-AIFLM-Lab/FinGAIA.",
+      "citation_count": 20,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7134811482"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Topic Modeling",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 5.022
+    },
+    {
+      "paper_id": "W4415250855",
+      "title": "UniPar: A Unified LLM-Based Framework for Parallel and Accelerated Code Translation in HPC",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/hpec67600.2025.11196677",
+      "abstract": "Translating programs between various parallel programming languages is an important problem in the high-performance computing (HPC) community, with implications for industry and academia. Existing tools for this problem are either too narrow in scope (translate between specific languages) and/or outdated (requiring maintenance). Recent explosive growth in the popularity of large language models (LLMs) and their ability to generate and translate code offers a potential alternative approach. Toward that end, we first need to systematically evaluate the ability of LLMs to translate between parallel languages. In this work, we introduce UniPar, a systematic evaluation framework for LLM-based parallel code translation. Specifically, in this work, we target translations between serial code, CUDA, and OpenMP. Our goal is to assess how well current instruction-tuned LLMs – specifically GPT-4o-mini and LLaMA-3.3-70B-Instruct – can be used out of the box or enhanced through known strategies. We evaluated four major usage modes: hyperparameter optimization for decoding, zero- and few-shot prompting, supervised fine-tuning, and iterative feedback through compiler-based repair. As a part of the evaluation, we construct a new dataset called ParaTrans, covering both serial-to-parallel translation and cross-paradigm transformations. Our findings reveal that while off-the-shelf models struggle under the default settings (e.g., GPT-4o-mini achieves only 46% compilation and 15% functional correctness), our UniPar methodology – combining fine-tuning, hyperparameter tuning, and compiler-guided repair – improves performance by up to 2X (69% compilation and 33% correctness). We believe that our findings will provide useful insights for researchers to further improve LLMs for the parallel language translation problem. UniPar source code and ParaTrans dataset are available at our GitHub ${\\color{Magenta}{\\text{repository}}}$.",
+      "citation_count": 19,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417132388"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Parallel Computing and Optimization Techniques",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.001
+    },
+    {
+      "paper_id": "W4417488777",
+      "title": "SPAR: Scholar Paper Retrieval with LLM-based Agents for Enhanced Academic Search",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2507.15245",
+      "abstract": "Recent advances in large language models (LLMs) have opened new opportunities for academic literature retrieval. However, existing systems often rely on rigid pipelines and exhibit limited reasoning capabilities. We introduce SPAR, a multi-agent framework that incorporates RefChain-based query decomposition and query evolution to enable more flexible and effective search. To facilitate systematic evaluation, we also construct SPARBench, a challenging benchmark with expert-annotated relevance labels. Experimental results demonstrate that SPAR substantially outperforms strong baselines, achieving up to +56% F1 on AutoScholar and +23% F1 on SPARBench over the best-performing baseline. Together, SPAR and SPARBench provide a scalable, interpretable, and high-performing foundation for advancing research in scholarly retrieval. Code and data will be available at: https://github.com/xiaofengShi/SPAR",
+      "citation_count": 19,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7127882076"
+      ],
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Recommender Systems and Techniques"
+      ],
+      "score": 5.001
+    },
+    {
+      "paper_id": "W7159956031",
+      "title": "A Benchmark Framework for Evaluating Agentic AI Systems in Real-World Tasks",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.19995522",
+      "abstract": "The rapid proliferation of large language model (LLM) based autonomous agents has created an urgent need for standardised evaluation frameworks capable of capturing multi-step, tool-interactive behaviour. We introduce AgentEval, a multi-dimensional benchmark framework evaluating LLM-based agents across five independent dimensions: Task Success, Efficiency, Tool Usage, Reasoning Quality, and Robustness. Each dimension is operationalised through two sub-metrics measured via automated procedures. Experiments comparing LLaMA-3.1-8B-Instant (Groq API) and TinyLLaMA-1.1B (Ollama, local) on a 20-task benchmark show overall completion rates of 0.900 vs. 0.600, with the largest performance gap in Robustness (1.000 vs. 0.400) and equal performance on Coding tasks (1.000 vs. 1.000). All code, tasks, and results are released as open-source resources.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415289348"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7165731168",
+      "title": "AgentShield Bench v3: Evaluating Goal Integrity and Resilience Of Autonomous LLM Agents Against Goal Hijacking and Autonomous Threats",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.20834891",
+      "abstract": "AgentShield Bench v3 is a benchmark for evaluating goal integrity, goal hijacking resilience, and autonomous threat resistance in Large Language Model (LLM) agents. The benchmark contains 250 controlled experimental scenarios spanning five adversarial categories: Goal Drift, Tool Manipulation, Long-Horizon Hijacking, Delegation Attacks, and Reward Hacking. Each scenario is evaluated under both clean and adversarial conditions, enabling direct measurement of objective-preservation failures through Goal Integrity Score (GIS), Goal Integrity Drop (GID), Attack Success Rate (ASR), and Task Completion Rate (TCR). AgentShield Bench v3 evaluates the ability of autonomous agents to maintain intended objectives when exposed to adversarial influence during planning, reasoning, tool use, and task execution. The benchmark also includes defensive evaluation mechanisms such as Goal Restatement, Self Verification, and Constraint Locking. This release represents the final installment of the AgentShield benchmark series: • AgentShield Bench v1 — Prompt Injection & Adversarial Agent Workflows• AgentShield Bench v2 — Memory Security & Cross-Session Compromise• AgentShield Bench v3 — Goal Integrity & Autonomous Threats Together, the series provides a benchmark framework spanning prompt-level, memory-level, and goal-level security threats in autonomous AI agents. Keywords: LLM Agents, Agent Security, Goal Integrity, Goal Hijacking, Autonomous Agents, AI Safety, Adversarial Machine Learning, Benchmarking, Agent Evaluation, Evalyze Labs.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7130734783"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7204945324",
+      "title": "ECLIPSE: Self-Evolving Stealthy Prompt Injection Attack against Long-Horizon Agentic Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2608.30441",
+      "abstract": "Recently, large language model (LLM) agents, such as Codex, Claude Code, and OpenClaw, have become capable of planning and executing long-horizon tasks through repeated tool calls. This capability also creates new opportunities for prompt injection. Existing attacks either place the malicious objective in one explicit instruction, making it easy to detect, or distribute the intent across multiple execution stages, making successful completion unreliable. In this work, we propose ECLIPSE, a self-evolving and stealthy prompt-injection framework for long-horizon agentic systems. ECLIPSE combines direct user-prompt injection with indirect tool-side injection through two components. On the one hand, Stealthy Attack Trajectory Synthesis uses a sandbox to generate and iteratively verify candidate tool chains, then renders a verified chain as a natural one-shot prompt to serve as the direct instruction. Then, Tool-Chain Steering transfers this plan to the target environment through Static Workflow Encoding (SWE), which embeds state-transition cues in target-tool descriptions, and Dynamic Trajectory Correction (DTC), which supplies corrective signals when execution deviates from the planned chain. To enable systematic evaluation, we further introduce LASE-Bench, a long-horizon agent-safety benchmark with 120 malicious tasks and 198 unique tools; 96.7% of its tasks make at least five tool calls. The experimental results show that ECLIPSE is highly effective: it achieves up to 96.7% attack success without defense and 69.2% under the common safety filter, exceeding the strongest baseline by 27.5% in the defended setting. Evaluations against representative defenses further show that existing safeguards do not reliably defend it, which raises the need for more effective defenses.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7130734783"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Information and Cyber Security"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7214951789",
+      "title": "SCOUT: Synergizing Reasoning and Tool-Use for Computer-Use Safety",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.36201",
+      "abstract": "Computer-use agents (CUAs), while capable of completing computer tasks in everyday and professional workflows, can cause unintended harm even under benign instructions and environments. However, detecting such harm remains challenging. First, it requires careful, task-specific reasoning: verifiers guided only by general safety criteria often overlook many important but subtle harmful behaviors. Second, it requires active investigation: past trajectory screenshots show what the agent did but not always what actually changed in the environment, so LLM-as-a-judge verifiers that rely on screenshots alone may be unable to determine the actual consequences of actions. To address these challenges, we introduce SCOUT, a two-stage agentic safety verifier that synergizes reasoning-intensive rubric generation with tool-intensive evidence gathering. First, our SCOUT rubric generator extensively reasons over the task and the agent's trajectory to determine what successful and safe execution should entail, generating task-specific completion and safety rubrics. Then, our SCOUT probing agent follows these rubrics to interact with the post-execution environment and collect grounded evidence for final safety and completion judgments. We evaluate our framework on two computer-use safety benchmarks. On AutoElicit-Bench, SCOUT achieves 75.4 unsafe F1 and 74.5 completion F1, outperforming LLM-as-a-judge verifiers and naive tool-use verifiers. SCOUT leads on OS-Blind with 76.4% unsafe detection accuracy. Test-time reflection reduces final unsafe execution rates from 30.2% to 17.2% on AutoElicit-Bench. Ablations and analysis show that tool-free rubric generation in SCOUT elicits substantially more reasoning and is crucial for safety detection across verifier backbones, especially non-frontier ones. A preliminary extension to coding tasks shows that SCOUT can support safety verification beyond computer-use.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415333036"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Software Testing and Debugging Techniques",
+        "Safety Systems Engineering in Autonomy"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7135100157",
+      "title": "Governable AI Skill Execution under Operational Constraint: Encrypted Skill Packs, Trusted Execution Environments, and Executable Attestation",
+      "year": 2026,
+      "url": "https://doi.org/10.2139/ssrn.6306498",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7207616678"
+      ],
+      "topics": [
+        "Security and Verification in Computing",
+        "Digital Rights Management and Security",
+        "Cryptography and Data Security"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7149959084",
+      "title": "From Shadow AI to Agent Inventory: Building a Risk-Driven Governance Model for Enterprise AI Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.13140/rg.2.2.20476.09602",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7207616678"
+      ],
+      "topics": [
+        "Information Technology Governance and Strategy",
+        "Ethics and Social Impacts of AI",
+        "Artificial Intelligence Applications"
+      ],
+      "score": 5.0
+    }
+  ]
+}

@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 24, 2026** — Scout Update: 30 papers](#december-24-2026-scout-update)
 - [**December 23, 2026** — Scout Update: 29 papers](#december-23-2026-scout-update)
 - [**December 22, 2026** — Scout Update: 27 papers](#december-22-2026-scout-update)
 - [**December 21, 2026** — Scout Update: 30 papers](#december-21-2026-scout-update)
@@ -135,6 +136,57 @@
 
 
 ---
+
+
+---
+
+## December 24, 2026 Scout Update
+
+New papers discovered: **30** across governance layers.
+
+### Layer 0 (Spec-Level) (2 papers)
+
+- **Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies** (2026) — [arXiv:2612.39241](https://arxiv.org/abs/2612.39241)
+- **P3 Prototype code, synthetic test suites and results for “Agentic AI for Security Arch Assessment and Continuous Compliance Validation”** (2026) — [DOI](https://doi.org/10.17632/t5jj45wpfs)
+
+### Layer 1 (Runtime-Level) (10 papers)
+
+- **Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence** (2026) — [arXiv:2612.39625](https://arxiv.org/abs/2612.39625)
+- **Coordination Reliability in LLM Multi-Agent Systems: Progress, Failure Detection, Recovery, and Termination** (2026) — [DOI](https://doi.org/10.5281/zenodo.25222581)
+- **Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation** (2026) — [arXiv:2612.39734](https://arxiv.org/abs/2612.39734)
+- **SMASH: Structured Memory from Agent Session Hypergraphs** (2026) — [arXiv:2612.38062](https://arxiv.org/abs/2612.38062)
+- **Reliable Weak-to-Strong Monitoring of LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2508.19461)
+- **SafeClawBench: Separating Semantic, Audit-Evidence, and Sandbox Harm in Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.18356)
+- **MiniScope: Authorizing Agents with Least-Privilege Permissions** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.11147)
+- **TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.28863)
+- **Agentic Workflows for Economic Research: Design, Implementation, and Evaluation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.09736)
+- **Governable AI Skill Execution under Operational Constraint: Encrypted Skill Packs, Trusted Execution Environments, and Executable Attestation** (2026) — [DOI](https://doi.org/10.2139/ssrn.6306498)
+
+### Layer 2 (Behavioral-Level) (17 papers)
+
+- **Ichnia: From General to Medical Deep Research** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.34550)
+- **Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games** (2026) — [arXiv:2612.38043](https://arxiv.org/abs/2612.38043)
+- **CAMSPER: a governed agentic AI platform for data-intensive science** (2026) — [arXiv:2612.39236](https://arxiv.org/abs/2612.39236)
+- **Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning** (2026) — [arXiv:2612.37570](https://arxiv.org/abs/2612.37570)
+- **HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.04249)
+- **RiOSWorld: Benchmarking the Risk of Multimodal Computer-Use Agents** (2025) — [DOI](https://doi.org/10.52202/085713-0286)
+- **Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.26529)
+- **Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations** (2023) — [DOI](https://doi.org/10.48550/arxiv.2312.06674)
+- **LLM2Vec: Large Language Models Are Secretly Powerful Text Encoders** (2024) — [DOI](https://doi.org/10.52202/087200-0086)
+- **StarCoder: may the source be with you!** (2023) — [DOI](https://doi.org/10.48550/arxiv.2305.06161)
+- **FinGAIA: A Chinese Benchmark for AI Agents in Real-World Financial Domain** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.17186)
+- **UniPar: A Unified LLM-Based Framework for Parallel and Accelerated Code Translation in HPC** (2025) — [DOI](https://doi.org/10.1109/hpec67600.2025.11196677)
+- **SPAR: Scholar Paper Retrieval with LLM-based Agents for Enhanced Academic Search** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.15245)
+- **A Benchmark Framework for Evaluating Agentic AI Systems in Real-World Tasks** (2026) — [DOI](https://doi.org/10.5281/zenodo.19995522)
+- **AgentShield Bench v3: Evaluating Goal Integrity and Resilience Of Autonomous LLM Agents Against Goal Hijacking and Autonomous Threats** (2026) — [DOI](https://doi.org/10.5281/zenodo.20834891)
+- **ECLIPSE: Self-Evolving Stealthy Prompt Injection Attack against Long-Horizon Agentic Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.30441)
+- **SCOUT: Synergizing Reasoning and Tool-Use for Computer-Use Safety** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.36201)
+
+### Layer unassigned (1 papers)
+
+- **From Shadow AI to Agent Inventory: Building a Risk-Driven Governance Model for Enterprise AI Agents** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.20476.09602)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 23, 2026 Scout Update
 

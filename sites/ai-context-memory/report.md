@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 24, 2026** — 25 newly surfaced papers](#december-24-2026-scout-addendum-25-newly-surfaced-papers)
 - [**December 23, 2026** — 23 newly surfaced papers](#december-23-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 22, 2026** — 26 newly surfaced papers](#december-22-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 21, 2026** — 26 newly surfaced papers](#december-21-2026-scout-addendum-26-newly-surfaced-papers)
@@ -29,6 +30,83 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 24, 2026 scout addendum: 25 newly surfaced papers
+
+1. **From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations** (2026) ([arXiv:2612.31460](https://arxiv.org/abs/2612.31460))
+   - 0 citations | Level unassigned
+
+2. **Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation** (2026) ([arXiv:2612.39037](https://arxiv.org/abs/2612.39037))
+   - 0 citations | Level unassigned
+
+3. **Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding** (2026) ([arXiv:2612.39466](https://arxiv.org/abs/2612.39466))
+   - 0 citations | Level unassigned
+
+4. **MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates** (2026) ([arXiv:2612.32931](https://arxiv.org/abs/2612.32931))
+   - 0 citations | Level unassigned
+
+5. **Database-Free Episodic Memory Retrieval for Local Language Models Using Binary Locality-Sensitive Hashing** (2026) — [DOI](https://doi.org/10.30871/jaic.v10i6.14477)
+   - 0 citations | Level unassigned
+
+6. **Session Master Kit: Running a Long-Lived Autonomous Loop** (2026) ([arXiv:2612.39690](https://arxiv.org/abs/2612.39690))
+   - 0 citations | Level unassigned
+
+7. **Do Benchmarks Underestimate LLM Performance? Evaluating Hallucination Detection With LLM-First Human-Adjudicated Assessment** (2026) — [DOI](https://doi.org/10.14236/ewic/romcir2026.6)
+   - 3 citations | Level unassigned
+
+8. **EviCompose: Budget-Constrained Evidence Composition for Weak-Signal Risk Discovery over Long-Span, Cross-Session Histories** (2026) ([arXiv:2612.38643](https://arxiv.org/abs/2612.38643))
+   - 0 citations | Level unassigned
+
+9. **BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models** (2026) ([arXiv:2612.39449](https://arxiv.org/abs/2612.39449))
+   - 0 citations | Level unassigned
+
+10. **SIRA: Visibility-Coupled Memory for Grounded Reasoning in Long-Term Indoor Video** (2026) ([arXiv:2612.37863](https://arxiv.org/abs/2612.37863))
+   - 0 citations | Level unassigned
+
+11. **When Users Change Their Mind: Evaluating Interruptible Agents in Long-Horizon Web Navigation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.00892)
+   - 34 citations | Level unassigned
+
+12. **Position: Uncertainty Quantification Needs Reassessment for Large-language Model Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.22655)
+   - 74 citations | Level unassigned
+
+13. **When and How Should an Agent Clarify? CIGAsk: Teaching LLMs to Clarify via Counterfactual Information Gain** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.314)
+   - 1 citations | Level unassigned
+
+14. **Contextualized Evaluations: Judging Language Model Responses to Underspecified Queries** (2025) — [DOI](https://doi.org/10.1162/tacl.a.24)
+   - 38 citations | Level unassigned
+
+15. **ClarifyMT-Bench: Benchmarking and Improving Multi-Turn Clarification for Conversational Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.21120)
+   - 27 citations | Level unassigned
+
+16. **On Many-Shot In-Context Learning for Long-Context Evaluation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.1245)
+   - 26 citations | Level unassigned
+
+17. **Large Language Models for Lossless Image Compression: Next-Pixel Prediction in Language Space is All You Need** (2025) — [DOI](https://doi.org/10.52202/085713-5264)
+   - 25 citations | Level unassigned
+
+18. **MAPLE: Many-Shot Adaptive Pseudo-Labeling for In-Context Learning** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.16225)
+   - 23 citations | Level unassigned
+
+19. **EHR-MCP: Real-world Evaluation of Clinical Information Retrieval by Large Language Models via Model Context Protocol** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.15957)
+   - 23 citations | Level unassigned
+
+20. **LADM: Long-context Training Data Selection with Attention-based Dependency Measurement for LLMs** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.154)
+   - 23 citations | Level unassigned
+
+21. **Mitigate Position Bias in LLMs via Scaling a Single Hidden States Channel** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.316)
+   - 23 citations | Level unassigned
+
+22. **L-CiteEval: A Suite for Evaluating Fidelity of Long-context Models** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.263)
+   - 22 citations | Level unassigned
+
+23. **M4LE: A Multi-Ability Multi-Range Multi-Task Multi-Domain Long-Context Evaluation Benchmark for Large Language Models** (2024) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.832)
+   - 43 citations | Level unassigned
+
+24. **Leveraging Attention to Effectively Compress Prompts for Long-Context LLMs** (2025) — [DOI](https://doi.org/10.1609/aaai.v39i24.34800)
+   - 21 citations | Level unassigned
+
+25. **LLMLingua-2: Data Distillation for Efficient and Faithful Task-Agnostic Prompt Compression** (2024) — [DOI](https://doi.org/10.18653/v1/2024.findings-acl.57)
+   - 689 citations | Level unassigned
 
 ### December 23, 2026 scout addendum: 23 newly surfaced papers
 
