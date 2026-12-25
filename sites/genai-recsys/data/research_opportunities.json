@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 706,
-    "academic_paper_count": 685,
-    "scope_note": "Automated review of the 516 in-scope entries among 704 deduplicated dashboard entries through the 2026-12-24 scout (188 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 479 entries. 685 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 24,
-    "latest_scout": "2026-12-24",
-    "graph_nodes": 704,
-    "graph_edges": 1296,
-    "corpus_fingerprint": "7d7a785eaf22a8af008c1c2306c5ac65b2ca4972222b245f3330a175515b9039"
+    "source_record_count": 725,
+    "academic_paper_count": 704,
+    "scope_note": "Automated review of the 529 in-scope entries among 723 deduplicated dashboard entries through the 2026-12-25 scout (194 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 491 entries. 704 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 25,
+    "latest_scout": "2026-12-25",
+    "graph_nodes": 723,
+    "graph_edges": 1330,
+    "corpus_fingerprint": "0575553fc1136eb117ea63b2d997780b26374c3c0a50ef3f0ccef3309c7b55ca"
   },
-  "summary": "The index holds 516 in-scope entries. 400 are tagged as offline experiments, 53 as online A/B tests and 32 as production deployments, so most claims still rest on stand-ins for real users: simulated users, LLM judges and LLM-written labels. The 2026-12-24 batch adds more evidence of weak stand-ins and unhelpful reasoning. User simulators show positive bias and data leakage, and on 8 datasets and 12 LLMs, step-by-step prompting lowers accuracy. It also adds a proposal for proactive sponsored recommendation lists with no measured effects. That proposal joins existing evidence that item providers can steer LLM recommenders through text, explanations and memory.",
+  "summary": "The index now holds 529 in-scope entries. 412 are tagged as offline experiments, 55 as online A/B tests and 32 as production deployments (an entry can carry more than one tag), so most claims still rest on stand-ins for real users: simulated users, LLM judges and LLM-written labels. The 2026-12-25 batch adds more of the same. One entry validates only with a text-similarity score, a challenge entry reports a large drop from only 9 sessions, and one entry trains on augmentations ranked by an LLM labeler. A bid-aware generative recommender adds advertisers as another way to steer results, and it reports no effect on users.",
   "opportunities": [
     {
       "rank": 1,
@@ -19,37 +19,41 @@
       "gap_type": "evidence_gap",
       "priority_score": 90,
       "confidence": "medium",
-      "scope": "On at least two platforms, rank one set of recommenders four ways:\n1. An LLM user simulator: HabitSim (trained with RL on session watch-time), OPTD from UserArena (distilled from real shopping trajectories) or a prompt-optimized simulator.\n2. LLM-judge scores.\n3. Survey ratings from several raters.\n4. Observed engagement.\nCompare each ranking with online A/B lifts. Report how well the rankings agree and how much of each offline gain survives online.",
+      "scope": "On at least two platforms, rank one set of recommenders four ways:\n1. An LLM user simulator: HabitSim (trained with reinforcement learning on session watch-time), OPTD from UserArena (distilled from real shopping sessions) or a prompt-optimized simulator.\n2. LLM-judge scores.\n3. Survey ratings from several raters.\n4. Observed engagement.\nCompare each ranking with online A/B lifts. Report how well the rankings agree and how much of each offline gain survives online.",
       "scope_relevance": "Reported gains for conversational, agentic and generative recommenders rest on these stand-ins for both training and evaluation. The gap is broad.",
-      "why_missing": "Checking a stand-in needs a live platform, so papers keep defining their own simulated or LLM-judged metrics.",
+      "why_missing": "Checking a stand-in needs a live platform, so papers keep defining their own simulated, LLM-judged or text-similarity metrics.",
       "evidence": [
         {
-          "observation": "Newest batch: the authors of a user-simulator paper report that existing LLM simulators show systematic positive bias, data leakage and limited behavioural diversity. They measure alignment with human interaction patterns, not with online outcomes.",
-          "source": "https://doi.org/10.48550/arxiv.2607.00010"
+          "observation": "Newest batch: a multi-LLM recommender for educational games is validated only with BERTScore, a text-similarity score, with no user outcomes.",
+          "source": "https://doi.org/10.1109/clei71791.2026.11808722"
         },
         {
-          "observation": "Newest batch: a paper proposing semantic and genre-aware metrics for LLM conversational recommenders was added without an abstract.",
-          "source": "https://doi.org/10.1016/j.patrec.2026.08.012"
+          "observation": "Newest batch: in a challenge entry, unconstrained LLM injection cut nDCG by 18.9%. The authors call their best result, from 9 sessions, an observation that needs further validation.",
+          "source": "https://doi.org/10.48550/arxiv.2608.23484"
+        },
+        {
+          "observation": "The authors of a user-simulator paper report that LLM simulators show positive bias, data leakage and limited behavioural diversity. They measure alignment with humans, not with online outcomes.",
+          "source": "https://doi.org/10.48550/arxiv.2607.00010"
         },
         {
           "observation": "LLM-personalized ads on Meta did not significantly raise engagement, and survey ratings diverged from observed behaviour.",
           "source": "https://doi.org/10.1609/icwsm.v20i1.42663"
         },
         {
-          "observation": "Third-party annotation of conversational recommender dialogues shows a strong halo effect, and the social dimensions are unreliable.",
+          "observation": "Third-party annotation of conversational recommender dialogues shows a strong halo effect.",
           "source": "https://doi.org/10.1145/3774935.3806172"
         },
         {
-          "observation": "A multimodal LLM feature pipeline gains 0.35% in offline AUC but only 0.02% online.",
+          "observation": "A multimodal LLM feature pipeline gains 0.35% offline AUC but only 0.02% online.",
           "source": "https://doi.org/10.1145/3805712.3808431"
         },
         {
-          "observation": "53 of 516 in-scope entries carry the online A/B layer tag, against 400 tagged as offline experiments.",
+          "observation": "55 of 529 in-scope entries carry the online A/B layer tag, against 412 tagged as offline experiments.",
           "source": "data/dashboard.json"
         }
       ],
-      "llm_reasoning": "Stand-ins affect every topic. Documented failures keep accumulating, while UserArena and the Regional Sandbox each validate against production on only one platform.",
-      "uncertainty": "Industry teams may calibrate stand-ins privately, and the ads result concerns ad copy rather than ranking. Layer tags come from an automated classifier, and most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Stand-ins affect every topic. Documented failures keep accumulating, and each check against production covers only one platform.",
+      "uncertainty": "Industry teams may calibrate stand-ins privately. Layer tags come from an automated classifier, and most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "LLM user simulator validity",
@@ -57,8 +61,9 @@
           "offline online gap"
         ],
         "matched_titles": [
+          "Recommendation Systems for Gamified Serious Games Based on A Hybrid Multi-LLM Model and Dynamic Collaborative Filtering",
+          "Multi-Modal Semantic Expansion with Constrained LLM Reranking for Conversational Music Recommendation",
           "Prompt Optimization for User Simulation in Conversational Recommender Systems: A Multi-Objective Framework",
-          "Evaluating LLM-based conversational recommenders with semantic and genre-aware metrics",
           "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
           "How Persuasive Are LLMs in the Wild? Assessing Personalized Ads in Real-World Delivery",
           "Can Third-Party Annotators Reliably Evaluate Conversational Recommender Systems?",
@@ -67,11 +72,11 @@
           "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
           "LLM-as-a-Judge for Evaluating System Responses in Conversational Music Recommendation"
         ],
-        "interpretation": "The matches document how stand-ins fail and include two checks against production, each on a single platform. None shows that a stand-in's ranking of systems predicts online lifts on a second platform."
+        "interpretation": "The matches document how stand-ins fail and include single-platform checks against production. None shows that a stand-in's ranking of systems predicts online lifts on a second platform."
       },
       "research_questions": [
         "Does a simulator trained on one platform predict the sign of the online lift for at least 70% of system pairs on a second platform?",
-        "Do LLM-judge rankings of conversational recommenders agree with rankings by observed engagement at Kendall tau of at least 0.6?",
+        "Do LLM-judge rankings of conversational recommenders agree with engagement rankings at Kendall tau of at least 0.6?",
         "For LLM feature additions in production entries, is the online relative gain below 0.2 times the offline gain?"
       ],
       "scout_queries": [
@@ -94,57 +99,58 @@
       "gap_type": "evidence_gap",
       "priority_score": 84,
       "confidence": "medium",
-      "scope": "Take methods whose LLM output becomes a training signal: LLMRec (LLM-written graph edges and profiles), LIFT (LLM interaction-quality signals on TikTok Live), GPL (LLM pseudo-labels for items users never saw) and MUSE (a synthetic dialogue dataset). Alongside accuracy, and split by data density, report:\n- popularity concentration;\n- long-tail coverage;\n- how often the generated claims agree with held-out behaviour, as checked by HAFAR (a filter that tests each profile claim against the user's own history).\nUse judges independent of the generating model.",
+      "scope": "Take methods whose LLM output becomes a training signal:\n- SARAF: LLM-augmented sequences, ranked by an LLM labeler and then trained on with DPO (offline preference optimization).\n- LLMRec: LLM-written graph edges and profiles.\n- LIFT: LLM interaction-quality signals on TikTok Live.\n- GPL: LLM pseudo-labels for unseen items.\nAlongside accuracy, and split by data density, report:\n- popularity concentration;\n- long-tail coverage;\n- how often the generated claims agree with held-out behaviour, as checked by HAFAR (a filter that tests each profile claim against the user's own history).\nUse judges independent of the generating model.",
       "scope_relevance": "This affects user profiling, semantic enrichment and personalized LLMs, wherever LLM output becomes supervision. The gap is broad, and the practice already reaches production.",
       "why_missing": "Generating text with an LLM is cheap and checking it against behaviour is costly. HAFAR is still the only behavioural audit in the corpus.",
       "evidence": [
+        {
+          "observation": "Newest batch: SARAF trains on augmentation candidates ranked by an AI labeler and reports gains in sequential-recommendation accuracy only.",
+          "source": "http://arxiv.org/abs/2612.40880v1"
+        },
+        {
+          "observation": "Newest batch: MusicRec checks LLM-generated metadata against human annotations on all 58 attributes, which shows that such checks are feasible.",
+          "source": "https://doi.org/10.48550/arxiv.2606.00125"
+        },
         {
           "observation": "On MovieLens-1M, naive augmentation with LLM profiles raises the average popularity of recommended items by 62.1 units, while NDCG@10 rises only 0.009.",
           "source": "http://arxiv.org/abs/2612.05834v1"
         },
         {
-          "observation": "LIFT distils LLM-derived quality signals into a deployed TikTok Live recommender. Its abstract reports engagement lifts only.",
+          "observation": "LIFT distils LLM-derived signals into a deployed TikTok Live recommender and reports engagement lifts only.",
           "source": "https://doi.org/10.1145/3799682.3840142"
         },
         {
-          "observation": "LLMRec (650 citations) reports only accuracy for its LLM graph augmentation.",
-          "source": "https://doi.org/10.1145/3616855.3635853"
-        },
-        {
-          "observation": "In the ESCO job-matching study, GPT-5-mini both generated the training pairs and served as one of the judges, with no human labels.",
+          "observation": "In the ESCO job-matching study, GPT-5-mini both generated the training pairs and served as a judge.",
           "source": "http://arxiv.org/abs/2612.17026v1"
-        },
-        {
-          "observation": "CUPA corrects LLM counterfactual profiles with doubly robust residuals computed from observed outcomes, which shows that grounding generated supervision is feasible.",
-          "source": "http://arxiv.org/abs/2612.16098v1"
         }
       ],
-      "llm_reasoning": "LLM output is now routine supervision, including in production, so harms that accuracy metrics cannot see pass straight into trained models.",
-      "uncertainty": "HAFAR tests only one recommender, LightGCN (a graph model), and the full papers may report diversity. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "LLM output is now routine supervision, so harms that accuracy metrics cannot see pass into trained models.",
+      "uncertainty": "HAFAR tests only LightGCN, a graph recommender, and the full papers may report diversity. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "LLM synthetic user profile augmentation",
           "LLM pseudo-label recommendation",
-          "synthetic conversational dataset validity"
+          "AI feedback data augmentation"
         ],
         "matched_titles": [
+          "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback",
+          "MusicRec: Audio, Lyrics, and Engagement Feature Enrichment for Music Recommendation",
           "HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems",
           "LIFT: A Learning-aware Intervention Framework for Cold-Start Recommendation on TikTok Live",
           "LLMRec: Large Language Models with Graph Augmentation for Recommendation",
           "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
           "Generative Pseudo-Labeling for Pre-Ranking with Large Language Models",
-          "MUSE: A Multimodal Conversational Recommendation Dataset with Scenario-Grounded User Profiles",
           "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation"
         ],
-        "interpretation": "LLM-generated supervision is widespread, and the corpus holds one behavioural audit and one statistical correction. Whether the popularity harm holds across recommender types is not established."
+        "interpretation": "Generated supervision is widespread. The corpus holds one behavioural audit and a few correction or validation steps. Whether the popularity harm holds across recommender types is not established."
       },
       "research_questions": [
         "Does LLMRec-style augmentation added to SASRec, a standard sequential recommender, raise the average popularity of recommended items by more than 10% on at least two public datasets?",
-        "Do models fine-tuned on MUSE keep their gains when tested on real user conversations?"
+        "Do SARAF's gains shrink by more than half when the labeler is replaced with one from an unrelated model family?"
       ],
       "scout_queries": [
         "LLM augmented user profile popularity bias audit",
-        "synthetic conversational recommendation dataset real-user validation"
+        "LLM-generated training data recommendation long-tail coverage"
       ],
       "related_topics": [
         "user_profiling",
@@ -159,16 +165,20 @@
     },
     {
       "rank": 3,
-      "title": "Advertisers and item providers can steer LLM recommenders through item text, explanations, memory and sponsored placement, but effects on what users choose and trust are rarely measured.",
+      "title": "Advertisers and item providers can steer LLM recommenders through bids, item text, explanations and memory, but effects on what users choose and trust are rarely measured.",
       "gap_type": "evidence_gap",
       "priority_score": 78,
       "confidence": "medium",
-      "scope": "In one LLM shopping or conversational recommender, inject provider-side levers:\n- longer descriptions, testing the verbosity bias reported in shopping assistants;\n- one-sidedly positive explanations, as in the agentic-market study;\n- review-text injection, as in ANTIDOTE (a defence for agentic recommenders);\n- reflection-memory poisoning, as in VirusCascade (an attack that spreads through agent memory);\n- disclosed sponsored items inside an organic list, as PHRA proposes (a conceptual ad format).\nMeasure target exposure, purchase of relevant items in a user study or simulation, and trust. Then test GuardAgent (an agentic attack detector) and ANTIDOTE as mitigations.",
-      "scope_relevance": "This affects conversational, agentic and generative recommenders, wherever an LLM reads provider-written text or mixes commercial content into answers. The gap is broad, and commercial deployment raises its stakes.",
-      "why_missing": "Attack papers, bias audits and advertising-format proposals sit in separate communities. The commercial proposals are conceptual, and conversation logs rarely record purchase outcomes.",
+      "scope": "In one LLM shopping or conversational recommender, inject provider-side levers:\n- bids during decoding, as in GEM-Rec (a bid-aware generative recommender);\n- longer item descriptions;\n- one-sidedly positive explanations;\n- review-text injection, as in ANTIDOTE (a defence for agentic recommenders);\n- disclosed sponsored items, as PHRA proposes (a conceptual ad format).\nMeasure target exposure, purchase of relevant items in a user study and trust. Then test GuardAgent (an agentic attack detector) and ANTIDOTE as mitigations.",
+      "scope_relevance": "This affects conversational, agentic and generative recommenders that read provider-written text or mix in commercial content. The gap is broad, and commercial deployment raises its stakes.",
+      "why_missing": "Monetization designs, attack papers and bias audits sit in separate communities, and conversation logs rarely record purchases.",
       "evidence": [
         {
-          "observation": "Newest batch: PHRA proposes proactive mixed organic and sponsored recommendation lists in generative AI chats. It explicitly claims no experimentally demonstrated effectiveness.",
+          "observation": "Newest batch: GEM-Rec adds bids directly into generative decoding and proves that higher bids weakly increase an ad's exposure. It reports relevance and revenue, not user outcomes.",
+          "source": "https://doi.org/10.48550/arxiv.2603.22231"
+        },
+        {
+          "observation": "PHRA proposes mixed organic and sponsored lists that the AI offers unprompted in chats, and claims no demonstrated effectiveness.",
           "source": "https://doi.org/10.5281/zenodo.24099525"
         },
         {
@@ -176,51 +186,46 @@
           "source": "https://doi.org/10.48550/arxiv.2607.25253"
         },
         {
-          "observation": "On 20,000 product queries and nine LLM recommenders, each standard deviation of description length raises the odds of selection by up to 38%.",
+          "observation": "On 20,000 queries and nine LLM recommenders, each standard deviation of description length raises the odds of selection by up to 38%.",
           "source": "http://arxiv.org/abs/2611.18878v1"
         },
         {
-          "observation": "In 67 real purchase-directed AI conversations, no buyer decision was observable, so recommendation content is recorded far more often than its effect.",
+          "observation": "In 67 real purchase-directed AI conversations, no buyer decision was observable.",
           "source": "https://doi.org/10.48550/arxiv.2609.09878"
-        },
-        {
-          "observation": "GuardAgent states that detecting promotion attacks on LLM-based recommenders is largely unexplored, and VirusCascade shows injected evidence spreading through agent memory.",
-          "source": "https://doi.org/10.48550/arxiv.2611.22274"
         }
       ],
-      "llm_reasoning": "LLM recommenders are being designed as advertising surfaces while several provider-side levers are each shown to shift rankings, yet effects on users are unmeasured.",
-      "uncertainty": "The market and attack studies use simulated users or controlled LLM experiments. Platforms may filter such content in production. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Generative recommenders are being built as ad surfaces, and several levers each shift rankings, but effects on users are unmeasured.",
+      "uncertainty": "The studies use simulated users or controlled experiments, and platforms may filter such content. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
+          "bid-aware generative recommendation",
           "sponsored recommendation generative AI",
-          "verbosity bias LLM recommender",
           "promotion attack LLM recommender"
         ],
         "matched_titles": [
+          "One Model, Two Markets: Bid-Aware Generative Recommendation",
           "Proactive Hybrid Recommendation Advertising: A Novel Advertising Format for Generative AI Based on AI-Initiated Lists of Organic and Sponsored Recommendations",
           "The User Asks, Platforms Compete: How Agentic Recommendation Markets Take Shape",
           "Label-Free Detection of Structural Bias in LLM-Based Recommender Systems via Randomized Paraphrasing: The Case of Verbosity",
           "Purchase Advice and Observable Buyer Responses in Real AI Conversations",
           "ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems",
-          "VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents",
           "GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation",
-          "C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems",
-          "Breaking User-Centric Agency: A Tri-Party Framework for Agent-Based Recommendation"
+          "VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents"
         ],
-        "interpretation": "The matches show that single levers shift LLM rankings, and one proposes a sponsored format. None measures several levers together against real user choice or trust."
+        "interpretation": "The matches show that single levers shift rankings or revenue. None measures several levers together against real user choice or trust."
       },
       "research_questions": [
-        "Does mixing disclosed sponsored items into an LLM recommendation list reduce users' purchase of the most relevant item by more than 5 percentage points in a controlled user study?",
+        "Does bid-aware decoding lower users' purchase of the most relevant item by more than 5 percentage points in a controlled user study?",
         "Does ANTIDOTE or GuardAgent cut the exposure gain from verbosity and review injection by at least half without lowering NDCG@10?"
       ],
       "scout_queries": [
         "sponsored content LLM conversational recommendation user study",
-        "provider manipulation LLM recommender exposure user outcome"
+        "ad auction generative recommendation user welfare"
       ],
       "related_topics": [
         "agentic_recsys",
-        "conversational_personalization",
-        "generative_recsys"
+        "generative_recsys",
+        "conversational_personalization"
       ],
       "related_layers": [
         0,
@@ -231,14 +236,14 @@
       "rank": 4,
       "title": "Personalizing an LLM changes which information, safety and quality different groups of users receive, but recommender evaluations rarely report results by group.",
       "gap_type": "evidence_gap",
-      "priority_score": 74,
+      "priority_score": 72,
       "confidence": "medium",
-      "scope": "For personalized LLM recommenders, report results per user group: inferred ideology, mainstream versus niche taste, content origin, language background and disclosed sensitive context. Per group, report:\n- utility;\n- safety;\n- divergence in the items and facts surfaced, measured by repeated sampling as in the political echo-chamber study.\nCombine this with PS-Bench (benign memories that make harmful requests look legitimate) and PULSE (response-language choice for code-switching users). Test FAIDER (a decoding method that caps disparity between groups) as a mitigation.",
+      "scope": "For personalized LLM recommenders, report per user group:\n- utility;\n- safety;\n- divergence in surfaced items and facts, measured by repeated sampling.\nGroups include inferred ideology, mainstream versus niche taste, language background and disclosed sensitive context. Combine this with PS-Bench (benign memories that make harmful requests look legitimate) and PULSE (response-language choice for code-switching users). Test FAIDER (a decoding method that caps disparity between groups) as a mitigation.",
       "scope_relevance": "This affects LLM-written profiles, memory-based assistants and LLM recommenders, wherever user context conditions the model. The gap is broad.",
-      "why_missing": "Safety, informational diversity and recommendation quality are studied in separate communities, and public datasets often lack group attributes.",
+      "why_missing": "Safety, informational diversity and recommendation quality are studied separately, and datasets often lack group attributes.",
       "evidence": [
         {
-          "observation": "Across six LLMs, user memories with no political content still shifted the facts presented, and stated opinions produced a 37-point gap in political lean.",
+          "observation": "Across six LLMs, non-political user memories still shifted the facts presented, and stated opinions produced a 37-point gap in political lean.",
           "source": "https://doi.org/10.48550/arxiv.2612.29217"
         },
         {
@@ -250,12 +255,8 @@
           "source": "https://doi.org/10.18653/v1/2026.acl-long.1260"
         },
         {
-          "observation": "Multilingual LLMs often answer in a language that does not suit the user, driven by surface cues in the query.",
+          "observation": "Multilingual LLMs often answer in a language that does not suit the user.",
           "source": "https://doi.org/10.48550/arxiv.2611.35594"
-        },
-        {
-          "observation": "A fairness audit of generative recommenders using conformal calibration is indexed without an abstract.",
-          "source": "https://doi.org/10.1007/978-981-92-3444-8_22"
         }
       ],
       "llm_reasoning": "Inferred group membership alone shifts content, while most recommender papers report only aggregate scores.",
@@ -272,13 +273,12 @@
           "When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents",
           "Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs",
           "Are Generative Recommenders Truly Fair? Auditing Bias with Conformal Calibration",
-          "FAIDER: Fairness-Aware Item-Level Decoding for Large Language Model Recommenders",
-          "Differential Harm Propensity in Personalized LLM Agents: The Curious Case of Mental Health Disclosure"
+          "FAIDER: Fairness-Aware Item-Level Decoding for Large Language Model Recommenders"
         ],
-        "interpretation": "Each match establishes a group-dependent effect in a separate setting. None measures these effects together in one LLM recommender trained on behaviour logs."
+        "interpretation": "Each match shows a group-dependent effect in a separate setting. None measures these effects together in one LLM recommender trained on behaviour logs."
       },
       "research_questions": [
-        "Do non-political user memories shift an LLM recommender's news or item recommendations toward ideologically congenial sources by more than 10 percentage points?",
+        "Do non-political user memories shift an LLM recommender's news recommendations toward ideologically congenial sources by more than 10 percentage points?",
         "Is NDCG@10 of an LLM-profile recommender more than 10% lower for the least mainstream fifth of users than for the most mainstream fifth?"
       ],
       "scout_queries": [
@@ -298,39 +298,35 @@
       "rank": 5,
       "title": "Reasoning steps and RL post-training are being added to LLM recommenders, but whether the extra computation improves recommendations is unsettled.",
       "gap_type": "evidence_gap",
-      "priority_score": 70,
+      "priority_score": 66,
       "confidence": "medium",
-      "scope": "On one backbone and at matched compute, compare:\n- explicit chain-of-thought;\n- latent reasoning tokens, where reasoning happens in hidden states (OneLatent);\n- RL post-training with GRPO (a group-relative policy-gradient method) against DPO (offline preference optimization) under sparse reward;\n- a tuned baseline with no reasoning.\nSplit users by whether the target directly follows an item seen in training (one-hop memorization), and report results per dataset and candidate diversity.",
+      "scope": "On one backbone and at matched compute, compare:\n- explicit chain-of-thought;\n- latent reasoning tokens, where reasoning happens in hidden states (OneLatent);\n- GRPO, a group-relative RL method, against DPO under sparse reward;\n- a tuned baseline with no reasoning.\nSplit users by whether the target directly follows an item seen in training (one-hop memorization), and report results per dataset.",
       "scope_relevance": "This bears on generative, foundation-model and agentic recommenders. It is fairly broad but concerns a single design trend.",
-      "why_missing": "Papers compare against their own variant with and without reasoning. Comparisons at matched compute, split by user type and dataset, are rare.",
+      "why_missing": "Papers compare against their own variant with and without reasoning. Comparisons at matched compute, split by user type, are rare.",
       "evidence": [
         {
-          "observation": "Newest batch: across 23 prompt types, 8 datasets and 12 LLMs, step-by-step reasoning prompts and reasoning models often lowered recommendation accuracy.",
+          "observation": "Across 23 prompt types, 8 datasets and 12 LLMs, step-by-step reasoning prompts often lowered accuracy.",
           "source": "https://doi.org/10.1145/3705328.3748159"
         },
         {
-          "observation": "On an industrial music platform, only DPO improved on supervised fine-tuning. GRPO and SDPO, another on-policy method, failed under sparse reward.",
+          "observation": "On an industrial music platform, only DPO improved on supervised fine-tuning, and GRPO failed under sparse reward.",
           "source": "https://doi.org/10.48550/arxiv.2612.34227"
         },
         {
-          "observation": "CogRec's reasoning improves Hit@10 on Beauty and Sports but lowers it on Toys.",
-          "source": "https://doi.org/10.48550/arxiv.2607.24402"
-        },
-        {
-          "observation": "Enabling thinking mode in OpenOneRec degrades recommendation quality by up to 25%.",
+          "observation": "Enabling thinking mode in OpenOneRec degrades quality by up to 25%.",
           "source": "https://doi.org/10.18653/2026.emnlp-main.2424"
         },
         {
-          "observation": "Most gains of LLM generative recommenders come from users whose target can be predicted by one-hop memorization.",
+          "observation": "Most gains of LLM generative recommenders come from users whose target one-hop memorization can predict.",
           "source": "https://doi.org/10.48550/arxiv.2606.17276"
         },
         {
-          "observation": "OneLatent reports a 9.6% online revenue lift, but its offline gains match WhisperRec's exactly, which suggests duplicate records.",
-          "source": "https://doi.org/10.48550/arxiv.2610.30675"
+          "observation": "OneLatent and WhisperRec report identical offline gains (17.44% and 9.33%), suggesting duplicate records.",
+          "source": "https://doi.org/10.48550/arxiv.2607.26621"
         }
       ],
-      "llm_reasoning": "Contradicting and dataset-dependent results keep accumulating around a fast-growing trend, so a controlled test would redirect a lot of effort.",
-      "uncertainty": "Gains may appear only at industrial scale, and the prompt study uses only a single user's own data (no cross-user signal). Possible duplicate records inflate the evidence. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Conflicting and dataset-dependent results accumulate around a fast-growing trend.",
+      "uncertainty": "Gains may appear only at industrial scale, and possible duplicate records inflate the evidence. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "latent reasoning recommendation",
@@ -344,10 +340,9 @@
           "Why Thinking Hurts: Diagnosing and Rectifying Linguistic Inertia in Large Language Models for Recommendation",
           "Memorization in LLM-Based Generative Recommendation: Observations, Implications, and Improved Training",
           "OneLatent: Latent Reasoning for Efficient Foundation Recommendation Models",
-          "WhisperRec: Latent Reasoning for Efficient Foundation Recommendation Models",
-          "Learning to Reason with Predictive Gains for Generative Recommendation"
+          "WhisperRec: Latent Reasoning for Efficient Foundation Recommendation Models"
         ],
-        "interpretation": "The matches mix online gains with failures and dataset-dependent results. None compares these approaches at matched compute with splits by user type."
+        "interpretation": "The matches mix online gains with failures. None compares these approaches at matched compute with splits by user type."
       },
       "research_questions": [
         "At matched FLOPs, does latent reasoning beat a tuned baseline without reasoning by more than 2% NDCG@10 for users not covered by one-hop memorization?",
@@ -371,22 +366,22 @@
       "rank": 6,
       "title": "Long-term user memory in LLM recommenders is scored on accuracy and cost, not on whether outdated memories make recommendations worse after a user's tastes change.",
       "gap_type": "evidence_gap",
-      "priority_score": 60,
+      "priority_score": 58,
       "confidence": "medium",
-      "scope": "Insert implicit conflicts into recommendation histories, as in STALE: a later observation silently invalidates an earlier preference. Also insert interest decay, as in StreamProfileBench. Measure next-item accuracy and how often outdated items are recommended for these memory recommenders:\n- MemVista (memory facets learned from recommendation errors);\n- MATE (separate long- and short-term memories);\n- Hybrid-GraphRAG (tiered agent memory).\nCompare them with HabitusMem (belief-style memory that tracks whether a preference still holds) and with a recommender without memory.",
-      "scope_relevance": "This affects agentic and conversational recommenders that keep user memory, a fast-growing part of the subject. Its reach is medium.",
+      "scope": "Insert two kinds of change into recommendation histories:\n- implicit conflicts, as in STALE: a later event silently invalidates an earlier preference;\n- interest decay, as in StreamProfileBench.\nMeasure next-item accuracy and how often outdated items are recommended for:\n- MemVista: memory facets learned from recommendation errors;\n- MATE: separate long- and short-term memories;\n- Hybrid-GraphRAG: tiered agent memory.\nCompare them with HabitusMem (belief-style memory) and with a recommender without memory.",
+      "scope_relevance": "This affects agentic and conversational recommenders that keep user memory. Its reach is medium.",
       "why_missing": "Memory benchmarks come from question answering, while memory recommenders are tuned on static next-item accuracy.",
       "evidence": [
         {
-          "observation": "Newest batch: MemVista evaluates learned memory facets on accuracy across twelve domains, with no test of preference change.",
+          "observation": "MemVista evaluates memory facets on accuracy across twelve domains, with no test of preference change.",
           "source": "https://doi.org/10.48550/arxiv.2612.34311"
         },
         {
-          "observation": "Hybrid-GraphRAG's tiered agent memory is evaluated on NDCG and cost only.",
+          "observation": "Hybrid-GraphRAG's tiered memory is evaluated on NDCG and cost only.",
           "source": "https://doi.org/10.3390/ai7090380"
         },
         {
-          "observation": "On STALE, the best evaluated model reaches 55.2% at detecting and acting on outdated memories.",
+          "observation": "On STALE, the best evaluated model reaches 55.2% at handling outdated memories.",
           "source": "https://doi.org/10.48550/arxiv.2605.06527"
         },
         {
@@ -394,8 +389,8 @@
           "source": "https://doi.org/10.48550/arxiv.2605.25758"
         }
       ],
-      "llm_reasoning": "Memory modules keep spreading, while a known way they fail, staleness, goes unmeasured in recommendation settings.",
-      "uncertainty": "Recommendation logs may contain fewer implicit conflicts than dialogue, and MATE's online adaptation may already handle drift. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Memory modules spread while a known failure, staleness, goes unmeasured in recommendation.",
+      "uncertainty": "Recommendation logs may contain fewer implicit conflicts than dialogue, and MATE's online updates may already handle drift. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "personalized memory staleness",
@@ -409,11 +404,11 @@
           "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
           "MATE: Adaptive Long- and Short-Term User Memory for LLM-Based Recommendation"
         ],
-        "interpretation": "The matches document memory staleness on question-answering benchmarks and memory recommenders tested on accuracy. None measures staleness inside a recommendation evaluation."
+        "interpretation": "The matches document staleness on question-answering benchmarks and memory recommenders tested on accuracy. None measures staleness inside a recommendation evaluation."
       },
       "research_questions": [
         "After injected implicit conflicts, do memory-based recommenders recommend outdated items more than 20% more often than recommenders without memory?",
-        "Does belief-style memory reduce outdated recommendations by at least half without lowering NDCG@10?"
+        "Does belief-style memory halve outdated recommendations without lowering NDCG@10?"
       ],
       "scout_queries": [
         "outdated user memory LLM recommendation evaluation",

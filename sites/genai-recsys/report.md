@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 25, 2026** — 19 newly surfaced papers](#december-25-2026-scout-addendum-19-newly-surfaced-papers)
 - [**December 24, 2026** — 24 newly surfaced papers](#december-24-2026-scout-addendum-24-newly-surfaced-papers)
 - [**December 23, 2026** — 29 newly surfaced papers](#december-23-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 22, 2026** — 28 newly surfaced papers](#december-22-2026-scout-addendum-28-newly-surfaced-papers)
@@ -31,6 +32,65 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 25, 2026 scout addendum: 19 newly surfaced papers
+
+1. **SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback** (2026) ([arXiv:2612.40880](https://arxiv.org/abs/2612.40880))
+   - 0 citations | Level unassigned
+
+2. **Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation** (2026) ([arXiv:2612.41137](https://arxiv.org/abs/2612.41137))
+   - 0 citations | Level unassigned
+
+3. **Adaptive Macro Learning** (2026) ([arXiv:2612.40148](https://arxiv.org/abs/2612.40148))
+   - 0 citations | Level unassigned
+
+4. **NurseEdu: A Multi-Agent Nursing Education System with ISBAR Assessment** (2026) ([arXiv:2612.39847](https://arxiv.org/abs/2612.39847))
+   - 0 citations | Level unassigned
+
+5. **Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations** (2026) ([arXiv:2612.40066](https://arxiv.org/abs/2612.40066))
+   - 0 citations | Level unassigned
+
+6. **One Model, Two Markets: Bid-Aware Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.22231)
+   - 6 citations | Level unassigned
+
+7. **Navigating the Unknown: A Chat-Based Collaborative Interface for Personalized Exploratory Tasks** (2025) — [DOI](https://doi.org/10.1145/3708359.3712093)
+   - 33 citations | Level unassigned
+
+8. **Towards Deep Conversational Recommendations** (2018) — [DOI](https://doi.org/10.48550/arxiv.1812.07617)
+   - 484 citations | Level unassigned
+
+9. **A Tropical Linear Approximation Framework and the Tropical Inversion Problem** (2026) ([arXiv:2612.40768](https://arxiv.org/abs/2612.40768))
+   - 0 citations | Level unassigned
+
+10. **Recommendation Systems for Gamified Serious Games Based on A Hybrid Multi-LLM Model and Dynamic Collaborative Filtering** (2026) — [DOI](https://doi.org/10.1109/clei71791.2026.11808722)
+   - 0 citations | Level unassigned
+
+11. **CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.40811)
+   - 0 citations | Level unassigned
+
+12. **CONTENT-BASED AND COLLABORATIVE FILTERING AS METHODS FOR BUILDING PERSONALIZED RECOMMENDER SYSTEMS** (2026) — [DOI](https://doi.org/10.58168/mist2026_793-801)
+   - 0 citations | Level unassigned
+
+13. **Multimodal Graph Retrieval-Augmented Sequential Recommendation via Collaborative Filtering Paths** (2026) — [DOI](https://doi.org/10.1007/978-981-92-8964-6_26)
+   - 0 citations | Level unassigned
+
+14. **MusicRec: Audio, Lyrics, and Engagement Feature Enrichment for Music Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.00125)
+   - 0 citations | Level unassigned
+
+15. **Multi-Modal Semantic Expansion with Constrained LLM Reranking for Conversational Music Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.23484)
+   - 0 citations | Level unassigned
+
+16. **DisCoRec: Disentangled Conformity-aware Recommendation with LLM-Guided Multi-View Learning** (2026) — [DOI](https://doi.org/10.1145/3805712.3809854)
+   - 0 citations | Level unassigned
+
+17. **LLM-Informed Bayesian Content Exploration in Ultra-Recency Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3808498)
+   - 0 citations | Level unassigned
+
+18. **MuPP: Multi-Preference Padding for Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809950)
+   - 0 citations | Level unassigned
+
+19. **AdaM-Rec: Adaptive Modality Routing for Multimodal Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.38455)
+   - 0 citations | Level unassigned
 
 ### December 24, 2026 scout addendum: 24 newly surfaced papers
 

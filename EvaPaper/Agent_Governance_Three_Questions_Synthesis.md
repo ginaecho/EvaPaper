@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 25, 2026** — Scout Update: 29 papers](#december-25-2026-scout-update)
 - [**December 24, 2026** — Scout Update: 30 papers](#december-24-2026-scout-update)
 - [**December 23, 2026** — Scout Update: 29 papers](#december-23-2026-scout-update)
 - [**December 22, 2026** — Scout Update: 27 papers](#december-22-2026-scout-update)
@@ -139,6 +140,56 @@
 
 
 ---
+
+
+---
+
+## December 25, 2026 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (7 papers)
+
+- **GeoContra: From Fluent GIS Code to Verifiable Spatial Analysis with Geography-Grounded Repair** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.00782)
+- **PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.03735)
+- **HazardWeaver: Scientific Route Selection for Hazard Analysis Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.03591)
+- **The Agentic Governance Ribbon: A Provenance-First Framework for Governing Agentic AI Across Regulatory Regimes** (2026) — [DOI](https://doi.org/10.5281/zenodo.20275127)
+- **Governance and Accountability of Autonomous AI Agents Across Jurisdictions: A Systematic Review and Open Challenges** (2026) — [DOI](https://doi.org/10.5281/zenodo.25314730)
+- **Artifact-Driven Methodology for LLM Coding Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.21139627)
+- **Skill-Augmented AI Coding Agents: A Two-Layer Framework for SKILL.md Design and Developer Productivity** (2026) — [DOI](https://doi.org/10.58806/ijmir.2026.v3i6n03)
+
+### Layer 1 (Runtime-Level) (8 papers)
+
+- **Red Specter Academy: A Proposed Curriculum for Hands-On Agentic AI Security** (2026) — [DOI](https://doi.org/10.5281/zenodo.25563711)
+- **When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State** (2026) — [arXiv:2612.41317](https://arxiv.org/abs/2612.41317)
+- **Hydra: Scaling Multi-Agent Reinforcement Learning for Research** (2026) — [arXiv:2612.35149](https://arxiv.org/abs/2612.35149)
+- **ICMTEST-2026 - Geotoolrag: an LLM-Based Workflow Planning Framework for Geospatial Decision-Making** (2026) — [DOI](https://doi.org/10.26634/jse.20.4.1465)
+- **Same Place, Different Answer: Why LLM Estimates Don't Add Up across Spatial Scales** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.40773)
+- **The Authorization Layer: The Enterprise AI Agent Governance Framework Library** (2026) — [DOI](https://doi.org/10.5281/zenodo.21245689)
+- **AI Agent Lifecycle Governance Framework** (2026) — [DOI](https://doi.org/10.5281/zenodo.23419946)
+- **Agent-First Development: A Paradigm for Code Written to Be Read by Language Models** (2026) — [DOI](https://doi.org/10.5281/zenodo.20355339)
+
+### Layer 2 (Behavioral-Level) (12 papers)
+
+- **From Security to Safety: Towards Non-Adversarial Risks of AI Agents** (2026) — [arXiv:2612.40619](https://arxiv.org/abs/2612.40619)
+- **Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning** (2026) — [arXiv:2612.40912](https://arxiv.org/abs/2612.40912)
+- **CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows** (2026) — [arXiv:2612.41332](https://arxiv.org/abs/2612.41332)
+- **EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?** (2026) — [arXiv:2612.41016](https://arxiv.org/abs/2612.41016)
+- **Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems** (2026) — [arXiv:2612.39883](https://arxiv.org/abs/2612.39883)
+- **Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked** (2026) — [arXiv:2612.40708](https://arxiv.org/abs/2612.40708)
+- **DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy** (2026) — [arXiv:2612.40869](https://arxiv.org/abs/2612.40869)
+- **Diagnosing Tool-Selection Reasoning in LLM Agents with Canary Tools** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.04719)
+- **BazaarBench: Delegation Safety in Decentralized C2C Marketplaces Run by LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.06748)
+- **Step-DeepResearch Technical Report** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.20491)
+- **GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.00323)
+- **THE IMPACT OF AGENTIC CODING ON THE MODERN SOFTWARE DEVELOPMENT LIFECYCLE** (2026) — [DOI](https://doi.org/10.5281/zenodo.21682074)
+
+### Layer unassigned (2 papers)
+
+- **Responsibility Vacuum in agent Skill Ecosystems: An Exploratory Anticipatory Governance Framework from the Pacing Problem Perspective Authors** (2026) — [DOI](https://doi.org/10.2139/ssrn.6881658)
+- **Agentic AI Governance: A Practical Framework for Overseeing Autonomous AI Agents in the Enterprise** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.27228.96640)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 24, 2026 Scout Update
 

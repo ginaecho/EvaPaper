@@ -28,6 +28,31 @@
 
 
 
+
+## 2026-12-25 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (19 papers)
+
+### New Papers (Found: 20261225)
+1. **SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback** (arXiv:2612.40880) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40880v1 — **Level unassigned**
+2. **Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation** (arXiv:2612.41137) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41137v1 — **Level unassigned**
+3. **Adaptive Macro Learning** (arXiv:2612.40148) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40148v1 — **Level unassigned**
+4. **NurseEdu: A Multi-Agent Nursing Education System with ISBAR Assessment** (arXiv:2612.39847) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39847v1 — **Level unassigned**
+5. **Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations** (arXiv:2612.40066) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40066v1 — **Level unassigned**
+6. **One Model, Two Markets: Bid-Aware Generative Recommendation** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2603.22231 — **Level unassigned**
+7. **Navigating the Unknown: A Chat-Based Collaborative Interface for Personalized Exploratory Tasks** — 2025. Score=5.23, Citations=33. URL: https://doi.org/10.1145/3708359.3712093 — **Level unassigned**
+8. **Towards Deep Conversational Recommendations** — 2018. Score=5.09, Citations=484. URL: https://doi.org/10.48550/arxiv.1812.07617 — **Level unassigned**
+9. **A Tropical Linear Approximation Framework and the Tropical Inversion Problem** (arXiv:2612.40768) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40768v1 — **Level unassigned**
+10. **Recommendation Systems for Gamified Serious Games Based on A Hybrid Multi-LLM Model and Dynamic Collaborative Filtering** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/clei71791.2026.11808722 — **Level unassigned**
+11. **CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.40811 — **Level unassigned**
+12. **CONTENT-BASED AND COLLABORATIVE FILTERING AS METHODS FOR BUILDING PERSONALIZED RECOMMENDER SYSTEMS** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.58168/mist2026_793-801 — **Level unassigned**
+13. **Multimodal Graph Retrieval-Augmented Sequential Recommendation via Collaborative Filtering Paths** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/978-981-92-8964-6_26 — **Level unassigned**
+14. **MusicRec: Audio, Lyrics, and Engagement Feature Enrichment for Music Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2606.00125 — **Level unassigned**
+15. **Multi-Modal Semantic Expansion with Constrained LLM Reranking for Conversational Music Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2608.23484 — **Level unassigned**
+16. **DisCoRec: Disentangled Conformity-aware Recommendation with LLM-Guided Multi-View Learning** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3805712.3809854 — **Level unassigned**
+17. **LLM-Informed Bayesian Content Exploration in Ultra-Recency Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3805712.3808498 — **Level unassigned**
+18. **MuPP: Multi-Preference Padding for Sequential Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3805712.3809950 — **Level unassigned**
+19. **AdaM-Rec: Adaptive Modality Routing for Multimodal Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.38455 — **Level unassigned**
+
 ## 2026-12-24 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (24 papers)
 

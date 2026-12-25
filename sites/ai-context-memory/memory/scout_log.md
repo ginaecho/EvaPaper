@@ -26,6 +26,33 @@
 
 
 
+
+## 2026-12-25 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (21 papers)
+
+### New Papers (Found: 20261225)
+1. **eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs** (arXiv:2612.40642) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40642v1 — **Level unassigned**
+2. **HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models** (arXiv:2612.41283) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41283v1 — **Level unassigned**
+3. **Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents** (arXiv:2612.37536) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37536v1 — **Level unassigned**
+4. **Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation** (arXiv:2612.40608) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40608v1 — **Level unassigned**
+5. **Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots** (arXiv:2612.41439) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41439v1 — **Level unassigned**
+6. **Slowly Changing Context: SCD Types 0, 1 and 2 as Compaction Policies for LLM Chatbots and Mid-Task Model Handoff** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-12233066/v1 — **Level unassigned**
+7. **The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache** (arXiv:2612.40502) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40502v1 — **Level unassigned**
+8. **Reversing the Matthew Split in KV Retention** (arXiv:2612.41245) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41245v1 — **Level unassigned**
+9. **Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers** (arXiv:2612.36815) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.36815v1 — **Level unassigned**
+10. **Active Spatial Reasoning Beyond Local Perception** (arXiv:2612.38762) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38762v1 — **Level unassigned**
+11. **KFinEval: A Curated Benchmark Suite for Real-World Korean Financial Language Understanding** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.18653/2026.findings-emnlp.286 — **Level unassigned**
+12. **LoRA: Low-Rank Adaptation of Large Language Models** — 2022. Score=5.19, Citations=44369. URL: https://doi.org/10.48550/arxiv.2106.09685 — **Level unassigned**
+13. **CLongEval: A Chinese Benchmark for Evaluating Long-Context Large Language Models** — 2024. Score=5.03, Citations=42. URL: https://doi.org/10.18653/v1/2024.findings-emnlp.230 — **Level unassigned**
+14. **Attention Sorting Combats Recency Bias In Long Context Language Models** — 2023. Score=5.03, Citations=133. URL: https://doi.org/10.48550/arxiv.2310.01427 — **Level unassigned**
+15. **Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs** — 2024. Score=5.01, Citations=641. URL: https://doi.org/10.48550/arxiv.2310.01801 — **Level unassigned**
+16. **Untie the Knots: An Efficient Data Augmentation Strategy for Long-Context Pre-Training in Language Models** — 2025. Score=5.00, Citations=19. URL: https://doi.org/10.18653/v1/2025.acl-long.62 — **Level unassigned**
+17. **RSIBench: Can AI Agents Improve Their Own Harnesses?** (arXiv:2612.41450) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41450v1 — **Level unassigned**
+18. **Strongly Language-Centric Causal World Models** (arXiv:2612.41447) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41447v1 — **Level unassigned**
+19. **Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss** (arXiv:2612.41406) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41406v1 — **Level unassigned**
+20. **ChunkKV Semantic Chunk Preservation and Accuracy in Needle-in-a-Haystack Benchmark** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.20636485 — **Level unassigned**
+21. **Compress What You See, Not What You Say: Anchored Context Distillation for Latent-Observation Software Engineering Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.31430 — **Level unassigned**
+
 ## 2026-12-24 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (25 papers)
 

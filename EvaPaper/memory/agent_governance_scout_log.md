@@ -34,6 +34,41 @@
 
 
 
+
+## 2026-12-25 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261225)
+1. **From Security to Safety: Towards Non-Adversarial Risks of AI Agents** (arXiv:2612.40619) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.40619 — **Layer 2 (Behavioral-Level)**
+2. **Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning** (arXiv:2612.40912) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40912v1 — **Layer 2 (Behavioral-Level)**
+3. **CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows** (arXiv:2612.41332) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41332v1 — **Layer 2 (Behavioral-Level)**
+4. **EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?** (arXiv:2612.41016) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41016v1 — **Layer 2 (Behavioral-Level)**
+5. **Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems** (arXiv:2612.39883) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.39883 — **Layer 2 (Behavioral-Level)**
+6. **Red Specter Academy: A Proposed Curriculum for Hands-On Agentic AI Security** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25563711 — **Layer 1 (Runtime-Level)**
+7. **Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked** (arXiv:2612.40708) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40708v1 — **Layer 2 (Behavioral-Level)**
+8. **DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy** (arXiv:2612.40869) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40869v1 — **Layer 2 (Behavioral-Level)**
+9. **When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State** (arXiv:2612.41317) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41317v1 — **Layer 1 (Runtime-Level)**
+10. **Hydra: Scaling Multi-Agent Reinforcement Learning for Research** (arXiv:2612.35149) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.35149v1 — **Layer 1 (Runtime-Level)**
+11. **Diagnosing Tool-Selection Reasoning in LLM Agents with Canary Tools** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2608.04719 — **Layer 2 (Behavioral-Level)**
+12. **BazaarBench: Delegation Safety in Decentralized C2C Marketplaces Run by LLM Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.48550/arxiv.2610.06748 — **Layer 2 (Behavioral-Level)**
+13. **Step-DeepResearch Technical Report** — 2025. Score=5.32, Citations=41. URL: https://doi.org/10.48550/arxiv.2512.20491 — **Layer 2 (Behavioral-Level)**
+14. **GeoContra: From Fluent GIS Code to Verifiable Spatial Analysis with Geography-Grounded Repair** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2605.00782 — **Layer 0 (Spec-Level)**
+15. **ICMTEST-2026 - Geotoolrag: an LLM-Based Workflow Planning Framework for Geospatial Decision-Making** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.26634/jse.20.4.1465 — **Layer 1 (Runtime-Level)**
+16. **PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.03735 — **Layer 0 (Spec-Level)**
+17. **Same Place, Different Answer: Why LLM Estimates Don't Add Up across Spatial Scales** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.40773 — **Layer 1 (Runtime-Level)**
+18. **GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.00323 — **Layer 2 (Behavioral-Level)**
+19. **HazardWeaver: Scientific Route Selection for Hazard Analysis Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.03591 — **Layer 0 (Spec-Level)**
+20. **The Authorization Layer: The Enterprise AI Agent Governance Framework Library** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.21245689 — **Layer 1 (Runtime-Level)**
+21. **Responsibility Vacuum in agent Skill Ecosystems: An Exploratory Anticipatory Governance Framework from the Pacing Problem Perspective Authors** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2139/ssrn.6881658 — **Layer unassigned**
+22. **Agentic AI Governance: A Practical Framework for Overseeing Autonomous AI Agents in the Enterprise** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.13140/rg.2.2.27228.96640 — **Layer unassigned**
+23. **The Agentic Governance Ribbon: A Provenance-First Framework for Governing Agentic AI Across Regulatory Regimes** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.20275127 — **Layer 0 (Spec-Level)**
+24. **AI Agent Lifecycle Governance Framework** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.23419946 — **Layer 1 (Runtime-Level)**
+25. **Governance and Accountability of Autonomous AI Agents Across Jurisdictions: A Systematic Review and Open Challenges** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25314730 — **Layer 0 (Spec-Level)**
+26. **Agent-First Development: A Paradigm for Code Written to Be Read by Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.20355339 — **Layer 1 (Runtime-Level)**
+27. **Artifact-Driven Methodology for LLM Coding Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.21139627 — **Layer 0 (Spec-Level)**
+28. **THE IMPACT OF AGENTIC CODING ON THE MODERN SOFTWARE DEVELOPMENT LIFECYCLE** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.21682074 — **Layer 2 (Behavioral-Level)**
+29. **Skill-Augmented AI Coding Agents: A Two-Layer Framework for SKILL.md Design and Developer Productivity** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.58806/ijmir.2026.v3i6n03 — **Layer 0 (Spec-Level)**
+
 ## 2026-12-24 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 

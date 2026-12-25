@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 25, 2026** — 21 newly surfaced papers](#december-25-2026-scout-addendum-21-newly-surfaced-papers)
 - [**December 24, 2026** — 25 newly surfaced papers](#december-24-2026-scout-addendum-25-newly-surfaced-papers)
 - [**December 23, 2026** — 23 newly surfaced papers](#december-23-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 22, 2026** — 26 newly surfaced papers](#december-22-2026-scout-addendum-26-newly-surfaced-papers)
@@ -30,6 +31,71 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 25, 2026 scout addendum: 21 newly surfaced papers
+
+1. **eTorch-QNN: An Open and Extendable Low-Bit LLM Deployment Framework with ExecuTorch and QNN on Qualcomm NPUs** (2026) ([arXiv:2612.40642](https://arxiv.org/abs/2612.40642))
+   - 0 citations | Level unassigned
+
+2. **HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models** (2026) ([arXiv:2612.41283](https://arxiv.org/abs/2612.41283))
+   - 0 citations | Level unassigned
+
+3. **Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents** (2026) ([arXiv:2612.37536](https://arxiv.org/abs/2612.37536))
+   - 0 citations | Level unassigned
+
+4. **Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation** (2026) ([arXiv:2612.40608](https://arxiv.org/abs/2612.40608))
+   - 0 citations | Level unassigned
+
+5. **Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots** (2026) ([arXiv:2612.41439](https://arxiv.org/abs/2612.41439))
+   - 0 citations | Level unassigned
+
+6. **Slowly Changing Context: SCD Types 0, 1 and 2 as Compaction Policies for LLM Chatbots and Mid-Task Model Handoff** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-12233066/v1)
+   - 0 citations | Level unassigned
+
+7. **The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache** (2026) ([arXiv:2612.40502](https://arxiv.org/abs/2612.40502))
+   - 0 citations | Level unassigned
+
+8. **Reversing the Matthew Split in KV Retention** (2026) ([arXiv:2612.41245](https://arxiv.org/abs/2612.41245))
+   - 0 citations | Level unassigned
+
+9. **Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers** (2026) ([arXiv:2612.36815](https://arxiv.org/abs/2612.36815))
+   - 0 citations | Level unassigned
+
+10. **Active Spatial Reasoning Beyond Local Perception** (2026) ([arXiv:2612.38762](https://arxiv.org/abs/2612.38762))
+   - 0 citations | Level unassigned
+
+11. **KFinEval: A Curated Benchmark Suite for Real-World Korean Financial Language Understanding** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.286)
+   - 1 citations | Level unassigned
+
+12. **LoRA: Low-Rank Adaptation of Large Language Models** (2022) — [DOI](https://doi.org/10.48550/arxiv.2106.09685)
+   - 44369 citations | Level unassigned
+
+13. **CLongEval: A Chinese Benchmark for Evaluating Long-Context Large Language Models** (2024) — [DOI](https://doi.org/10.18653/v1/2024.findings-emnlp.230)
+   - 42 citations | Level unassigned
+
+14. **Attention Sorting Combats Recency Bias In Long Context Language Models** (2023) — [DOI](https://doi.org/10.48550/arxiv.2310.01427)
+   - 133 citations | Level unassigned
+
+15. **Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs** (2024) — [DOI](https://doi.org/10.48550/arxiv.2310.01801)
+   - 641 citations | Level unassigned
+
+16. **Untie the Knots: An Efficient Data Augmentation Strategy for Long-Context Pre-Training in Language Models** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.62)
+   - 19 citations | Level unassigned
+
+17. **RSIBench: Can AI Agents Improve Their Own Harnesses?** (2026) ([arXiv:2612.41450](https://arxiv.org/abs/2612.41450))
+   - 0 citations | Level unassigned
+
+18. **Strongly Language-Centric Causal World Models** (2026) ([arXiv:2612.41447](https://arxiv.org/abs/2612.41447))
+   - 0 citations | Level unassigned
+
+19. **Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss** (2026) ([arXiv:2612.41406](https://arxiv.org/abs/2612.41406))
+   - 0 citations | Level unassigned
+
+20. **ChunkKV Semantic Chunk Preservation and Accuracy in Needle-in-a-Haystack Benchmark** (2026) — [DOI](https://doi.org/10.5281/zenodo.20636485)
+   - 0 citations | Level unassigned
+
+21. **Compress What You See, Not What You Say: Anchored Context Distillation for Latent-Observation Software Engineering Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.31430)
+   - 0 citations | Level unassigned
 
 ### December 24, 2026 scout addendum: 25 newly surfaced papers
 
