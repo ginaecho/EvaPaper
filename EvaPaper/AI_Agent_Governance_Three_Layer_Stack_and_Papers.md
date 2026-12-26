@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 26, 2026** — 27 newly surfaced papers](#december-26-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 25, 2026** — 29 newly surfaced papers](#december-25-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 24, 2026** — 30 newly surfaced papers](#december-24-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 23, 2026** — 29 newly surfaced papers](#december-23-2026-scout-addendum-29-newly-surfaced-papers)
@@ -51,6 +52,89 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 26, 2026 scout addendum: 27 newly surfaced papers
+
+1. **NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents** (2026) ([arXiv:2612.39541](https://arxiv.org/abs/2612.39541))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+2. **Log-To-Leak: Prompt Injection Attacks on Tool-Using LLM Agents via the Model Context Protocol** (2026) — [DOI](https://doi.org/10.1145/3847320.3847399)
+   - 12 citations | Layer 1 (Runtime-Level)
+
+3. **Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It** (2026) ([arXiv:2612.41276](https://arxiv.org/abs/2612.41276))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+4. **Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study** (2026) ([arXiv:2612.35982](https://arxiv.org/abs/2612.35982))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+5. **Multi-Level Fault Diagnosis for LLM-based Multi-Agent Systems** (2026) ([arXiv:2612.36100](https://arxiv.org/abs/2612.36100))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+6. **How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents** (2026) ([arXiv:2612.40874](https://arxiv.org/abs/2612.40874))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding** (2026) ([arXiv:2612.41096](https://arxiv.org/abs/2612.41096))
+   - 0 citations | Layer 0 (Spec-Level)
+
+8. **H-SCORE: Automated Scoring and Prioritization of Hardware and Firmware Vulnerabilities** (2026) ([arXiv:2612.33715](https://arxiv.org/abs/2612.33715))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+9. **Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark** (2026) ([arXiv:2612.35713](https://arxiv.org/abs/2612.35713))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+10. **Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory** (2026) ([arXiv:2612.40629](https://arxiv.org/abs/2612.40629))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+11. **AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents** (2024) — [DOI](https://doi.org/10.52202/079017-2365)
+   - 666 citations | Layer 2 (Behavioral-Level)
+
+12. **Code is Cheap, Judgment is Not: The Rise of Integration Skill in the Age of AI-Written Code** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-10571966/v1)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+13. **Productivity vs. Compliance: The New Engineering Challenge of AI Coding Assistants in Regulated Codebases** (2026) — [DOI](https://doi.org/10.70917/ijcisim-2026-4825)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+14. **Code You Didn't Write, Risk You Still Own: Governing LLM Coding Assistants in Regulated Financial Software** (2026) — [DOI](https://doi.org/10.70593/978-81-6632-094-1)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+15. **Closing the Governance Gap: A Skill-Based Framework for Auditable Generative AI in Enterprise Software Engineering** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.31911.10406)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+16. **Code You Didn't Write, Risk You Still Own: Governing LLM Coding Assistants in Regulated Financial Software - Second Edition** (2026) — [DOI](https://doi.org/10.70593/978-81-6632-146-7)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+17. **Evaluating Agentic Reasoning Patterns for Financial Data Analytics: A Domain-Specific Benchmark for ReAct, Plan-and-Execute, and Reflexion** (2026) — [DOI](https://doi.org/10.5281/zenodo.21250672)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+18. **Studio e Valutazione di Sistemi Multi-Agente Basati su Large Language Models per la Risoluzione di Compiti Complessi: Mappatura, Benchmarking e Validazione Empirica** (2026) — [Link](https://etd.adm.unipi.it/theses/available/etd-02102026-123520/)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+19. **Peeking Under the Hood of Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.1145/3786335.3813204)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+20. **MAS-Lab: A Specification-Driven Validation Framework for Reliable Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.30546)
+   - 0 citations | Layer 0 (Spec-Level)
+
+21. **ForestBench: A Unified Graph Framework for Evaluating Multi-Agent Collaboration** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.08605)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+22. **Position: Towards an Online, Dynamic, and Process-Transparent Evaluation Paradigm for Autonomous Agents** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.16168.94722)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+23. **Adaptive Switching Between Self-Verification and Cross-Agent Verification in Multi-Agent Systems: A Unified Framework for Dynamic Verification Coordination** (2026) — [DOI](https://doi.org/10.5281/zenodo.23365089)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+24. **Adaptive Switching Between Self-Correction and Mutual Correction in Multi-Agent Systems: A Feedback-Driven Framework for Dynamic Error Repair** (2026) — [DOI](https://doi.org/10.5281/zenodo.23365060)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+25. **Adaptive Switching Between Self-Knowledge Integration and Cross-Model Knowledge Integration in Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.5281/zenodo.23392033)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+26. **Adaptive Self–Mutual Evaluation for Self-and-Mutual Models: A Unified Framework for State-Dependent Switching Between Internal and Relational Evaluation** (2026) — [DOI](https://doi.org/10.5281/zenodo.23385298)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+27. **Cross-Model Collaboration for Enhancing LLM-Based Code Generation** (2026) — [DOI](https://doi.org/10.1145/3840382)
+   - 0 citations | Layer 2 (Behavioral-Level)
 
 ### December 25, 2026 scout addendum: 29 newly surfaced papers
 

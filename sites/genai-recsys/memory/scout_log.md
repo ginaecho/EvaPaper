@@ -29,6 +29,30 @@
 
 
 
+
+## 2026-12-26 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (18 papers)
+
+### New Papers (Found: 20261226)
+1. **MLGH-RAG: Multimodal Local–Global Hypergraph Retrieval-Augmented Large Language Models for Explainable Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.eswa.2026.135627 — **Level unassigned**
+2. **Proposed ROI: A Novel Tool for Identifying Personal Data Recipients in Organisations Leveraging LLMs** (arXiv:2612.41037) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41037v1 — **Level unassigned**
+3. **ReAU: A Global-to-Local Perspective for Refining Alignment and Uniformity in Collaborative Filtering** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.1145/3770855.3817818 — **Level unassigned**
+4. **LWGR: Lagrangian-Constrained Personalized World Knowledge for Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3805712.3809677 — **Level unassigned**
+5. **Modality-Adaptive Fusion with Knowledge Graph Attention Network for Multi-Modal Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.12677/csa.2026.163084 — **Level unassigned**
+6. **Collaborative-Guided Diffusion for Sequential Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/tkde.2026.3722938 — **Level unassigned**
+7. **FedMMSR: Federated Multi-Modal Recommendation With Structural Guidance and Robust Integration** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/tkde.2026.3736499 — **Level unassigned**
+8. **Harnessing Query Context for Personalized User Intent-Aware Sequential Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3774935.3806781 — **Level unassigned**
+9. **Knowledge-Guided Contrastive Preference Modeling for Sequential Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/tcss.2026.3693309 — **Level unassigned**
+10. **Routing Between Generative and Collaborative User Profiles: A Serving-Time Gate for Controllable Novelty** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.39043 — **Level unassigned**
+11. **When LLM-Inferred User Context Adds Value in Production Streaming Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.38999 — **Level unassigned**
+12. **FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.28814 — **Level unassigned**
+13. **Disobedience for a cause: Leveraging Implicit Objectives in User Plans by LLM Surrogates** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.21203/rs.3.rs-9000614/v1 — **Level unassigned**
+14. **Joint Modeling of Candidate and Recruiter Preferences for Fair Two-Sided Job Matching** — 2026. Score=5.00, Citations=0. URL: https://resolver.tudelft.nl/fa50160c-fedc-4531-956c-bdfb2fc108cd — **Level unassigned**
+15. **PLUME: Parameter-Efficient Personalization of Large Language Models via Low-Rank User Modulation in Shared Subspaces** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.04715 — **Level unassigned**
+16. **From Clusters to Characters: USERPRINT for Cross-Dataset Transfer in LLM Personalization** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.procs.2026.01.050 — **Level unassigned**
+17. **Bespoke Ad Targeting via LLM-Generated User Profiles and RAG-Based Recommendations** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/aixdke67294.2026.00030 — **Level unassigned**
+18. **Dual Debiasing in LLM-based Recommendation** — 2025. Score=4.98, Citations=18. URL: https://doi.org/10.1145/3726302.3730181 — **Level unassigned**
+
 ## 2026-12-25 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (19 papers)
 

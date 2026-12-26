@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 26, 2026** — 18 newly surfaced papers](#december-26-2026-scout-addendum-18-newly-surfaced-papers)
 - [**December 25, 2026** — 19 newly surfaced papers](#december-25-2026-scout-addendum-19-newly-surfaced-papers)
 - [**December 24, 2026** — 24 newly surfaced papers](#december-24-2026-scout-addendum-24-newly-surfaced-papers)
 - [**December 23, 2026** — 29 newly surfaced papers](#december-23-2026-scout-addendum-29-newly-surfaced-papers)
@@ -32,6 +33,62 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 26, 2026 scout addendum: 18 newly surfaced papers
+
+1. **MLGH-RAG: Multimodal Local–Global Hypergraph Retrieval-Augmented Large Language Models for Explainable Recommendation** (2026) — [DOI](https://doi.org/10.1016/j.eswa.2026.135627)
+   - 0 citations | Level unassigned
+
+2. **Proposed ROI: A Novel Tool for Identifying Personal Data Recipients in Organisations Leveraging LLMs** (2026) ([arXiv:2612.41037](https://arxiv.org/abs/2612.41037))
+   - 0 citations | Level unassigned
+
+3. **ReAU: A Global-to-Local Perspective for Refining Alignment and Uniformity in Collaborative Filtering** (2026) — [DOI](https://doi.org/10.1145/3770855.3817818)
+   - 1 citations | Level unassigned
+
+4. **LWGR: Lagrangian-Constrained Personalized World Knowledge for Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3805712.3809677)
+   - 0 citations | Level unassigned
+
+5. **Modality-Adaptive Fusion with Knowledge Graph Attention Network for Multi-Modal Recommendation** (2026) — [DOI](https://doi.org/10.12677/csa.2026.163084)
+   - 0 citations | Level unassigned
+
+6. **Collaborative-Guided Diffusion for Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1109/tkde.2026.3722938)
+   - 0 citations | Level unassigned
+
+7. **FedMMSR: Federated Multi-Modal Recommendation With Structural Guidance and Robust Integration** (2026) — [DOI](https://doi.org/10.1109/tkde.2026.3736499)
+   - 0 citations | Level unassigned
+
+8. **Harnessing Query Context for Personalized User Intent-Aware Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1145/3774935.3806781)
+   - 0 citations | Level unassigned
+
+9. **Knowledge-Guided Contrastive Preference Modeling for Sequential Recommendation** (2026) — [DOI](https://doi.org/10.1109/tcss.2026.3693309)
+   - 0 citations | Level unassigned
+
+10. **Routing Between Generative and Collaborative User Profiles: A Serving-Time Gate for Controllable Novelty** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.39043)
+   - 0 citations | Level unassigned
+
+11. **When LLM-Inferred User Context Adds Value in Production Streaming Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.38999)
+   - 0 citations | Level unassigned
+
+12. **FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.28814)
+   - 0 citations | Level unassigned
+
+13. **Disobedience for a cause: Leveraging Implicit Objectives in User Plans by LLM Surrogates** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-9000614/v1)
+   - 0 citations | Level unassigned
+
+14. **Joint Modeling of Candidate and Recruiter Preferences for Fair Two-Sided Job Matching** (2026) — [Link](https://resolver.tudelft.nl/fa50160c-fedc-4531-956c-bdfb2fc108cd)
+   - 0 citations | Level unassigned
+
+15. **PLUME: Parameter-Efficient Personalization of Large Language Models via Low-Rank User Modulation in Shared Subspaces** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.04715)
+   - 0 citations | Level unassigned
+
+16. **From Clusters to Characters: USERPRINT for Cross-Dataset Transfer in LLM Personalization** (2026) — [DOI](https://doi.org/10.1016/j.procs.2026.01.050)
+   - 0 citations | Level unassigned
+
+17. **Bespoke Ad Targeting via LLM-Generated User Profiles and RAG-Based Recommendations** (2026) — [DOI](https://doi.org/10.1109/aixdke67294.2026.00030)
+   - 0 citations | Level unassigned
+
+18. **Dual Debiasing in LLM-based Recommendation** (2025) — [DOI](https://doi.org/10.1145/3726302.3730181)
+   - 18 citations | Level unassigned
 
 ### December 25, 2026 scout addendum: 19 newly surfaced papers
 

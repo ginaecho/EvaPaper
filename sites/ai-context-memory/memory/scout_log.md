@@ -27,6 +27,39 @@
 
 
 
+
+## 2026-12-26 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261226)
+1. **State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs** (arXiv:2612.40097) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40097v1 — **Level unassigned**
+2. **Compact and Unified Feed-Forward 4D Gaussian Splatting** (arXiv:2612.40687) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40687v1 — **Level unassigned**
+3. **Decomposing the Residue of Deletion Requests in Agent Memory** (arXiv:2612.41075) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41075v1 — **Level unassigned**
+4. **When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search** (arXiv:2612.38552) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38552v1 — **Level unassigned**
+5. **Non-Blocking Simulated Feedback Policy Learning for Long-Context Language Model Tasks: Probabilistic Feedback Availability and Asynchronous Online Adaptation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25588751 — **Level unassigned**
+6. **CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.08376 — **Level unassigned**
+7. **DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation** (arXiv:2612.34193) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.34193v1 — **Level unassigned**
+8. **KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models** (arXiv:2612.40477) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40477v1 — **Level unassigned**
+9. **Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory** (arXiv:2612.40671) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40671v1 — **Level unassigned**
+10. **When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments** (arXiv:2612.38409) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38409v1 — **Level unassigned**
+11. **Self-Improvements in Modern Agentic Systems: A Survey** — 2026. Score=6.84, Citations=68. URL: https://doi.org/10.48550/arxiv.2607.13104 — **Level unassigned**
+12. **From Observation to Intervention: Memory in Brains and Large Language Models** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2608.12377 — **Level unassigned**
+13. **CALLIC: Content Adaptive Learning for Lossless Image Compression** — 2025. Score=5.02, Citations=20. URL: https://doi.org/10.1609/aaai.v39i5.32494 — **Level unassigned**
+14. **A Long Code Text Compression Method for Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/ainit70033.2026.11558084 — **Level unassigned**
+15. **Prediction-Based Compression Using Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/mbits.2026.3724829 — **Level unassigned**
+16. **When to Summarise: Survival-Discounted Fold Timing for Multi-Turn LLM Guardrails** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24845442 — **Level unassigned**
+17. **RAMP: Retrieval Augmented Deep Perturbation Prompt Learning for Multimodal Aspect Based Sentiment Analysis** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3859489 — **Level unassigned**
+18. **Hybrid CNN-Autoencoder and Lempel-Ziv Approach for Efficient Lossless Image Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.26634/jip.13.1.1207 — **Level unassigned**
+19. **LUMI: Tokenizer-Agnostic LLM-Based Lossless Image Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2607.08221 — **Level unassigned**
+20. **DepthSketch-KV: Query-Conditioned Cross-Layer Residual Sketches for Long-Context KV Cache Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.20944/preprints202607.0703.v1 — **Level unassigned**
+21. **Compress-then-Correct Decoding: The Full DeepSeek-V4.1-Flash-1017 on a Five-Year-Old Gaming PC** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.23577837 — **Level unassigned**
+22. **Think Less, Store Smarter: A Theoretical Framework for Type-Aware KV Cache Quantization in Large Reasoning Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.19480665 — **Level unassigned**
+23. **A Simple Composable Pipeline for High-Ratio KV Cache Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.18332223 — **Level unassigned**
+24. **Selective Retention Under Constraint: Engineering Principles Unifying KV-Cache Compression Across Layer, Sequence, and Storage Dimensions** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.20773257 — **Level unassigned**
+25. **PrimeKV: Preserving critical KV cache without attention scores for long-context inference** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.neucom.2026.135317 — **Level unassigned**
+26. **Design and Evaluation of a Memory Consolidation Framework for Long-term LLM Agents: Mitigating Memory Drift, Contradictions, and Information Decay** — 2026. Score=5.00, Citations=0. URL: http://hdl.handle.net/10138/639511 — **Level unassigned**
+27. **Difficulty-Aware Inference-Time Steering for Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.27847 — **Level unassigned**
+
 ## 2026-12-25 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (21 papers)
 
