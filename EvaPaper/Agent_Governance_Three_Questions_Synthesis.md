@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 27, 2026** — Scout Update: 28 papers](#december-27-2026-scout-update)
 - [**December 26, 2026** — Scout Update: 27 papers](#december-26-2026-scout-update)
 - [**December 25, 2026** — Scout Update: 29 papers](#december-25-2026-scout-update)
 - [**December 24, 2026** — Scout Update: 30 papers](#december-24-2026-scout-update)
@@ -147,6 +148,55 @@
 
 
 ---
+
+
+---
+
+## December 27, 2026 Scout Update
+
+New papers discovered: **28** across governance layers.
+
+### Layer 0 (Spec-Level) (4 papers)
+
+- **BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests** (2026) — [arXiv:2612.40707](https://arxiv.org/abs/2612.40707)
+- **Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents** (2026) — [arXiv:2612.40017](https://arxiv.org/abs/2612.40017)
+- **Beyond Magic and Godlike Authority Clarke's Third Law, Shermer's Last Law, and the Epistemology of AGI and SGI** (2026) — [DOI](https://doi.org/10.5281/zenodo.23044476)
+- **Clarification Timing under a Fixed Search Budget** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.41080)
+
+### Layer 1 (Runtime-Level) (7 papers)
+
+- **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** (2026) — [arXiv:2612.40984](https://arxiv.org/abs/2612.40984)
+- **Improving Attacks on Agents with Adversarial Decision Support** (2026) — [arXiv:2612.40277](https://arxiv.org/abs/2612.40277)
+- **When Saying "No" Is Not Enough: Cognitive-Action Decoupling and the Illusion of Safety in LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.19663619)
+- **Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.36802)
+- **TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.04470)
+- **When Recognition Does Not Imply Inhibition: A Conceptual Distinction and an Open Architectural Hypothesis for LLM Workflows** (2026) — [DOI](https://doi.org/10.5281/zenodo.18338330)
+- **The Agent Amendments: Repairing exams for trustworthy evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.04609)
+
+### Layer 2 (Behavioral-Level) (15 papers)
+
+- **MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory** (2026) — [arXiv:2612.40020](https://arxiv.org/abs/2612.40020)
+- **Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance** (2026) — [arXiv:2612.40054](https://arxiv.org/abs/2612.40054)
+- **AURA-Eval: Evaluation Framework for Acting Under Risk Awareness in LLM Agent Trajectories** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.06783)
+- **Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.40924)
+- **Mr.LHDR: A Benchmark for Multimodal Real-World Long-Horizon Deep Research Agents** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.27194.15043)
+- **MIRA: A Multimodal Illustrated Deep Research Agent for Controllable Reports** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.25926)
+- **ScholarQuest: A Taxonomy-Guided Benchmark for Agentic Academic Paper Search in Open Literature Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.20235)
+- **FinNextAssist: Towards Professional Financial Deep Research Assistant** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.03174)
+- **Deep Search in Real-World Web Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.30181)
+- **JuryFlow: Disagreement-Guided Human-in-the-Loop Multi-Agent Evaluation** (2026) — [DOI](https://doi.org/10.1145/3841580.3841619)
+- **Enhancing Multi-Agent LLM Output Quality Through Adversarial Critique: a Cross-Domain Evaluation** (2026) — [DOI](https://doi.org/10.1109/icnccom69117.2026.11736314)
+- **Evaluating and Improving the Reliability of LLM-Generated Code Refactorings** (2026) — [DOI](https://doi.org/10.83197/9163)
+- **Evaluating LLM-Based Test Refactoring with a Behavior-Preserving Composite Metric** (2026) — [DOI](https://doi.org/10.1145/3774748.3795657)
+- **Not All Correct Fixes Run Alike: An Empirical Study of Patch Performance in Repository-Level Issue Resolution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.13563)
+- **Merged, but Did It Fix the Issue? Using LLMs to Link GitHub Issues to Their Fixes** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.37465)
+
+### Layer unassigned (2 papers)
+
+- **REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era** (2026) — [arXiv:2612.40364](https://arxiv.org/abs/2612.40364)
+- **Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent** (2026) — [arXiv:2612.40356](https://arxiv.org/abs/2612.40356)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 26, 2026 Scout Update
 

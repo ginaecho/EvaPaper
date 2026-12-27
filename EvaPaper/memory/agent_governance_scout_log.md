@@ -36,6 +36,40 @@
 
 
 
+
+## 2026-12-27 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261227)
+1. **REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era** (arXiv:2612.40364) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40364v1 — **Layer unassigned**
+2. **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** (arXiv:2612.40984) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40984v1 — **Layer 1 (Runtime-Level)**
+3. **Improving Attacks on Agents with Adversarial Decision Support** (arXiv:2612.40277) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40277v1 — **Layer 1 (Runtime-Level)**
+4. **BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests** (arXiv:2612.40707) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40707v1 — **Layer 0 (Spec-Level)**
+5. **MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory** (arXiv:2612.40020) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40020v1 — **Layer 2 (Behavioral-Level)**
+6. **Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent** (arXiv:2612.40356) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40356v1 — **Layer unassigned**
+7. **Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance** (arXiv:2612.40054) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40054v1 — **Layer 2 (Behavioral-Level)**
+8. **Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents** (arXiv:2612.40017) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.40017v1 — **Layer 0 (Spec-Level)**
+9. **When Saying "No" Is Not Enough: Cognitive-Action Decoupling and the Illusion of Safety in LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.19663619 — **Layer 1 (Runtime-Level)**
+10. **AURA-Eval: Evaluation Framework for Acting Under Risk Awareness in LLM Agent Trajectories** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2609.06783 — **Layer 2 (Behavioral-Level)**
+11. **Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.40924 — **Layer 2 (Behavioral-Level)**
+12. **Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.36802 — **Layer 1 (Runtime-Level)**
+13. **TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.04470 — **Layer 1 (Runtime-Level)**
+14. **Beyond Magic and Godlike Authority Clarke's Third Law, Shermer's Last Law, and the Epistemology of AGI and SGI** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.23044476 — **Layer 0 (Spec-Level)**
+15. **When Recognition Does Not Imply Inhibition: A Conceptual Distinction and an Open Architectural Hypothesis for LLM Workflows** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.18338330 — **Layer 1 (Runtime-Level)**
+16. **Mr.LHDR: A Benchmark for Multimodal Real-World Long-Horizon Deep Research Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.13140/rg.2.2.27194.15043 — **Layer 2 (Behavioral-Level)**
+17. **MIRA: A Multimodal Illustrated Deep Research Agent for Controllable Reports** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.25926 — **Layer 2 (Behavioral-Level)**
+18. **ScholarQuest: A Taxonomy-Guided Benchmark for Agentic Academic Paper Search in Open Literature Environments** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2606.20235 — **Layer 2 (Behavioral-Level)**
+19. **Clarification Timing under a Fixed Search Budget** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.41080 — **Layer 0 (Spec-Level)**
+20. **FinNextAssist: Towards Professional Financial Deep Research Assistant** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.03174 — **Layer 2 (Behavioral-Level)**
+21. **Deep Search in Real-World Web Environments** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.30181 — **Layer 2 (Behavioral-Level)**
+22. **JuryFlow: Disagreement-Guided Human-in-the-Loop Multi-Agent Evaluation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3841580.3841619 — **Layer 2 (Behavioral-Level)**
+23. **Enhancing Multi-Agent LLM Output Quality Through Adversarial Critique: a Cross-Domain Evaluation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/icnccom69117.2026.11736314 — **Layer 2 (Behavioral-Level)**
+24. **Evaluating and Improving the Reliability of LLM-Generated Code Refactorings** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.83197/9163 — **Layer 2 (Behavioral-Level)**
+25. **Evaluating LLM-Based Test Refactoring with a Behavior-Preserving Composite Metric** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3774748.3795657 — **Layer 2 (Behavioral-Level)**
+26. **Not All Correct Fixes Run Alike: An Empirical Study of Patch Performance in Repository-Level Issue Resolution** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2610.13563 — **Layer 2 (Behavioral-Level)**
+27. **The Agent Amendments: Repairing exams for trustworthy evaluation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.04609 — **Layer 1 (Runtime-Level)**
+28. **Merged, but Did It Fix the Issue? Using LLMs to Link GitHub Issues to Their Fixes** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.37465 — **Layer 2 (Behavioral-Level)**
+
 ## 2026-12-26 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 

@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 27, 2026** — 23 newly surfaced papers](#december-27-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 26, 2026** — 18 newly surfaced papers](#december-26-2026-scout-addendum-18-newly-surfaced-papers)
 - [**December 25, 2026** — 19 newly surfaced papers](#december-25-2026-scout-addendum-19-newly-surfaced-papers)
 - [**December 24, 2026** — 24 newly surfaced papers](#december-24-2026-scout-addendum-24-newly-surfaced-papers)
@@ -33,6 +34,77 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 27, 2026 scout addendum: 23 newly surfaced papers
+
+1. **Personalized music-teaching recommendation system via multimodal data fusion** (2026) — [DOI](https://doi.org/10.1007/s44163-026-01929-2)
+   - 0 citations | Level unassigned
+
+2. **Personalized Safety in LLMs: A Benchmark and A Planning-Based Agent Approach** (2025) — [DOI](https://doi.org/10.52202/085713-3250)
+   - 29 citations | Level unassigned
+
+3. **Aesthetic-Enhanced Multimodal Knowledge Graphs via LLMs for Interoperable Recommender Systems** (2026) — [DOI](https://doi.org/10.1145/3748522.3779991)
+   - 0 citations | Level unassigned
+
+4. **Context-Aware and Knowledge-Grounded Conversational Recommendation with Prompt Learning** (2026) — [DOI](https://doi.org/10.1007/978-981-95-7078-2_26)
+   - 0 citations | Level unassigned
+
+5. **Knowledge-Enhanced Multi-agent for LLM-Based Recommendation** (2026) — [DOI](https://doi.org/10.1007/978-3-032-21300-6_48)
+   - 0 citations | Level unassigned
+
+6. **LLM Agents for Financial Knowledge Graphs: A Survey** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.33584)
+   - 0 citations | Level unassigned
+
+7. **TenderMatch for Evidence Grounded Tender Recommendation with Fixed and Adaptive GraphRAG** (2026) — [DOI](https://doi.org/10.5281/zenodo.23655743)
+   - 0 citations | Level unassigned
+
+8. **Toward Trustworthy Recommender Systems in the Era of Agentic AI: From Relational User Modeling to Generative Personalization** (2026) — [DOI](https://doi.org/10.24963/ijcai.2026/905)
+   - 0 citations | Level unassigned
+
+9. **Emotion-Aware Personalization: Resonating Short-Video Recommendations via Multi-Modal Affective Computing** (2026) — [DOI](https://doi.org/10.1109/secon68281.2026.11579241)
+   - 0 citations | Level unassigned
+
+10. **Voice Empowered Graph Representation for Personalized Recommendation Assistants** (2026) — [DOI](https://doi.org/10.1109/tcss.2026.3718724)
+   - 0 citations | Level unassigned
+
+11. **Learning Dynamic User Personas from Implicit Interaction Streams via Iterative Refinement** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.26473)
+   - 0 citations | Level unassigned
+
+12. **Large Language Models Should Learn Personalized Rather Than Aggregated Human Preferences** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.07629)
+   - 0 citations | Level unassigned
+
+13. **Internalizing Identity: Safety-Utility Trade-Offs in Large Language Models through Personas and Personalization** (2026) — [DOI](https://doi.org/10.17615/jzf9-5654)
+   - 0 citations | Level unassigned
+
+14. **Generative Reasoning Recommendation via LLMs** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.20815)
+   - 17 citations | Level unassigned
+
+15. **KERAG_R: Knowledge-Enhanced Retrieval-Augmented Generation for Recommendation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.05863)
+   - 17 citations | Level unassigned
+
+16. **A Comprehensive Review on Harnessing Large Language Models to Overcome Recommender System Challenges** (2025) — [DOI](https://doi.org/10.2139/ssrn.5359269)
+   - 16 citations | Level unassigned
+
+17. **Personalized Exercise Recommendation with Semantically-Grounded Knowledge Tracing** (2025) — [DOI](https://doi.org/10.52202/085713-0440)
+   - 16 citations | Level unassigned
+
+18. **TOBUGraph: Knowledge Graph-Based Retrieval for Enhanced LLM Performance Beyond RAG** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-industry.93)
+   - 16 citations | Level unassigned
+
+19. **MLLM4Rec : multimodal information enhancing LLM for sequential recommendation** (2024) — [DOI](https://doi.org/10.1007/s10844-024-00915-3)
+   - 32 citations | Level unassigned
+
+20. **Knowledge Graph Pruning for Recommendation** (2025) — [DOI](https://doi.org/10.1145/3769107)
+   - 15 citations | Level unassigned
+
+21. **Limitations of Current Evaluation Practices for Conversational Recommender Systems and the Potential of User Simulation** (2025) — [DOI](https://doi.org/10.1145/3767695.3769478)
+   - 15 citations | Level unassigned
+
+22. **Evaluating User Experience in Conversational Recommender Systems: A Systematic Review Across Classical and LLM-Powered Approaches** (2025) — [DOI](https://doi.org/10.1145/3764687.3764714)
+   - 15 citations | Level unassigned
+
+23. **Just Ask for Music (JAM): Multimodal and Personalized Natural Language Music Recommendation** (2025) — [DOI](https://doi.org/10.1145/3705328.3748020)
+   - 15 citations | Level unassigned
 
 ### December 26, 2026 scout addendum: 18 newly surfaced papers
 

@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 27, 2026** — 26 newly surfaced papers](#december-27-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 26, 2026** — 27 newly surfaced papers](#december-26-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 25, 2026** — 21 newly surfaced papers](#december-25-2026-scout-addendum-21-newly-surfaced-papers)
 - [**December 24, 2026** — 25 newly surfaced papers](#december-24-2026-scout-addendum-25-newly-surfaced-papers)
@@ -32,6 +33,86 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 27, 2026 scout addendum: 26 newly surfaced papers
+
+1. **MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models** (2026) ([arXiv:2612.40296](https://arxiv.org/abs/2612.40296))
+   - 0 citations | Level unassigned
+
+2. **Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory** (2026) ([arXiv:2612.40629](https://arxiv.org/abs/2612.40629))
+   - 0 citations | Level unassigned
+
+3. **WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model** (2026) ([arXiv:2612.38306](https://arxiv.org/abs/2612.38306))
+   - 0 citations | Level unassigned
+
+4. **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** (2026) ([arXiv:2612.40984](https://arxiv.org/abs/2612.40984))
+   - 0 citations | Level unassigned
+
+5. **CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.25673)
+   - 9 citations | Level unassigned
+
+6. **RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory** (2026) ([arXiv:2612.34253](https://arxiv.org/abs/2612.34253))
+   - 0 citations | Level unassigned
+
+7. **RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?** (2026) ([arXiv:2612.36406](https://arxiv.org/abs/2612.36406))
+   - 0 citations | Level unassigned
+
+8. **SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models** (2026) ([arXiv:2612.40980](https://arxiv.org/abs/2612.40980))
+   - 0 citations | Level unassigned
+
+9. **DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma** (2026) ([arXiv:2612.40388](https://arxiv.org/abs/2612.40388))
+   - 0 citations | Level unassigned
+
+10. **SOLM: Self-Organizing Lattice Memory for LLM Agents** (2026) ([arXiv:2612.34169](https://arxiv.org/abs/2612.34169))
+   - 0 citations | Level unassigned
+
+11. **Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.17946)
+   - 0 citations | Level unassigned
+
+12. **MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.12621)
+   - 0 citations | Level unassigned
+
+13. **Trained Agentic Context Management** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.02404)
+   - 0 citations | Level unassigned
+
+14. **Data Efficient Sample Selection for In-Context Learning** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-main.1460)
+   - 0 citations | Level unassigned
+
+15. **LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.12709)
+   - 0 citations | Level unassigned
+
+16. **Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.03541)
+   - 0 citations | Level unassigned
+
+17. **Structured retrieval closes the gap between low-cost and frontier clinical language models** (2026) — [DOI](https://doi.org/10.64898/2026.03.22.26349018)
+   - 0 citations | Level unassigned
+
+18. **ICER: A Universal Clinical Dual-Loop Agent for Adaptive Evidence Refinement in Long-Context EHRs** (2026) — [DOI](https://doi.org/10.1145/3809986.3810046)
+   - 0 citations | Level unassigned
+
+19. **Stay in the Middle** (2026) — [DOI](https://doi.org/10.5281/zenodo.19439850)
+   - 0 citations | Level unassigned
+
+20. **Mitigating Position Bias in Transformers via Layer-Specific Positional Embedding Scaling** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1059)
+   - 0 citations | Level unassigned
+
+21. **How does the accuracy of Tree of Reviews on MuSiQue at 128K context degrade when the number of distractor pass** (2026) — [DOI](https://doi.org/10.5281/zenodo.20437592)
+   - 0 citations | Level unassigned
+
+22. **BenchCompass: From Scores to Signals for Training and Harness Decisions in Payment-Domain LLMs** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1170)
+   - 0 citations | Level unassigned
+
+23. **Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.23014)
+   - 0 citations | Level unassigned
+
+24. **With a Hop, Skip, and a Prefill: How Benchmark Volatility Distorts the Accuracy of Long-Context Benchmarks and How To Combat It** (2026) — [DOI](https://doi.org/10.1145/3805621.3807653)
+   - 0 citations | Level unassigned
+
+25. **ContraSafe-VL: A Contrastive Safety Preference Dataset for Vision-Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.23908)
+   - 0 citations | Level unassigned
+
+26. **VLZip: Unified Visual and Textual Compression for Interleaved Long-Context Modeling** (2026) — [DOI](https://doi.org/10.1007/978-3-032-37550-6_11)
+   - 0 citations | Level unassigned
 
 ### December 26, 2026 scout addendum: 27 newly surfaced papers
 

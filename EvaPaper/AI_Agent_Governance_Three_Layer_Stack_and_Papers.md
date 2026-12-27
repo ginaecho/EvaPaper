@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 27, 2026** — 28 newly surfaced papers](#december-27-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 26, 2026** — 27 newly surfaced papers](#december-26-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 25, 2026** — 29 newly surfaced papers](#december-25-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 24, 2026** — 30 newly surfaced papers](#december-24-2026-scout-addendum-30-newly-surfaced-papers)
@@ -52,6 +53,92 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 27, 2026 scout addendum: 28 newly surfaced papers
+
+1. **REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era** (2026) ([arXiv:2612.40364](https://arxiv.org/abs/2612.40364))
+   - 0 citations | Layer unassigned
+
+2. **OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL** (2026) ([arXiv:2612.40984](https://arxiv.org/abs/2612.40984))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+3. **Improving Attacks on Agents with Adversarial Decision Support** (2026) ([arXiv:2612.40277](https://arxiv.org/abs/2612.40277))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+4. **BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests** (2026) ([arXiv:2612.40707](https://arxiv.org/abs/2612.40707))
+   - 0 citations | Layer 0 (Spec-Level)
+
+5. **MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory** (2026) ([arXiv:2612.40020](https://arxiv.org/abs/2612.40020))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+6. **Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent** (2026) ([arXiv:2612.40356](https://arxiv.org/abs/2612.40356))
+   - 0 citations | Layer unassigned
+
+7. **Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance** (2026) ([arXiv:2612.40054](https://arxiv.org/abs/2612.40054))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+8. **Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents** (2026) ([arXiv:2612.40017](https://arxiv.org/abs/2612.40017))
+   - 0 citations | Layer 0 (Spec-Level)
+
+9. **When Saying "No" Is Not Enough: Cognitive-Action Decoupling and the Illusion of Safety in LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.19663619)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+10. **AURA-Eval: Evaluation Framework for Acting Under Risk Awareness in LLM Agent Trajectories** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.06783)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+11. **Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.40924)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+12. **Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.36802)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+13. **TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.04470)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+14. **Beyond Magic and Godlike Authority Clarke's Third Law, Shermer's Last Law, and the Epistemology of AGI and SGI** (2026) — [DOI](https://doi.org/10.5281/zenodo.23044476)
+   - 0 citations | Layer 0 (Spec-Level)
+
+15. **When Recognition Does Not Imply Inhibition: A Conceptual Distinction and an Open Architectural Hypothesis for LLM Workflows** (2026) — [DOI](https://doi.org/10.5281/zenodo.18338330)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+16. **Mr.LHDR: A Benchmark for Multimodal Real-World Long-Horizon Deep Research Agents** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.27194.15043)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+17. **MIRA: A Multimodal Illustrated Deep Research Agent for Controllable Reports** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.25926)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+18. **ScholarQuest: A Taxonomy-Guided Benchmark for Agentic Academic Paper Search in Open Literature Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.20235)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+19. **Clarification Timing under a Fixed Search Budget** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.41080)
+   - 0 citations | Layer 0 (Spec-Level)
+
+20. **FinNextAssist: Towards Professional Financial Deep Research Assistant** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.03174)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+21. **Deep Search in Real-World Web Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.30181)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+22. **JuryFlow: Disagreement-Guided Human-in-the-Loop Multi-Agent Evaluation** (2026) — [DOI](https://doi.org/10.1145/3841580.3841619)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+23. **Enhancing Multi-Agent LLM Output Quality Through Adversarial Critique: a Cross-Domain Evaluation** (2026) — [DOI](https://doi.org/10.1109/icnccom69117.2026.11736314)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+24. **Evaluating and Improving the Reliability of LLM-Generated Code Refactorings** (2026) — [DOI](https://doi.org/10.83197/9163)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+25. **Evaluating LLM-Based Test Refactoring with a Behavior-Preserving Composite Metric** (2026) — [DOI](https://doi.org/10.1145/3774748.3795657)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+26. **Not All Correct Fixes Run Alike: An Empirical Study of Patch Performance in Repository-Level Issue Resolution** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.13563)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+27. **The Agent Amendments: Repairing exams for trustworthy evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.04609)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+28. **Merged, but Did It Fix the Issue? Using LLMs to Link GitHub Issues to Their Fixes** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.37465)
+   - 0 citations | Layer 2 (Behavioral-Level)
 
 ### December 26, 2026 scout addendum: 27 newly surfaced papers
 
