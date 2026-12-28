@@ -31,6 +31,25 @@
 
 
 
+
+## 2026-12-28 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (13 papers)
+
+### New Papers (Found: 20261228)
+1. **Do AI assistants personalize brand recommendations? A counterfactual audit of large language models in Ukrainian service markets** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.36887/2415-8453-2026-4-166 — **Level unassigned**
+2. **TMGRec: Unifying Transition Pattern Memorization and Generalization in Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.21865 — **Level unassigned**
+3. **WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2611.36398 — **Level unassigned**
+4. **Beyond Relevance: An Empirical Study of Multimodal LLMs for Diversity-Aware Recommendation Reranking** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.28379 — **Level unassigned**
+5. **MERGE:AMemory-Enhanced LLMAgent Framework for Explainable Bundle Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.26599/tst.2026.9010103 — **Level unassigned**
+6. **Nexora: An AI-Driven Framework for Personalized and Dynamic Travel Planning** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24842053 — **Level unassigned**
+7. **A Hybrid GenAI and Knowledge Graph Framework for Personalized Astrology Advisory Systems** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25552715 — **Level unassigned**
+8. **Generative Artificial Intelligence in Text Simplification for Plain Language: A Systematic Literature Review** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.17605/osf.io/uns8d — **Level unassigned**
+9. **The First Auto-Entering Multimodal Generative Advertising Paradigm for Large Language Models: A Unified Swipe-Based Conversational and Experiential Advertising Architecture** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25031166 — **Level unassigned**
+10. **MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization** — 2026. Score=6.48, Citations=29. URL: https://doi.org/10.18653/2026.findings-emnlp.1804 — **Level unassigned**
+11. **The benefits, risks and bounds of personalizing the alignment of large language models to individuals** — 2024. Score=5.97, Citations=371. URL: https://doi.org/10.1038/s42256-024-00820-y — **Level unassigned**
+12. **ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs** — 2024. Score=5.70, Citations=3163. URL: https://doi.org/10.48550/arxiv.2307.16789 — **Level unassigned**
+13. **VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation** — 2025. Score=5.68, Citations=95. URL: https://doi.org/10.48550/arxiv.2510.05156 — **Level unassigned**
+
 ## 2026-12-27 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (23 papers)
 

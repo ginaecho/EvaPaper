@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 28, 2026** — 13 newly surfaced papers](#december-28-2026-scout-addendum-13-newly-surfaced-papers)
 - [**December 27, 2026** — 23 newly surfaced papers](#december-27-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 26, 2026** — 18 newly surfaced papers](#december-26-2026-scout-addendum-18-newly-surfaced-papers)
 - [**December 25, 2026** — 19 newly surfaced papers](#december-25-2026-scout-addendum-19-newly-surfaced-papers)
@@ -34,6 +35,47 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 28, 2026 scout addendum: 13 newly surfaced papers
+
+1. **Do AI assistants personalize brand recommendations? A counterfactual audit of large language models in Ukrainian service markets** (2026) — [DOI](https://doi.org/10.36887/2415-8453-2026-4-166)
+   - 0 citations | Level unassigned
+
+2. **TMGRec: Unifying Transition Pattern Memorization and Generalization in Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.21865)
+   - 0 citations | Level unassigned
+
+3. **WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.36398)
+   - 1 citations | Level unassigned
+
+4. **Beyond Relevance: An Empirical Study of Multimodal LLMs for Diversity-Aware Recommendation Reranking** (2026) — [DOI](https://doi.org/10.48550/arxiv.2611.28379)
+   - 0 citations | Level unassigned
+
+5. **MERGE:AMemory-Enhanced LLMAgent Framework for Explainable Bundle Recommendation** (2026) — [DOI](https://doi.org/10.26599/tst.2026.9010103)
+   - 0 citations | Level unassigned
+
+6. **Nexora: An AI-Driven Framework for Personalized and Dynamic Travel Planning** (2026) — [DOI](https://doi.org/10.5281/zenodo.24842053)
+   - 0 citations | Level unassigned
+
+7. **A Hybrid GenAI and Knowledge Graph Framework for Personalized Astrology Advisory Systems** (2026) — [DOI](https://doi.org/10.5281/zenodo.25552715)
+   - 0 citations | Level unassigned
+
+8. **Generative Artificial Intelligence in Text Simplification for Plain Language: A Systematic Literature Review** (2026) — [DOI](https://doi.org/10.17605/osf.io/uns8d)
+   - 0 citations | Level unassigned
+
+9. **The First Auto-Entering Multimodal Generative Advertising Paradigm for Large Language Models: A Unified Swipe-Based Conversational and Experiential Advertising Architecture** (2026) — [DOI](https://doi.org/10.5281/zenodo.25031166)
+   - 0 citations | Level unassigned
+
+10. **MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1804)
+   - 29 citations | Level unassigned
+
+11. **The benefits, risks and bounds of personalizing the alignment of large language models to individuals** (2024) — [DOI](https://doi.org/10.1038/s42256-024-00820-y)
+   - 371 citations | Level unassigned
+
+12. **ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs** (2024) — [DOI](https://doi.org/10.48550/arxiv.2307.16789)
+   - 3163 citations | Level unassigned
+
+13. **VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2510.05156)
+   - 95 citations | Level unassigned
 
 ### December 27, 2026 scout addendum: 23 newly surfaced papers
 

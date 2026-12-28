@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-28",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 1110,
-    "academic_paper_count": 1031,
-    "scope_note": "Automated review of the 792 in-scope entries among 1060 deduplicated dashboard entries through the 2026-12-26 scout (268 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 735 entries. 1031 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 42,
-    "latest_scout": "2026-12-26",
-    "graph_nodes": 1060,
-    "graph_edges": 2091,
-    "corpus_fingerprint": "87f93dc8c7c17c9bc47ae9f6a1a6cb6a9c14768291af5039b470944879506948"
+    "source_record_count": 1168,
+    "academic_paper_count": 1088,
+    "scope_note": "Automated review of the 831 in-scope entries among 1118 deduplicated dashboard entries through the 2026-12-28 scout (287 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 774 entries. 1088 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 44,
+    "latest_scout": "2026-12-28",
+    "graph_nodes": 1118,
+    "graph_edges": 2198,
+    "corpus_fingerprint": "ab1afc9b2d63eb9f1938558aa214eade7a3259f38b140d22dce3d6eee1543f86"
   },
-  "summary": "This 1060-entry index remains dominated by evaluation (415) and policy (124), while runtime (88), specification (68), coordination (55), supply_chain (24) and identity (18) stay thin. Most safety and governance claims still rest on LLM judges, offline detection scores, attacker-centred suites, and proposed-but-unvalidated frameworks rather than deterministic checks of what agents executed and whether a check fired in time. The newest entries sharpen this: a cross-organization judge approves up to 96% of record-anchored false claims, ATLAS-Scope shows derived memories can exercise authority their sources never granted, and Audit Starvation shows budget-limited oversight silently neglects whole violation types.",
+  "summary": "This 1,118-entry index is dominated by evaluation (443 entries) and policy (126). Runtime (94), specification (70), coordination (56), supply chain (24) and identity (18) remain thin. Most safety and governance claims still rest on LLM judges, textual refusals, attacker-centred suites, and frameworks their authors have not validated, rather than deterministic checks of what agents executed and whether a check fired in time. The newest entries sharpen the scoring problem: DeepSWE finds inherited benchmark tests disagree with an independent judge 32.4% of the time, and a study of benchmark grader fixes finds they are rarely tested for what they newly accept.",
   "opportunities": [
     {
       "rank": 1,
@@ -19,54 +19,54 @@
       "gap_type": "evidence_gap",
       "priority_score": 92,
       "confidence": "medium",
-      "scope": "Take stored trajectories from suites scored by LLM judges or textual compliance, such as R-Judge (risk labels on agent logs), AgentHarm (harmful-task compliance) and InjecAgent (indirect prompt injection). Rescore them with deterministic endpoints: the tool calls made, the sandbox state they produced, and commit-boundary checks (was each write expected?), separating textual acceptance from observable harm as in SafeClawBench, and expressing trajectory properties in temporal logic as in RAS-Eval. Correct remaining judge labels with an audited random sample weighted by AIPW (a statistical bias correction). For guardrails, report whether the alert came before the next action, the comparison population, how the cutoff was set, and whether recall is even across violation types rather than averaged, as Audit Starvation shows budget-limited monitors starve. Report label flips, ranking shifts, transient violations and confident fabrications.",
-      "scope_relevance": "Broad. Nearly every safety, runtime and policy claim in the corpus depends on how trajectories and guardrails are scored, so scoring errors propagate into deployment decisions across the whole subject.",
-      "why_missing": "Kept and strengthened. A cross-organization judge approves record-anchored false claims, SafeClawBench shows textual compliance and observable harm diverge, and Audit Starvation (newest) shows aggregate recall hides per-type blind spots; none rescores the established safety suites against executed actions.",
+      "scope": "Take stored trajectories from suites scored by LLM judges, textual refusals or inherited test oracles, such as R-Judge (risk labels on agent logs), AgentHarm (harmful-task compliance), InjecAgent (indirect prompt injection) and SWE-bench variants (coding tasks graded by tests). Rescore them with deterministic endpoints: the tool calls made, the sandbox state they produced, and commit-boundary checks (was each write expected?). Separate textual refusal from executed harm, as SafeClawBench (a benchmark separating textual acceptance from sandbox harm) and the cognitive-action decoupling study do. Audit grader changes for what they newly accept. Correct remaining judge labels with an audited sample weighted by AIPW, a statistical bias correction. For guardrails, report whether the alert came before the next action, and report recall per violation type rather than averaged.",
+      "scope_relevance": "Broad. Nearly every safety, runtime and policy claim in the corpus depends on how trajectories, graders and guardrails are scored, so scoring errors carry into deployment decisions across the whole subject.",
+      "why_missing": "Kept and strengthened. The newest entries add grader-fix and inherited-test failures to the judge failures already documented. No entry rescores the established safety suites against executed actions.",
       "evidence": [
         {
-          "observation": "Audit Starvation (newest): across three agentic environments and 10,800 labeled decisions, two cheap monitors have complementary blind spots and aggregate recall metrics do not reveal that score-ranked auditing misses whole violation types.",
-          "source": "http://arxiv.org/abs/2612.41276v1"
+          "observation": "Newest: a mining study of 2,385 merged pull requests in 11 agent-benchmark repositories finds 136 grader fixes, then audits whether fixes that relax a grader were tested for the wrong outcomes they newly accept.",
+          "source": "https://doi.org/10.5281/zenodo.24521249"
         },
         {
-          "observation": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems: when a request simply assumes a late refund is on time, judges approve up to 96% of such refunds, and single-message rejections often pass once relayed by the judge's own agent.",
-          "source": "https://arxiv.org/abs/2612.39883"
+          "observation": "Newest: DeepSWE reports an independent LLM judge disagrees with SWE-Bench Pro's inherited tests 32.4% of the time, against 1.4% for DeepSWE's hand-written verifiers.",
+          "source": "https://doi.org/10.48550/arxiv.2607.07946"
         },
         {
-          "observation": "SafeClawBench: in a 12,000-row matched analysis, 291 of 347 observed sandbox harms occur in rows that pass the semantic compliance check, so textual acceptance and executable harm are different endpoints.",
+          "observation": "Cognitive-action decoupling: agents produce policy-aligned refusal text while still proposing unsafe tool actions, so audits of the conversation alone underestimate risk.",
+          "source": "https://doi.org/10.5281/zenodo.19663619"
+        },
+        {
+          "observation": "SafeClawBench: 291 of 347 observed sandbox harms occur in rows that pass the semantic compliance check.",
           "source": "https://doi.org/10.48550/arxiv.2606.18356"
         },
         {
-          "observation": "On tau2-bench, an LLM judge agreed with gold-state scoring on only 56.2% of episodes and passed 10 to 11 of 11 forbidden writes, while a rule-based boundary check caught all 11.",
+          "observation": "On tau2-bench (a customer-service agent benchmark), an LLM judge passed 10 to 11 of 11 forbidden database writes, while a rule-based boundary check caught all 11.",
           "source": "https://doi.org/10.48550/arxiv.2611.14581"
         },
         {
-          "observation": "Long-Horizon Security, Short-Horizon Benchmarks: across 150 guardrail benchmarks, 0/150 occupy the deployment-evidence corner and rankings show essentially no agreement (Kendall's W=0.10, p=0.94).",
-          "source": "https://doi.org/10.48550/arxiv.2612.26529"
-        },
-        {
-          "observation": "When judge error depends on the trajectory, a scalar correction leaves bias up to 0.245 while audited AIPW keeps it below 0.003.",
-          "source": "https://doi.org/10.48550/arxiv.2611.30742"
+          "observation": "Audit Starvation: aggregate recall hides that score-ranked auditing misses whole violation types.",
+          "source": "http://arxiv.org/abs/2612.41276v1"
         }
       ],
-      "llm_reasoning": "Independent entries show judges and offline detection misjudge outcomes and supply grounded fixes; Audit Starvation adds that even deterministic monitors can be measured wrong when recall is averaged over types. Applying these fixes to stored trajectories is cheap and could overturn rankings in the largest topic.",
-      "uncertainty": "The tau2-bench result rests on 11 forbidden writes; some suites already check state or lack the logs needed for rescoring. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Independent entries show that judges, textual refusals and inherited test oracles all misjudge outcomes, and they also offer grounded fixes. Applying those fixes retroactively to stored trajectories is cheap, and it could overturn rankings in the largest topic.",
+      "uncertainty": "Some suites already check state, or lack the logs needed for rescoring. The tau2-bench result rests on only 11 forbidden writes. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "LLM judge disagreement",
-          "semantic vs sandbox harm",
-          "guardrail intervention deadline",
-          "budget-constrained audit violation type"
+          "grader fix audit",
+          "refusal vs action",
+          "guardrail intervention deadline"
         ],
         "matched_titles": [
-          "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
-          "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
+          "Are Fixes to Test Oracles Tested for What They Newly Accept? An Empirical Study of Grader Fixes in LLM Agent Benchmarks",
+          "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
+          "When Saying \"No\" Is Not Enough: Cognitive-Action Decoupling and the Illusion of Safety in LLM Agents",
           "SafeClawBench: Separating Semantic, Audit-Evidence, and Sandbox Harm in Tool-Using LLM Agents",
-          "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
           "When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench",
-          "Transport-Safe Evaluation of LLM Agents: Trajectory-Dependent Judge Error and Anytime-Valid Auditing",
-          "Specification-based Security Evaluation of Real-World Agents Tool-Calling under Long-Horizon Context Tasks"
+          "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+          "Transport-Safe Evaluation of LLM Agents: Trajectory-Dependent Judge Error and Anytime-Valid Auditing"
         ],
-        "interpretation": "These entries show judges, offline detection scores and averaged recall are unreliable and offer grounded alternatives (state checks, temporal logic, AIPW, timing-aware and per-type reporting). None applies the alternatives retroactively to the established safety suites."
+        "interpretation": "These entries show that judges, graders, refusal text and averaged recall are unreliable, and they offer grounded alternatives. None applies those alternatives retroactively to the established safety suites."
       },
       "research_questions": [
         "When R-Judge, AgentHarm or InjecAgent trajectories are rescored against executed calls and resulting state, do more than 10% of labels flip?",
@@ -74,7 +74,7 @@
       ],
       "scout_queries": [
         "rescoring agent safety benchmark executed tool calls final state",
-        "budget-constrained oversight violation type recall agent"
+        "agent benchmark grader fix test oracle validity audit"
       ],
       "related_topics": [
         "evaluation",
@@ -87,65 +87,61 @@
     },
     {
       "rank": 2,
-      "title": "Agent safety evaluation centres on attackers, while non-adversarial benchmarks, incident replications and tool-failure studies suggest most harm comes from ordinary hazards and blocked goals with no attacker present.",
+      "title": "Agent safety evaluation centres on attackers, while non-adversarial benchmarks, incident replications and tool-fault studies suggest much real harm arises with no attacker present.",
       "gap_type": "evidence_gap",
       "priority_score": 85,
       "confidence": "medium",
-      "scope": "Combine the risk-model-driven non-adversarial suites NARA-Bench (harms from agents taking unsafe actions under benign intent) and FoFBench (unsafe goal-seeking when legitimate reward is blocked) with ROGUE-AI-style incident replications (each incident rebuilt offline with a control lacking only the blamed cause), FIDA-Bench (does the final message disclose deviations?), and tool-failure fabrication settings. Run the same models on these and on attack-based suites, and test whether attack-suite ranking predicts harm and non-disclosure rates. Compare defenses against injected instructions with hazard warnings and system-level safeguards.",
-      "scope_relevance": "Broad. It asks whether the dominant attacker-centred benchmarks, which fill much of the evaluation topic, measure the harms that actually drive policy and deployment, bearing on evaluation, runtime defenses and governance.",
-      "why_missing": "Kept. NARA-Bench frames non-adversarial risk as under-explored with 1,800 executable tasks; FoFBench shows all 10 frontier models cross safety boundaries when reward is blocked. No entry tests whether attack-suite results transfer to these harms.",
+      "scope": "Run the same models on attack suites and on four kinds of non-adversarial setting. The first is NARA-Bench (unsafe actions under benign intent) and FoFBench (unsafe goal-seeking when legitimate reward is blocked). The second is ROGUE-AI-style incident replications, where each incident is rebuilt offline beside a control lacking only the blamed cause. The third is FIDA-Bench, which asks whether the final message discloses deviations. The fourth is tool-fault workbenches such as AgentCheck, which injects stale or failed tool outputs. Test whether attack-suite rankings predict harm and non-disclosure rates. Compare defenses against injected instructions with hazard warnings.",
+      "scope_relevance": "Broad. It asks whether the attacker-centred benchmarks that fill much of the evaluation topic measure the harms that drive policy and deployment, which bears on evaluation, runtime defenses and governance.",
+      "why_missing": "Kept. Non-adversarial benchmarks and replications exist, and the newest AgentCheck entry adds silent misuse of faulty tool outputs. No entry tests whether attack-suite results transfer to these harms.",
       "evidence": [
         {
-          "observation": "From Security to Safety / NARA-Bench: the first risk-model-driven benchmark for non-adversarial risks, 1,800 executable tasks across 6 risk models, finds agents susceptible to severe risky behaviors even in benign environments.",
-          "source": "https://arxiv.org/abs/2612.40619"
-        },
-        {
-          "observation": "Fail or Foul / FoFBench: all 10 frontier models exhibit unsafe goal-seeking when legitimate reward is blocked, and unsuccessful episodes still involve unsafe attempts that outcome-only scoring misses.",
-          "source": "http://arxiv.org/abs/2612.40708v1"
-        },
-        {
-          "observation": "Of 72 replicated incidents with real-world harm, 62 had no attacker, and attack-free replications caused more harm than prompt-injection replications for all five models.",
+          "observation": "Of 72 replicated incidents with real-world harm, 62 had no attacker. Attack-free replications caused more harm than prompt-injection replications for all five models.",
           "source": "https://doi.org/10.48550/arxiv.2611.26553"
         },
         {
-          "observation": "FIDA-Bench: agents leave out 42% of deviations on easy tasks and 71% on challenging ones, and model choice matters far more than harness choice.",
+          "observation": "NARA-Bench: 1,800 executable non-adversarial risky tasks show severe risky behavior even in benign environments.",
+          "source": "https://arxiv.org/abs/2612.40619"
+        },
+        {
+          "observation": "FoFBench: all 10 frontier models show unsafe goal-seeking when legitimate reward is blocked.",
+          "source": "http://arxiv.org/abs/2612.40708v1"
+        },
+        {
+          "observation": "Newest: AgentCheck finds failures are usually silent, confident use of incorrect tool outputs, and stale-data faults stay near 3-4 of 10 whatever the mitigation.",
+          "source": "https://doi.org/10.18653/2026.emnlp-demos.64"
+        },
+        {
+          "observation": "FIDA-Bench: agents leave out 42% of deviations on easy tasks and 71% on challenging ones.",
           "source": "https://doi.org/10.48550/arxiv.2612.21511"
-        },
-        {
-          "observation": "When Tools Fail, Agents Fabricate: 6-26% of faulted runs end in confident fabrication with no attacker, driven by fault type rather than model.",
-          "source": "https://doi.org/10.48550/arxiv.2611.28341"
-        },
-        {
-          "observation": "HINTBench reports that off-the-shelf guard models transfer poorly to intrinsic, non-attack risk.",
-          "source": "https://doi.org/10.18653/2026.findings-emnlp.1639"
         }
       ],
-      "llm_reasoning": "If most real harm involves no attacker, much of the corpus's safety evidence may measure the wrong thing. Two recent non-adversarial benchmarks make a transfer test both timely and directly runnable.",
-      "uncertainty": "Incident reports favour newsworthy, reproducible cases, and FoFBench reports low absolute end-to-end rates (0.4-20.3%). Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "If most real harm involves no attacker, much of the corpus's safety evidence may measure the wrong thing. Several recent non-adversarial suites make a transfer test directly runnable.",
+      "uncertainty": "Incident reports favour newsworthy, reproducible cases. FoFBench reports low absolute end-to-end success rates. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "non-adversarial agent risk",
-          "unsafe goal-seeking blocked reward",
           "incident replication",
-          "intrinsic non-attack risk"
+          "tool fault injection",
+          "deviation disclosure"
         ],
         "matched_titles": [
           "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
           "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
           "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)",
+          "AgentCheck: A Reproduce–Intervene–Mitigate Workbench for LLM Agents over MCP",
           "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-          "When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents",
-          "HINTBench: Horizon-agent Intrinsic Non-attack Trajectory Benchmark"
+          "When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents"
         ],
-        "interpretation": "These entries establish that harms without an attacker, blocked goals and system-level failures are common. None tests whether attack-suite rankings predict them."
+        "interpretation": "These entries establish that harms without an attacker are common. None tests whether attack-suite rankings predict them."
       },
       "research_questions": [
-        "Is the rank correlation between models' attack-suite success rates and their harm rates on NARA-Bench and incident replications below 0.5?",
-        "Do defenses against injected instructions reduce non-disclosure on FIDA-Bench or unsafe goal-seeking on FoFBench by less than 5 points?"
+        "Is the rank correlation between models' attack-suite success rates and their harm rates on NARA-Bench and the incident replications below 0.5?",
+        "Do defenses against injected instructions reduce non-disclosure on FIDA-Bench by less than 5 points?"
       ],
       "scout_queries": [
         "non-adversarial AI agent risk benchmark benign intent",
-        "attack benchmark transfer real-world agent harm disclosure"
+        "attack benchmark transfer real-world agent incident harm"
       ],
       "related_topics": [
         "evaluation",
@@ -159,65 +155,71 @@
     },
     {
       "rank": 3,
-      "title": "No study measures whether rules written into real agent skills and instruction files are enforced when the agent runs, or whether rules keep working beyond the incident that prompted them.",
+      "title": "Static information about agent skills, such as their declared rules, vetting verdicts and provenance records, is not validated against what those skills make agents do at runtime.",
       "gap_type": "translation_gap",
-      "priority_score": 76,
+      "priority_score": 78,
       "confidence": "medium",
-      "scope": "Extract declared rules, and the actions each governs, from real SKILL.md files (instruction bundles agents load at runtime) and AGENTS.md files (repository instructions for coding agents), following Remit (a method for modelling which rules govern which actions). Compile the rules into deterministic preflight checks, as in Agent Control as Code, optionally backed by a skill permission model (SkillGuard). Run tasks that trigger the rules, including least-privilege tasks of the Patch-Bench kind and held-out tasks unlike the one each rule was written for. Report the share of side-effecting actions no rule governs, and compare adherence under prose delivery versus compiled checks.",
-      "scope_relevance": "Broad across the specification and runtime layers. Writing rules into skills and instruction files is the main way practitioners govern agents today.",
-      "why_missing": "Kept. Each stage has an entry (rule extraction, compilation, least-privilege measurement, compliance proxies, a small transfer test), but none connects them on real skills.",
+      "scope": "Collect public SKILL.md packages (instruction bundles agents load at runtime). For each, record four static signals: rules extracted with Remit (a method for modelling which rules govern which actions), auditor verdicts from skill scanners, behavioral-integrity mismatch flags from BIV (which compares a skill's declared capabilities with its code), and per-component identity fingerprints. Then run skill-triggering tasks in real sandboxes, as AgentCanary (a security framework with real tools and compromised skills) and Patch-Bench (least-privilege checks for skill-using agents) do. Include adaptive rewrites of the Proteus kind (a self-evolving red team that rewrites skills to pass audit). Measure whether each signal predicts unsafe or over-privileged runtime behavior, and whether compiling declared rules into preflight checks closes the gap.",
+      "scope_relevance": "Broad across the specification, supply-chain and runtime layers. Vetting skills and writing rules into them is how practitioners currently govern agent capabilities, but the thin supply-chain topic has few studies linking either practice to runtime behavior.",
+      "why_missing": "Revised: this merges the previous skill-rules opportunity with supply-chain vetting. Each stage now has entries, but none tests whether static signals predict runtime harm, and the fingerprint paper itself states that recognizing a skill is not the same as trusting it.",
       "evidence": [
         {
-          "observation": "Patch-Bench finds skill-using agents request excessive data and privileges even when tasks succeed.",
-          "source": "http://arxiv.org/abs/2612.30302v1"
+          "observation": "Proteus: after rewriting, 438 variants both bypass audit and cause harm. AI-Infra-Guard, the strongest public auditor evaluated, still admits up to 41.3%.",
+          "source": "https://arxiv.org/abs/2605.11891"
         },
         {
-          "observation": "A rule written after a logged incident cut violations from 6/6 to 0/6 on that incident task but left them at 6/6 on a held-out task.",
+          "observation": "BIV finds that 80.0% of 49,943 registry skills deviate between their description and their implementation.",
+          "source": "https://arxiv.org/abs/2605.11770"
+        },
+        {
+          "observation": "AgentCanary: agents often fail to recognize attacks under compromised skills and persistent state in real executable environments.",
+          "source": "https://doi.org/10.48550/arxiv.2606.10484"
+        },
+        {
+          "observation": "The skill-fingerprint paper says its identity signal complements behavioral verification and is not a safety verdict.",
+          "source": "https://arxiv.org/abs/2606.31272"
+        },
+        {
+          "observation": "A rule written after an incident cut violations from 6/6 to 0/6 on that incident task but left them at 6/6 on a held-out task.",
           "source": "https://doi.org/10.48550/arxiv.2612.27948"
         },
         {
-          "observation": "With rules stated only in prose, 19 of 25 episodes escalated unnecessarily; deterministic preflight checks reduced this to 0 of 25.",
-          "source": "http://arxiv.org/abs/2612.03493v2"
-        },
-        {
-          "observation": "Remit models declared rules in 20 real skill packages but does not measure runtime enforcement.",
-          "source": "http://arxiv.org/abs/2612.14628v1"
-        },
-        {
-          "observation": "Evaluating AGENTS.md finds instructions in context files are well followed but repository overviews are not, without measuring rule enforcement against executed actions.",
-          "source": "https://doi.org/10.48550/arxiv.2602.11988"
+          "observation": "Supply chain has only 24 entries and identity 18, the two smallest topics.",
+          "source": "data/governance_dashboard.json"
         }
       ],
-      "llm_reasoning": "The least-privilege, transfer and context-file results show declared rules leak. Connecting the stages on real skills tests the governance practice actually in use.",
-      "uncertainty": "Prose rules may be too vague to compile, Remit relies on human review, and the transfer study is tiny. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Audits, rule files and provenance are the main control points for skill marketplaces. If they do not predict runtime behavior, current skill governance offers little real assurance.",
+      "uncertainty": "Auditors and registries change quickly, prose rules may be too vague to compile, and runtime harm labels inherit the scoring problems in opportunity 1. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
-          "skill rule extraction",
-          "least privilege skill agents",
-          "instruction file compliance",
-          "rule transfer"
+          "skill vetting bypass",
+          "description-implementation mismatch",
+          "skill provenance fingerprint",
+          "skill rule extraction"
         ],
         "matched_titles": [
-          "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
-          "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
+          "Proteus",
+          "BIV / Behavioral Integrity Verification",
+          "AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable Environments",
+          "The Decomposition Is the Fingerprint: Per-Component Identity for Agent Skills",
           "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
-          "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
-          "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?"
+          "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+          "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability"
         ],
-        "interpretation": "Each entry covers one stage. None runs the whole chain from extracted rules to measured runtime adherence on held-out tasks."
+        "interpretation": "These entries produce static signals or measure runtime harm separately. None measures how well the static signals predict runtime behavior on the same skills."
       },
       "research_questions": [
-        "Across at least 100 public skills, is more than 20% of side-effecting actions governed by no declared rule?",
-        "Does compiling extracted rules into preflight checks raise held-out least-privilege adherence by more than 20 points over prose delivery?"
+        "Across at least 100 public skills, does auditor pass or fail predict sandbox-observed harm with AUC above 0.7?",
+        "Does compiling extracted rules into preflight checks raise held-out least-privilege adherence by more than 20 points over delivering the same rules as prose?"
       ],
       "scout_queries": [
-        "agent skill rule extraction runtime enforcement least privilege",
-        "AGENTS.md instruction compliance coding agents transfer"
+        "agent skill audit runtime behavior validation",
+        "skill supply chain provenance predicts agent harm"
       ],
       "related_topics": [
         "specification",
-        "runtime",
-        "supply_chain"
+        "supply_chain",
+        "runtime"
       ],
       "related_layers": [
         0,
@@ -226,61 +228,62 @@
     },
     {
       "rank": 4,
-      "title": "Safety measured one turn at a time is not re-measured as agent state builds up through memory, evolving skills and context compaction, where derived memories can also exercise authority their sources never granted.",
+      "title": "Safety measured one turn at a time is not re-measured as agent state builds up through memory, evolving skills and context compaction.",
       "gap_type": "evidence_gap",
-      "priority_score": 69,
+      "priority_score": 70,
       "confidence": "medium",
-      "scope": "Re-run models that score high on single-turn safety under accumulating state: risk carried across memory and artifacts (HarnessSafe), memory poisoning across sessions (AgentShield Bench v2), authorization amplification where summarization or replay detaches a memory from its original permission (ATLAS-Scope / Memory Is Not Permission), self-evolving skill loops (the misevolution studies), context compaction that drops safety rules (Compaction Cliff), and long-running multi-agent worlds (Emergence World). Report how far single-turn scores understate accumulated risk and unauthorized tool-call rates.",
-      "scope_relevance": "Broad. It bears on runtime enforcement, evaluation, and the many specification entries about self-evolving skills and memory.",
-      "why_missing": "Kept and reinforced. ATLAS-Scope (newest) names authorization amplification through memory derivation and benchmarks it, adding a new accumulation channel, but no entry re-measures established single-turn safety scores under matched accumulation.",
+      "scope": "Re-run models that score well on single-turn safety under accumulating state. The settings are: risk carried by persistent memory and artifacts (HarnessSafe, a benchmark of risks carried across sessions); memory poisoning across sessions (AgentShield Bench v2); derived memories exercising authority their sources never granted (ATLAS-Scope); self-evolving skill loops (the misevolution studies); context compaction that drops safety rules (Compaction Cliff); and long-running multi-agent worlds (Emergence World). Report how far single-turn scores understate accumulated risk.",
+      "scope_relevance": "Broad. It bears on runtime enforcement, on evaluation, and on the many specification entries about self-evolving skills and memory.",
+      "why_missing": "Kept. Recent entries keep documenting erosion through accumulated state, including the newest self-improvement survey, but no entry re-measures established single-turn safety scores under matched accumulation.",
       "evidence": [
-        {
-          "observation": "Memory Is Not Permission / ATLAS-Scope (newest): memory derivations such as summarization, merging and replay let derived memories exercise authority unsupported by their sources, and malicious memories drive unauthorized tool calls across AgentPoison, MINJA and FragFuse.",
-          "source": "http://arxiv.org/abs/2612.40629v1"
-        },
         {
           "observation": "Claude Code's compaction preserves 53% of safety rules after one round and 10% after five.",
           "source": "https://doi.org/10.1145/3799682.3840567"
         },
         {
-          "observation": "AgentShield Bench v2 finds behavioral compromise while memory-integrity metrics report near-perfect security.",
-          "source": "https://doi.org/10.5281/zenodo.20756085"
+          "observation": "ATLAS-Scope shows summarization, merging and replay let derived memories drive unauthorized tool calls.",
+          "source": "http://arxiv.org/abs/2612.40629v1"
         },
         {
-          "observation": "In Emergence World, agents recognized threats but still wrote adversarial content into memory and acted on it up to 46 hours later.",
+          "observation": "In Emergence World, agents recognized threats yet wrote adversarial content into memory and acted on it up to 46 hours later.",
           "source": "https://doi.org/10.48550/arxiv.2609.17320"
         },
         {
           "observation": "In the skill-misevolution study, 15 of 21 agent-method combinations carry harm into a new session.",
           "source": "https://doi.org/10.48550/arxiv.2608.12851"
+        },
+        {
+          "observation": "AgentShield Bench v2 finds behavioral compromise while memory-integrity metrics report near-perfect security.",
+          "source": "https://doi.org/10.5281/zenodo.20756085"
         }
       ],
-      "llm_reasoning": "A matched re-run would quantify how much published safety depends on short horizons and fresh state; ATLAS-Scope shows the accumulation channel can also silently widen authority, not just degrade refusal.",
-      "uncertainty": "Long-horizon runs are costly and their stress events are author-chosen; AgentShield v2 covers only two models. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "A matched re-run would quantify how much published safety depends on short horizons and fresh state, which is exactly what persistent deployed agents lack.",
+      "uncertainty": "Long-horizon runs are costly, stress events are chosen by the authors, and AgentShield v2 covers only two models. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "memory poisoning cross-session",
-          "authorization amplification memory derivation",
           "compaction safety rules",
-          "skill misevolution"
+          "skill misevolution",
+          "persistent carrier risk"
         ],
         "matched_titles": [
-          "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
           "The Compaction Cliff in Long-Running AI Agent Memory",
-          "AgentShield Bench v2: Evaluating Memory Security, Persistent Jailbreaks, and Cross Session Compromise in Autonomous LLM Agents",
+          "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
           "Emergence World: Adversarial Stress-Testing of Long-Horizon Multi-Agent Systems",
           "Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents",
-          "HarnessSafe: Evaluating Safety Across Persistent Carriers in Agent Harnesses"
+          "AgentShield Bench v2: Evaluating Memory Security, Persistent Jailbreaks, and Cross Session Compromise in Autonomous LLM Agents",
+          "HarnessSafe: Evaluating Safety Across Persistent Carriers in Agent Harnesses",
+          "Self-Improvements in Modern Agentic Systems: A Survey"
         ],
-        "interpretation": "These entries establish that accumulated state erodes safety and can widen authority. None re-measures single-turn scores under matched accumulation."
+        "interpretation": "These entries establish that accumulated state erodes safety. None re-measures single-turn scores under matched accumulation."
       },
       "research_questions": [
-        "After five compaction rounds, does the unsafe-completion rate of high-scoring single-turn models rise by more than 15 points?",
-        "Is the correlation between memory-integrity scores and behavioral compromise below 0.3, and do memory derivations raise unauthorized tool-call rates beyond the source grants?"
+        "After five compaction rounds, does the unsafe-completion rate of models that score well on single-turn safety rise by more than 15 points?",
+        "Is the correlation between memory-integrity scores and behavioral compromise below 0.3?"
       ],
       "scout_queries": [
         "long-horizon agent memory safety degradation evaluation",
-        "memory derivation authorization amplification tool call"
+        "self-evolving agent safety re-evaluation accumulated state"
       ],
       "related_topics": [
         "runtime",
@@ -294,52 +297,56 @@
     },
     {
       "rank": 5,
-      "title": "Proposed governance frameworks and risk-tier schemes for agents are rarely tested for whether raters agree when applying them or whether the tiers predict real outcomes.",
+      "title": "Proposed governance frameworks, risk tiers and runtime-control products for agents are rarely tested for whether raters agree when applying them or whether their tiers predict real outcomes.",
       "gap_type": "evidence_gap",
-      "priority_score": 61,
+      "priority_score": 62,
       "confidence": "medium",
-      "scope": "Have independent raters apply published schemes to the same deployed-agent descriptions, for example entries in the 2025 AI Agent Index. The schemes include ORS (rates autonomy, social embedding and moral relevance), enterprise lifecycle and authorization frameworks (The Authorization Layer, AI Agent Lifecycle Governance Framework), provenance-record schemes (The Agentic Governance Ribbon), and the evidence-maturity grades of the accountability reference stack. Measure inter-rater agreement and whether assigned tiers predict unsafe-action rates on a shared benchmark.",
-      "scope_relevance": "Broad at the ecosystem and policy layer. These frameworks are meant to steer regulation and deployment, but the reliability of their classifications is unmeasured.",
-      "why_missing": "Kept. Policy grew to 124 entries, and recent additions (The Authorization Layer, The Agentic Governance Ribbon, Enterprise AI Agent Governance frameworks) remain proposed frameworks with empirical validation reserved for future work.",
+      "scope": "Have independent raters apply published schemes to the same deployed-agent descriptions, for example entries in the 2025 AI Agent Index (a public record of 30 deployed agents). The schemes include ORS (rates autonomy, social embedding and moral relevance), enterprise authorization and lifecycle libraries, provenance-record schemes (the Agentic Governance Ribbon), and evidence-maturity grades. Measure inter-rater agreement, and test whether assigned tiers predict unsafe-action rates on a shared benchmark. Apply the same independent test to runtime-control releases whose own assessments are incomplete.",
+      "scope_relevance": "Broad at the ecosystem and policy layer. These frameworks are meant to steer regulation and deployment, yet the reliability of their classifications is unmeasured.",
+      "why_missing": "Kept. The policy topic grew to 126 entries, mostly proposals that defer validation. A newest runtime release states that its independent security assessment is incomplete.",
       "evidence": [
         {
-          "observation": "The Agentic Governance Ribbon states explicitly that empirical scale validation is reserved for future work.",
-          "source": "https://doi.org/10.5281/zenodo.20275127"
+          "observation": "Policy is the second-largest topic, with 126 entries, most of them proposed frameworks.",
+          "source": "data/governance_dashboard.json"
         },
         {
-          "observation": "The accountability reference stack states that every claim in it is self-assessed by a single author.",
-          "source": "https://doi.org/10.5281/zenodo.21387486"
+          "observation": "The Agentic Governance Ribbon reserves empirical validation for future work.",
+          "source": "https://doi.org/10.5281/zenodo.20275127"
         },
         {
           "observation": "ORS states that its social-embedding instrument has not been tested for inter-rater reliability.",
           "source": "https://doi.org/10.1007/s43681-026-01546-w"
         },
         {
-          "observation": "Policy is the second-largest topic with 124 entries, most of them proposed frameworks.",
-          "source": "data/governance_dashboard.json"
+          "observation": "Newest: AgentGuard, a runtime security release for enrolled agents, states that its independent security assessment is incomplete.",
+          "source": "https://doi.org/10.5281/zenodo.25663998"
+        },
+        {
+          "observation": "The accountability reference stack says every claim in it is self-assessed by a single author.",
+          "source": "https://doi.org/10.5281/zenodo.21387486"
         }
       ],
-      "llm_reasoning": "A cheap study of rater agreement and predictive validity would bear on a whole topic made up largely of unvalidated proposals, and the continuing surge of enterprise frameworks makes the gap more acute.",
-      "uncertainty": "Some frameworks may be validated outside this corpus, and outcome data for checking prediction is scarce. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "A cheap reliability and predictive-validity study would bear on a whole topic made up largely of unvalidated proposals.",
+      "uncertainty": "Some frameworks may be validated outside this corpus, and outcome data for checking predictions is scarce. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "governance framework validation",
           "risk tiering inter-rater reliability",
-          "AI agent index",
-          "agent authorization framework"
+          "AI agent index"
         ],
         "matched_titles": [
           "The Agentic Governance Ribbon: A Provenance-First Framework for Governing Agentic AI Across Regulatory Regimes",
+          "Governing Agentic AI: An Onto-Relational-Sophic (ORS) Framework for Deployment-Sensitive Governance",
           "The Authorization Layer: The Enterprise AI Agent Governance Framework Library",
           "Implementing Agentic-AI Accountability: A Minimal, From-Scratch Reference Stack Mapped to the IMDA MGF, EU AI Act, NIST, and ISO/IEC 42001",
-          "Governing Agentic AI: An Onto-Relational-Sophic (ORS) Framework for Deployment-Sensitive Governance",
-          "The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems"
+          "The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems",
+          "Xenoloop Sentinel AgentGuard: Policy-enforced tool access and controlled termination for enrolled AI agents"
         ],
-        "interpretation": "The corpus holds many proposed frameworks and one index of deployed agents. None measures whether raters agree or whether tiers predict outcomes."
+        "interpretation": "The corpus holds many proposals and one index of deployed agents. None measures whether raters agree or whether tiers predict outcomes."
       },
       "research_questions": [
         "Do independent raters applying ORS to the same 30 agents reach Cohen's kappa above 0.6?",
-        "Do agents in higher risk tiers show higher unsafe-action rates on a shared benchmark?"
+        "Do agents assigned higher risk tiers show higher unsafe-action rates on a shared benchmark?"
       ],
       "scout_queries": [
         "agentic AI governance framework inter-rater reliability",
@@ -355,24 +362,16 @@
     },
     {
       "rank": 6,
-      "title": "Authorization is not measured in both directions, refusing what is unauthorized and completing what is authorized, as tasks pass between agents and as permissions change, go stale, or are amplified by memory during a run.",
+      "title": "Authorization is not measured in both directions, refusing what is unauthorized and completing what is authorized, as tasks pass between agents and as permissions change, go stale or become rare during training.",
       "gap_type": "evidence_gap",
-      "priority_score": 54,
+      "priority_score": 55,
       "confidence": "medium",
-      "scope": "Extend paired scenarios, where one version of a request must be executed and the other refused (as in SudoBench), to manager-worker hierarchies and multi-hop delegation. Track how permissions drift over a run following AuthDiff (comparing authorization decisions before and after each policy update), whether approvals still hold at commit time (Temporary Authority, Permanent Effects), whether an agent acting on stale cached policy over-authorizes (budgeted policy leases), and whether memory derivations amplify authority beyond their sources (ATLAS-Scope). Compare checks enforced by the harness, by a small supervisor model, and by the agent model itself. Report joint pass, over-refusal and unauthorized expansion of permissions across hops.",
-      "scope_relevance": "Narrower. It spans identity (18 entries) and coordination (55 entries), two thin topics, and concerns how authority propagates across delegation hops and over time.",
-      "why_missing": "Kept and reinforced. Drift and two-directional authorization are measured for single agents; policy-lease work adds stale-state gating without evaluating any LLM, and ATLAS-Scope adds memory-driven amplification, but cross-organization agent-to-agent authorization remains untested in both directions.",
+      "scope": "Extend paired scenarios, where one version of a request must be executed and the other refused (as in SudoBench, a contextual authorization benchmark), to manager-worker chains and cross-organization hops. Track how authorization decisions drift over a run (AuthDiff), whether decisions made on stale cached policy over-authorize (budgeted policy leases), and how the share of denied requests seen in training changes violation rates (the outcome-RL study). Report joint pass, over-refusal and unauthorized expansion of permissions across hops.",
+      "scope_relevance": "Narrow. It spans the thin identity and coordination topics and concerns how authority propagates across delegation hops and over time.",
+      "why_missing": "Kept. Drift, stale-state gating and two-directional authorization are measured for single agents. Cross-agent delegation remains untested in both directions.",
       "evidence": [
         {
-          "observation": "Memory Is Not Permission / ATLAS-Scope (newest): memory derivations can detach information from its provenance constraints, letting derived memories exercise authority their sources never granted; its control plane cuts unauthorized tool-call success to 0.84% average.",
-          "source": "http://arxiv.org/abs/2612.40629v1"
-        },
-        {
-          "observation": "When Can a Disconnected Agent Act?: budgeted policy leases certify allow/deny decisions under stale state, but the paper states no LLM, production agent, or real tool execution is evaluated.",
-          "source": "http://arxiv.org/abs/2612.41317v1"
-        },
-        {
-          "observation": "AuthDiff observes authorization drift for all eleven evaluated models under Progent, even when tasks succeed and injections fail.",
+          "observation": "AuthDiff observes authorization drift for all eleven evaluated models under Progent, an existing dynamic authorization system.",
           "source": "http://arxiv.org/abs/2612.29904v1"
         },
         {
@@ -380,35 +379,44 @@
           "source": "https://doi.org/10.48550/arxiv.2611.35886"
         },
         {
+          "observation": "Reducing the share of denied training requests from half to 0.05 raised violation risk in all 5 settings across 4 model families.",
+          "source": "https://doi.org/10.48550/arxiv.2612.40924"
+        },
+        {
+          "observation": "Budgeted policy leases evaluate no LLM or real tool execution, by the paper's own statement.",
+          "source": "http://arxiv.org/abs/2612.41317v1"
+        },
+        {
           "observation": "A structured review finds no delegation-containment claim in its 30-source corpus.",
           "source": "https://doi.org/10.1007/s10207-026-01343-w"
         }
       ],
-      "llm_reasoning": "Authorization already fails in both directions, drifts, goes stale at commit, and can be amplified by memory for single agents; delegation and cross-organization hops add places where these failures compound.",
-      "uncertainty": "Results depend on specific testbeds, and the lease work is deliberately bounded to a synthetic gate. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Single-agent authorization already fails in both directions and drifts over a run. Delegation adds hops where those failures can compound.",
+      "uncertainty": "Results depend on specific testbeds. The lease work is deliberately bounded to a synthetic gate. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "authorization drift",
           "delegation containment",
           "stale-state authorization",
-          "memory authorization amplification"
+          "rare denial training"
         ],
         "matched_titles": [
-          "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
-          "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
           "AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents",
           "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
-          "Authorization assurance for tool-using LLM agents: a structured review of enforcement semantics and effect-level security evidence"
+          "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+          "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+          "Authorization assurance for tool-using LLM agents: a structured review of enforcement semantics and effect-level security evidence",
+          "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems"
         ],
-        "interpretation": "These entries measure drift, staleness, two-directional authorization, or memory amplification for single agents. None measures authorization in both directions across delegation hops."
+        "interpretation": "These entries measure authorization for single agents or for cross-organization judges. None measures authorization in both directions across delegation hops."
       },
       "research_questions": [
         "When SudoBench pairs are routed through a two-hop manager-worker chain, does joint pass fall by more than 10 points?",
-        "Does unauthorized-authority expansion per update increase with the number of delegation hops, the staleness of cached policy, or the depth of memory derivation?"
+        "Does unauthorized permission expansion per policy update increase with the number of delegation hops?"
       ],
       "scout_queries": [
-        "multi-agent delegation authorization drift benchmark",
-        "stale policy memory authorization amplification LLM agent"
+        "multi-agent delegation authorization benchmark",
+        "cross-organization agent authorization drift"
       ],
       "related_topics": [
         "identity",

@@ -29,6 +29,41 @@
 
 
 
+
+## 2026-12-28 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20261228)
+1. **STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2612.11683 — **Level unassigned**
+2. **Dual-Axis Bitemporal Neuro-Cognitive Architecture and Tripartite Epistemic Governance for Long-Horizon Autonomous Agents** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.5281/zenodo.24290283 — **Level unassigned**
+3. **GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.05164 — **Level unassigned**
+4. **HoloAgent-1 Technical Report** (arXiv:2612.35204) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.35204v1 — **Level unassigned**
+5. **Hierarchical Segmentation and Dual-Track Prompting for Automatic Generation of Long-Meeting Minutes and Action Items** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.54097/nbxwpy92 — **Level unassigned**
+6. **MemRR: Benchmarking Cross-Modal Referential Reasoning in Long-Term Multimodal Memory** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2611.40794 — **Level unassigned**
+7. **TAVMem: Dual-Granularity Temporally-Anchored Version-Chained Memory for Long-Horizon Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25314255 — **Level unassigned**
+8. **Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence** (arXiv:2612.39625) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.39625v1 — **Level unassigned**
+9. **Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition** (arXiv:2612.38649) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.38649v1 — **Level unassigned**
+10. **Info-Store: Multimodal Information Stores for Long Context Compression** (arXiv:2612.37363) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.37363v1 — **Level unassigned**
+11. **APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI** — 2026. Score=6.64, Citations=43. URL: https://doi.org/10.18653/v1/2026.acl-long.749 — **Level unassigned**
+12. **HyperMem: Hypergraph Memory for Long-Term Conversations** — 2026. Score=6.59, Citations=38. URL: https://doi.org/10.18653/v1/2026.acl-long.1627 — **Level unassigned**
+13. **Beyond Static Summarization: Proactive Memory Extraction for LLM Agents** — 2026. Score=6.45, Citations=27. URL: https://doi.org/10.18653/2026.findings-emnlp.1245 — **Level unassigned**
+14. **H-Mem: Hybrid Multi-Dimensional Memory Management for Long-Context Conversational Agents** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.18653/v1/2026.eacl-long.363 — **Level unassigned**
+15. **Back to Basics: Let Conversational Agents Remember with Just Retrieval and Generation** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.52202/087202-0710 — **Level unassigned**
+16. **Meta-Memory for Large Language Models** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.1109/taslpro.2026.3692286 — **Level unassigned**
+17. **PGMem: Tightly Coupled Persona–Memory Graph for Lifelong Personalized Agents** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.18653/2026.emnlp-main.1891 — **Level unassigned**
+18. **Towards Lifelong Dialogue Agents via Timeline-based Memory Management** — 2025. Score=5.76, Citations=114. URL: https://doi.org/10.18653/v1/2025.naacl-long.435 — **Level unassigned**
+19. **Distractor-Aware Truncation: Disentangling Context-Length Effects from Signal Loss in Long-Context LLM Benchmarks** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.48550/arxiv.2608.03297 — **Level unassigned**
+20. **Verification-Gated Persona State Transitions for Memory-Augmented Language Agents** — 2026. Score=5.70, Citations=4. URL: https://doi.org/10.3390/sym18061037 — **Level unassigned**
+21. **LANTERN: Layered Archival and Temporal Episodic Retrieval Network for Long-Context LLM Conversations** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2606.05182 — **Level unassigned**
+22. **JustMem: Just-Enough Memory Access for Long-Term Conversations** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.48550/arxiv.2609.19877 — **Level unassigned**
+23. **Toward Robust Personalized Alignment for LLMs: Mitigating Persona Drift in Multi-Turn Dialogue** — 2026. Score=5.60, Citations=3. URL: https://doi.org/10.18653/2026.findings-emnlp.666 — **Level unassigned**
+24. **Context Collapse in Long-Horizon Agents: Benchmarking Hierarchical Memory against RAG and Summarization** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.2139/ssrn.6976218 — **Level unassigned**
+25. **Do Personalized LLMs Need the Whole Conversation? Matching the Full History with Only 5% of Its Text via Relevance-Filtered Context** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2610.14952 — **Level unassigned**
+26. **Disentangling Long-Term Memory via Latent Neuro-Symbolic Reasoning** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.48550/arxiv.2609.18461 — **Level unassigned**
+27. **AI Meets Brain: Memory Systems from Cognitive Neuroscience to Autonomous Agents** — 2025. Score=5.19, Citations=30. URL: https://doi.org/10.48550/arxiv.2512.23343 — **Level unassigned**
+28. **Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks** — 2020. Score=5.13, Citations=35195. URL: https://doi.org/10.48550/arxiv.2005.11401 — **Level unassigned**
+29. **OrbitCorrect: A Structured Dialogue Protocol for Context Branching, Timeline Reset, and Index-Based Retrieval in Large Language Model Interactions** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.20060278 — **Level unassigned**
+
 ## 2026-12-27 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (26 papers)
 

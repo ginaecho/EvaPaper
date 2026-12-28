@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 28, 2026** — Scout Update: 30 papers](#december-28-2026-scout-update)
 - [**December 27, 2026** — Scout Update: 28 papers](#december-27-2026-scout-update)
 - [**December 26, 2026** — Scout Update: 27 papers](#december-26-2026-scout-update)
 - [**December 25, 2026** — Scout Update: 29 papers](#december-25-2026-scout-update)
@@ -151,6 +152,54 @@
 
 
 ---
+
+
+---
+
+## December 28, 2026 Scout Update
+
+New papers discovered: **30** across governance layers.
+
+### Layer 1 (Runtime-Level) (11 papers)
+
+- **Enabling Digital Twins for Software Supply Chain Security Assurance with an Edge Data Lake** (2026) — [Link](https://aaltodoc.aalto.fi/handle/123456789/150679)
+- **Xenoloop Sentinel AgentGuard: Policy-enforced tool access and controlled termination for enrolled AI agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.25663998)
+- **ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.11086)
+- **Agentic Software Engineering: Foundational Pillars and a Research Roadmap** (2026) — [DOI](https://doi.org/10.1145/3861334)
+- **SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.23866)
+- **MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.11959)
+- **Immersion in the GitHub Universe: Scaling Coding Agents to Mastery** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1695)
+- **OPEN-SWE-TRACES: Advancing Dual-Mode Multilingual Distillation for Software Engineering Agents** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.131)
+- **DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.03300)
+- **AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable Environments** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.10484)
+- **Breaking the Code: Security Assessment of AI Code Agents Through Systematic Jailbreaking Attacks** (2026) — [DOI](https://doi.org/10.1162/tacl.a.792)
+
+### Layer 2 (Behavioral-Level) (17 papers)
+
+- **Limitations of Modern Benchmarks for Agentic Systems in Software Engineering** (2026) — [DOI](https://doi.org/10.18523/2617-3808.2026.9.100-106)
+- **Are Fixes to Test Oracles Tested for What They Newly Accept? An Empirical Study of Grader Fixes in LLM Agent Benchmarks** (2026) — [DOI](https://doi.org/10.5281/zenodo.24521249)
+- **VeriBench: End-to-End Formal Verification Benchmark for AI Coding Agents in Lean 4** (2026) — [DOI](https://doi.org/10.25740/nw314gc8770)
+- **Do code structure, local names, type hints and docstring accuracy change what an LLM coding agent achieves? A screening study and a within-task factorial experiment with one agent** (2026) — [DOI](https://doi.org/10.17605/osf.io/yhm7b)
+- **GLM-5: from Vibe Coding to Agentic Engineering** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.15763)
+- **Kimi K2.5: Visual Agentic Intelligence** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.02276)
+- **Qwen3-Coder-Next Technical Report** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.00729)
+- **DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.07946)
+- **ProgramBench: Can Language Models Rebuild Programs From Scratch?** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.03546)
+- **OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.06134)
+- **Incalmo: an Autonomous Llm-Assisted System for Red Teaming Multi-Host Networks** (2026) — [DOI](https://doi.org/10.1109/sp63933.2026.00132)
+- **ARVO: Atlas of Reproducible Vulnerabilities for Open-Source Software** (2026) — [DOI](https://doi.org/10.1109/eurosp68448.2026.00060)
+- **Self-Improvements in Modern Agentic Systems: A Survey** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.13104)
+- **A Survey on Agentic Security: Applications, Threats and Defenses** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.06445)
+- **SecureVibeBench: Benchmarking Secure Vibe Coding of AI Agents via Reconstructing Vulnerability-Introducing Scenarios** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1107)
+- **Compromising Honesty and Harmlessness in Language Models via Deception Attacks** (2026) — [DOI](https://doi.org/10.48550/arxiv.2502.08301)
+- **Benchmarking the Robustness of Agentic Systems to Adversarially-Induced Harmful Behaviors** (2026) — [DOI](https://doi.org/10.52202/087202-0469)
+
+### Layer unassigned (2 papers)
+
+- **A Survey on AI-Driven Cryptanalysis and Protocol-Layer Security for PQC** (2026) — [DOI](https://doi.org/10.1007/978-981-92-8957-8_5)
+- **AgentCheck: A Reproduce–Intervene–Mitigate Workbench for LLM Agents over MCP** (2026) — [DOI](https://doi.org/10.18653/2026.emnlp-demos.64)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 27, 2026 Scout Update
 

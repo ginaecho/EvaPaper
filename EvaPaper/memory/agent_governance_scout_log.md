@@ -37,6 +37,42 @@
 
 
 
+
+## 2026-12-28 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20261228)
+1. **Limitations of Modern Benchmarks for Agentic Systems in Software Engineering** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.18523/2617-3808.2026.9.100-106 — **Layer 2 (Behavioral-Level)**
+2. **A Survey on AI-Driven Cryptanalysis and Protocol-Layer Security for PQC** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/978-981-92-8957-8_5 — **Layer unassigned**
+3. **Are Fixes to Test Oracles Tested for What They Newly Accept? An Empirical Study of Grader Fixes in LLM Agent Benchmarks** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.24521249 — **Layer 2 (Behavioral-Level)**
+4. **Enabling Digital Twins for Software Supply Chain Security Assurance with an Edge Data Lake** — 2026. Score=5.00, Citations=0. URL: https://aaltodoc.aalto.fi/handle/123456789/150679 — **Layer 1 (Runtime-Level)**
+5. **VeriBench: End-to-End Formal Verification Benchmark for AI Coding Agents in Lean 4** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.25740/nw314gc8770 — **Layer 2 (Behavioral-Level)**
+6. **Xenoloop Sentinel AgentGuard: Policy-enforced tool access and controlled termination for enrolled AI agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25663998 — **Layer 1 (Runtime-Level)**
+7. **Do code structure, local names, type hints and docstring accuracy change what an LLM coding agent achieves? A screening study and a within-task factorial experiment with one agent** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.17605/osf.io/yhm7b — **Layer 2 (Behavioral-Level)**
+8. **ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?** — 2026. Score=8.24, Citations=110. URL: https://doi.org/10.48550/arxiv.2605.11086 — **Layer 1 (Runtime-Level)**
+9. **GLM-5: from Vibe Coding to Agentic Engineering** — 2026. Score=8.10, Citations=1271. URL: https://doi.org/10.48550/arxiv.2602.15763 — **Layer 2 (Behavioral-Level)**
+10. **Kimi K2.5: Visual Agentic Intelligence** — 2026. Score=8.01, Citations=1028. URL: https://doi.org/10.48550/arxiv.2602.02276 — **Layer 2 (Behavioral-Level)**
+11. **Qwen3-Coder-Next Technical Report** — 2026. Score=7.33, Citations=215. URL: https://doi.org/10.48550/arxiv.2603.00729 — **Layer 2 (Behavioral-Level)**
+12. **DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks** — 2026. Score=7.24, Citations=172. URL: https://doi.org/10.48550/arxiv.2607.07946 — **Layer 2 (Behavioral-Level)**
+13. **ProgramBench: Can Language Models Rebuild Programs From Scratch?** — 2026. Score=7.19, Citations=153. URL: https://doi.org/10.48550/arxiv.2605.03546 — **Layer 2 (Behavioral-Level)**
+14. **OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety** — 2026. Score=7.17, Citations=146. URL: https://doi.org/10.48550/arxiv.2507.06134 — **Layer 2 (Behavioral-Level)**
+15. **Agentic Software Engineering: Foundational Pillars and a Research Roadmap** — 2026. Score=7.14, Citations=138. URL: https://doi.org/10.1145/3861334 — **Layer 1 (Runtime-Level)**
+16. **Incalmo: an Autonomous Llm-Assisted System for Red Teaming Multi-Host Networks** — 2026. Score=7.06, Citations=114. URL: https://doi.org/10.1109/sp63933.2026.00132 — **Layer 2 (Behavioral-Level)**
+17. **ARVO: Atlas of Reproducible Vulnerabilities for Open-Source Software** — 2026. Score=6.91, Citations=81. URL: https://doi.org/10.1109/eurosp68448.2026.00060 — **Layer 2 (Behavioral-Level)**
+18. **SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale** — 2026. Score=6.85, Citations=70. URL: https://doi.org/10.48550/arxiv.2602.23866 — **Layer 1 (Runtime-Level)**
+19. **Self-Improvements in Modern Agentic Systems: A Survey** — 2026. Score=6.84, Citations=68. URL: https://doi.org/10.48550/arxiv.2607.13104 — **Layer 2 (Behavioral-Level)**
+20. **A Survey on Agentic Security: Applications, Threats and Defenses** — 2026. Score=6.81, Citations=64. URL: https://doi.org/10.48550/arxiv.2510.06445 — **Layer 2 (Behavioral-Level)**
+21. **SecureVibeBench: Benchmarking Secure Vibe Coding of AI Agents via Reconstructing Vulnerability-Introducing Scenarios** — 2026. Score=6.80, Citations=62. URL: https://doi.org/10.18653/v1/2026.acl-long.1107 — **Layer 2 (Behavioral-Level)**
+22. **MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement** — 2026. Score=6.79, Citations=60. URL: https://doi.org/10.48550/arxiv.2610.11959 — **Layer 1 (Runtime-Level)**
+23. **Immersion in the GitHub Universe: Scaling Coding Agents to Mastery** — 2026. Score=6.65, Citations=44. URL: https://doi.org/10.18653/2026.findings-emnlp.1695 — **Layer 1 (Runtime-Level)**
+24. **OPEN-SWE-TRACES: Advancing Dual-Mode Multilingual Distillation for Software Engineering Agents** — 2026. Score=6.49, Citations=30. URL: https://doi.org/10.18653/2026.findings-emnlp.131 — **Layer 1 (Runtime-Level)**
+25. **DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models** — 2024. Score=6.37, Citations=14919. URL: https://doi.org/10.48550/arxiv.2402.03300 — **Layer 1 (Runtime-Level)**
+26. **Compromising Honesty and Harmlessness in Language Models via Deception Attacks** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2502.08301 — **Layer 2 (Behavioral-Level)**
+27. **AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable Environments** — 2026. Score=6.28, Citations=18. URL: https://doi.org/10.48550/arxiv.2606.10484 — **Layer 1 (Runtime-Level)**
+28. **Breaking the Code: Security Assessment of AI Code Agents Through Systematic Jailbreaking Attacks** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.1162/tacl.a.792 — **Layer 1 (Runtime-Level)**
+29. **AgentCheck: A Reproduce–Intervene–Mitigate Workbench for LLM Agents over MCP** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.18653/2026.emnlp-demos.64 — **Layer unassigned**
+30. **Benchmarking the Robustness of Agentic Systems to Adversarially-Induced Harmful Behaviors** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.52202/087202-0469 — **Layer 2 (Behavioral-Level)**
+
 ## 2026-12-27 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 
