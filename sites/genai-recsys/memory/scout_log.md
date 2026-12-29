@@ -32,6 +32,32 @@
 
 
 
+
+## 2026-12-29 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (20 papers)
+
+### New Papers (Found: 20261229)
+1. **ALERTA: Alert-to-Response LLM Engine for Role-Aligned Threat Analysis** (arXiv:2612.41762) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41762v1 — **Level unassigned**
+2. **Improved Recurrent Neural Networks for Session-based Recommendations** — 2016. Score=5.40, Citations=988. URL: https://doi.org/10.1145/2988450.2988452 — **Level unassigned**
+3. **SPRIG: Semantic-ID-enhanced Paths for Knowledge Graph-based Generative Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3799682.3839870 — **Level unassigned**
+4. **MODERN METHODS FOR DEVELOPING PERSONALIZED RECOMMENDER SYSTEMS** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.58168/mist2026_297-304 — **Level unassigned**
+5. **Towards Open-World Recommendation with Knowledge Augmentation from Large Language Models** — 2024. Score=4.89, Citations=494. URL: https://doi.org/10.1145/3640457.3688104 — **Level unassigned**
+6. **A Simple Contrastive Framework Of Item Tokenization For Generative Recommendation** — 2025. Score=4.88, Citations=14. URL: https://doi.org/10.48550/arxiv.2506.16683 — **Level unassigned**
+7. **Differentiable Fuzzy Neural Networks for Recommender Systems** — 2025. Score=4.88, Citations=14. URL: https://doi.org/10.1145/3708319.3734174 — **Level unassigned**
+8. **Improving LLM-Based Recommender Systems with User-Controllable Profiles** — 2025. Score=4.88, Citations=14. URL: https://doi.org/10.1145/3701716.3717734 — **Level unassigned**
+9. **Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing** — 2025. Score=4.88, Citations=14. URL: https://doi.org/10.1145/3725885 — **Level unassigned**
+10. **LLaRA: Large Language-Recommendation Assistant** — 2024. Score=4.86, Citations=452. URL: https://doi.org/10.1145/3626772.3657690 — **Level unassigned**
+11. **LLM-Based User Simulation for Low-Knowledge Shilling Attacks on Recommender Systems** — 2025. Score=4.85, Citations=13. URL: https://doi.org/10.48550/arxiv.2505.13528 — **Level unassigned**
+12. **Application of the FEA consumer needs model in e-commerce: a conversational recommendation system for fashion products** — 2025. Score=4.85, Citations=13. URL: https://doi.org/10.1186/s40691-025-00435-w — **Level unassigned**
+13. **Recommender Systems with Generative Retrieval** — 2023. Score=4.82, Citations=1316. URL: https://doi.org/10.52202/075280-0452 — **Level unassigned**
+14. **Learnable Item Tokenization for Generative Recommendation** — 2024. Score=4.82, Citations=413. URL: https://doi.org/10.1145/3627673.3679569 — **Level unassigned**
+15. **LLM-Rec: Personalized Recommendation via Prompting Large Language Models** — 2024. Score=4.82, Citations=412. URL: https://doi.org/10.18653/v1/2024.findings-naacl.39 — **Level unassigned**
+16. **Research on Low-Latency Inference and Training Efficiency Optimization for Graph Neural Network and Large Language Model-Based Recommendation Systems** — 2025. Score=4.81, Citations=12. URL: https://doi.org/10.1109/caibda65784.2025.11182947 — **Level unassigned**
+17. **TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation** — 2023. Score=4.79, Citations=1235. URL: https://doi.org/10.1145/3604915.3608857 — **Level unassigned**
+18. **ECKGBench: Benchmarking Large Language Models in E-commerce Leveraging Knowledge Graph** — 2025. Score=4.78, Citations=11. URL: https://doi.org/10.1145/3746252.3761613 — **Level unassigned**
+19. **Decoding in Latent Spaces for Efficient Inference in LLM-based Recommendation** — 2025. Score=4.74, Citations=10. URL: https://doi.org/10.18653/v1/2025.findings-emnlp.401 — **Level unassigned**
+20. **Evolution of recommendation systems in the age of Generative AI** — 2025. Score=4.74, Citations=10. URL: https://doi.org/10.30574/ijsra.2025.14.1.0061 — **Level unassigned**
+
 ## 2026-12-28 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (13 papers)
 

@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-29T02:05:41.992259",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 379,
+  "total_candidates_unique": 363,
+  "errors": [],
+  "fresh_papers": 2,
+  "top_papers": [
+    {
+      "paper_id": "arXiv:2612.41824v1",
+      "title": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.41824v1",
+      "abstract": "Long-context LLM inference is increasingly constrained by the KV cache, whose memory footprint and per-step access cost grow with context length. To mitigate this bottleneck, KV retrieval preserves the complete historical cache for later access and dynamically selects a subset of KV pairs at each decode step. However, many existing retrieval methods reduce per-head selection cost by grouping tokens into pages and ranking pages rather than individual positions. We instead reduce full-history scoring along the head dimension. We find that each KV head can reuse token indices from one of a few source KV heads, yielding outputs closer to those under its own token-level top-$b$ indices than those from page-level proxies. Based on this observation, we propose SourceKV, which performs one-time offline calibration to select source heads and target-to-source routes. During decoding, only the selected source heads perform token-level scoring over the complete history; each KV head reuses its routed source indices and computes attention with its own retrieved KV pairs. Experiments on four long-context benchmarks and six models spanning dense, MoE, and hybrid-attention architectures show that SourceKV matches or outperforms all evaluated KV cache compression baselines while remaining close to FullKV, with 17.7% lower decode latency than FreeKV on an A800 GPU at 128K context.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.41820v1",
+      "title": "What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.41820v1",
+      "abstract": "Personalized generation often places a user's retrieved past writing in the prompt. We study what this context contributes to small open language models and whether agentic inference or training improves user-specific generation. Across LongLaMP and LaMP, we compare target-user profiles, topic-matched other-user profiles and no-profile conditions, and we evaluate LLM judges and authorship models on real texts. First, critique-and-refine, evidence planning and draft selection do not reliably beat a retrieval draft. Second, on long-form LongLaMP a topic-matched other user's profile appears to retain 56-98% of the target user's METEOR gain at 7B, but this share is largely a length effect: no-profile drafts are much shorter, and once drafts are length-matched, or scored with BERTScore or authorship models, most of the gain comes from the target user's own texts, as on short-form LaMP-4/5/7. Third, LLM judges up to 72B track query relevance more than style; contrastive LUAR identifies the target user's real text with 84-98% accuracy, above every judge on reviews and topic writing. Finally, training small (1.5B-7B) writers does not improve user style: apparent gains reflect output length or profile copying. We will release the protocol, code and authorship pairs.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.IR"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7168345597",
+      "title": "AIbranch: A platform for branched multi-model LLM conversations",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.softx.2026.102983",
+      "abstract": "Mainstream LLM chat tools converge on a linear conversation model, but users routinely consult several models on the same question, switch between specialists within a single task, run parallel analytical branches for comparison, and return to earlier turns to explore alternatives—work that is tree-shaped, not list-shaped. Multi-provider access, mid-thread model switching, and cross-provider tool integration via the Model Context Protocol (MCP) are frontier features that several existing platforms already offer. We present AIbranch, an open-source platform that pairs these features with a first-class visible conversation tree: every fork and every model handoff appears as a navigable node in a single workspace, so the branch structure and the model choices that shaped each turn remain visible instead of being hidden behind per-turn menus. The architecture is designed for reusability and modularity, with a hub-plus-engines decomposition. The code base is released under the Apache License 2.0.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7117462274"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Speech and dialogue systems",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7204216685",
+      "title": "ArborMem: Navigating Interaction States with Memory Forests",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2608.17534",
+      "abstract": "Large language models increasingly serve as persistent conversational assistants, requiring memory that preserves relevant experience and maintains continuity across interactions. Existing methods improve access to conversational history through long-context processing, selective retrieval, and structured memory organization. However, most systems treat memory access as retrieving relevant past information without first determining which prior interaction state the current turn resumes. This limitation becomes particularly important when conversations interleave multiple tasks, people, and plans that may be interrupted and later revisited. We introduce ArborMem, an online memory framework that represents a long-running conversation as a navigable forest of interaction states. Each branch preserves a locally coherent trajectory, while the forest maintains multiple trajectories that may later be resumed. For each new input, ArborMem localizes the relevant state, restores its branch-local context, and augments it with reusable evidence retrieved across branches, preserving interaction continuity without conflating semantically related but structurally distinct trajectories. Existing long-term memory benchmarks cover diverse memory and reasoning capabilities but do not explicitly isolate branch-structured challenges. We therefore introduce BranchMemEval, a controlled diagnostic benchmark for interleaved and resumable interaction trajectories. Experiments on LongMemEval, LoCoMo, BEAM 100K, and BranchMemEval show that ArborMem outperforms the strongest baselines by 3.36 to 10.31 percentage points on the three established benchmarks and by 5.0 points on BranchMemEval. Its advantage grows under constrained read budgets, while complete memory queries remain below half a second.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7117462274"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7165045412",
+      "title": "Decoupling Conversational State for Cost-Efficient and Latency-Stable LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.20724717",
+      "abstract": "This study quantitatively evaluates the operational trade-offs of conversational context management strategies in Large Language Model (LLM) agents. Operating long-horizon conversational agents under pay-as-you-go API pricing models introduces a significant trade-off between prompt preservation and computational overhead. Through a series of controlled experiments comprising over 1,600 simulated conversational episodes using the gpt-5-mini model, we analyze baseline context pruning methods and evaluate a modular, multi-channel context architecture. Empirical results show that while baseline context-reduction strategies (sliding windows and simple vector memory) reduce token usage by approximately 46 percent, simple vector-based episodic retrieval introduces a substantial performance penalty, resulting in a tail-latency amplification of up to 2.32x. To mitigate this trade-off, we evaluate a composite architecture that decouples conversational state into separate temporal, compressed semantic, and episodic memory channels. Our optimal composite configuration improves heuristic context preservation by approximately 15 percent relative to the recency-only baseline while maintaining competitive operational costs and lower latency variance.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203726074"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7171659897",
+      "title": "An Empirical Evaluation of Context-Management Strategies for Large Language Model Agents Under Forced Context Compression",
+      "year": 2026,
+      "url": "https://doi.org/10.2139/ssrn.6961019",
+      "abstract": null,
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203726074"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7202147520",
+      "title": "Faithful Context Compression for Agentic Sessions: A Reproducible Benchmark and a Granularity-vs-Signal Decomposition",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.21877376",
+      "abstract": "Context compression is widely used to cut the token cost of long LLM sessions, but most evaluation measures only downstream task accuracy and studies single-shot prompts. We ask a narrower, more diagnostic question in the multi-turn agentic regime: when a compressor shrinks a session, do the specific facts a later turn depends on survive? We release a reproducible, judge-free benchmark that plants facts with known ground-truth answers in synthetic agentic sessions and measures token savings against deterministic fact retention, decoupled from any model (and thus immune to pretraining contamination). Using it, we run a controlled comparison (n=900, 3 seeds) of message-level relevance selection (query-aware, training-free) against token/sentence-level self-information pruning (Selective Context) at matched savings. Selective Context is perfectly lossless (100% retention, zero between-seed variance) across the entire savings axis up to 89%; message-level selection is far worse (56% aggregate). Rather than stop at this negative result, we decompose the gap. Holding the selection signal fixed and moving from message- to sentence-level granularity recovers +63.6 points of paraphrase retention (12.5% -> 76.1%); switching the signal from lexical to embedding recovers a further +20.4 points (76.1% -> 96.5%). The counterintuitive finding is that the winning method is query-agnostic: query-awareness is not the differentiator - granularity and semantic matching are, and self-information pruning is near-optimal precisely because answer-bearing spans in this task are high-surprisal. We characterize exactly when a retention metric and a downstream-accuracy metric agree, pre-empt the fact-planting circularity objection, and release the corpus generator, harness, and a public leaderboard so others can reproduce and extend the frontier. Code: https://github.com/nac7/ctx-gate. Benchmark dataset: https://huggingface.co/datasets/nac7/tool-output-faithfulness (CC-BY-4.0, DOI 10.57967/hf/9671).",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203726074"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7203860169",
+      "title": "Retrieval Beats Cheap Structured Memory: A Cost–Retention Study of LLM Agent Memory on Real Long-Conversation Benchmarks",
+      "year": 2026,
+      "url": "https://doi.org/10.20944/preprints202608.1369.v1",
+      "abstract": "Large language model (LLM) agents that resend an expanding conversation history incur token costs that grow quadratically over a multi-turn task. Many memory designs promise to bound this cost, but their retention/cost trade-offs are frequently measured only on short or synthetic data. This paper is a controlled cost–retention study of seven memory strategies—full context, truncation, running summary, append-only notes, cheap-extractor fact slots, sparse BM25 retrieval, and a slots+retrieval hybrid—evaluated on real, human-annotated long-conversation benchmarks (LoCoMo and LongMemEval) with an LLM-as-judge protocol and question-level paired statistics. Three findings emerge. First, BM25 retrieval is the strongest cheap memory: on LoCoMo (n=160 questions over conversations of 369–680 turns) it cuts real input tokens by 98% and cost to 4.8% of full context while holding retention level with it (39.4% vs. 30.6% point estimates; paired sign test p=0.09, a nonsignificant trend whose confirmation a power analysis places at ≈360–430 questions), and it is significantly better than truncation (p<0.001). Second, we report a negative result with a diagnosis: latest-value fact slots written by a cheap 8B extractor—a structured memory we hypothesized would excel at fact updates—are the weakest memory method on both benchmarks, including on LongMemEval’s knowledgeupdate category (n=72; 37.5% vs. 73.6% for retrieval). An extractor-size ablation isolates the cause: swapping the 8B extractor for a 70B model raises slot retention by +29.2 points (paired sign test, 23 wins vs. 2 losses, p<10−4 ), showing the extractor, not the slot representation, is the bottleneck—but the stronger extractor costs 1.8× full context on these histories, so the cheap-cascade premise itself is what fails. Third, an error analysis over all 281 LoCoMo multi-hop questions shows sparse retrieval recovers only ∼13% of gold evidence turns, localizing exactly where retrieval-based memory still fails. A further LongMemEval evaluation over temporal, multi-session, and abstention questions (n=254) sharpens the boundary of the claim: on these short-history, dispersed-evidence categories full context leads, BM25 trails it significantly (−10.2 points, p=0.004), and only the slots+retrieval hybrid stays statistically indistinguishable from it—so retrieval-based memory is the right trade at long horizons and point lookups, not universally. We release the full harness, benchmark adapters, judge, and per-question results.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203726074"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7213522540",
+      "title": "ContextDAG: An Oracle Study of Dependency-Structured Context Selection for Multi-Topic LLM Conversations",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.22802507",
+      "abstract": "Conversations with large language models are usually served as one growing transcript, although users switch topics, return to earlier threads, and ask questions that depend on several threads at once. We study whether representing a conversation as a dependency DAG over turns, and building each request’s context from only the ancestor closure of the turns it depends on, can substantially reduce context while preserving answer quality. To separate the value of dependency-informed selection from the difficulty of inferring dependencies, we evaluate with an oracle router on a 145-scenario synthetic benchmark of 13 conversational patterns, with gold graphs fixed in code before any text was written and thresholds pre-registered before each phase’s first billed call. Across three response models, oracle DAG context uses 31% of full-history tokens and is non-inferior on checklist quality within a pre-registered −5 pp margin (paired differences +2.4 to +2.6 pp, every 95% interval including zero), while cutting token-weighted irrelevant context from 57% to 4% and judged distractor leakage from 14.5–18.6% to 2.1–2.8%. Against a turn-level embedding-retrieval baseline it is non-inferior at every budget tested up to 2.5× its tokens, retrieval is non-inferior to it at none, and its superiority is established only at matched budget on two of three models. Retaining multiple branches improves quality by about 32 pp over a single-parent tree on join scenarios. In a spliced length ablation, fixed-budget retrieval loses 14 points of context recall as history grows; the oracle’s margin over it is undetectable at base length, +12.0 pp [+4.4, +20.0] at 30 turns and +6.0 pp [−0.3, +12.7] at 60. We characterise four failure modes of turn-level selection, including retraction, in which a model shown only the gold turns disowns earlier assistant statements, and report that two constructions of longer synthetic conversations both produced easier tasks. This is an oracle study on synthetic data: it bounds what dependency-informed selection could be worth, does not separate the representation from knowing what to select, and its benchmark labels have not been independently audited. Total compute cost was $124; all artefacts are released.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7203726074"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7170337711",
+      "title": "Reexamining zero-shot summarization: Empirical investigation of trustworthiness of LLM-summarizers",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.21010",
+      "abstract": "Zero-shot summarization using Large Language Models (LLMs) has significantly advanced the abstractive summarization task by producing coherent and fluent summaries. However, underlying stochasticity of the large language models raises concerns about the stability and trustworthiness of the LLM-generated summaries. This issue has become increasingly important due to proliferation of LLM-generated summaries in educational settings, where students and researchers summarize complex academic materials in zero-shot manner. We propose a novel two-level diagnostic protocol for benchmarking LLM-summarizers based on the stability of the generated summaries. At the lower level, document-level stability analysis is performed over multiple LLM-summaries generated under controlled environment, and the stability coefficient is computed. Each generated summary is scored for semantic and factual alignment with the original document, enabling estimation of stability along more than one dimensions. At the next level, observations from a stratified sample of documents drawn from the corpus are consolidated to estimate the stability index of the LLM-summarizer, which is the proxy for its trustworthiness. Our empirical investigation of three LLM-summarizers across three genres of documents reveals statistically significant differences in the generation-level variability among LLMs across summary evaluation metrics. This study advances the LLM-summarization research by evidential recognition of the stability problem in LLM-summaries and motivates further research towards development of robust, reliable and trustworthy LLM-summarizers.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412886858"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7171675431",
+      "title": "Collabrium: An AI-Driven Unified Platform for Businesses",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/iccmc69250.2026.11625150",
+      "abstract": "Organizations today rely on multiple diversified digital platforms and tools for task planning, daily schedule aggregation, human resource support, communication, document handling, etc. These tools often operate independently, expecting employees to switch between multiple apps, leading to excessive cognitive load, reduced productivity, and unnecessary chaos. This paper introduces Collabrium, an AI-enabled enterprise collaboration platform that unifies HR assistance, daily agenda aggregation and management, In-chat reminder, Business Language translator, Contextual Tagging, Multi-Message Abstraction, and Document-based question answering features. These features make Collabrium a unique and unified platform for improving productivity and workflow management. The system incorporates semantic text understanding, retrieval-augmented generation, and vector-based similarity search to convert conversations into vectors and fetch contextually similar vectors within a vector database. The proposed approach improves functional effectiveness by incorporating artificial intelligence directly into communication workflows and tasks, for better workflow operation.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412886858"
+      ],
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Personal Information Management and User Behavior",
+        "AI and HR Technologies"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7164509958",
+      "title": "NTS-CoT: Mitigating Hallucinations in LLM-based News Timeline Summarization with Chain-of-Thought Reasoning",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.13171",
+      "abstract": "The rapid updates of online news make tracking event developments challenging, highlighting the need for timeline summarization (TLS). Hallucinations, where LLM-generated content deviates from source news, still remain a critical issue in LLM-based TLS and are not well studied in existing works. To bridge this gap, we identify two primary types of hallucinations: unfaithful content during news summarization and information omission in date-event summarization. Then, we propose NTS-CoT, a novel framework that leverages Chain-of-Thought (CoT) reasoning to mitigate hallucinations in TLS. The framework consists of three key modules: i) Element-CoT to capture essential news elements for faithful summarization, ii) Date Selection to combine temporal saliency and event prominence for timestamp selection, and iii) Causal-CoT to infer causal relationships and reduce omissions in date-event summarization. Extensive experiments, including quantitative analysis on three TLS benchmarks and human evaluation, demonstrate that NTS-CoT outperforms state-of-the-art baselines, effectively mitigating hallucinations and improving LLM-based TLS performance. Our source code is available at https://anonymous.4open.science/r/NTS-CoT .",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412886858"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Advanced Text Analysis Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7154278802",
+      "title": "From Speech to Profile: A Protocol-Driven LLM Agent for Psychological Profile Generation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.10161",
+      "abstract": "The psychological profile that structurally documents the case of a depression patient is essential for psychotherapy. Large language models can be applied to summarize the profiles from counseling speech, however, it may suffer from long-context forgetting and produce unverifiable hallucinations, due to overlong length of speech, multi-party interactions and unstructured chatting. Hereby, we propose a StreamProfile, a streaming framework that processes counseling speech incrementally, extracts evidences grounded from ASR transcriptions by storing it in a Hierarchical Evidence Memory, and then performs a Chain-of-Thought pipeline according to PM+ psychological intervention for clinical reasoning. The final profile is synthesized strictly from those evidences, making every claim traceable. Experiments on real-world teenager counseling speech have shown that the proposed StreamProfile system can accurately generate the profiles and prevent hallucination.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412886858"
+      ],
+      "topics": [
+        "Mental Health via Writing",
+        "Artificial Intelligence in Healthcare and Education",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7222372689",
+      "title": "Технология преобразования лекционного материала в учебные пособия на основе нейросетевого распознавания речи и больших языковых моделей",
+      "year": 2026,
+      "url": "https://cyberleninka.ru/article/n/tehnologiya-preobrazovaniya-lektsionnogo-materiala-v-uchebnye-posobiya-na-osnove-neyrosetevogo-raspoznavaniya-rechi-i-bolshih",
+      "abstract": "The paper addresses the automated transformation of lecture materials into structured educational documents using neural speech recognition and large language models. An architecture of a human–machine intelligent system is proposed, based on the functional distribution of tasks among the instructor, an intelligent processing pipeline, and contextual knowledge sources. A formal problem statement is developed; the input and target information objects, transformation requirements, and a sequence of specialized processing stages are defined, including automatic transcription, contextual correction, written-speech normalization, and semantic structuring of the material. The architecture is implemented as a local software prototype and verified through a two-stage study comprising experimental evaluation on university lectures and independent functional testing after deployment in a different computing environment. The results confirmed the operability of the proposed architectural approach, the feasibility of generating structured educational documents, a substantial reduction in the labor required to prepare teaching materials, and the reproducibility and portability of the software implementation. The limitations of the research prototype and the main directions for further development of the proposed architecture are identified.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4412886858"
+      ],
+      "topics": [
+        "Artificial Intelligence in Education",
+        "Speech Recognition and Synthesis",
+        "Educational Technology and Pedagogy"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7164908348",
+      "title": "Trajectory-Level Runtime Integrity Monitoring for Deployed Conversational LLM Services",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/access.2026.3704306",
+      "abstract": "Large language models (LLMs) are increasingly deployed as stateful, networked services in decision-support and automation pipelines. Because dialogue history functions as an implicit runtime state, service assurance extends beyond single-turn correctness to the question of whether observable conversational trajectories remain stable, auditable, and measurable over sustained interaction under opaque-model access. This paper studies transcript-derived conversational deviation under policy-compliant multi-turn interaction. We do not treat such deviation as direct evidence of behavioral instability, safety degradation, or system compromise. Instead, we examine Conversational State Drift (CSD) as a constrained transcript-level observability quantity that can be measured from externally visible dialogue histories. We define a transcript-derived state representation and quantify CSD as cosine displacement from a fixed reference state. We further derive session-level summaries capturing terminal drift, temporal accumulation, and trajectory volatility, together with benign-calibrated descriptive indicators. Controlled experiments on GPT-4o and GPT-4o-mini show that structured sessions can exhibit higher transcript-derived drift than matched benign controls under the primary operating point. However, additional validity analyses substantially narrow the interpretation of this separation. Construct-validity controls show that transcript length is a dominant shortcut feature, although drift retains limited residual information under controlled comparisons. Drift-only holdout evaluation weakens markedly, indicating limited transfer beyond the original operating point. Backend comparisons further show that separability depends strongly on representation choice rather than reflecting a backend-invariant semantic property. Probe-based behavioral analysis does not reveal a reliable predictive relationship between drift and downstream consistency outcomes. Overall, transcript-derived long-horizon drift is best interpreted as a limited, operating-point-dependent observability feature. It may support conservative auditing and diagnostic monitoring under controlled opaque-model settings, but it should not be treated as a strong standalone detector, a behaviorally validated instability measure, or a representation-invariant signal of runtime integrity loss.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7235596542"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Software System Performance and Reliability",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7215103170",
+      "title": "Can Computation from Earlier Problems Help LLMs Solve New Ones?",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.39394",
+      "abstract": "Large language models often solve independent problems in the same conversation. Can computation from earlier problems help them solve new ones? Preliminary experiments show that retained history can raise or lower later-turn accuracy, even within the same domain. To trace this effect, we hold each problem fixed and vary its preceding history. The resulting changes in the model's internal states contain a recurring, problem-dependent component. To improve reasoning with retained history, we introduce STAIR (Stale-Token Attention for Inter-query Reuse). It captures attention keys and values from earlier response generation in a read-only bank. STAIR learns to reflect current query vectors to redirect attention over this bank during prompt processing. The backbone and stored entries remain fixed; only 12,288 parameters are trained. Across three Qwen models and four reasoning benchmarks, STAIR improves average later-turn accuracy by up to 11.67 percentage points over the unmodified model with history. The math-trained Qwen3.5-9B controller also improves code generation on HumanEval+ without further training.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7235596542"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7254203993",
+      "title": "Neural Network \"Netrezvost\": Manifestations, Possible Causes, and Detection Methods",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.25578405",
+      "abstract": "This article examines a distinct phenomenon in neural networks: the recurring alternation between periods of high and low reasoning quality, here termed neural network “Netrezvost.” The proposed measure is a preliminary mathematical model that requires experimental validation. Its purpose is to assess both the presence of errors and the dynamics of changes in reasoning quality. The central idea is that a neural network should both generate responses and be subject to internal or external monitoring of the stability of its intellectual activity.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7235596542"
+      ],
+      "topics": [
+        "Neural Networks and Applications",
+        "Cognitive Architectures and Artificial General Intelligence",
+        "Cognitive Computing and Networks"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7116107563",
+      "title": "EVICPRESS: Joint KV-Cache Compression and Eviction for Efficient LLM Serving",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2512.14946",
+      "abstract": "Reusing KV cache is essential for high efficiency of Large Language Model (LLM) inference systems. With more LLM users, the KV cache footprint can easily exceed GPU memory capacity, so prior work has proposed to either evict KV cache to lower-tier storage devices, or compress KV cache so that more KV cache can be fit in the fast memory. However, prior work misses an important opportunity: jointly optimizing the eviction and compression decisions across all KV caches to minimize average generation latency without hurting quality. We propose EVICPRESS, a KV-cache management system that applies lossy compression and adaptive eviction to KV cache across multiple storage tiers. Specifically, for each KV cache of a context, EVICPRESS considers the effect of compression and eviction of the KV cache on the average generation quality and delay across all contexts as a whole. To achieve this, EVICPRESS proposes a unified utility function that quantifies the effect of quality and delay of the lossy compression or eviction. To this end, EVICPRESS's profiling module periodically updates the utility function scores on all possible eviction-compression configurations for all contexts and places KV caches using a fast heuristic to rearrange KV caches on all storage tiers, with the goal of maximizing the utility function scores on each storage tier. Compared to the baselines that evict KV cache or compress KV cache, EVICPRESS achieves higher KV-cache hit rates on fast devices, i.e., lower delay, while preserving high generation quality by applying conservative compression to contexts that are sensitive to compression errors. Evaluation on 12 datasets and 5 models demonstrates that EVICPRESS achieves up to 2.19x faster time-to-first-token (TTFT) at equivalent generation quality.",
+      "citation_count": 18,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416034925"
+      ],
+      "topics": [
+        "Parallel Computing and Optimization Techniques",
+        "Advanced Data Storage Technologies",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 4.979
+    },
+    {
+      "paper_id": "W4416371376",
+      "title": "ZSMerge: Zero-Shot KV Cache Compression for Memory-Efficient Long-Context LLMs",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2503.10714",
+      "abstract": "The linear growth of key-value (KV) cache memory and quadratic computational in attention mechanisms complexity pose significant bottlenecks for large language models (LLMs) in long-context processing. While existing KV cache optimization methods address these challenges through token pruning or feature merging, they often incur irreversible information loss or require costly parameter retraining. To this end, we propose ZSMerge, a dynamic KV cache compression framework designed for efficient cache management, featuring three key operations: (1) fine-grained memory allocation guided by multi-dimensional token importance metrics at head-level granularity, (2) a residual merging mechanism that preserves critical context through compensated attention scoring, and (3) a zero-shot adaptation mechanism compatible with diverse LLM architectures without requiring retraining. ZSMerge significantly enhances memory efficiency and inference speed with negligible performance degradation across LLMs. When applied to LLaMA2-7B, it demonstrates a 20:1 compression ratio for key-value cache retention (reducing memory footprint to 5\\% of baseline) while sustaining comparable generation quality, coupled with triple throughput gains at extreme 54k-token contexts that eliminate out-of-memory failures. The code is available at https://github.com/SusCom-Lab/ZSMerge.",
+      "citation_count": 18,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4399414358"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 4.979
+    },
+    {
+      "paper_id": "W4412887884",
+      "title": "LongAttn: Selecting Long-context Training Data via Token-level Attention",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.991",
+      "abstract": "With the development of large language models (LLMs), there has been an increasing need for significant advancements in handling long contexts. To enhance long-context capabilities, constructing high-quality training data with **long-range dependencies** is crucial. Existing methods to select long-context data often rely on sentence-level analysis,which can be greatly optimized in both performance and efficiency. In this paper, we propose a novel token-level framework, **LongAttn**, which leverages the self-attention mechanism of LLMs to measure the **long-range dependencies** for the data. By calculating token-level dependency strength and distribution uniformity of token scores, LongAttn effectively quantifies **long-range dependencies**, enabling more accurate and efficient data selection. We filter **LongABC-32K** from open-source long-context datasets (ArXiv, Book, and Code). Through our comprehensive experiments, LongAttn has demonstrated its excellent **effectiveness**, **scalability**, and **efficiency**. We will release our code and the high-quality long-context dataset **LongABC-32K** in the future.",
+      "citation_count": 18,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7166825829"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 4.979
+    },
+    {
+      "paper_id": "W4416034212",
+      "title": "LAVa: Layer-wise KV Cache Eviction with Dynamic Budget Allocation",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.737",
+      "abstract": "KV Cache is commonly used to accelerate LLM inference with long contexts, yet its high memory demand drives the need for cache compression. Existing compression methods, however, are largely heuristic and lack dynamic budget allocation. To address this limitation, we introduce a unified framework for cache compression by minimizing information loss in Transformer residual streams. Building on it, we analyze the layer attention output loss and derive a new metric to compare cache entries across heads, enabling layer-wise compression with dynamic head budgets. Additionally, by contrasting cross-layer information, we also achieve dynamic layer budgets. LAVa is the first unified strategy for cache eviction and dynamic budget allocation that, unlike prior methods, does not rely on training or the combination of multiple strategies. Experiments with four benchmarks (LongBench, Needle-In-A-Haystack, Ruler, and InfiniteBench) demonstrate its superiority over strong baselines. Moreover, our experiments reveal a new insight: dynamic layer budgets are crucial for generation tasks (e.g., code completion), while dynamic head budgets play a key role in extraction tasks (e.g., extractive QA). As a fully dynamic compression method, LAVa consistently maintains top performance across task types.",
+      "citation_count": 17,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4416034925"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 4.955
+    },
+    {
+      "paper_id": "W4385327683",
+      "title": "Autonomous Tester Agent Benchmark",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2307.13854",
+      "abstract": "Openstreetmap docker files required to self-host the WebArena benchmark, as described here:https://webarena.dev/https://arxiv.org/abs/2307.13854https://github.com/web-arena-x/webarena/tree/main/environment_docker Copyright to openstreetmaphttps://www.openstreetmap.org/copyright",
+      "citation_count": 1731,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4406273368"
+      ],
+      "topics": [
+        "Software Testing and Debugging Techniques",
+        "Web Data Mining and Analysis",
+        "Mobile and Web Applications"
+      ],
+      "score": 4.939
+    },
+    {
+      "paper_id": "W4392090070",
+      "title": "LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens",
+      "year": 2024,
+      "url": "https://doi.org/10.48550/arxiv.2402.13753",
+      "abstract": "Large context window is a desirable feature in large language models (LLMs). However, due to high fine-tuning costs, scarcity of long texts, and catastrophic values introduced by new token positions, current extended context windows are limited to around 128k tokens. This paper introduces LongRoPE that, for the first time, extends the context window of pre-trained LLMs to an impressive 2048k tokens, with up to only 1k fine-tuning steps at within 256k training lengths, while maintaining performance at the original short context window. This is achieved by three key innovations: (i) we identify and exploit two forms of non-uniformities in positional interpolation through an efficient search, providing a better initialization for fine-tuning and enabling an 8x extension in non-fine-tuning scenarios; (ii) we introduce a progressive extension strategy that first fine-tunes a 256k length LLM and then conducts a second positional interpolation on the fine-tuned extended LLM to achieve a 2048k context window; (iii) we readjust LongRoPE on 8k length to recover the short context window performance. Extensive experiments on LLaMA2 and Mistral across various tasks demonstrate the effectiveness of our method. Models extended via LongRoPE retain the original architecture with minor modifications to the positional embedding, and can reuse most pre-existing optimizations.",
+      "citation_count": 539,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7225634265"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 4.932
+    },
+    {
+      "paper_id": "W4415130127",
+      "title": "MorphServe: Efficient and Workload-Aware LLM Serving via Runtime Quantized Layer Swapping and KV Cache Resizing",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2506.02006",
+      "abstract": "Efficiently serving large language models (LLMs) under dynamic and bursty workloads remains a key challenge for real-world deployment. Existing serving frameworks and static model compression techniques fail to adapt to workload fluctuations, leading to either service-level objective (SLO) violations under full-precision serving or persistent accuracy degradation with static quantization. We present MorphServe, a dynamic, workload-aware LLM serving framework based on morphological adaptation. MorphServe introduces two asynchronous, token-level runtime mechanisms: quantized layer swapping, which selectively replaces less impactful layers with quantized alternatives during high-load periods, and pressure-aware KV cache resizing, which dynamically adjusts KV cache capacity in response to memory pressure. These mechanisms enable state-preserving transitions with minimum runtime overhead and are fully compatible with modern scheduling and attention techniques. Extensive experiments on Vicuna and Llama family models with real-world workloads demonstrate that MorphServe reduces average SLO violations by 92.45 percent and improves the P95 TTFT latency by 2.2x-3.9x compared to full-precision serving, without compromising generation quality. These results establish MorphServe as a practical and elastic solution for LLM deployment in dynamic environments.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416034925"
+      ],
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 4.93
+    },
+    {
+      "paper_id": "W4407759903",
+      "title": "Infinite Retrieval: Attention Enhanced LLMs in Long-Context Processing",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2502.12962",
+      "abstract": "Limited by the context window size of Large Language Models(LLMs), handling various tasks with input tokens exceeding the upper limit has been challenging, whether it is a simple direct retrieval task or a complex multi-hop reasoning task. Although various methods have been proposed to enhance the long-context processing capabilities of LLMs, they either incur substantial post-training costs, or require additional tool modules(e.g.,RAG), or have not shown significant improvement in realistic tasks. Our work observes the correlation between the attention distribution and generated answers across each layer, and establishes the attention allocation aligns with retrieval-augmented capabilities through experiments. Drawing on the above insights, we propose a novel method InfiniRetri that leverages the LLMs's own attention information to enable accurate retrieval across inputs of infinitely length. Our evaluations indicate that InfiniRetri achieves 100% accuracy in the Needle-In-a-Haystack(NIH) test over 1M tokens using a 0.5B parameter model, surpassing other method or larger models and setting a new state-of-the-art(SOTA). Moreover, our method achieves significant performance improvements on real-world benchmarks, with a maximum 288% improvement. In addition, InfiniRetri can be applied to any Transformer-based LLMs without additional training and substantially reduces inference latency and compute overhead in long texts. In summary, our comprehensive studies show InfiniRetri's potential for practical applications and creates a paradigm for retrievaling information using LLMs own capabilities under infinite-length tokens. Code will be released in link.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4416034925"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 4.93
+    },
+    {
+      "paper_id": "W7196962289",
+      "title": "Steering When Necessary: Flexible Steering Large Language Models with Backtracking",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-0285",
+      "abstract": "Large language models (LLMs) have achieved remarkable performance across many generation tasks. Nevertheless, effectively aligning them with desired behaviors remains a significant challenge. Activation steering is an effective and cost-efficient approach that directly modifies the activations of LLMs during the inference stage, aligning their responses with the desired behaviors and avoiding the high cost of fine-tuning. Existing methods typically indiscriminately intervene to all generations or rely solely on the question to determine intervention, which limits the accurate assessment of the intervention strength. To this end, we propose the Flexible Activation Steering with Backtracking (FASB) framework, which dynamically determines both the necessity and strength of intervention by tracking the internal states of the LLMs during generation, considering both the question and the generated content. Since intervening after detecting a deviation from the desired behavior is often too late, we further propose the backtracking mechanism to correct the deviated tokens and steer the LLMs toward the desired behavior. Extensive experiments on the TruthfulQA dataset and six multiple-choice datasets demonstrate that our method outperforms baselines. Our code will be released at https://github.com/gjw185/FASB.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4412887988"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Adversarial Robustness in Machine Learning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 4.93
+    },
+    {
+      "paper_id": "W4414384614",
+      "title": "Routine: A Structural Planning Framework for LLM Agent System in Enterprise",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2507.14447",
+      "abstract": "The deployment of agent systems in an enterprise environment is often hindered by several challenges: common models lack domain-specific process knowledge, leading to disorganized plans, missing key tools, and poor execution stability. To address this, this paper introduces Routine, a multi-step agent planning framework designed with a clear structure, explicit instructions, and seamless parameter passing to guide the agent's execution module in performing multi-step tool-calling tasks with high stability. In evaluations conducted within a real-world enterprise scenario, Routine significantly increases the execution accuracy in model tool calls, increasing the performance of GPT-4o from 41.1% to 96.3%, and Qwen3-14B from 32.6% to 83.3%. We further constructed a Routine-following training dataset and fine-tuned Qwen3-14B, resulting in an accuracy increase to 88.2% on scenario-specific evaluations, indicating improved adherence to execution plans. In addition, we employed Routine-based distillation to create a scenario-specific, multi-step tool-calling dataset. Fine-tuning on this distilled dataset raised the model's accuracy to 95.5%, approaching GPT-4o's performance. These results highlight Routine's effectiveness in distilling domain-specific tool-usage patterns and enhancing model adaptability to new scenarios. Our experimental results demonstrate that Routine provides a practical and accessible approach to building stable agent workflows, accelerating the deployment and adoption of agent systems in enterprise environments, and advancing the technical vision of AI for Process.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4417092559"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Artificial Intelligence Applications",
+        "Topic Modeling"
+      ],
+      "score": 4.93
+    },
+    {
+      "paper_id": "W4412886762",
+      "title": "uMedSum: A Unified Framework for Clinical Abstractive Summarization",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/v1/2025.acl-long.134",
+      "abstract": "Clinical abstractive summarization struggles to balance faithfulness and informativeness, sacrificing key information or introducing confabulations. Techniques like in-context learning and fine-tuning have improved overall summary quality orthogonally, without considering the above issue. Conversely, methods aimed at improving faithfulness and informativeness, such as model reasoning and self improvement, have not been systematically evaluated in the clinical domain. We address this gap by first performing a comprehensive benchmark and study of six advanced abstractive summarization methods across three datasets using five reference-based and reference-free metrics, with the latter specifically assessing faithfulness and informativeness. Based on its findings we then develop uMedSum, a modular hybrid framework introducing novel approaches for sequential confabulation removal and key information addition. Our work outperforms previous GPT-4-based state-of-the-art (SOTA) methods in both quantitative metrics and expert evaluations, achieving an 11.8% average improvement in dedicated faithfulness metrics over the previous SOTA. Doctors prefer uMedSum’s summaries 6 times more than previous SOTA in difficult cases containing confabulations or missing information. These results highlight uMedSum’s effectiveness and generalizability across various datasets and metrics, marking a significant advancement in clinical summarization. uMedSum toolkit is made available on GitHub.",
+      "citation_count": 16,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4412886858"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques",
+        "Biomedical Text Mining and Ontologies"
+      ],
+      "score": 4.93
+    },
+    {
+      "paper_id": "W4319049323",
+      "title": "Large Language Models Can Be Easily Distracted by Irrelevant Context",
+      "year": 2023,
+      "url": "https://doi.org/10.48550/arxiv.2302.00093",
+      "abstract": "Large language models have achieved impressive performance on various natural language processing tasks. However, so far they have been evaluated primarily on benchmarks where all information in the input context is relevant for solving the task. In this work, we investigate the distractibility of large language models, i.e., how the model problem-solving accuracy can be influenced by irrelevant context. In particular, we introduce Grade-School Math with Irrelevant Context (GSM-IC), an arithmetic reasoning dataset with irrelevant information in the problem description. We use this benchmark to measure the distractibility of cutting-edge prompting techniques for large language models, and find that the model performance is dramatically decreased when irrelevant information is included. We also identify several approaches for mitigating this deficiency, such as decoding with self-consistency and adding to the prompt an instruction that tells the language model to ignore the irrelevant information.",
+      "citation_count": 1659,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4414808569"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 4.92
+    },
+    {
+      "paper_id": "W4417077731",
+      "title": "Value-Guided KV Compression for LLMs via Approximated CUR Decomposition",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-2656",
+      "abstract": "Key-value (KV) cache compression has emerged as a critical technique for reducing the memory and latency overhead of autoregressive language models during inference. Prior approaches predominantly rely on query-key attention scores to rank and evict cached tokens, assuming that attention intensity correlates with semantic importance. However, this heuristic overlooks the contribution of value vectors, which directly influence the attention output. In this paper, we propose CurDKV, a novel, value-centric KV compression method that selects keys and values based on leverage scores computed from CUR matrix decomposition. Our approach approximates the dominant subspace of the attention output $softmax(QK^T)V$, ensuring that the retained tokens best preserve the model's predictive behavior. Theoretically, we show that attention score approximation does not guarantee output preservation, and demonstrate that CUR-based selection minimizes end-to-end attention reconstruction loss. Empirically, CurDKV achieves up to 9.6% higher accuracy than state-of-the-art methods like SnapKV and ChunkKV under aggressive compression budgets on LLaMA and Mistral, while maintaining compatibility with FlashAttention and Grouped Query Attention. In addition to improved accuracy, CurDKV reduces generation latency by up to 40% at high compression, offering a practical speed-accuracy tradeoff.",
+      "citation_count": 15,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4407123430"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "score": 4.904
+    }
+  ]
+}

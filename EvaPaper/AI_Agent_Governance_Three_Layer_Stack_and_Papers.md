@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 29, 2026** — 30 newly surfaced papers](#december-29-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 28, 2026** — 30 newly surfaced papers](#december-28-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 27, 2026** — 28 newly surfaced papers](#december-27-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 26, 2026** — 27 newly surfaced papers](#december-26-2026-scout-addendum-27-newly-surfaced-papers)
@@ -54,6 +55,98 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 29, 2026 scout addendum: 30 newly surfaced papers
+
+1. **HarmfulSkillBench: Evaluation Code and Aggregated Judge Scores** (2026) — [DOI](https://doi.org/10.5281/zenodo.25078633)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+2. **AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models** (2026) ([arXiv:2612.41927](https://arxiv.org/abs/2612.41927))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+3. **What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation** (2026) ([arXiv:2612.41820](https://arxiv.org/abs/2612.41820))
+   - 0 citations | Layer unassigned
+
+4. **Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.08442)
+   - 13 citations | Layer 1 (Runtime-Level)
+
+5. **MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.958)
+   - 265 citations | Layer 2 (Behavioral-Level)
+
+6. **PrivacyPeek: Auditing What LLM-Based Agents Acquire, Not Just What They Say** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.00152)
+   - 12 citations | Layer 1 (Runtime-Level)
+
+7. **SWE-Bench+: Enhanced LLM Coding Benchmark** (2026) — [DOI](https://doi.org/10.1145/3805760.3814924)
+   - 12 citations | Layer 2 (Behavioral-Level)
+
+8. **AgentRaft: Automated Detection of Data Over-Exposure in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.07557)
+   - 10 citations | Layer 1 (Runtime-Level)
+
+9. **OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents** (2025) — [DOI](https://doi.org/10.52202/085713-1502)
+   - 194 citations | Layer 2 (Behavioral-Level)
+
+10. **Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.26627)
+   - 8 citations | Layer 2 (Behavioral-Level)
+
+11. **AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents** (2025) — [DOI](https://doi.org/10.52202/085713-4609)
+   - 159 citations | Layer 2 (Behavioral-Level)
+
+12. **Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplification** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1771)
+   - 142 citations | Layer unassigned
+
+13. **Efficient Memory Management for Large Language Model Serving with PagedAttention** (2023) — [DOI](https://doi.org/10.1145/3600006.3613165)
+   - 13430 citations | Layer 2 (Behavioral-Level)
+
+14. **A Survey on In-context Learning** (2024) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
+   - 4082 citations | Layer unassigned
+
+15. **Harnessing Large Language Models for Software Vulnerability Detection: A Comprehensive Benchmarking Study** (2025) — [DOI](https://doi.org/10.1109/access.2025.3541146)
+   - 120 citations | Layer 0 (Spec-Level)
+
+16. **Governance Architecture for Neural Network Superposition: A Structural Solution to Hallucination via Routing and Interference Filtering** (2026) — [DOI](https://doi.org/10.5281/zenodo.19323988)
+   - 4 citations | Layer unassigned
+
+17. **Got a Secret? LLM Agents Can't Keep It: Evaluating Privacy in Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27766)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+18. **SecProbe: Adaptive Evaluation of Coding Agents on Cybersecurity Vulnerabilities** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.33763)
+   - 4 citations | Layer 2 (Behavioral-Level)
+
+19. **AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.19158)
+   - 3 citations | Layer 2 (Behavioral-Level)
+
+20. **From Controlled to the Wild: Evaluation of Pentesting Agents for the Real-World** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.10834)
+   - 3 citations | Layer 2 (Behavioral-Level)
+
+21. **CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.19005)
+   - 3 citations | Layer 0 (Spec-Level)
+
+22. **AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents** (2024) — [DOI](https://doi.org/10.52202/079017-2636)
+   - 2045 citations | Layer 0 (Spec-Level)
+
+23. **Frontier AI's Impact on the Cybersecurity Landscape** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.05408)
+   - 60 citations | Layer 2 (Behavioral-Level)
+
+24. **Paper 131: Orbital Geospatial Perception — Endogenous Sensory Architecture and the Governance of High-Permeability Cognition** (2026) — [DOI](https://doi.org/10.5281/zenodo.19241528)
+   - 2 citations | Layer unassigned
+
+25. **A Multi-Agent Framework for Automated Vulnerability Detection** (2026) — [DOI](https://doi.org/10.1109/cyber-ai70573.2026.11755192)
+   - 2 citations | Layer 0 (Spec-Level)
+
+26. **Simple Prompt Injection Attacks Can Leak Personal Data Observed by LLM Agents During Task Execution** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.01055)
+   - 58 citations | Layer 2 (Behavioral-Level)
+
+27. **Skywork-SWE: Unveiling Data Scaling Laws for Software Engineering in LLMs** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.19290)
+   - 47 citations | Layer 0 (Spec-Level)
+
+28. **Deception in LLMs: Self-Preservation and Autonomous Goals in Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.16513)
+   - 43 citations | Layer 2 (Behavioral-Level)
+
+29. **AgentGuardBench: A Multilingual Benchmark for Privacy, Security and Responsible Behaviour in AI Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.23127435)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+30. **Leadership Capability Building for Digital and Agentic Intelligence: An Integrated Competency Framework** (2026) — [DOI](https://doi.org/10.4018/979-8-3373-6650-0.ch005)
+   - 1 citations | Layer unassigned
 
 ### December 28, 2026 scout addendum: 30 newly surfaced papers
 

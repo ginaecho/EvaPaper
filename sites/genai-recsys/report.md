@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 29, 2026** — 20 newly surfaced papers](#december-29-2026-scout-addendum-20-newly-surfaced-papers)
 - [**December 28, 2026** — 13 newly surfaced papers](#december-28-2026-scout-addendum-13-newly-surfaced-papers)
 - [**December 27, 2026** — 23 newly surfaced papers](#december-27-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 26, 2026** — 18 newly surfaced papers](#december-26-2026-scout-addendum-18-newly-surfaced-papers)
@@ -35,6 +36,68 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 29, 2026 scout addendum: 20 newly surfaced papers
+
+1. **ALERTA: Alert-to-Response LLM Engine for Role-Aligned Threat Analysis** (2026) ([arXiv:2612.41762](https://arxiv.org/abs/2612.41762))
+   - 0 citations | Level unassigned
+
+2. **Improved Recurrent Neural Networks for Session-based Recommendations** (2016) — [DOI](https://doi.org/10.1145/2988450.2988452)
+   - 988 citations | Level unassigned
+
+3. **SPRIG: Semantic-ID-enhanced Paths for Knowledge Graph-based Generative Recommendation** (2026) — [DOI](https://doi.org/10.1145/3799682.3839870)
+   - 0 citations | Level unassigned
+
+4. **MODERN METHODS FOR DEVELOPING PERSONALIZED RECOMMENDER SYSTEMS** (2026) — [DOI](https://doi.org/10.58168/mist2026_297-304)
+   - 0 citations | Level unassigned
+
+5. **Towards Open-World Recommendation with Knowledge Augmentation from Large Language Models** (2024) — [DOI](https://doi.org/10.1145/3640457.3688104)
+   - 494 citations | Level unassigned
+
+6. **A Simple Contrastive Framework Of Item Tokenization For Generative Recommendation** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.16683)
+   - 14 citations | Level unassigned
+
+7. **Differentiable Fuzzy Neural Networks for Recommender Systems** (2025) — [DOI](https://doi.org/10.1145/3708319.3734174)
+   - 14 citations | Level unassigned
+
+8. **Improving LLM-Based Recommender Systems with User-Controllable Profiles** (2025) — [DOI](https://doi.org/10.1145/3701716.3717734)
+   - 14 citations | Level unassigned
+
+9. **Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing** (2025) — [DOI](https://doi.org/10.1145/3725885)
+   - 14 citations | Level unassigned
+
+10. **LLaRA: Large Language-Recommendation Assistant** (2024) — [DOI](https://doi.org/10.1145/3626772.3657690)
+   - 452 citations | Level unassigned
+
+11. **LLM-Based User Simulation for Low-Knowledge Shilling Attacks on Recommender Systems** (2025) — [DOI](https://doi.org/10.48550/arxiv.2505.13528)
+   - 13 citations | Level unassigned
+
+12. **Application of the FEA consumer needs model in e-commerce: a conversational recommendation system for fashion products** (2025) — [DOI](https://doi.org/10.1186/s40691-025-00435-w)
+   - 13 citations | Level unassigned
+
+13. **Recommender Systems with Generative Retrieval** (2023) — [DOI](https://doi.org/10.52202/075280-0452)
+   - 1316 citations | Level unassigned
+
+14. **Learnable Item Tokenization for Generative Recommendation** (2024) — [DOI](https://doi.org/10.1145/3627673.3679569)
+   - 413 citations | Level unassigned
+
+15. **LLM-Rec: Personalized Recommendation via Prompting Large Language Models** (2024) — [DOI](https://doi.org/10.18653/v1/2024.findings-naacl.39)
+   - 412 citations | Level unassigned
+
+16. **Research on Low-Latency Inference and Training Efficiency Optimization for Graph Neural Network and Large Language Model-Based Recommendation Systems** (2025) — [DOI](https://doi.org/10.1109/caibda65784.2025.11182947)
+   - 12 citations | Level unassigned
+
+17. **TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation** (2023) — [DOI](https://doi.org/10.1145/3604915.3608857)
+   - 1235 citations | Level unassigned
+
+18. **ECKGBench: Benchmarking Large Language Models in E-commerce Leveraging Knowledge Graph** (2025) — [DOI](https://doi.org/10.1145/3746252.3761613)
+   - 11 citations | Level unassigned
+
+19. **Decoding in Latent Spaces for Efficient Inference in LLM-based Recommendation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.401)
+   - 10 citations | Level unassigned
+
+20. **Evolution of recommendation systems in the age of Generative AI** (2025) — [DOI](https://doi.org/10.30574/ijsra.2025.14.1.0061)
+   - 10 citations | Level unassigned
 
 ### December 28, 2026 scout addendum: 13 newly surfaced papers
 

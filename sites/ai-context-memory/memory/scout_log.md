@@ -30,6 +30,34 @@
 
 
 
+
+## 2026-12-29 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (22 papers)
+
+### New Papers (Found: 20261229)
+1. **SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing** (arXiv:2612.41824) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41824v1 — **Level unassigned**
+2. **What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation** (arXiv:2612.41820) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41820v1 — **Level unassigned**
+3. **AIbranch: A platform for branched multi-model LLM conversations** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1016/j.softx.2026.102983 — **Level unassigned**
+4. **ArborMem: Navigating Interaction States with Memory Forests** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2608.17534 — **Level unassigned**
+5. **Decoupling Conversational State for Cost-Efficient and Latency-Stable LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.20724717 — **Level unassigned**
+6. **An Empirical Evaluation of Context-Management Strategies for Large Language Model Agents Under Forced Context Compression** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2139/ssrn.6961019 — **Level unassigned**
+7. **Faithful Context Compression for Agentic Sessions: A Reproducible Benchmark and a Granularity-vs-Signal Decomposition** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.21877376 — **Level unassigned**
+8. **Retrieval Beats Cheap Structured Memory: A Cost–Retention Study of LLM Agent Memory on Real Long-Conversation Benchmarks** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.20944/preprints202608.1369.v1 — **Level unassigned**
+9. **ContextDAG: An Oracle Study of Dependency-Structured Context Selection for Multi-Topic LLM Conversations** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.22802507 — **Level unassigned**
+10. **Collabrium: An AI-Driven Unified Platform for Businesses** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/iccmc69250.2026.11625150 — **Level unassigned**
+11. **From Speech to Profile: A Protocol-Driven LLM Agent for Psychological Profile Generation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2604.10161 — **Level unassigned**
+12. **Технология преобразования лекционного материала в учебные пособия на основе нейросетевого распознавания речи и больших языковых моделей** — 2026. Score=5.00, Citations=0. URL: https://cyberleninka.ru/article/n/tehnologiya-preobrazovaniya-lektsionnogo-materiala-v-uchebnye-posobiya-na-osnove-neyrosetevogo-raspoznavaniya-rechi-i-bolshih — **Level unassigned**
+13. **Trajectory-Level Runtime Integrity Monitoring for Deployed Conversational LLM Services** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1109/access.2026.3704306 — **Level unassigned**
+14. **EVICPRESS: Joint KV-Cache Compression and Eviction for Efficient LLM Serving** — 2025. Score=4.98, Citations=18. URL: https://doi.org/10.48550/arxiv.2512.14946 — **Level unassigned**
+15. **ZSMerge: Zero-Shot KV Cache Compression for Memory-Efficient Long-Context LLMs** — 2025. Score=4.98, Citations=18. URL: https://doi.org/10.48550/arxiv.2503.10714 — **Level unassigned**
+16. **LongAttn: Selecting Long-context Training Data via Token-level Attention** — 2025. Score=4.98, Citations=18. URL: https://doi.org/10.18653/v1/2025.findings-acl.991 — **Level unassigned**
+17. **LAVa: Layer-wise KV Cache Eviction with Dynamic Budget Allocation** — 2025. Score=4.96, Citations=17. URL: https://doi.org/10.18653/v1/2025.findings-emnlp.737 — **Level unassigned**
+18. **LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens** — 2024. Score=4.93, Citations=539. URL: https://doi.org/10.48550/arxiv.2402.13753 — **Level unassigned**
+19. **MorphServe: Efficient and Workload-Aware LLM Serving via Runtime Quantized Layer Swapping and KV Cache Resizing** — 2025. Score=4.93, Citations=16. URL: https://doi.org/10.48550/arxiv.2506.02006 — **Level unassigned**
+20. **Infinite Retrieval: Attention Enhanced LLMs in Long-Context Processing** — 2025. Score=4.93, Citations=16. URL: https://doi.org/10.48550/arxiv.2502.12962 — **Level unassigned**
+21. **Large Language Models Can Be Easily Distracted by Irrelevant Context** — 2023. Score=4.92, Citations=1659. URL: https://doi.org/10.48550/arxiv.2302.00093 — **Level unassigned**
+22. **Value-Guided KV Compression for LLMs via Approximated CUR Decomposition** — 2025. Score=4.90, Citations=15. URL: https://doi.org/10.52202/085713-2656 — **Level unassigned**
+
 ## 2026-12-28 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

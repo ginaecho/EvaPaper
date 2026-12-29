@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 29, 2026** — 22 newly surfaced papers](#december-29-2026-scout-addendum-22-newly-surfaced-papers)
 - [**December 28, 2026** — 29 newly surfaced papers](#december-28-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 27, 2026** — 26 newly surfaced papers](#december-27-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 26, 2026** — 27 newly surfaced papers](#december-26-2026-scout-addendum-27-newly-surfaced-papers)
@@ -34,6 +35,74 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 29, 2026 scout addendum: 22 newly surfaced papers
+
+1. **SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing** (2026) ([arXiv:2612.41824](https://arxiv.org/abs/2612.41824))
+   - 0 citations | Level unassigned
+
+2. **What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation** (2026) ([arXiv:2612.41820](https://arxiv.org/abs/2612.41820))
+   - 0 citations | Level unassigned
+
+3. **AIbranch: A platform for branched multi-model LLM conversations** (2026) — [DOI](https://doi.org/10.1016/j.softx.2026.102983)
+   - 0 citations | Level unassigned
+
+4. **ArborMem: Navigating Interaction States with Memory Forests** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.17534)
+   - 0 citations | Level unassigned
+
+5. **Decoupling Conversational State for Cost-Efficient and Latency-Stable LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.20724717)
+   - 0 citations | Level unassigned
+
+6. **An Empirical Evaluation of Context-Management Strategies for Large Language Model Agents Under Forced Context Compression** (2026) — [DOI](https://doi.org/10.2139/ssrn.6961019)
+   - 0 citations | Level unassigned
+
+7. **Faithful Context Compression for Agentic Sessions: A Reproducible Benchmark and a Granularity-vs-Signal Decomposition** (2026) — [DOI](https://doi.org/10.5281/zenodo.21877376)
+   - 0 citations | Level unassigned
+
+8. **Retrieval Beats Cheap Structured Memory: A Cost–Retention Study of LLM Agent Memory on Real Long-Conversation Benchmarks** (2026) — [DOI](https://doi.org/10.20944/preprints202608.1369.v1)
+   - 0 citations | Level unassigned
+
+9. **ContextDAG: An Oracle Study of Dependency-Structured Context Selection for Multi-Topic LLM Conversations** (2026) — [DOI](https://doi.org/10.5281/zenodo.22802507)
+   - 0 citations | Level unassigned
+
+10. **Collabrium: An AI-Driven Unified Platform for Businesses** (2026) — [DOI](https://doi.org/10.1109/iccmc69250.2026.11625150)
+   - 0 citations | Level unassigned
+
+11. **From Speech to Profile: A Protocol-Driven LLM Agent for Psychological Profile Generation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.10161)
+   - 0 citations | Level unassigned
+
+12. **Технология преобразования лекционного материала в учебные пособия на основе нейросетевого распознавания речи и больших языковых моделей** (2026) — [Link](https://cyberleninka.ru/article/n/tehnologiya-preobrazovaniya-lektsionnogo-materiala-v-uchebnye-posobiya-na-osnove-neyrosetevogo-raspoznavaniya-rechi-i-bolshih)
+   - 0 citations | Level unassigned
+
+13. **Trajectory-Level Runtime Integrity Monitoring for Deployed Conversational LLM Services** (2026) — [DOI](https://doi.org/10.1109/access.2026.3704306)
+   - 0 citations | Level unassigned
+
+14. **EVICPRESS: Joint KV-Cache Compression and Eviction for Efficient LLM Serving** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.14946)
+   - 18 citations | Level unassigned
+
+15. **ZSMerge: Zero-Shot KV Cache Compression for Memory-Efficient Long-Context LLMs** (2025) — [DOI](https://doi.org/10.48550/arxiv.2503.10714)
+   - 18 citations | Level unassigned
+
+16. **LongAttn: Selecting Long-context Training Data via Token-level Attention** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.991)
+   - 18 citations | Level unassigned
+
+17. **LAVa: Layer-wise KV Cache Eviction with Dynamic Budget Allocation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.737)
+   - 17 citations | Level unassigned
+
+18. **LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.13753)
+   - 539 citations | Level unassigned
+
+19. **MorphServe: Efficient and Workload-Aware LLM Serving via Runtime Quantized Layer Swapping and KV Cache Resizing** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.02006)
+   - 16 citations | Level unassigned
+
+20. **Infinite Retrieval: Attention Enhanced LLMs in Long-Context Processing** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.12962)
+   - 16 citations | Level unassigned
+
+21. **Large Language Models Can Be Easily Distracted by Irrelevant Context** (2023) — [DOI](https://doi.org/10.48550/arxiv.2302.00093)
+   - 1659 citations | Level unassigned
+
+22. **Value-Guided KV Compression for LLMs via Approximated CUR Decomposition** (2025) — [DOI](https://doi.org/10.52202/085713-2656)
+   - 15 citations | Level unassigned
 
 ### December 28, 2026 scout addendum: 29 newly surfaced papers
 

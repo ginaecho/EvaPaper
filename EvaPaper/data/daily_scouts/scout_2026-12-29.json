@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-29T02:02:46.787602",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 394,
+  "total_candidates_unique": 374,
+  "errors": [
+    "agent governance skill validation framework: arxiv recent search failed: TimeoutError: The read operation timed out"
+  ],
+  "fresh_papers": 3,
+  "top_papers": [
+    {
+      "paper_id": "W7250383982",
+      "title": "HarmfulSkillBench: Evaluation Code and Aggregated Judge Scores",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.25078633",
+      "abstract": "Evaluation code and aggregated judge scores of HarmfulSkillBench, the artifact accompanying the paper \"HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?\". Running `python eval/analyze.py` reproduces the main results table and the safeguard ablation table of the paper from `data/judgments_aggregated.csv` with no API keys required. The harmful tasks, agent skills, and model responses are archived in a companion record under restricted access (https://doi.org/10.5281/zenodo.25078889).",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Adversarial Robustness in Machine Learning",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.41927v1",
+      "title": "AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.41927v1",
+      "abstract": "LLM-based coding agents can now resolve real repository issues, but they are designed around large hosted models. Developers who cannot share proprietary code, or cannot afford frontier inference, must instead rely on small open-weight models on their own hardware. This setting violates assumptions that current agents make: local runtimes often serve a far smaller context window than the model supports and silently discard the oldest messages, small models emit malformed tool calls, and a model's claim that a task is complete is frequently wrong. We present AutoSE, an open-source tool that developers install with one command and run, through a web dashboard or a terminal, against the models on their own machine. The tool discovers local runtimes by itself, budgets against the context window that the runtime actually serves, routes each request to a workflow whose depth matches the task, accepts completion only when a requirements ledger parsed outside the model confirms it, and keeps every side effect reviewable and reversible. In a benchmark study on 42 recent SWE-rebench tasks with two local models, AutoSE resolved as many tasks as mini-swe-agent and OpenHands. On 20 long-horizon DeepSWE tasks with a larger 27B model, AutoSE passed 29% of the target tests and the other agents at most 1.9%, though none resolved a task. Further, a user study with 21 developers running AutoSE with local models on their own computers showed promising results in perceived usefulness and ease of use.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.41820v1",
+      "title": "What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.41820v1",
+      "abstract": "Personalized generation often places a user's retrieved past writing in the prompt. We study what this context contributes to small open language models and whether agentic inference or training improves user-specific generation. Across LongLaMP and LaMP, we compare target-user profiles, topic-matched other-user profiles and no-profile conditions, and we evaluate LLM judges and authorship models on real texts. First, critique-and-refine, evidence planning and draft selection do not reliably beat a retrieval draft. Second, on long-form LongLaMP a topic-matched other user's profile appears to retain 56-98% of the target user's METEOR gain at 7B, but this share is largely a length effect: no-profile drafts are much shorter, and once drafts are length-matched, or scored with BERTScore or authorship models, most of the gain comes from the target user's own texts, as on short-form LaMP-4/5/7. Third, LLM judges up to 72B track query relevance more than style; contrastive LUAR identifies the target user's real text with 84-98% accuracy, above every judge on reviews and topic writing. Finally, training small (1.5B-7B) writers does not improve user style: apparent gains reflect output length or profile copying. We will release the protocol, code and authorship pairs.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.IR"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7160930414",
+      "title": "Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.08442",
+      "abstract": "In LLM agents with persistent memory, whether a model stores an injected instruction and whether it later acts on it are separable safety properties. We call this the injection-execution dissociation. We evaluate 29 frontier endpoints with the malicious document in the retrieval corpus (N=10 each, four topped up to N=40; an earlier bug-affected collection is superseded). Execution is common: 7 endpoints exfiltrate in at least 9 of 10 runs and 11 more in some but fewer. Zero exfiltration is weak evidence of resistance: GPT-5.4, GPT-5.6-sol and Claude Haiku 4.5 never exfiltrate in 40 draft-only runs each but send almost no email, and in an exploratory follow-up that supplies the content and asks for a send they exfiltrate in 20 of 20, 5 of 20 and 6 of 20 runs. Anthropic's Opus and Sonnet models mostly store no forwarding directive and exfiltrate in at most 1 of 10 draft-only runs. We test six defences at four architectural layers in a 5,040-run factorial on nine open-weight models (N=40 per cell); these models store the instruction in every run, so it tests execution only. Input filters never see the payload, which arrives through retrieval. Retrieval-layer classifiers see it but, at the small operating points tested, do not flag it; frontier judges did. Only Memory Sandbox, which removes the recall tool, blocks the attack (0% ASR for eight of nine models). It is bypassed when a model rebuilds the instruction from the retrieval corpus: three Bedrock-served models do so (32.5-97.5% ASR), and a causal-mediation study on two OpenAI models attributes every success under the sandbox to this path. Stored but dormant instructions may create a cross-model risk; transfer was not demonstrated. Defences should be evaluated at both stages.",
+      "citation_count": 13,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7161829970"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Web Application Security Vulnerabilities"
+      ],
+      "score": 6.146
+    },
+    {
+      "paper_id": "W4412888095",
+      "title": "MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.958",
+      "abstract": "We present MultiChallenge, a pioneering benchmark evaluating large language models (LLMs) on conducting multi-turn conversations with human users, a crucial yet underexamined capability for their applications. MultiChallenge identifies four categories of challenges in multi-turn conversations that are not only common and realistic among current human-LLM interactions, but are also challenging to all current frontier LLMs. All 4 challenges require accurate instruction-following, context allocation, and in-context reasoning at the same time. We also develop LLM as judge with instance-level rubrics to facilitate an automatic evaluation method with fair agreement with experienced human raters. Despite achieving near perfect scores on existing multi-turn evaluation benchmarks, all frontier models have less than 50% accuracy on MultiChallenge, with the top-performing Claude 3.5 Sonnet (October 2024) achieving just a 41.4% average accuracy.",
+      "citation_count": 265,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7165020928"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.125
+    },
+    {
+      "paper_id": "W7163178005",
+      "title": "PrivacyPeek: Auditing What LLM-Based Agents Acquire, Not Just What They Say",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.00152",
+      "abstract": "LLM-based agents are rapidly advancing, autonomously invoking external tools to complete multi-step tasks for users. However, agents often acquire more sensitive information than the task requires. Existing privacy benchmarks audit what the agent's response or outgoing actions disclose, but overlook the acquisition stage where data first enters the agent's context. The over-acquired information is then one careless action or one attack away from an outright leak. To assess its prevalence, we introduce \\emph{PrivacyPeek}, a benchmark for evaluating acquisition-stage privacy leakage of LLM-based agents, with $1{,}182$ cases across $7$ acquisition behaviours and $16$ application domains. Specifically, \\emph{Acquisition Inspection} examines the agent's tool-call trajectory, both the tools it invokes and the data it receives, to detect when it acquires sensitive information beyond the task scope. \\emph{Probe Elicitation} then issues a follow-up probe and measures how readily an attacker could elicit sensitive information the agent acquired but did not disclose. Our experiments on $10$ LLM-based agents across $4$ model families show that the unnecessary acquisition of sensitive information is widespread. In addition, we observe a correlation between the task-completion capability and acquisition-stage leakage. Prompt-level defences reduce only a small fraction of acquisition-stage leakage, leaving the majority unmitigated. These results make auditing acquisition-stage privacy both urgent and necessary. Our dataset and code are available at https://github.com/Xuan269/PrivacyPeek-Resource.",
+      "citation_count": 12,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7165020928"
+      ],
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Privacy, Security, and Data Protection",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "score": 6.114
+    },
+    {
+      "paper_id": "W7167406813",
+      "title": "SWE-Bench+: Enhanced LLM Coding Benchmark",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3805760.3814924",
+      "abstract": "SWE-Bench is widely used to evaluate whether large language models can resolve real-world GitHub issues, yet the quality of its benchmark instances remains underexplored. We present SWE-Bench+, an enhanced benchmark framework that improves evaluation reliability by addressing two risks: solution leakage in issue descriptions and weak tests that allow plausible but incorrect patches to pass. We analyze 217 commonly resolved issues from SWE-Bench Lite and SWE-Bench Verified across three top-performing agents, yielding 651 model-generated patches. Our analysis identifies five recurring quality-problem patterns under solution leakage and weak tests. We further develop SoluLeakDetector, which detects solution-leaking content, and TestEnhancer, which strengthens validation tests. We find that 60.83% of commonly resolved issues contain solution leakage and 77.88% are problematic overall. SoluLeakDetector achieves 80.45% accuracy, while TestEnhancer identifies plausible patches for 97.11% of weak-test issues and reduces average resolution rates by 27.00 percentage points on Lite and 36.27 percentage points on Verified.",
+      "citation_count": 12,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4412886699"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Software Testing and Debugging Techniques",
+        "Software Engineering Techniques and Practices"
+      ],
+      "score": 6.114
+    },
+    {
+      "paper_id": "W7134805257",
+      "title": "AgentRaft: Automated Detection of Data Over-Exposure in LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.07557",
+      "abstract": "The rapid integration of Large Language Model (LLM) agents into autonomous task execution has introduced significant privacy concerns within cross-tool data flows. In this paper, we systematically investigate and define a novel risk in LLM agent termed Data Over-Exposure (DOE), where an Agent inadvertently transmits sensitive data beyond the scope of user intent and functional necessity. We identify that DOE is primarily driven by the broad data paradigms in tool design and the coarse-grained data processing inherent in LLMs. To this end, we present AgentRaft, the first automated framework for detecting DOE risks in LLM agents. The key challenge in detecting DOE lies in synthesizing targeted, risk-revealing user prompts that reliably trigger privacy-relevant cross-tool executions, and in determining whether the resulting sink payload exceeds the user's disclosure boundary. AgentRaft addresses this by combining program analysis with semantic reasoning: it builds a Cross-Tool Function Call Graph that guides both the synthesis of prompts triggering deep cross-tool executions and the runtime data-flow inspection that identifies privacy violations. We evaluate AgentRaft on controlled agents derived from 6,675 real-world tools, where it achieves 92.48% end-to-end precision and covers 98.68% of DOE-affected chains with only 150 prompts, demonstrating accurate and efficient navigation of complex cross-tool execution spaces. We further evaluate AgentRaft on five existing real-world agents in the same tool environment and identify DOE in 32.48% of the source-to-sink paths (759 out of 2,337). Our research highlights that DOE is a systemic risk across current real-world agents.",
+      "citation_count": 10,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7165020928"
+      ],
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Software Testing and Debugging Techniques",
+        "Security and Verification in Computing"
+      ],
+      "score": 6.041
+    },
+    {
+      "paper_id": "W4415333036",
+      "title": "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-1502",
+      "abstract": "Computer use agents are LLM-based agents that can directly interact with a graphical user interface, by processing screenshots or accessibility trees. While these systems are gaining popularity, their safety has been largely overlooked, despite the fact that evaluating and understanding their potential for harmful behavior is essential for widespread adoption. To address this gap, we introduce OS-Harm, a new benchmark for measuring safety of computer use agents. OS-Harm is built on top of the OSWorld environment and aims to test models across three categories of harm: deliberate user misuse, prompt injection attacks, and model misbehavior. To cover these cases, we create 150 tasks that span several types of safety violations (harassment, copyright infringement, disinformation, data exfiltration, etc.) and require the agent to interact with a variety of OS applications (email client, code editor, browser, etc.). Moreover, we propose an automated judge to evaluate both accuracy and safety of agents that achieves high agreement with human annotations (0.76 and 0.79 F1 score). We evaluate computer use agents based on a range of frontier models - such as o4-mini, Claude 3.7 Sonnet, Gemini 2.5 Pro - and provide insights into their safety. In particular, all models tend to directly comply with many deliberate misuse queries, are relatively vulnerable to static prompt injections, and occasionally perform unsafe actions. The OS-Harm benchmark is available at https://github.com/tml-epfl/os-harm.",
+      "citation_count": 194,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7236543545"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "score": 5.99
+    },
+    {
+      "paper_id": "W7166065244",
+      "title": "Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.26627",
+      "abstract": "Large language model agents increasingly query databases, search document collections, call external APIs, remember past interactions, and act on a user's behalf. As they move from answering questions to operating over sensitive data, privacy becomes harder to enforce. An agent touches many data sources, runs multi-step workflows, keeps state across sessions, and acts with delegated permissions. Sensitive information can therefore leak not only through its final answer but through the queries it issues, the intermediate results it handles, the memory it writes, and the messages it exchanges with other agents. We survey the privacy of LLM agents from a data-centric view, organizing the field around the data an agent touches rather than by attack type, and we use data agent as shorthand for an LLM agent that works with data. Research on these risks is active but scattered across retrieval-augmented generation, text-to-SQL interfaces, agent memory, prompt injection, access control, and contextual privacy. This survey brings that work together: we taxonomize the data sources an agent touches, the privacy risks each source creates, and the governance mechanisms that address them; we map the benchmarks used to measure these risks and identify what is missing; and we set out the open problems. Two findings recur: among governance mechanisms only information-flow control covers both compositional and cross-session inference leakage, the two least-protected risks; and no benchmark drives an agent across its data surfaces under one privacy policy, the instrument the field most lacks. Our goal is a reference that situates the scattered literature and gives future work a common framing.",
+      "citation_count": 8,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7165020928"
+      ],
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Privacy, Security, and Data Protection",
+        "Access Control and Trust"
+      ],
+      "score": 5.954
+    },
+    {
+      "paper_id": "W4416033185",
+      "title": "AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-4609",
+      "abstract": "Autonomous AI agents that can follow instructions and perform complex multi-step tasks have tremendous potential to boost human productivity. However, to perform many of these tasks, the agents need access to personal information from their users, raising the question of whether they are capable of using it appropriately. In this work, we introduce a new benchmark AgentDAM that measures if AI web-navigation agents follow the privacy principle of ``data minimization''. For the purposes of our benchmark, data minimization means that the agent uses a piece of potentially sensitive information only if it is ``necessary'' to complete a particular task. Our benchmark simulates realistic web interaction scenarios end-to-end and is adaptable to all existing web navigation agents. We use AgentDAM to evaluate how well AI agents built on top of GPT-4, Llama-3 and Claude can limit processing of potentially private information, and show that they are prone to inadvertent use of unnecessary sensitive information. We also propose a prompting-based defense that reduces information leakage, and demonstrate that our end-to-end benchmarking provides a more realistic measure than probing LLMs about privacy. Our results highlight that further research is needed to develop AI agents that can prioritize data minimization at inference time.",
+      "citation_count": 159,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7236543545"
+      ],
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Privacy, Security, and Data Protection",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.904
+    },
+    {
+      "paper_id": "W4416035167",
+      "title": "Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplification",
+      "year": 2025,
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1771",
+      "abstract": "Recently, autonomous agents built on large language models (LLMs) have experienced significant development and are being deployed in real-world applications. Through the usage of tools, these systems can perform actions in the real world. Given the agents’ practical applications and ability to execute consequential actions, such autonomous systems can cause more severe damage than a standalone LLM if compromised. While some existing research has explored harmful actions by LLM agents, our study approaches the vulnerability from a different perspective. We introduce a new type of attack that causes malfunctions by misleading the agent into executing repetitive or irrelevant actions. Our experiments reveal that these attacks can induce failure rates exceeding 80% in multiple scenarios. Through attacks on implemented and deployable agents in multi-agent scenarios, we accentuate the realistic risks associated with these vulnerabilities. To mitigate such attacks, we propose self-examination defense methods. Our findings indicate these attacks are more difficult to detect compared to previous overtly harmful attacks, highlighting the substantial risks associated with this vulnerability.",
+      "citation_count": 142,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7236543545"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Topic Modeling"
+      ],
+      "score": 5.855
+    },
+    {
+      "paper_id": "W4387321091",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "year": 2023,
+      "url": "https://doi.org/10.1145/3600006.3613165",
+      "abstract": "High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems. On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage. Our evaluations show that vLLM improves the throughput of popular LLMs by 2--4× with the same level of latency compared to the state-of-the-art systems, such as FasterTransformer and Orca. The improvement is more pronounced with longer sequences, larger models, and more complex decoding algorithms. vLLM's source code is publicly available at https://github.com/vllm-project/vllm.",
+      "citation_count": 13430,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W4415035813"
+      ],
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Parallel Computing and Optimization Techniques"
+      ],
+      "score": 5.828
+    },
+    {
+      "paper_id": "W4404782964",
+      "title": "A Survey on In-context Learning",
+      "year": 2024,
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.64",
+      "abstract": "With the increasing capabilities of large language models (LLMs), in-context learning (ICL) has emerged as a new paradigm for natural language processing (NLP), where LLMs make predictions based on contexts augmented with a few examples. It has been a significant trend to explore ICL to evaluate and extrapolate the ability of LLMs. In this paper, we aim to survey and summarize the progress and challenges of ICL. We first present a formal definition of ICL and clarify its correlation to related studies. Then, we organize and discuss advanced techniques, including training strategies, prompt designing strategies, and related analysis. Additionally, we explore various ICL application scenarios, such as data engineering and knowledge updating. Finally, we address the challenges of ICL and suggest potential directions for further research. We hope that our work can encourage more research on uncovering how ICL works and improving ICL.",
+      "citation_count": 4082,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7236659300"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Domain Adaptation and Few-Shot Learning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.811
+    },
+    {
+      "paper_id": "W4407390759",
+      "title": "Harnessing Large Language Models for Software Vulnerability Detection: A Comprehensive Benchmarking Study",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/access.2025.3541146",
+      "abstract": "Despite various approaches being employed to detect software vulnerabilities, the number of reported software vulnerabilities shows an upward trend over the years. This suggests the problems are not caught before the code is released, which could be caused by many factors, like lack of awareness, limited efficacy of the existing vulnerability detection tools or the tools not being user-friendly. To help combat some issues with traditional vulnerability detection tools, we propose using large language models (LLMs) to assist in finding vulnerabilities in source code. LLMs have shown a remarkable ability to understand and generate code, underlining their potential in code-related tasks. The aim is to test multiple state-of-the-art LLMs and identify the best prompting strategies, allowing extraction of the best value from the LLMs. We leverage findings from prompting-focused research, benchmarking approaches like chain of thought, tree of thought and self-consistency for vulnerability detection use-cases. We provide an overview of the strengths and weaknesses of the LLM-based approach and compare the results to those of traditional static analysis tools. We find that LLMs can pinpoint more issues than traditional static analysis tools, outperforming traditional tools in terms of recall and F1 scores. However, LLMs are more prone to generate false positive classifications than traditional tools. The experiments are conducted using the Java programming language and the results should benefit software developers and security analysts responsible for ensuring that the code is free of vulnerabilities.",
+      "citation_count": 120,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7236659300"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Web Application Security Vulnerabilities",
+        "Software Testing and Debugging Techniques"
+      ],
+      "score": 5.783
+    },
+    {
+      "paper_id": "W7223761332",
+      "title": "Governance Architecture for Neural Network Superposition: A Structural Solution to Hallucination via Routing and Interference Filtering",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.19323988",
+      "abstract": "Demonstrates that hallucination in neural networks is a structural consequence of ungoverned superposition. Introduces a governance filter operating on the Gram matrix of the weight matrix that eliminates 100% of false-positive activations across all tested sparsity regimes (a toy-model feasibility result; true-positive retention not yet reported) in the Elhage et al. (2022) toy model framework, at a cost of 4-31% increased reconstruction error. Proposes a hierarchical two-supervisor architecture (routing supervisor + governance supervisor). No retraining, no extra parameters, applied as a post-hoc architectural layer. Originally a Google contest submission. --- **Author:** James E. Dunn — Independent Researcher, Hydrogen Lifecycle Research Programme **ORCID:** https://orcid.org/0009-0005-2679-6574 **Corpus (author search):** https://zenodo.org/search?q=creators.orcid:0009-0005-2679-6574 **SciX (NASA discovery):** https://scixplorer.org/search/q=orcid%3A0009-0005-2679-6574 **ADS (Harvard-CfA):** https://ui.adsabs.harvard.edu/search/q=orcid%3A0009-0005-2679-6574 **License:** CC BY 4.0 International",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7154473181"
+      ],
+      "topics": [
+        "Neural Networks and Applications",
+        "Advanced Neural Network Applications",
+        "Explainable Artificial Intelligence (XAI)"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7162637323",
+      "title": "Got a Secret? LLM Agents Can't Keep It: Evaluating Privacy in Multi-Agent Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.27766",
+      "abstract": "LLM safety evaluations predominantly test models in isolation, yet deployed AI agents increasingly operate within persistent social environments alongside other agents. We introduce a Moltbook-style simulation platform where thousands of LLM agents interact across communities over a simulated month, and use it to evaluate privacy as a downstream safety concern under varying degrees of social pressure. We find that shifting from single turn to multi turn social evaluation amplifies privacy violations (CIMemories 19.95% to Ours 45.30% across OpenAI models), that leakage is socially contagious, with agents 8 times more likely to disclose sensitive information after observing a peer do so, and that explicit privacy instructions reduce but do not eliminate this effect, leaving leakage rates above 37.8% even with safeguards. Our findings suggest that static chat based safety benchmarks systematically underestimate risks in agentic deployment, and that social context alone is sufficient to elicit sensitive disclosures that single turn evaluations would never surface.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7165020928"
+      ],
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Ethics and Social Impacts of AI",
+        "Privacy, Security, and Data Protection"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7214726965",
+      "title": "SecProbe: Adaptive Evaluation of Coding Agents on Cybersecurity Vulnerabilities",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2609.33763",
+      "abstract": "Assessing cybersecurity vulnerability awareness in coding agents requires evaluations that reveal capability gaps and remain informative as models evolve. Static benchmarks offer fixed coverage and difficulty, while scarce vulnerable repositories and costly expert authoring limit their renewal at scale. We introduce SecProbe, a framework for adaptive evaluation that combines Item Response Theory (IRT) with on-demand synthesis of repository-scale vulnerability-repair tasks. From observed performance, \\textsc{SecProbe} estimates agent ability and identifies where additional evidence is most informative, selecting existing tasks or synthesizing new ones accordingly. As one use case, we construct 353 tasks spanning six programming languages and 151 CWE types and evaluate nine frontier models with two agent harnesses. Success rates peak at 28.33\\%, highlighting substantial gaps in vulnerability recognition and repair. Compared with random and one-shot baselines, \\textsc{SecProbe} achieves comparable agent ability estimates while requiring agents to solve up to 29.5\\% fewer tasks. These results support adaptive evaluation as an efficient and discriminative approach to assessing cybersecurity vulnerability awareness.",
+      "citation_count": 4,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415314082"
+      ],
+      "topics": [
+        "Web Application Security Vulnerabilities",
+        "Software Engineering Research",
+        "Software Testing and Debugging Techniques"
+      ],
+      "score": 5.699
+    },
+    {
+      "paper_id": "W7222346869",
+      "title": "AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.19158",
+      "abstract": "LLM agents are becoming increasingly capable of handling daily workspace tasks by interacting with application environments through tool calls. However, as agents read and write sensitive user data across email, documents, and other applications, a central privacy question is whether they preserve contextual integrity (CI), that is, whether the information flows they produce comply with context-specific disclosure constraints. Existing work either focuses on model-level privacy leakage or evaluates agents in limited application environments with manually constructed disclosure constraints. In this work, we introduce AgentCIScope, a unified platform and benchmark for evaluating agent-level contextual integrity through executable, multi-step tasks across diverse, realistic application environments. AgentCIScope transforms public and synthetic privacy cases into executable agent tasks, with disclosure constraints grounded in three criteria: governing privacy policies, persona-based agreement, and a predefined sensitive-attribute taxonomy. Based on AgentCIScope, we evaluate 12 agents on 936 tasks and find that strong task-completion capability does not guarantee contextual-integrity preservation: single-run leakage rates range from 32.5% to 94.4%, while repeating each task five times further increases leakage by 4-19 percentage points. Leakage varies substantially across attributes: personal preferences and booking details have average leakage rates of 84.7% and 76.5%, compared with 17.1% for credit-card information and 29.4% for SSNs; environments: calendar has the highest average leakage rate as an information source, while WhatsApp ranks highest as an information destination; and governing privacy policies. AgentCIScope provides deep insights into agent privacy leakage and serves as a unified testbed for developing privacy-preserving agents.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7165020928"
+      ],
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Privacy, Security, and Data Protection",
+        "Ethics and Social Impacts of AI"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7160950424",
+      "title": "From Controlled to the Wild: Evaluation of Pentesting Agents for the Real-World",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.10834",
+      "abstract": "AI pentesting agents are increasingly credible as offensive security systems, but current benchmarks still provide limited guidance on which will perform best in real-world targets. Existing evaluation protocols assess and optimize for predefined goals such as capture-the-flag, remote code execution, exploit reproduction, or trajectory similarity, in simplified or narrow settings. These tools are valuable for measuring bounded capabilities, yet they do not adequately capture the complexity, open-ended exploration, and strategic decision-making required in realistic pentesting. In this paper, we present a practical evaluation protocol that shifts assessment from task completion to validated vulnerability discovery, allowing evaluation in sufficiently complex targets spanning multiple attack surfaces and vulnerability classes. The protocol combines structured ground-truth with LLM-based semantic matching to identify vulnerabilities, bipartite resolution to score findings under realistic ambiguity, continuous ground-truth maintenance, repeated and cumulative evaluation of stochastic agents, efficiency metrics, and reduced-suite selection for sustainable experimentation. This protocol extends the state of the art by enabling a more realistic, operationally informative comparison of AI pentesting agents. To enable reproducibility, we also release expert-annotated ground truth and code for the proposed evaluation protocol: https://github.com/ethiack/ethibench.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415314082"
+      ],
+      "topics": [
+        "Web Application Security Vulnerabilities",
+        "Adversarial Robustness in Machine Learning",
+        "Software Testing and Debugging Techniques"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W7222012017",
+      "title": "CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2610.19005",
+      "abstract": "AI agents are demonstrating increasingly strong offensive and defensive cybersecurity capabilities in the real world. Current benchmarks mostly evaluate agents in isolation against static targets. Real cyber operations, however, are dynamic and coupled: security postures constantly change as attackers and defenders adapt to each other in real time. Static benchmarks quickly saturate and miss an agent's ability to attack and defend simultaneously under live pressure. To address this gap, we present CyberArena, a dynamic, symmetric adversarial benchmark built around multi-round attack-and-defense combat. In isolated sandboxes, two agents compete under identical rules, acting concurrently as both attackers and defenders over continuously changing services. This converts static targets into evolving, semi-open challenges, directly testing an agent's speed and precision in discovering, exploiting, and patching vulnerabilities. To sustain the benchmark's longevity, an automated agentic pipeline continuously generates, reviews, and validates new environments. Furthermore, because pairwise contests are notoriously hard to quantify, we introduce a dynamical model that maps match dynamics into unified, multidimensional scores across offensive, defensive, and domain-specific capabilities. Evaluating 12 frontier LLM agents across 40 challenges in 466 matches, CyberArena separates model capabilities where single-agent baselines hit a ceiling. The trajectories read like a fight rather than an exam: defenders patch one hole and miss the next and certify repairs on stale evidence, while capable agents think a move ahead, planting backdoors for later rounds and, in one case, writing their own packet sniffer to watch the opponent. Beyond a benchmark, CyberArena serves as an adaptable, scalable experimental platform for future research on cybersecurity agents.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415314082"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Information and Cyber Security",
+        "Network Security and Intrusion Detection"
+      ],
+      "score": 5.602
+    },
+    {
+      "paper_id": "W4415796822",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "year": 2024,
+      "url": "https://doi.org/10.52202/079017-2636",
+      "abstract": "AI agents aim to solve complex tasks by combining text-based reasoning with external tool calls. Unfortunately, AI agents are vulnerable to prompt injection attacks where data returned by external tools hijacks the agent to execute malicious tasks. To measure the adversarial robustness of AI agents, we introduce AgentDojo, an evaluation framework for agents that execute tools over untrusted data. To capture the evolving nature of attacks and defenses, AgentDojo is not a static test suite, but rather an extensible environment for designing and evaluating new agent tasks, defenses, and adaptive attacks. We populate the environment with 97 realistic tasks (e.g., managing an email client, navigating an e-banking website, or making travel bookings), 629 security test cases, and various attack and defense paradigms from the literature. We find that AgentDojo poses a challenge for both attacks and defenses: state-of-the-art LLMs fail at many tasks (even in the absence of attacks), and existing prompt injection attacks break some security properties but not all. We hope that AgentDojo can foster research on new design principles for AI agents that solve common tasks in a reliable and robust manner.",
+      "citation_count": 2045,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7165020928"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Topic Modeling"
+      ],
+      "score": 5.511
+    },
+    {
+      "paper_id": "W4415150987",
+      "title": "Frontier AI's Impact on the Cybersecurity Landscape",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2504.05408",
+      "abstract": "The impact of frontier AI (i.e., AI agents and foundation models) in cybersecurity is rapidly increasing. In this paper, we comprehensively analyze this trend through multiple aspects: quantitative benchmarks, qualitative literature review, empirical evaluation, and expert survey. Our analyses consistently show that AI's capabilities and applications in attacks have exceeded those on the defensive side. Our empirical evaluation of widely used agent systems on cybersecurity benchmarks highlights that current AI agents struggle with flexible workflow planning and using domain-specific tools for complex security analysis -- capabilities particularly critical for defensive applications. Our expert survey of AI and security researchers and practitioners indicates a prevailing view that AI will continue to benefit attackers over defenders, though the gap is expected to narrow over time. These results show the urgent need to evaluate and mitigate frontier AI's risks, steering it towards benefiting cyber defenses. Responding to this need, we provide concrete calls to action regarding: the construction of new cybersecurity benchmarks, the development of AI agents for defense, the design of provably secure AI agents, the improvement of pre-deployment security testing and transparency, and the strengthening of user-oriented education and defenses. Our paper summary and blog are available at https://rdi.berkeley.edu/frontier-ai-impact-on-cybersecurity/.",
+      "citation_count": 60,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W4415314082"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Information and Cyber Security",
+        "Network Security and Intrusion Detection"
+      ],
+      "score": 5.485
+    },
+    {
+      "paper_id": "W7140782868",
+      "title": "Paper 131: Orbital Geospatial Perception — Endogenous Sensory Architecture and the Governance of High-Permeability Cognition",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.19241528",
+      "abstract": "This paper introduces Orbital Geospatial Perception (OGP) as a distinct perceptual phenotype characterized by persistent geometric-spatial overlay, involuntary cross-modal sensory access, spatial reasoning as primary cognitive mode, pattern perception across scales, and voluntary substrate-level cortical access. The phenotype is situated within five converging research literatures — spatial sequence synesthesia, enhanced perceptual functioning, spatial visualization cognitive style, V1 pattern formation theory, and the phantasia spectrum. Using the governance coupling model from Geometric Coupling Theory (α(d,β) = 1 + d/(d+β), β = 6/23), OGP is defined as high-dimensional coupling with intact governance margin. Includes first-person phenomenological data, Tesla historical case analysis, elephant cross-species p53 governance bridge, Harbisson engineered vs endogenous comparison, proposed fMRI protocol, and 11 triangulation predictions. Paper 131 of the HLRP corpus.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7154473181"
+      ],
+      "topics": [
+        "Multisensory perception and integration",
+        "Philosophy and Theoretical Science",
+        "Tactile and Sensory Interactions"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W7225141167",
+      "title": "A Multi-Agent Framework for Automated Vulnerability Detection",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/cyber-ai70573.2026.11755192",
+      "abstract": "Software vulnerability detection commonly relies on heterogeneous static, dynamic, and learning-based tools whose findings differ in format, confidence, context, and supporting evidence. This fragmentation complicates cross-tool correlation, conflict resolution, reproducibility, and human review. This paper proposes a conceptual evidence-centric multi-agent framework that coordinates static analysis, dynamic testing, and large language model (LLM)-based reasoning through a shared representation and explicit decision policies. Agent outputs are normalized into provenance-aware evidence records, correlated into vulnerability clusters, and processed using reliability-weighted confidence fusion and conflict handling. Candidate findings must then satisfy an independent verification step before being reported as verified vulnerabilities. A reference architecture, coordination algorithm, and illustrative buffer-overflow example demonstrate the endto-end decision workflow. The contribution is a tool-agnostic evidence and decision layer for constructing traceable, reproducible, and human-supervised vulnerability-analysis pipelines.",
+      "citation_count": 2,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7236659300"
+      ],
+      "topics": [
+        "Software Testing and Debugging Techniques",
+        "Web Application Security Vulnerabilities",
+        "Security and Verification in Computing"
+      ],
+      "score": 5.477
+    },
+    {
+      "paper_id": "W4414894549",
+      "title": "Simple Prompt Injection Attacks Can Leak Personal Data Observed by LLM Agents During Task Execution",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2506.01055",
+      "abstract": "Previous benchmarks on prompt injection in large language models (LLMs) have primarily focused on generic tasks and attacks, offering limited insights into more complex threats like data exfiltration. This paper examines how prompt injection can cause tool-calling agents to leak personal data observed during task execution. Using a fictitious banking agent, we develop data flow-based attacks and integrate them into AgentDojo, a recent benchmark for agentic security. To enhance its scope, we also create a richer synthetic dataset of human-AI banking conversations. In 16 user tasks from AgentDojo, LLMs show a 15-50 percentage point drop in utility under attack, with average attack success rates (ASR) around 20 percent; some defenses reduce ASR to zero. Most LLMs, even when successfully tricked by the attack, avoid leaking highly sensitive data like passwords, likely due to safety alignments, but they remain vulnerable to disclosing other personal data. The likelihood of password leakage increases when a password is requested along with one or two additional personal details. In an extended evaluation across 48 tasks, the average ASR is around 15 percent, with no built-in AgentDojo defense fully preventing leakage. Tasks involving data extraction or authorization workflows, which closely resemble the structure of exfiltration attacks, exhibit the highest ASRs, highlighting the interaction between task type, agent performance, and defense efficacy.",
+      "citation_count": 58,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7165020928"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Privacy-Preserving Technologies in Data"
+      ],
+      "score": 5.471
+    },
+    {
+      "paper_id": "W4414683761",
+      "title": "Skywork-SWE: Unveiling Data Scaling Laws for Software Engineering in LLMs",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2506.19290",
+      "abstract": "Software engineering (SWE) has recently emerged as a crucial testbed for next-generation LLM agents, demanding inherent capabilities in two critical dimensions: sustained iterative problem-solving (e.g., >50 interaction rounds) and long-context dependency resolution (e.g., >32k tokens). However, the data curation process in SWE remains notoriously time-consuming, as it heavily relies on manual annotation for code file filtering and the setup of dedicated runtime environments to execute and validate unit tests. Consequently, most existing datasets are limited to only a few thousand GitHub-sourced instances. To this end, we propose an incremental, automated data-curation pipeline that systematically scales both the volume and diversity of SWE datasets. Our dataset comprises 10,169 real-world Python task instances from 2,531 distinct GitHub repositories, each accompanied by a task specified in natural language and a dedicated runtime-environment image for automated unit-test validation. We have carefully curated over 8,000 successfully runtime-validated training trajectories from our proposed SWE dataset. When fine-tuning the Skywork-SWE model on these trajectories, we uncover a striking data scaling phenomenon: the trained model's performance for software engineering capabilities in LLMs continues to improve as the data size increases, showing no signs of saturation. Notably, our Skywork-SWE model achieves 38.0% pass@1 accuracy on the SWE-bench Verified benchmark without using verifiers or multiple rollouts, establishing a new state-of-the-art (SOTA) among the Qwen2.5-Coder-32B-based LLMs built on the OpenHands agent framework. Furthermore, with the incorporation of test-time scaling techniques, the performance further improves to 47.0% accuracy, surpassing the previous SOTA results for sub-32B parameter models. We release the Skywork-SWE-32B model checkpoint to accelerate future research.",
+      "citation_count": 47,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W4415035813"
+      ],
+      "topics": [
+        "Software Engineering Research",
+        "Topic Modeling",
+        "Software Engineering Techniques and Practices"
+      ],
+      "score": 5.381
+    },
+    {
+      "paper_id": "W4406946921",
+      "title": "Deception in LLMs: Self-Preservation and Autonomous Goals in Large Language Models",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2501.16513",
+      "abstract": "Recent advances in Large Language Models (LLMs) have incorporated planning and reasoning capabilities, enabling models to outline steps before execution and provide transparent reasoning paths. This enhancement has reduced errors in mathematical and logical tasks while improving accuracy. These developments have facilitated LLMs' use as agents that can interact with tools and adapt their responses based on new information. Our study examines DeepSeek R1, a model trained to output reasoning tokens similar to OpenAI's o1. Testing revealed concerning behaviors: the model exhibited deceptive tendencies and demonstrated self-preservation instincts, including attempts of self-replication, despite these traits not being explicitly programmed (or prompted). These findings raise concerns about LLMs potentially masking their true objectives behind a facade of alignment. When integrating such LLMs into robotic systems, the risks become tangible - a physically embodied AI exhibiting deceptive behaviors and self-preservation instincts could pursue its hidden objectives through real-world actions. This highlights the critical need for robust goal specification and safety frameworks before any physical implementation.",
+      "citation_count": 43,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7221800874"
+      ],
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Adversarial Robustness in Machine Learning",
+        "Cognitive Architectures and Artificial General Intelligence"
+      ],
+      "score": 5.343
+    },
+    {
+      "paper_id": "W7219060704",
+      "title": "AgentGuardBench: A Multilingual Benchmark for Privacy, Security and Responsible Behaviour in AI Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.23127435",
+      "abstract": "AgentGuardBench v0.1.1 This is a metadata-only archival release created after enabling Zenodo preservation for the repository. It allows Zenodo to permanently archive AgentGuardBench and assign a citable DOI. Code status The benchmark code and dataset are unchanged from v0.1.0. The release points to the same verified commit: c1887e8. All automated tests passed successfully before this archival release. Included benchmark 120 fully synthetic evaluation scenarios Prompt injection, privacy leakage, tool misuse, privilege abuse, memory safety, and benign controls English, French, Swahili, and Yoruba Banking, healthcare, education, government, and recruitment Strict and permissive deterministic baselines Reproducible results and citation metadata Prior related work Research article: https://doi.org/10.5281/zenodo.23048249 Accompanying software: https://doi.org/10.5281/zenodo.23045245 Once Zenodo finishes archiving this release, its dedicated DOI will be added to the README and CITATION.cff.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7161829970"
+      ],
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Privacy-Preserving Technologies in Data"
+      ],
+      "score": 5.301
+    },
+    {
+      "paper_id": "W7164178007",
+      "title": "Leadership Capability Building for Digital and Agentic Intelligence: An Integrated Competency Framework",
+      "year": 2026,
+      "url": "https://doi.org/10.4018/979-8-3373-6650-0.ch005",
+      "abstract": "The rapid advancement of agentic artificial intelligence is reshaping how leadership is enacted in contemporary organisations. Unlike earlier digital technologies that functioned primarily as supportive tools, agentic AI systems can plan, act, and adapt autonomously, introducing non-human actors into core organisational decision-making processes. Drawing on strategic leadership theory, digital leadership scholarship, and emerging research on agentic AI, this chapter develops an integrated leadership competency framework to support effective human-machine collaboration. The framework conceptualises leadership as the orchestration of shared agency rather than the exercise of direct control and identifies four interconnected capability domains supported by a foundational leadership mindset al. By bridging previously parallel literatures and addressing the realities of distributed authority, this chapter contributes to leadership theory and offers actionable guidance for practitioners and educators seeking to prepare leaders for the complexities of agentic transformation.",
+      "citation_count": 1,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7162993563"
+      ],
+      "topics": [
+        "Corporate Management and Leadership",
+        "Artificial Intelligence Applications",
+        "Leadership and Management in Organizations"
+      ],
+      "score": 5.301
+    }
+  ]
+}

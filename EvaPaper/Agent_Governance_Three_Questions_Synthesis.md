@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 29, 2026** — Scout Update: 30 papers](#december-29-2026-scout-update)
 - [**December 28, 2026** — Scout Update: 30 papers](#december-28-2026-scout-update)
 - [**December 27, 2026** — Scout Update: 28 papers](#december-27-2026-scout-update)
 - [**December 26, 2026** — Scout Update: 27 papers](#december-26-2026-scout-update)
@@ -155,6 +156,57 @@
 
 
 ---
+
+
+---
+
+## December 29, 2026 Scout Update
+
+New papers discovered: **30** across governance layers.
+
+### Layer 0 (Spec-Level) (5 papers)
+
+- **Harnessing Large Language Models for Software Vulnerability Detection: A Comprehensive Benchmarking Study** (2025) — [DOI](https://doi.org/10.1109/access.2025.3541146)
+- **CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.19005)
+- **AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents** (2024) — [DOI](https://doi.org/10.52202/079017-2636)
+- **A Multi-Agent Framework for Automated Vulnerability Detection** (2026) — [DOI](https://doi.org/10.1109/cyber-ai70573.2026.11755192)
+- **Skywork-SWE: Unveiling Data Scaling Laws for Software Engineering in LLMs** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.19290)
+
+### Layer 1 (Runtime-Level) (4 papers)
+
+- **AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models** (2026) — [arXiv:2612.41927](https://arxiv.org/abs/2612.41927)
+- **Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.08442)
+- **PrivacyPeek: Auditing What LLM-Based Agents Acquire, Not Just What They Say** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.00152)
+- **AgentRaft: Automated Detection of Data Over-Exposure in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.07557)
+
+### Layer 2 (Behavioral-Level) (15 papers)
+
+- **HarmfulSkillBench: Evaluation Code and Aggregated Judge Scores** (2026) — [DOI](https://doi.org/10.5281/zenodo.25078633)
+- **MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-acl.958)
+- **SWE-Bench+: Enhanced LLM Coding Benchmark** (2026) — [DOI](https://doi.org/10.1145/3805760.3814924)
+- **OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents** (2025) — [DOI](https://doi.org/10.52202/085713-1502)
+- **Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.26627)
+- **AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents** (2025) — [DOI](https://doi.org/10.52202/085713-4609)
+- **Efficient Memory Management for Large Language Model Serving with PagedAttention** (2023) — [DOI](https://doi.org/10.1145/3600006.3613165)
+- **Got a Secret? LLM Agents Can't Keep It: Evaluating Privacy in Multi-Agent Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27766)
+- **SecProbe: Adaptive Evaluation of Coding Agents on Cybersecurity Vulnerabilities** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.33763)
+- **AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.19158)
+- **From Controlled to the Wild: Evaluation of Pentesting Agents for the Real-World** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.10834)
+- **Frontier AI's Impact on the Cybersecurity Landscape** (2025) — [DOI](https://doi.org/10.48550/arxiv.2504.05408)
+- **Simple Prompt Injection Attacks Can Leak Personal Data Observed by LLM Agents During Task Execution** (2025) — [DOI](https://doi.org/10.48550/arxiv.2506.01055)
+- **Deception in LLMs: Self-Preservation and Autonomous Goals in Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.16513)
+- **AgentGuardBench: A Multilingual Benchmark for Privacy, Security and Responsible Behaviour in AI Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.23127435)
+
+### Layer unassigned (6 papers)
+
+- **What Does Personalization Buy a Small RAG Writer? Topic, Length and Judges in Personalized Long-Form Generation** (2026) — [arXiv:2612.41820](https://arxiv.org/abs/2612.41820)
+- **Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplification** (2025) — [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1771)
+- **A Survey on In-context Learning** (2024) — [DOI](https://doi.org/10.18653/v1/2024.emnlp-main.64)
+- **Governance Architecture for Neural Network Superposition: A Structural Solution to Hallucination via Routing and Interference Filtering** (2026) — [DOI](https://doi.org/10.5281/zenodo.19323988)
+- **Paper 131: Orbital Geospatial Perception — Endogenous Sensory Architecture and the Governance of High-Permeability Cognition** (2026) — [DOI](https://doi.org/10.5281/zenodo.19241528)
+- **Leadership Capability Building for Digital and Agentic Intelligence: An Integrated Competency Framework** (2026) — [DOI](https://doi.org/10.4018/979-8-3373-6650-0.ch005)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 28, 2026 Scout Update
 
