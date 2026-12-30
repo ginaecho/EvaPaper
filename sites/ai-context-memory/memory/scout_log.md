@@ -31,6 +31,39 @@
 
 
 
+
+## 2026-12-30 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20261230)
+1. **Context Surgeon: Efficient Prompt Compression and Information Preservation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.56975/ijedr.v14i4.311139 — **Level unassigned**
+2. **Fact-Preserving Context Compression for Enterprise LLM Agents: An Empirical Study of Schema-Guided Memory vs. Baseline Strategies** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25713151 — **Level unassigned**
+3. **BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression** (arXiv:2612.45573) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.45573 — **Level unassigned**
+4. **MemGist: Towards Autonomous Hybrid Memory for Large Language Models** (arXiv:2612.45943) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.45943v1 — **Level unassigned**
+5. **WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations** (arXiv:2612.47164) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.47164v1 — **Level unassigned**
+6. **Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding** (arXiv:2612.47059) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.47059v1 — **Level unassigned**
+7. **SIQ2-Long: Evaluating Evidence Retrieval for Long-Horizon Social Reasoning** (arXiv:2612.45089) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.45089v1 — **Level unassigned**
+8. **InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory** (arXiv:2612.44183) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.44183v1 — **Level unassigned**
+9. **AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control** (arXiv:2612.45040) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.45040v1 — **Level unassigned**
+10. **Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models** (arXiv:2612.46794) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.46794v1 — **Level unassigned**
+11. **When Perplexity Misleads: Error Cancellation and Silent Corruption in KV Cache Compression** — 2026. Score=5.30, Citations=1. URL: https://doi.org/10.5281/zenodo.24965162 — **Level unassigned**
+12. **Prompt-Adapted Transport Control: Contextual Tokenwise LLM Behaviour Steering via Flow Matching** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.42149 — **Level unassigned**
+13. **Implicit Thompson Sampling via Imagined Rewards** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.44909 — **Level unassigned**
+14. **Effective Long-Context Scaling of Foundation Models** — 2024. Score=4.90, Citations=503. URL: https://doi.org/10.18653/v1/2024.naacl-long.260 — **Level unassigned**
+15. **Enabling Large Language Models to Generate Text with Citations** — 2023. Score=4.90, Citations=1587. URL: https://doi.org/10.18653/v1/2023.emnlp-main.398 — **Level unassigned**
+16. **Found In The Distribution: Utilizing Latent Dirichlet Allocation Improves Long Context Comprehension of Large Language Models** — 2025. Score=4.90, Citations=0. URL: https://doi.org/10.1109/icassp49660.2025.10890215 — **Level unassigned**
+17. **Continual Knowledge Adaptation for Reinforcement Learning** — 2025. Score=4.88, Citations=14. URL: https://doi.org/10.52202/085713-1219 — **Level unassigned**
+18. **The imperative for regulatory oversight of large language models (or generative AI) in healthcare** — 2023. Score=4.87, Citations=1481. URL: https://doi.org/10.1038/s41746-023-00873-0 — **Level unassigned**
+19. **MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback** — 2024. Score=4.87, Citations=461. URL: https://doi.org/10.48550/arxiv.2309.10691 — **Level unassigned**
+20. **KV-Compress: Paged KV-Cache Compression with Variable Compression Rates per Attention Head** — 2024. Score=4.86, Citations=28. URL: https://doi.org/10.48550/arxiv.2410.00161 — **Level unassigned**
+21. **LooGLE v2: Are LLMs Ready for Real World Long Dependency Challenges?** — 2025. Score=4.85, Citations=13. URL: https://doi.org/10.52202/085713-0429 — **Level unassigned**
+22. **A Controllable Examination for Long-Context Language Models** — 2025. Score=4.81, Citations=12. URL: https://doi.org/10.52202/085713-2939 — **Level unassigned**
+23. **LooGLE: Can Long-Context Language Models Understand Long Contexts?** — 2024. Score=4.78, Citations=383. URL: https://doi.org/10.18653/v1/2024.acl-long.859 — **Level unassigned**
+24. **G-KV: Decoding-Time KV Cache Eviction with Global Attention** — 2025. Score=4.78, Citations=11. URL: https://doi.org/10.48550/arxiv.2512.00504 — **Level unassigned**
+25. **SkipKV: Selective Skipping of KV Generation and Storage for Efficient Inference with Large Reasoning Models** — 2025. Score=4.78, Citations=11. URL: https://doi.org/10.48550/arxiv.2512.07993 — **Level unassigned**
+26. **KVComp: A High-Performance, LLM-Aware, Lossy Compression Framework for KV Cache** — 2025. Score=4.78, Citations=11. URL: https://doi.org/10.48550/arxiv.2509.00579 — **Level unassigned**
+27. **ToolHaystack: Stress-Testing Tool-Augmented Language Models in Realistic Long-Term Interactions** — 2025. Score=4.78, Citations=11. URL: https://doi.org/10.18653/v1/2025.findings-emnlp.1344 — **Level unassigned**
+
 ## 2026-12-29 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (22 papers)
 

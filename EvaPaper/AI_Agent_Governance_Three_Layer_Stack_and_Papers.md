@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 30, 2026** — 30 newly surfaced papers](#december-30-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 29, 2026** — 30 newly surfaced papers](#december-29-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 28, 2026** — 30 newly surfaced papers](#december-28-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 27, 2026** — 28 newly surfaced papers](#december-27-2026-scout-addendum-28-newly-surfaced-papers)
@@ -55,6 +56,98 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 30, 2026 scout addendum: 30 newly surfaced papers
+
+1. **How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.43913)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+2. **Agentic AI: A Review of Autonomous AI Agents, Architectures, Applications, and Challenges** (2026) — [DOI](https://doi.org/10.55248/gengpi.07.1226.43056)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+3. **RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience** (2026) ([arXiv:2612.46964](https://arxiv.org/abs/2612.46964))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+4. **Crucible: an evaluation harness for tool-using LLM agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.25716094)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+5. **The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents** (2026) ([arXiv:2612.45506](https://arxiv.org/abs/2612.45506))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+6. **MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis** (2026) ([arXiv:2612.46434](https://arxiv.org/abs/2612.46434))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes** (2026) ([arXiv:2612.46545](https://arxiv.org/abs/2612.46545))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+8. **Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons** (2026) ([arXiv:2612.42315](https://arxiv.org/abs/2612.42315))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+9. **BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks** (2026) ([arXiv:2612.45996](https://arxiv.org/abs/2612.45996))
+   - 0 citations | Layer 0 (Spec-Level)
+
+10. **AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs** (2026) ([arXiv:2612.46789](https://arxiv.org/abs/2612.46789))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+11. **SoK: The Attack Surface of Agentic AI - Tools and Autonomy** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.22928)
+   - 51 citations | Layer 1 (Runtime-Level)
+
+12. **Temporal Dynamics of Memory Poisoning in Web3-Style LLM Agents** (2026) — [DOI](https://doi.org/10.1109/access.2026.3693560)
+   - 21 citations | Layer 2 (Behavioral-Level)
+
+13. **Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.34167)
+   - 9 citations | Layer 2 (Behavioral-Level)
+
+14. **Artificial Intelligence of Things as a Foundation for Agentic AI Systems: Architectures, Applications, and Challenges** (2026) — [DOI](https://doi.org/10.1109/jiot.2026.3703862)
+   - 8 citations | Layer 2 (Behavioral-Level)
+
+15. **Auditable LLM Autonomy for Operational Decision-Making: Big Data Evidence and Decision Traces** (2026) — [DOI](https://doi.org/10.32604/cmc.2026.082270)
+   - 8 citations | Layer 1 (Runtime-Level)
+
+16. **Security, privacy, and agentic AI in a regulatory view: From definitions and distinctions to provisions and reflections** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.18914)
+   - 7 citations | Layer 2 (Behavioral-Level)
+
+17. **Trust propagation and structural containment in Multi-agent LLM pipelines** (2026) — [DOI](https://doi.org/10.1109/cars70730.2026.11826954)
+   - 6 citations | Layer 1 (Runtime-Level)
+
+18. **Security and Privacy Challenges in Healthcare Internet of Things Applications in the Era of Agentic AI** (2026) — [DOI](https://doi.org/10.36227/techrxiv.176740429.99079587/v2)
+   - 6 citations | Layer 1 (Runtime-Level)
+
+19. **An Action-Centric Zero Trust Maturity Model for Agentic AI Environments** (2026) — [DOI](https://doi.org/10.3390/s26165205)
+   - 5 citations | Layer 2 (Behavioral-Level)
+
+20. **Agentic Artificial Intelligence in Cybersecurity: Emerging Risks, Governance Challenges, and Defensive Frameworks** (2026) — [Link](https://research-education.com/index.php/ijaie/article/view/43)
+   - 4 citations | Layer 1 (Runtime-Level)
+
+21. **From AI Technical Debt to Agentic Technical Debt: A Systematic Mapping of Root Causes and Manifestations in Agentic AI Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.01001)
+   - 4 citations | Layer 0 (Spec-Level)
+
+22. **Trustworthy agentic AI systems: a cross-layer review of architectures, threat models, and governance strategies for real-world deployment** (2025) — [DOI](https://doi.org/10.12688/f1000research.169927.1)
+   - 92 citations | Layer 2 (Behavioral-Level)
+
+23. **The Augmented Leader: Four Competencies for AI‐Integrated Leadership Development in Higher Education** (2026) — [DOI](https://doi.org/10.1002/yd.70065)
+   - 3 citations | Layer unassigned
+
+24. **Proxy Confidence: Auditing Black-Box LLM Agents with a Surrogate's Log-Probabilities** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.03894)
+   - 2 citations | Layer 1 (Runtime-Level)
+
+25. **Cyclic Inconsistency in Multi-Agent Reasoning: Topological Diagnosis and Dykstra Correction (Volume of Thought v3.0)** (2026) — [DOI](https://doi.org/10.5281/zenodo.20059019)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+26. **The Autonomous User Relationships Agent (AURA) Council Protocol: Persistent Multi-Agent Governance Through Shared-Pool, Role- Monogamous Intelligence** (2026) — [DOI](https://doi.org/10.5281/zenodo.21685697)
+   - 1 citations | Layer 1 (Runtime-Level)
+
+27. **Multi-Agent Diplomacy: Mandate, Provenance and Institutional Will in Networks of AI Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.21779848)
+   - 1 citations | Layer 0 (Spec-Level)
+
+28. **AgentOps-Bench: A Reproducible Benchmark for Operational Evaluation of Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.19875456)
+   - 1 citations | Layer 2 (Behavioral-Level)
+
+29. **WizardCoder: Empowering Code Large Language Models with Evol-Instruct** (2024) — [DOI](https://doi.org/10.48550/arxiv.2306.08568)
+   - 1258 citations | Layer 2 (Behavioral-Level)
+
+30. **SWE-Bench-CL: Continual Learning for Coding Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.00014)
+   - 36 citations | Layer 2 (Behavioral-Level)
 
 ### December 29, 2026 scout addendum: 30 newly surfaced papers
 

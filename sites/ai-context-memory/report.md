@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 30, 2026** — 27 newly surfaced papers](#december-30-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 29, 2026** — 22 newly surfaced papers](#december-29-2026-scout-addendum-22-newly-surfaced-papers)
 - [**December 28, 2026** — 29 newly surfaced papers](#december-28-2026-scout-addendum-29-newly-surfaced-papers)
 - [**December 27, 2026** — 26 newly surfaced papers](#december-27-2026-scout-addendum-26-newly-surfaced-papers)
@@ -35,6 +36,89 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 30, 2026 scout addendum: 27 newly surfaced papers
+
+1. **Context Surgeon: Efficient Prompt Compression and Information Preservation** (2026) — [DOI](https://doi.org/10.56975/ijedr.v14i4.311139)
+   - 0 citations | Level unassigned
+
+2. **Fact-Preserving Context Compression for Enterprise LLM Agents: An Empirical Study of Schema-Guided Memory vs. Baseline Strategies** (2026) — [DOI](https://doi.org/10.5281/zenodo.25713151)
+   - 0 citations | Level unassigned
+
+3. **BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression** (2026) ([arXiv:2612.45573](https://arxiv.org/abs/2612.45573))
+   - 0 citations | Level unassigned
+
+4. **MemGist: Towards Autonomous Hybrid Memory for Large Language Models** (2026) ([arXiv:2612.45943](https://arxiv.org/abs/2612.45943))
+   - 0 citations | Level unassigned
+
+5. **WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations** (2026) ([arXiv:2612.47164](https://arxiv.org/abs/2612.47164))
+   - 0 citations | Level unassigned
+
+6. **Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding** (2026) ([arXiv:2612.47059](https://arxiv.org/abs/2612.47059))
+   - 0 citations | Level unassigned
+
+7. **SIQ2-Long: Evaluating Evidence Retrieval for Long-Horizon Social Reasoning** (2026) ([arXiv:2612.45089](https://arxiv.org/abs/2612.45089))
+   - 0 citations | Level unassigned
+
+8. **InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory** (2026) ([arXiv:2612.44183](https://arxiv.org/abs/2612.44183))
+   - 0 citations | Level unassigned
+
+9. **AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control** (2026) ([arXiv:2612.45040](https://arxiv.org/abs/2612.45040))
+   - 0 citations | Level unassigned
+
+10. **Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models** (2026) ([arXiv:2612.46794](https://arxiv.org/abs/2612.46794))
+   - 0 citations | Level unassigned
+
+11. **When Perplexity Misleads: Error Cancellation and Silent Corruption in KV Cache Compression** (2026) — [DOI](https://doi.org/10.5281/zenodo.24965162)
+   - 1 citations | Level unassigned
+
+12. **Prompt-Adapted Transport Control: Contextual Tokenwise LLM Behaviour Steering via Flow Matching** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.42149)
+   - 0 citations | Level unassigned
+
+13. **Implicit Thompson Sampling via Imagined Rewards** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.44909)
+   - 0 citations | Level unassigned
+
+14. **Effective Long-Context Scaling of Foundation Models** (2024) — [DOI](https://doi.org/10.18653/v1/2024.naacl-long.260)
+   - 503 citations | Level unassigned
+
+15. **Enabling Large Language Models to Generate Text with Citations** (2023) — [DOI](https://doi.org/10.18653/v1/2023.emnlp-main.398)
+   - 1587 citations | Level unassigned
+
+16. **Found In The Distribution: Utilizing Latent Dirichlet Allocation Improves Long Context Comprehension of Large Language Models** (2025) — [DOI](https://doi.org/10.1109/icassp49660.2025.10890215)
+   - 0 citations | Level unassigned
+
+17. **Continual Knowledge Adaptation for Reinforcement Learning** (2025) — [DOI](https://doi.org/10.52202/085713-1219)
+   - 14 citations | Level unassigned
+
+18. **The imperative for regulatory oversight of large language models (or generative AI) in healthcare** (2023) — [DOI](https://doi.org/10.1038/s41746-023-00873-0)
+   - 1481 citations | Level unassigned
+
+19. **MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback** (2024) — [DOI](https://doi.org/10.48550/arxiv.2309.10691)
+   - 461 citations | Level unassigned
+
+20. **KV-Compress: Paged KV-Cache Compression with Variable Compression Rates per Attention Head** (2024) — [DOI](https://doi.org/10.48550/arxiv.2410.00161)
+   - 28 citations | Level unassigned
+
+21. **LooGLE v2: Are LLMs Ready for Real World Long Dependency Challenges?** (2025) — [DOI](https://doi.org/10.52202/085713-0429)
+   - 13 citations | Level unassigned
+
+22. **A Controllable Examination for Long-Context Language Models** (2025) — [DOI](https://doi.org/10.52202/085713-2939)
+   - 12 citations | Level unassigned
+
+23. **LooGLE: Can Long-Context Language Models Understand Long Contexts?** (2024) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.859)
+   - 383 citations | Level unassigned
+
+24. **G-KV: Decoding-Time KV Cache Eviction with Global Attention** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.00504)
+   - 11 citations | Level unassigned
+
+25. **SkipKV: Selective Skipping of KV Generation and Storage for Efficient Inference with Large Reasoning Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2512.07993)
+   - 11 citations | Level unassigned
+
+26. **KVComp: A High-Performance, LLM-Aware, Lossy Compression Framework for KV Cache** (2025) — [DOI](https://doi.org/10.48550/arxiv.2509.00579)
+   - 11 citations | Level unassigned
+
+27. **ToolHaystack: Stress-Testing Tool-Augmented Language Models in Realistic Long-Term Interactions** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.1344)
+   - 11 citations | Level unassigned
 
 ### December 29, 2026 scout addendum: 22 newly surfaced papers
 

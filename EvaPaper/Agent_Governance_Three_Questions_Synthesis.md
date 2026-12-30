@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**December 30, 2026** — Scout Update: 30 papers](#december-30-2026-scout-update)
 - [**December 29, 2026** — Scout Update: 30 papers](#december-29-2026-scout-update)
 - [**December 28, 2026** — Scout Update: 30 papers](#december-28-2026-scout-update)
 - [**December 27, 2026** — Scout Update: 28 papers](#december-27-2026-scout-update)
@@ -159,6 +160,57 @@
 
 
 ---
+
+
+---
+
+## December 30, 2026 Scout Update
+
+New papers discovered: **30** across governance layers.
+
+### Layer 0 (Spec-Level) (3 papers)
+
+- **BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks** (2026) — [arXiv:2612.45996](https://arxiv.org/abs/2612.45996)
+- **From AI Technical Debt to Agentic Technical Debt: A Systematic Mapping of Root Causes and Manifestations in Agentic AI Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.01001)
+- **Multi-Agent Diplomacy: Mandate, Provenance and Institutional Will in Networks of AI Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.21779848)
+
+### Layer 1 (Runtime-Level) (13 papers)
+
+- **How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.43913)
+- **RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience** (2026) — [arXiv:2612.46964](https://arxiv.org/abs/2612.46964)
+- **Crucible: an evaluation harness for tool-using LLM agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.25716094)
+- **The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents** (2026) — [arXiv:2612.45506](https://arxiv.org/abs/2612.45506)
+- **Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons** (2026) — [arXiv:2612.42315](https://arxiv.org/abs/2612.42315)
+- **SoK: The Attack Surface of Agentic AI - Tools and Autonomy** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.22928)
+- **Auditable LLM Autonomy for Operational Decision-Making: Big Data Evidence and Decision Traces** (2026) — [DOI](https://doi.org/10.32604/cmc.2026.082270)
+- **Trust propagation and structural containment in Multi-agent LLM pipelines** (2026) — [DOI](https://doi.org/10.1109/cars70730.2026.11826954)
+- **Security and Privacy Challenges in Healthcare Internet of Things Applications in the Era of Agentic AI** (2026) — [DOI](https://doi.org/10.36227/techrxiv.176740429.99079587/v2)
+- **Agentic Artificial Intelligence in Cybersecurity: Emerging Risks, Governance Challenges, and Defensive Frameworks** (2026) — [Link](https://research-education.com/index.php/ijaie/article/view/43)
+- **Proxy Confidence: Auditing Black-Box LLM Agents with a Surrogate's Log-Probabilities** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.03894)
+- **Cyclic Inconsistency in Multi-Agent Reasoning: Topological Diagnosis and Dykstra Correction (Volume of Thought v3.0)** (2026) — [DOI](https://doi.org/10.5281/zenodo.20059019)
+- **The Autonomous User Relationships Agent (AURA) Council Protocol: Persistent Multi-Agent Governance Through Shared-Pool, Role- Monogamous Intelligence** (2026) — [DOI](https://doi.org/10.5281/zenodo.21685697)
+
+### Layer 2 (Behavioral-Level) (13 papers)
+
+- **Agentic AI: A Review of Autonomous AI Agents, Architectures, Applications, and Challenges** (2026) — [DOI](https://doi.org/10.55248/gengpi.07.1226.43056)
+- **MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis** (2026) — [arXiv:2612.46434](https://arxiv.org/abs/2612.46434)
+- **ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes** (2026) — [arXiv:2612.46545](https://arxiv.org/abs/2612.46545)
+- **AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs** (2026) — [arXiv:2612.46789](https://arxiv.org/abs/2612.46789)
+- **Temporal Dynamics of Memory Poisoning in Web3-Style LLM Agents** (2026) — [DOI](https://doi.org/10.1109/access.2026.3693560)
+- **Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.34167)
+- **Artificial Intelligence of Things as a Foundation for Agentic AI Systems: Architectures, Applications, and Challenges** (2026) — [DOI](https://doi.org/10.1109/jiot.2026.3703862)
+- **Security, privacy, and agentic AI in a regulatory view: From definitions and distinctions to provisions and reflections** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.18914)
+- **An Action-Centric Zero Trust Maturity Model for Agentic AI Environments** (2026) — [DOI](https://doi.org/10.3390/s26165205)
+- **Trustworthy agentic AI systems: a cross-layer review of architectures, threat models, and governance strategies for real-world deployment** (2025) — [DOI](https://doi.org/10.12688/f1000research.169927.1)
+- **AgentOps-Bench: A Reproducible Benchmark for Operational Evaluation of Tool-Using LLM Agents** (2026) — [DOI](https://doi.org/10.5281/zenodo.19875456)
+- **WizardCoder: Empowering Code Large Language Models with Evol-Instruct** (2024) — [DOI](https://doi.org/10.48550/arxiv.2306.08568)
+- **SWE-Bench-CL: Continual Learning for Coding Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2507.00014)
+
+### Layer unassigned (1 papers)
+
+- **The Augmented Leader: Four Competencies for AI‐Integrated Leadership Development in Higher Education** (2026) — [DOI](https://doi.org/10.1002/yd.70065)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 29, 2026 Scout Update
 

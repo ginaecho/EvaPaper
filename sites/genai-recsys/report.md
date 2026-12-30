@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 30, 2026** — 23 newly surfaced papers](#december-30-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 29, 2026** — 20 newly surfaced papers](#december-29-2026-scout-addendum-20-newly-surfaced-papers)
 - [**December 28, 2026** — 13 newly surfaced papers](#december-28-2026-scout-addendum-13-newly-surfaced-papers)
 - [**December 27, 2026** — 23 newly surfaced papers](#december-27-2026-scout-addendum-23-newly-surfaced-papers)
@@ -36,6 +37,77 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 30, 2026 scout addendum: 23 newly surfaced papers
+
+1. **Learning spatiotemporal preferences from online travelogues for tourist itinerary planning** (2026) ([arXiv:2612.45916](https://arxiv.org/abs/2612.45916))
+   - 0 citations | Level unassigned
+
+2. **Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation** (2026) ([arXiv:2612.44000](https://arxiv.org/abs/2612.44000))
+   - 0 citations | Level unassigned
+
+3. **Integrating multimodal learner profiling, Bayesian knowledge tracing, and large language models for adaptive educational content recommendation** (2026) — [DOI](https://doi.org/10.1117/12.3140585)
+   - 0 citations | Level unassigned
+
+4. **Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.42006)
+   - 0 citations | Level unassigned
+
+5. **CHCVis: An Interactive Visual Analytics System for Multi-Source Cultural Heritage Cross-Validation** (2026) ([arXiv:2612.45755](https://arxiv.org/abs/2612.45755))
+   - 0 citations | Level unassigned
+
+6. **Towards Interoperable LLM-Driven Fault Diagnosis Using Asset Administration Shells in Industry 4.0** (2026) ([arXiv:2612.44781](https://arxiv.org/abs/2612.44781))
+   - 0 citations | Level unassigned
+
+7. **DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation** (2026) ([arXiv:2612.42339](https://arxiv.org/abs/2612.42339))
+   - 0 citations | Level unassigned
+
+8. **Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence** (2026) — [DOI](https://doi.org/10.1177/26893614261520025)
+   - 0 citations | Level unassigned
+
+9. **DesignX: Coding and Generation for Recommendation-Based Visual Design** (2026) ([arXiv:2612.43775](https://arxiv.org/abs/2612.43775))
+   - 0 citations | Level unassigned
+
+10. **Leaving the Past Behind: Breaking Personalization Inertia in Long-Term LLM Agents** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.1744)
+   - 2 citations | Level unassigned
+
+11. **Towards Collaborative Conversational Recommendation: A Multi-Agent Framework with Socratic Intent Elicitation and Experience Retrieval** (2026) — [Link](https://aisel.aisnet.org/icis2026/computational/computational/3)
+   - 0 citations | Level unassigned
+
+12. **Emotion Centric Artificial Intelligence Driven Engagement Systems for Adaptive Learning Environments Personalized Knowledge Acquisition and Cognitive Skill Enhancement** (2025) — [DOI](https://doi.org/10.2991/978-94-6463-718-2_46)
+   - 10 citations | Level unassigned
+
+13. **The dark side of generative artificial intelligence: A critical analysis of controversies and risks of ChatGPT** (2023) — [DOI](https://doi.org/10.15678/eber.2023.110201)
+   - 1048 citations | Level unassigned
+
+14. **LOHRec: Leveraging Order and Hierarchy in Generative Sequential Recommendation** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.977)
+   - 9 citations | Level unassigned
+
+15. **Large Language Model-based Recommendation System Agents** (2025) — [DOI](https://doi.org/10.1145/3705328.3759334)
+   - 9 citations | Level unassigned
+
+16. **Bridging Conversational and Collaborative Signals for Conversational Recommendation** (2025) — [DOI](https://doi.org/10.1145/3701716.3715486)
+   - 9 citations | Level unassigned
+
+17. **Boosting Knowledge Graph-based Recommendations through Confidence-Aware Augmentation with Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.03715)
+   - 9 citations | Level unassigned
+
+18. **GAL-KARS: Exploiting LLMs for Graph Augmentation in Knowledge-Aware Recommender Systems** (2025) — [DOI](https://doi.org/10.1145/3699682.3728342)
+   - 9 citations | Level unassigned
+
+19. **Self-Attentive Sequential Recommendation** (2018) — [DOI](https://doi.org/10.1109/icdm.2018.00035)
+   - 5572 citations | Level unassigned
+
+20. **Factorization meets the neighborhood: a multifaceted collaborative filtering model** (2008) — [DOI](https://doi.org/10.1145/1401890.1401944)
+   - 4721 citations | Level unassigned
+
+21. **How Powerful are LLMs to Support Multimodal Recommendation? A Reproducibility Study of LLMRec** (2025) — [DOI](https://doi.org/10.1145/3705328.3748154)
+   - 7 citations | Level unassigned
+
+22. **AI for KOS Discovery: Refining Search, Recommendation, and Hallucination Mitigation** (2025) — [DOI](https://doi.org/10.31083/ko45889)
+   - 7 citations | Level unassigned
+
+23. **DeCoRec: Decoupled Collaborative Refinement for Multi-Modal Sequential Recommendations** (2025) — [DOI](https://doi.org/10.1145/3746027.3755475)
+   - 7 citations | Level unassigned
 
 ### December 29, 2026 scout addendum: 20 newly surfaced papers
 

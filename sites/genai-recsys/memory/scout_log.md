@@ -33,6 +33,35 @@
 
 
 
+
+## 2026-12-30 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (23 papers)
+
+### New Papers (Found: 20261230)
+1. **Learning spatiotemporal preferences from online travelogues for tourist itinerary planning** (arXiv:2612.45916) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.45916v1 — **Level unassigned**
+2. **Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation** (arXiv:2612.44000) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.44000v1 — **Level unassigned**
+3. **Integrating multimodal learner profiling, Bayesian knowledge tracing, and large language models for adaptive educational content recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1117/12.3140585 — **Level unassigned**
+4. **Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.42006 — **Level unassigned**
+5. **CHCVis: An Interactive Visual Analytics System for Multi-Source Cultural Heritage Cross-Validation** (arXiv:2612.45755) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.45755v1 — **Level unassigned**
+6. **Towards Interoperable LLM-Driven Fault Diagnosis Using Asset Administration Shells in Industry 4.0** (arXiv:2612.44781) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.44781v1 — **Level unassigned**
+7. **DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation** (arXiv:2612.42339) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.42339v1 — **Level unassigned**
+8. **Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1177/26893614261520025 — **Level unassigned**
+9. **DesignX: Coding and Generation for Recommendation-Based Visual Design** (arXiv:2612.43775) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.43775v1 — **Level unassigned**
+10. **Leaving the Past Behind: Breaking Personalization Inertia in Long-Term LLM Agents** — 2026. Score=5.48, Citations=2. URL: https://doi.org/10.18653/2026.findings-emnlp.1744 — **Level unassigned**
+11. **Towards Collaborative Conversational Recommendation: A Multi-Agent Framework with Socratic Intent Elicitation and Experience Retrieval** — 2026. Score=5.00, Citations=0. URL: https://aisel.aisnet.org/icis2026/computational/computational/3 — **Level unassigned**
+12. **Emotion Centric Artificial Intelligence Driven Engagement Systems for Adaptive Learning Environments Personalized Knowledge Acquisition and Cognitive Skill Enhancement** — 2025. Score=4.74, Citations=10. URL: https://doi.org/10.2991/978-94-6463-718-2_46 — **Level unassigned**
+13. **The dark side of generative artificial intelligence: A critical analysis of controversies and risks of ChatGPT** — 2023. Score=4.72, Citations=1048. URL: https://doi.org/10.15678/eber.2023.110201 — **Level unassigned**
+14. **LOHRec: Leveraging Order and Hierarchy in Generative Sequential Recommendation** — 2025. Score=4.70, Citations=9. URL: https://doi.org/10.18653/v1/2025.findings-emnlp.977 — **Level unassigned**
+15. **Large Language Model-based Recommendation System Agents** — 2025. Score=4.70, Citations=9. URL: https://doi.org/10.1145/3705328.3759334 — **Level unassigned**
+16. **Bridging Conversational and Collaborative Signals for Conversational Recommendation** — 2025. Score=4.70, Citations=9. URL: https://doi.org/10.1145/3701716.3715486 — **Level unassigned**
+17. **Boosting Knowledge Graph-based Recommendations through Confidence-Aware Augmentation with Large Language Models** — 2025. Score=4.70, Citations=9. URL: https://doi.org/10.48550/arxiv.2502.03715 — **Level unassigned**
+18. **GAL-KARS: Exploiting LLMs for Graph Augmentation in Knowledge-Aware Recommender Systems** — 2025. Score=4.70, Citations=9. URL: https://doi.org/10.1145/3699682.3728342 — **Level unassigned**
+19. **Self-Attentive Sequential Recommendation** — 2018. Score=4.65, Citations=5572. URL: https://doi.org/10.1109/icdm.2018.00035 — **Level unassigned**
+20. **Factorization meets the neighborhood: a multifaceted collaborative filtering model** — 2008. Score=4.60, Citations=4721. URL: https://doi.org/10.1145/1401890.1401944 — **Level unassigned**
+21. **How Powerful are LLMs to Support Multimodal Recommendation? A Reproducibility Study of LLMRec** — 2025. Score=4.60, Citations=7. URL: https://doi.org/10.1145/3705328.3748154 — **Level unassigned**
+22. **AI for KOS Discovery: Refining Search, Recommendation, and Hallucination Mitigation** — 2025. Score=4.60, Citations=7. URL: https://doi.org/10.31083/ko45889 — **Level unassigned**
+23. **DeCoRec: Decoupled Collaborative Refinement for Multi-Modal Sequential Recommendations** — 2025. Score=4.60, Citations=7. URL: https://doi.org/10.1145/3746027.3755475 — **Level unassigned**
+
 ## 2026-12-29 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (20 papers)
 

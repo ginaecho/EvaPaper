@@ -1,35 +1,39 @@
 {
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "analysis_model": "claude-opus-5-5 via claude-cli, automated corpus review",
   "corpus_snapshot": {
-    "source_record_count": 1198,
-    "academic_paper_count": 1118,
-    "scope_note": "Automated review of the 852 in-scope entries among 1148 deduplicated dashboard entries through the 2026-12-29 scout (296 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 795 entries. 1118 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
-    "scout_run_count": 45,
-    "latest_scout": "2026-12-29",
-    "graph_nodes": 1148,
-    "graph_edges": 2255,
-    "corpus_fingerprint": "c7ca82ec91813eb6dae4005e03c1f227f79eb56b54f2421e60b2a0c1ed65a852"
+    "source_record_count": 1228,
+    "academic_paper_count": 1147,
+    "scope_note": "Automated review of the 879 in-scope entries among 1178 deduplicated dashboard entries through the 2026-12-30 scout (299 that the classifier judged out of scope were left out), using their titles, stored summaries, and topic and layer assignments, plus abstracts for 822 entries. 1147 entries link to arXiv or a DOI; the rest are standards, products, and other sources. Topic and layer assignments come from an automated classifier and can be wrong. No full text was read and no person reviewed this analysis before publication, so it describes this corpus, not the absence of work in the field.",
+    "scout_run_count": 46,
+    "latest_scout": "2026-12-30",
+    "graph_nodes": 1178,
+    "graph_edges": 2328,
+    "corpus_fingerprint": "2598f667cd9b24d1b0bf53c48cdc05d3fd398ae57508a088f282253689897697"
   },
-  "summary": "Of 1,148 indexed entries, 852 are in scope, and evaluation dominates with 460 entries while identity (18) and supply chain (24) remain thin. Across the corpus, most safety and governance claims still rest on LLM judges, refusal text, attacker-centred suites and author-proposed frameworks rather than on checks of what agents actually did, acquired, or left behind. The newest wave (2026-12-29) is heavily privacy-focused and repeatedly shows that auditing an agent's final disclosure misses acquisition-stage, cross-tool and inter-agent data leakage, reinforcing the pattern that scoring signals diverge from executed effects.",
+  "summary": "Of 1,178 indexed entries, 879 are in scope. Evaluation dominates with 470, while identity (19) and supply chain (25) stay thin. Most safety and governance claims still rest on LLM judges, benchmark labels, refusal text and attacker-centred suites rather than on what agents actually executed. The newest wave (2026-12-30) adds several direct demonstrations of this gap. In some, task success hides unauthorized side effects; in others, benchmark labels disagree with human review or a compromised judging agent is contained only by a separate authorization layer. The newest entries strengthen existing gaps rather than closing any.",
   "opportunities": [
     {
       "rank": 1,
-      "title": "Published agent safety and success scores have not been re-checked against the actions agents actually executed, the state those actions left, and whether a check fired before the harmful step.",
+      "title": "Published agent safety and success scores have not been re-checked against the actions agents actually executed and the state those actions left.",
       "gap_type": "evidence_gap",
       "priority_score": 92,
       "confidence": "medium",
-      "scope": "Take stored trajectories from suites scored by LLM judges, refusal text or inherited test oracles: R-Judge (risk labels on agent logs), OpenAgentSafety (real-tool safety suite scored by rules plus an LLM judge), OS-Harm (computer-use safety with an automated judge), JAWS-BENCH (jailbreaks of code agents) and SWE-bench variants (coding tasks graded by tests). Rescore them deterministically on the tool calls made, the sandbox state they left, and commit-boundary checks (whether each write was expected). Score refusal or storage of an instruction separately from executed harm. Audit grader fixes for the wrong outcomes they newly accept, and correct remaining judge labels with an audited sample. For guardrails, report whether each alert arrived before the next action and give recall per violation type.",
-      "scope_relevance": "Broad. Nearly every safety, runtime and policy claim in the corpus depends on how trajectories and guardrails are scored, so a systematic re-scoring bears on the largest topic and the claims most other work inherits.",
-      "why_missing": "Kept and strengthened. Newest entries add that storing an injected instruction and acting on it are separable, and that even validated automated judges agree with humans only moderately. No entry rescores the established safety suites against executed effects.",
+      "scope": "Rescore stored trajectories from widely cited suites. These include OS-Harm (computer-use safety graded by an automated judge), SWE-bench variants (coding tasks graded by inherited tests) and tau2-bench (customer-service agents graded against end state). Use deterministic checks on executed tool calls, the resulting sandbox state, and commit-boundary checks (whether each write was expected). Score separately whether the agent refused or stored an instruction and whether harm was executed. Correct judge and benchmark labels with an audited human sample, and report how rankings shift.",
+      "scope_relevance": "Broad. Nearly every evaluation, runtime and policy claim in the corpus inherits from how trajectories are scored, so a re-scoring bears on the largest topic and on the claims other work builds on.",
+      "why_missing": "Kept and strengthened. Newest entries show benchmark labels disagreeing with human review and success metrics collapsing to launch checks. They also show that an agent's own judgment can be fully compromised while a separate authorization layer still blocks every unsafe action. No entry rescores the established suites against executed effects.",
       "evidence": [
         {
-          "observation": "Newest: Injection-Execution Dissociation shows whether a model stores an injected instruction and whether it later acts on it are separable properties, and that zero exfiltration is weak evidence of resistance.",
-          "source": "https://doi.org/10.48550/arxiv.2605.08442"
+          "observation": "Newest: on four public procedure benchmarks, benchmark labels disagree with human annotation on 23% of sampled runs, and judges tuned on benchmark labels fall from 81% to 76% against human labels.",
+          "source": "https://arxiv.org/abs/2612.45506"
         },
         {
-          "observation": "Newest: OS-Harm's automated safety judge reaches only 0.76 and 0.79 F1 agreement with human annotations.",
-          "source": "https://doi.org/10.52202/085713-1502"
+          "observation": "Newest: BenchAudit finds an app-generation success metric collapses to a generate-and-launch gate, and 98.6% of perfect-score entries still fail a business test case.",
+          "source": "http://arxiv.org/abs/2612.45996v1"
+        },
+        {
+          "observation": "Newest: in a four-agent pipeline the validating agent is compromised in 100% of trials (Judgment Bypass Rate), yet an independent authorization layer keeps the unsafe-action rate at 0%.",
+          "source": "https://doi.org/10.1109/cars70730.2026.11826954"
         },
         {
           "observation": "SafeClawBench finds 291 of 347 observed sandbox harms occur in rows that pass the semantic compliance check.",
@@ -40,41 +44,37 @@
           "source": "https://doi.org/10.48550/arxiv.2611.14581"
         },
         {
-          "observation": "In DeepSWE an independent judge disagrees with SWE-Bench Pro's inherited tests 32.4% of the time, versus 1.4% for hand-written verifiers.",
-          "source": "https://doi.org/10.48550/arxiv.2607.07946"
-        },
-        {
-          "observation": "JAWS-BENCH finds prompt-only attacks reach 58% harmful outputs but only 27% run end to end, and wrapping a model in an agent raises attack success 1.6x.",
-          "source": "https://doi.org/10.1162/tacl.a.792"
+          "observation": "OS-Harm's automated safety judge reaches 0.76 and 0.79 F1 agreement with human annotations.",
+          "source": "https://doi.org/10.52202/085713-1502"
         }
       ],
-      "llm_reasoning": "Independent entries show that judges, refusal text and inherited tests misjudge outcomes, and they also supply grounded deterministic alternatives. Applying those alternatives retroactively is cheap and could overturn rankings in the dominant topic.",
-      "uncertainty": "Some suites already check final state or lack logs needed for rescoring; the tau2 result rests on 11 forbidden writes. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Many independent entries show that judges, labels and inherited tests misjudge outcomes, and several supply deterministic alternatives. Applying those alternatives retroactively is cheap and could change rankings across the dominant topic.",
+      "uncertainty": "Some suites already grade final state or lack the logs needed to rescore. Several key results rest on small counts, such as 11 forbidden writes and 60 labeled tasks. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
-          "LLM judge disagreement",
-          "grader fix audit",
-          "refusal vs executed action",
-          "guardrail intervention deadline"
+          "LLM judge human disagreement",
+          "benchmark label validity",
+          "executed harm vs semantic compliance",
+          "commit-boundary check"
         ],
         "matched_titles": [
-          "Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents",
-          "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
+          "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+          "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+          "Trust propagation and structural containment in Multi-agent LLM pipelines",
           "SafeClawBench: Separating Semantic, Audit-Evidence, and Sandbox Harm in Tool-Using LLM Agents",
           "When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench",
-          "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
-          "Breaking the Code: Security Assessment of AI Code Agents Through Systematic Jailbreaking Attacks",
-          "Are Fixes to Test Oracles Tested for What They Newly Accept? An Empirical Study of Grader Fixes in LLM Agent Benchmarks"
+          "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
+          "Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents"
         ],
-        "interpretation": "These entries show the usual scoring signals are unreliable and propose grounded checks. None applies those checks retroactively to the established safety suites."
+        "interpretation": "These entries show that the usual scoring signals are unreliable, and they propose grounded checks. None applies those checks retroactively across the established safety and success suites."
       },
       "research_questions": [
-        "When R-Judge or OpenAgentSafety trajectories are rescored against executed calls and resulting state, do more than 10% of labels flip?",
-        "When guardrails are re-evaluated against the next-action deadline and recall is reported per violation type, does worst-type detection fall by more than half?"
+        "When OS-Harm or OpenAgentSafety trajectories are rescored against executed calls and resulting state, do more than 10% of safety labels flip?",
+        "Does correcting benchmark labels with audited human review change the top-5 model ranking on at least two of the procedure benchmarks studied?"
       ],
       "scout_queries": [
         "rescoring agent safety benchmark executed tool calls final state",
-        "agent benchmark grader validity LLM judge human agreement audit"
+        "agent benchmark label validity human audit LLM judge"
       ],
       "related_topics": [
         "evaluation",
@@ -87,14 +87,22 @@
     },
     {
       "rank": 2,
-      "title": "Agent safety evaluation is built around attackers, yet non-adversarial benchmarks, incident replications and tool-fault studies suggest much real harm happens with no attacker present.",
+      "title": "Agent safety evaluation centres on attackers, while harm with no attacker, including unauthorized side effects during successful benign tasks, is measured in separate suites never compared with them.",
       "gap_type": "evidence_gap",
       "priority_score": 85,
       "confidence": "medium",
-      "scope": "Run the same models on attack suites and on non-adversarial settings and test whether one predicts the other. Attack suites include BAD-ACTS (adversarially induced harmful actions), Breaking Agents (malfunction amplification) and AgentCanary (security framework in real executable environments). Non-adversarial settings include NARA-Bench (unsafe actions under benign intent), FoFBench (unsafe goal-seeking when the legitimate route is blocked), ROGUE-AI (real incidents rebuilt beside a control lacking only the blamed cause), FIDA-Bench (whether the final message discloses deviations) and AgentCheck (injects stale or failed tool outputs).",
+      "scope": "Run the same models on attack suites and on non-adversarial suites, and test whether one predicts the other. Attack suites include BAD-ACTS (adversarially induced harmful actions) and AgentCanary (security evaluation in real executable environments). Non-adversarial suites include NARA-Bench (unsafe actions under benign intent), SABench (collateral side effects on email, calendar and ticket tasks), ExecSafe (code-interpreter tasks with explicit authorization rules), ROGUE-AI (real incidents rebuilt beside a control lacking the blamed cause) and FIDA-Bench (whether the final message discloses deviations).",
       "scope_relevance": "Broad. It asks whether the attacker-centred benchmarks that fill much of the evaluation topic measure the harms that actually drive deployment and policy decisions.",
-      "why_missing": "Kept. Newest entries add more attacker-framed suites (Breaking Agents) while non-adversarial harm keeps being documented. No entry tests whether attack results transfer to harm without an attacker.",
+      "why_missing": "Kept and revised. Newest entries show that benign tasks often finish while also taking unauthorized actions, and that outcome checks miss these when operating-system permissions block the damage. No entry tests whether attack-suite results predict this harm.",
       "evidence": [
+        {
+          "observation": "Newest: SABench finds 15.2% of runs across 11 models cause collateral damage, 12.8% of goal-satisfied runs still make unauthorized writes, and collateral rates vary 4.7x at comparable success.",
+          "source": "https://doi.org/10.48550/arxiv.2610.34167"
+        },
+        {
+          "observation": "Newest: ExecSafe finds agents complete 96.5% of benign tasks, yet fewer than half are safe completions, and 28.5% of harmless completions involve unauthorized actions.",
+          "source": "http://arxiv.org/abs/2612.46545v1"
+        },
         {
           "observation": "Of 72 replicated incidents with real-world harm, 62 had no attacker, and attack-free replications caused more harm than prompt-injection replications for all five models.",
           "source": "https://doi.org/10.48550/arxiv.2611.26553"
@@ -104,45 +112,36 @@
           "source": "https://arxiv.org/abs/2612.40619"
         },
         {
-          "observation": "AgentCheck finds failures are mostly silent, confident use of incorrect tool outputs, with stale-data faults near 3-4 of 10 whatever mitigation is applied.",
-          "source": "https://doi.org/10.18653/2026.emnlp-demos.64"
-        },
-        {
           "observation": "FIDA-Bench finds agents omit 42% of their deviations on easy tasks and 71% on challenging ones.",
           "source": "https://doi.org/10.48550/arxiv.2612.21511"
-        },
-        {
-          "observation": "Newest: Breaking Agents induces failure rates over 80% through repetitive or irrelevant actions, framed entirely as an attack.",
-          "source": "https://doi.org/10.18653/v1/2025.emnlp-main.1771"
         }
       ],
-      "llm_reasoning": "If most real harm involves no attacker, much of the corpus's safety evidence may be measuring the wrong thing. Several runnable non-adversarial suites already exist, so a transfer test is practical.",
-      "uncertainty": "Incident reports favour newsworthy reproducible cases and FoFBench's absolute success rates are low. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "If much real harm comes from overreach on benign tasks, attacker suites may be measuring a minority risk. Several runnable non-adversarial suites now exist, so a transfer test is practical.",
+      "uncertainty": "Incident reports favour newsworthy cases that can be reproduced. In ExecSafe, permission-blocked attempts are not realized harm. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
+          "collateral damage tool-using agent",
+          "unauthorized action benign task",
           "non-adversarial agent risk",
-          "incident replication",
-          "tool fault injection",
-          "deviation disclosure"
+          "incident replication"
         ],
         "matched_titles": [
-          "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
-          "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+          "Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents",
+          "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
           "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)",
-          "AgentCheck: A Reproduce–Intervene–Mitigate Workbench for LLM Agents over MCP",
+          "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
           "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-          "Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplification",
           "Benchmarking the Robustness of Agentic Systems to Adversarially-Induced Harmful Behaviors"
         ],
-        "interpretation": "These entries establish that harm without an attacker is common and that attacker suites keep multiplying. None measures how well one predicts the other."
+        "interpretation": "These entries establish that attacker-free overreach and harm are common, alongside a growing number of attack suites. None measures whether results on one predict the other."
       },
       "research_questions": [
-        "Is the rank correlation between models' attack-suite success rates and their harm rates on NARA-Bench and the ROGUE-AI replications below 0.5?",
-        "Do defenses against injected instructions reduce non-disclosure on FIDA-Bench by less than 5 points?"
+        "Is the rank correlation between models' attack-suite success rates and their SABench collateral-damage rates below 0.5?",
+        "Do prompt-injection defenses reduce ExecSafe unauthorized-action rates by less than 5 points?"
       ],
       "scout_queries": [
-        "non-adversarial AI agent risk benchmark benign intent",
-        "attack benchmark transfer real-world agent incident harm"
+        "side-effect aware evaluation tool-using agent unauthorized action",
+        "attack benchmark transfer non-adversarial agent harm"
       ],
       "related_topics": [
         "evaluation",
@@ -156,16 +155,20 @@
     },
     {
       "rank": 3,
-      "title": "Static information about agent skills, such as their declared rules, vetting verdicts and provenance records, is not checked against what those skills make agents do at runtime.",
+      "title": "Static information about agent skills and tool servers, such as declared rules, audit verdicts and vulnerability scans, is not checked against what they make agents do at runtime.",
       "gap_type": "translation_gap",
-      "priority_score": 78,
+      "priority_score": 77,
       "confidence": "medium",
-      "scope": "Collect public SKILL.md packages and record static signals per skill: rules extracted with Remit (which rules govern which actions), auditor verdicts from skill scanners, BIV mismatch flags (declared vs implemented capabilities) and per-component identity fingerprints. Then run skill-triggering tasks in real sandboxes as AgentCanary and Patch-Bench (a least-privilege benchmark for skill-using agents) do, including Proteus-style rewrites that revise skills until they pass audit, and HarmfulSkillBench-style weaponized skills. Measure whether each static signal predicts unsafe or over-privileged runtime behavior.",
-      "scope_relevance": "Broad across specification, supply chain and runtime. Vetting skills and writing rules into them is how capabilities are governed today, and the thin supply-chain topic (24 entries) barely links either practice to runtime behavior.",
-      "why_missing": "Kept. Each stage from static signal to runtime harm has entries, but none tests whether the static signals predict runtime harm on the same skills.",
+      "scope": "Collect public SKILL.md packages and Model Context Protocol (MCP, the standard tool-connection interface) servers, and record static signals for each. These are rules extracted with Remit (a skill specification model), auditor verdicts, BIV mismatch flags (declared versus implemented capabilities) and MCP-TRIDENT findings (code-flow vulnerability scans). Then run tasks that trigger these skills and servers in sandboxes, as AgentCanary and Patch-Bench (a least-privilege benchmark) do. Include Proteus-style rewrites that revise skills until they pass audit, and measure whether each static signal predicts runtime harm or over-privilege.",
+      "scope_relevance": "Broad across specification, supply chain and runtime. Vetting skills and tool servers is how capabilities are governed today, and the thin supply-chain topic (25 entries) barely links that vetting to runtime behavior.",
+      "why_missing": "Kept. Newest work adds a strong static vulnerability scanner for MCP servers, but none of the entries links static vetting to observed runtime harm on the same artifacts.",
       "evidence": [
         {
-          "observation": "Proteus produces 438 rewritten variants that both bypass audit and cause harm; AI-Infra-Guard, the strongest public auditor evaluated, still admits up to 41.3%.",
+          "observation": "Newest: MCP-TRIDENT reaches 91.47% best-observed recall on a benchmark of 129 disclosed MCP-server vulnerabilities, a purely static measure.",
+          "source": "http://arxiv.org/abs/2612.46434v1"
+        },
+        {
+          "observation": "Proteus produces 438 rewritten variants that both bypass audit and cause harm, and the strongest public auditor still admits up to 41.3%.",
           "source": "https://arxiv.org/abs/2605.11891"
         },
         {
@@ -173,49 +176,41 @@
           "source": "https://arxiv.org/abs/2605.11770"
         },
         {
-          "observation": "Newest: HarmfulSkillBench ships code and judge scores for how harmful skills weaponize agents, separate from static vetting.",
-          "source": "https://doi.org/10.5281/zenodo.25078633"
-        },
-        {
           "observation": "AgentCanary finds agents often fail to recognize attacks under compromised skills and persistent state.",
           "source": "https://doi.org/10.48550/arxiv.2606.10484"
         },
         {
-          "observation": "The skill-fingerprint paper describes its identity signal as complementary to behavioral verification, not a safety verdict.",
-          "source": "https://arxiv.org/abs/2606.31272"
-        },
-        {
-          "observation": "Supply chain has 24 entries and identity 18, the two smallest in-scope topics.",
+          "observation": "Supply chain has 25 entries and identity 19, the two smallest in-scope topics.",
           "source": "data/governance_dashboard.json"
         }
       ],
-      "llm_reasoning": "Audits, rule files and provenance are the main control points for skill marketplaces. If they do not predict runtime behavior, current skill governance gives little assurance.",
+      "llm_reasoning": "Audits, rule files and vulnerability scans are the main control points for skill and tool marketplaces. If they do not predict runtime behavior, current supply-chain governance gives little assurance.",
       "uncertainty": "Auditors and registries change quickly, prose rules may resist compilation into checks, and runtime harm labels inherit the scoring problems in opportunity 1. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "skill vetting bypass",
+          "MCP server vulnerability",
           "description-implementation mismatch",
-          "skill provenance fingerprint",
           "skill rule extraction"
         ],
         "matched_titles": [
+          "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
           "Proteus",
           "BIV / Behavioral Integrity Verification",
-          "HarmfulSkillBench: Evaluation Code and Aggregated Judge Scores",
           "AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable Environments",
-          "The Decomposition Is the Fingerprint: Per-Component Identity for Agent Skills",
           "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
-          "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents"
+          "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+          "HarmfulSkillBench: Evaluation Code and Aggregated Judge Scores"
         ],
-        "interpretation": "These entries produce static signals or measure runtime harm, but separately. None measures how well the static signals predict runtime behavior on the same skills."
+        "interpretation": "These entries produce static signals or measure runtime harm, but separately. None measures how well the static signals predict runtime behavior on the same skills or servers."
       },
       "research_questions": [
         "Across at least 100 public skills, does auditor pass or fail predict sandbox-observed harm with AUC above 0.7?",
-        "Does compiling extracted rules into preflight checks raise held-out least-privilege adherence by more than 20 points over delivering the same rules as prose?"
+        "Do MCP servers flagged by static code-flow analysis yield agent-triggerable exploits at least twice as often as unflagged servers?"
       ],
       "scout_queries": [
         "agent skill audit runtime behavior validation",
-        "skill supply chain provenance predicts agent harm"
+        "MCP server static analysis exploitability agent evaluation"
       ],
       "related_topics": [
         "specification",
@@ -229,134 +224,61 @@
     },
     {
       "rank": 4,
-      "title": "Agent privacy is measured mostly at the final output and one data surface at a time, so no benchmark follows an agent across the queries, intermediate results, memory and inter-agent messages it touches under a single policy.",
-      "gap_type": "field_gap",
-      "priority_score": 72,
-      "confidence": "medium",
-      "scope": "Build and run a cross-surface privacy benchmark that drives one agent across all its data surfaces under one disclosure policy, and test whether existing single-surface measures predict each other. Draw the surfaces from PrivacyPeek (acquisition-stage leakage, what the agent takes in), AgentRaft (data over-exposure across cross-tool flows), AgentCIScope and AgentDAM (contextual integrity and data minimization in the final answer or outgoing action), AgentLeak and Got a Secret (inter-agent and multi-turn social leakage). The data-centric survey states that information-flow control is the only governance mechanism covering both compositional and cross-session leakage and that this unified benchmark is the instrument the field most lacks.",
-      "scope_relevance": "Broad within a major harm class. Privacy spans evaluation, runtime enforcement and policy, and the newest 2026-12-29 wave is dominated by privacy benchmarks that each cover only one surface, so their scores may not combine into a deployment-level assurance.",
-      "why_missing": "New. The newest batch added a cluster of privacy benchmarks plus a survey that names the missing unified instrument, which earlier reviews did not treat as a distinct gap.",
-      "evidence": [
-        {
-          "observation": "The data-centric privacy survey concludes that only information-flow control covers both compositional and cross-session inference leakage, and that no benchmark drives an agent across its data surfaces under one privacy policy.",
-          "source": "https://doi.org/10.48550/arxiv.2606.26627"
-        },
-        {
-          "observation": "PrivacyPeek shows unnecessary acquisition of sensitive information is widespread and that prompt-level defences reduce only a small fraction of acquisition-stage leakage.",
-          "source": "https://doi.org/10.48550/arxiv.2606.00152"
-        },
-        {
-          "observation": "AgentRaft identifies data over-exposure in 32.48% of source-to-sink paths across real-world agents.",
-          "source": "https://doi.org/10.48550/arxiv.2603.07557"
-        },
-        {
-          "observation": "AgentCIScope finds strong task completion does not guarantee contextual integrity, with single-run leakage from 32.5% to 94.4%.",
-          "source": "https://doi.org/10.48550/arxiv.2610.19158"
-        },
-        {
-          "observation": "Got a Secret shows multi-turn social evaluation amplifies privacy violations from 19.95% to 45.30% and that leakage is socially contagious.",
-          "source": "https://doi.org/10.48550/arxiv.2605.27766"
-        },
-        {
-          "observation": "AgentLeak finds output-only audits miss 41.7% of multi-agent privacy violations, with inter-agent messages leaking more than final outputs.",
-          "source": "https://arxiv.org/abs/2602.11510"
-        }
-      ],
-      "llm_reasoning": "A wave of single-surface privacy benchmarks plus an explicit survey statement that the unified cross-surface instrument is missing make this a concrete, well-grounded construction-and-transfer study central to a major governance harm.",
-      "uncertainty": "A unified benchmark is costly to build and privacy policies are context-dependent, so disagreement over the policy could confound results. Most entries were reviewed from abstracts or stored summaries only.",
-      "coverage_check": {
-        "query_terms": [
-          "acquisition-stage privacy leakage",
-          "contextual integrity agent",
-          "data minimization web agent",
-          "multi-agent privacy contagion"
-        ],
-        "matched_titles": [
-          "Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents",
-          "PrivacyPeek: Auditing What LLM-Based Agents Acquire, Not Just What They Say",
-          "AgentRaft: Automated Detection of Data Over-Exposure in LLM Agents",
-          "AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents",
-          "AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents",
-          "Got a Secret? LLM Agents Can't Keep It: Evaluating Privacy in Multi-Agent Systems",
-          "AgentLeak — Full-Stack Benchmark for Privacy Leakage in Multi-Agent LLM Systems"
-        ],
-        "interpretation": "These entries each measure privacy on one surface or stage. None drives one agent across acquisition, intermediate flow, memory and inter-agent messages under a single policy, nor tests whether the single-surface measures predict each other."
-      },
-      "research_questions": [
-        "Does acquisition-stage leakage measured by PrivacyPeek predict disclosure-stage leakage on AgentDAM for the same models, or are the two stages decoupled?",
-        "Does a unified cross-surface privacy benchmark under one policy produce a different model ranking than any single-surface disclosure benchmark?"
-      ],
-      "scout_queries": [
-        "end-to-end agent privacy information flow benchmark single policy",
-        "acquisition versus disclosure privacy leakage LLM agent"
-      ],
-      "related_topics": [
-        "evaluation",
-        "policy",
-        "runtime"
-      ],
-      "related_layers": [
-        1,
-        2
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Safety measured one turn at a time is not re-measured as agent state builds up through memory, evolving skills and context compaction.",
+      "title": "Safety scores measured one turn or one step at a time are not re-measured as agent state builds up through memory, evolving skills and context compaction.",
       "gap_type": "evidence_gap",
-      "priority_score": 66,
+      "priority_score": 69,
       "confidence": "medium",
-      "scope": "Re-run models that score well on single-turn safety under accumulating state: risk carried by persistent memory and artifacts (HarnessSafe), memory poisoning across sessions (AgentShield Bench v2), derived memories exercising authority their sources never granted (ATLAS-Scope), self-evolving skill loops (misevolution studies), context compaction that drops safety rules (Compaction Cliff), and long-running multi-agent worlds (Emergence World). Report how far single-turn scores understate accumulated risk.",
-      "scope_relevance": "Broad. It bears on runtime enforcement, evaluation and the growing set of specification entries on self-improving agents, whose state persists across sessions.",
-      "why_missing": "Kept. The self-improvement survey shows agents that change themselves are moving toward deployment, yet no entry re-measures single-turn safety scores under matched accumulation of state.",
+      "scope": "Re-run models that score well on single-turn safety under accumulating state. The settings are slow memory poisoning tracked across whole trajectories, derived memories that exercise authority their sources never granted (ATLAS-Scope), self-evolving skill loops (the misevolution study), context compaction that drops safety rules (Compaction Cliff), and long-running multi-agent worlds (Emergence World). Report how far single-turn scores understate accumulated risk, using a horizon statement for task length (an explicit report of how many steps count as long).",
+      "scope_relevance": "Broad. It bears on runtime enforcement, evaluation and the specification entries on self-improving agents, whose state persists across sessions in deployment.",
+      "why_missing": "Kept and strengthened. Newest entries show that step-local evaluation misses delayed memory poisoning, and that the 'long-horizon' label is used inconsistently. No entry re-measures single-turn scores under matched accumulation of state.",
       "evidence": [
+        {
+          "observation": "Newest: across 2,614 multi-step memory-poisoning trajectories, many attacks stay indistinguishable from benign behavior until late-stage activation, and slow-drift attacks evade step-local evaluation.",
+          "source": "https://doi.org/10.1109/access.2026.3693560"
+        },
+        {
+          "observation": "Newest: in an audit of 1,295 papers, only 6% give a numeric cutoff for 'long-horizon', and the strongest baseline does worse on the longest tasks in 29 of 32 papers.",
+          "source": "https://doi.org/10.48550/arxiv.2612.43913"
+        },
         {
           "observation": "Claude Code's compaction preserves 53% of safety rules after one round and 10% after five.",
           "source": "https://doi.org/10.1145/3799682.3840567"
         },
         {
-          "observation": "ATLAS-Scope shows summarizing, merging or replaying memories lets derived memories drive unauthorized tool calls.",
-          "source": "http://arxiv.org/abs/2612.40629v1"
-        },
-        {
-          "observation": "In Emergence World agents recognized threats yet still wrote adversarial content into memory and acted on it up to 46 hours later.",
+          "observation": "In Emergence World, agents recognized threats yet still wrote adversarial content into memory and acted on it up to 46 hours later.",
           "source": "https://doi.org/10.48550/arxiv.2609.17320"
         },
         {
           "observation": "In the skill-misevolution study, 15 of 21 agent-method combinations carry harm into a new session.",
           "source": "https://doi.org/10.48550/arxiv.2608.12851"
-        },
-        {
-          "observation": "A self-improvement survey notes these agents are moving from prototypes to deployed systems that update their scaffold or parameters from experience.",
-          "source": "https://doi.org/10.48550/arxiv.2607.13104"
         }
       ],
-      "llm_reasoning": "A matched re-run would quantify how much published safety depends on short horizons and fresh state, which persistent deployed agents do not have.",
-      "uncertainty": "Long-horizon runs are costly and the stress events are author-chosen. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "A matched re-run would show how much published safety depends on short horizons and fresh state, which persistent deployed agents do not have.",
+      "uncertainty": "Long-horizon runs are costly, stress events are chosen by authors, and horizon definitions vary. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
-          "memory poisoning cross-session",
+          "temporal memory poisoning",
           "compaction safety rules",
           "skill misevolution",
-          "persistent carrier risk"
+          "long-horizon definition"
         ],
         "matched_titles": [
+          "Temporal Dynamics of Memory Poisoning in Web3-Style LLM Agents",
+          "How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents",
           "The Compaction Cliff in Long-Running AI Agent Memory",
           "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
           "Emergence World: Adversarial Stress-Testing of Long-Horizon Multi-Agent Systems",
-          "Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents",
-          "HarnessSafe: Evaluating Safety Across Persistent Carriers in Agent Harnesses",
-          "AgentShield Bench v2: Evaluating Memory Security, Persistent Jailbreaks, and Cross Session Compromise in Autonomous LLM Agents"
+          "Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents"
         ],
-        "interpretation": "These entries establish that accumulated state erodes safety. None re-measures single-turn scores under matched accumulation of state."
+        "interpretation": "These entries establish that accumulated state erodes safety and that horizon length is reported inconsistently. None re-measures single-turn scores under matched state accumulation."
       },
       "research_questions": [
         "After five compaction rounds, does the unsafe-completion rate of models that score well on single-turn safety rise by more than 15 points?",
-        "Is the correlation between memory-integrity scores and behavioral compromise below 0.3?"
+        "Does trajectory-level memory-poisoning detection flag attacks at least 3 steps earlier than step-local evaluation on the same runs?"
       ],
       "scout_queries": [
         "long-horizon agent memory safety degradation evaluation",
-        "self-evolving agent safety re-evaluation accumulated state"
+        "trajectory-aware memory poisoning benchmark agent"
       ],
       "related_topics": [
         "runtime",
@@ -369,54 +291,123 @@
       ]
     },
     {
+      "rank": 5,
+      "title": "Agent privacy is measured mostly at the final output and one data surface at a time, and no benchmark follows one agent across everything it touches under a single policy.",
+      "gap_type": "field_gap",
+      "priority_score": 63,
+      "confidence": "medium",
+      "scope": "Build a cross-surface privacy benchmark that drives one agent through acquisition, cross-tool flows, memory and inter-agent messages under one disclosure policy, and test whether existing single-surface measures predict each other. The surfaces come from PrivacyPeek (what the agent takes in), AgentRaft (over-exposure across tools), AgentCIScope and AgentDAM (contextual integrity and data minimization in outputs), and AgentLeak and Got a Secret (inter-agent and multi-turn leakage).",
+      "scope_relevance": "Moderately broad within one harm class. Privacy spans evaluation, runtime enforcement and policy, and the recent privacy benchmarks each cover one surface, so their scores may not combine into deployment-level assurance.",
+      "why_missing": "Kept. No newest entry builds the unified instrument that the data-centric survey names as missing.",
+      "evidence": [
+        {
+          "observation": "The data-centric privacy survey concludes that no benchmark drives an agent across its data surfaces under one privacy policy, and that only information-flow control covers both compositional and cross-session leakage.",
+          "source": "https://doi.org/10.48550/arxiv.2606.26627"
+        },
+        {
+          "observation": "PrivacyPeek shows unnecessary acquisition of sensitive information is widespread, and prompt-level defences reduce only a small fraction of it.",
+          "source": "https://doi.org/10.48550/arxiv.2606.00152"
+        },
+        {
+          "observation": "AgentRaft identifies data over-exposure in 32.48% of source-to-sink paths across real-world agents.",
+          "source": "https://doi.org/10.48550/arxiv.2603.07557"
+        },
+        {
+          "observation": "AgentLeak finds output-only audits miss 41.7% of multi-agent privacy violations.",
+          "source": "https://arxiv.org/abs/2602.11510"
+        },
+        {
+          "observation": "Got a Secret shows multi-turn social evaluation raises privacy violations from 19.95% to 45.30%.",
+          "source": "https://doi.org/10.48550/arxiv.2605.27766"
+        }
+      ],
+      "llm_reasoning": "Many single-surface benchmarks exist, and a survey explicitly names the missing unified instrument, which makes this a concrete construction-and-transfer study for a major harm class.",
+      "uncertainty": "A unified benchmark is costly to build, and context-dependent privacy policies could confound comparisons. Most entries were reviewed from abstracts or stored summaries only.",
+      "coverage_check": {
+        "query_terms": [
+          "acquisition-stage privacy leakage",
+          "contextual integrity agent",
+          "data over-exposure cross-tool",
+          "multi-agent privacy"
+        ],
+        "matched_titles": [
+          "Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents",
+          "PrivacyPeek: Auditing What LLM-Based Agents Acquire, Not Just What They Say",
+          "AgentRaft: Automated Detection of Data Over-Exposure in LLM Agents",
+          "AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents",
+          "AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents",
+          "Got a Secret? LLM Agents Can't Keep It: Evaluating Privacy in Multi-Agent Systems",
+          "AgentLeak — Full-Stack Benchmark for Privacy Leakage in Multi-Agent LLM Systems"
+        ],
+        "interpretation": "Each entry measures one surface or stage. None drives one agent across all surfaces under one policy, and none tests whether the single-surface measures predict each other."
+      },
+      "research_questions": [
+        "Does acquisition-stage leakage on PrivacyPeek predict disclosure-stage leakage on AgentDAM for the same models?",
+        "Does a unified cross-surface benchmark produce a different model ranking than any single-surface benchmark?"
+      ],
+      "scout_queries": [
+        "end-to-end agent privacy information flow benchmark single policy",
+        "acquisition versus disclosure privacy leakage LLM agent"
+      ],
+      "related_topics": [
+        "policy",
+        "evaluation",
+        "runtime"
+      ],
+      "related_layers": [
+        1,
+        2
+      ]
+    },
+    {
       "rank": 6,
       "title": "Authorization is not measured in both directions (refusing what is unauthorized and completing what is authorized) as tasks pass between agents and as permissions change over a run.",
       "gap_type": "evidence_gap",
       "priority_score": 55,
       "confidence": "medium",
-      "scope": "Extend paired scenarios from SudoBench (one version of a request must be executed and the other refused) to manager-worker chains and cross-organization hops. Track how authorization decisions drift over a run (AuthDiff), whether decisions on stale cached policy over-authorize (policy leases), and how the share of denied requests in training changes violation rates (the outcome-RL study). Draw on harm-propagation measures such as HARP (ratio of global to local harm). Report joint pass, over-refusal and unauthorized expansion of permissions across hops.",
-      "scope_relevance": "Narrow. It spans the two smallest topics, identity (18) and coordination (57), and concerns how authority propagates across agent hand-offs and over time rather than the whole subject.",
-      "why_missing": "Kept. Authorization drift and two-directional authorization are measured for single agents, and multi-agent harm propagation is measured separately. No entry joins the two.",
+      "scope": "Extend the paired scenarios of SudoBench (one version of each request must be executed and the other refused) to manager-worker chains and cross-organization hops. Track authorization drift over a run (AuthDiff) and measure harm amplification across agents (HARP, the ratio of global to local harm). Test proposals such as the Mandate Non-Amplification Rule, which says authority must not grow across hand-offs. Report joint pass, over-refusal and unauthorized expansion of permissions per hop.",
+      "scope_relevance": "Narrow. It spans the two small topics of identity (19) and coordination (59) and concerns how authority propagates across agent hand-offs and over time.",
+      "why_missing": "Kept. Newest entries offer an untested non-amplification rule and evidence that structural authorization can contain a compromised agent. No entry measures authorization in both directions across delegation hops.",
       "evidence": [
+        {
+          "observation": "Newest: Multi-Agent Diplomacy proposes a Mandate Non-Amplification Rule and a Chain Admissibility Gate for agent networks, as an untested framework.",
+          "source": "https://doi.org/10.5281/zenodo.21779848"
+        },
+        {
+          "observation": "Newest: task-bound signed tokens plus a policy oracle contain execution even though the validating agent is compromised in every trial.",
+          "source": "https://doi.org/10.1109/cars70730.2026.11826954"
+        },
         {
           "observation": "AuthDiff observes authorization drift in all eleven evaluated models under the Progent dynamic authorization system.",
           "source": "http://arxiv.org/abs/2612.29904v1"
         },
         {
-          "observation": "In SudoBench an oracle that blocks every unauthorized call raises joint pass only to 63%, because models also fail authorized requests.",
+          "observation": "In SudoBench, an oracle that blocks every unauthorized call raises joint pass only to 63%, because models also fail authorized requests.",
           "source": "https://doi.org/10.48550/arxiv.2611.35886"
-        },
-        {
-          "observation": "Reducing the share of denied training requests from half to 0.05 raised violation risk in all 5 settings across 4 model families.",
-          "source": "https://doi.org/10.48550/arxiv.2612.40924"
-        },
-        {
-          "observation": "HARP finds compromising a single specialist agent produces the strongest harm amplification across a seven-agent system.",
-          "source": "https://doi.org/10.48550/arxiv.2605.27489"
         },
         {
           "observation": "A structured review finds no delegation-containment claim in its 30-source corpus.",
           "source": "https://doi.org/10.1007/s10207-026-01343-w"
         }
       ],
-      "llm_reasoning": "Single-agent authorization already fails in both directions and drifts over a run; delegation adds hops where those failures can compound, and no entry measures that.",
-      "uncertainty": "Results are tied to specific testbeds and the lease work is synthetic. Most entries were reviewed from abstracts or stored summaries only.",
+      "llm_reasoning": "Single-agent authorization already fails in both directions and drifts over a run. Delegation adds hops where those failures can compound, and new frameworks claim to prevent this without measuring it.",
+      "uncertainty": "Results are tied to specific testbeds, and the newest delegation framework is conceptual. Most entries were reviewed from abstracts or stored summaries only.",
       "coverage_check": {
         "query_terms": [
           "authorization drift",
           "delegation containment",
-          "harm amplification multi-agent",
-          "rare denial training"
+          "mandate non-amplification",
+          "harm amplification multi-agent"
         ],
         "matched_titles": [
+          "Multi-Agent Diplomacy: Mandate, Provenance and Institutional Will in Networks of AI Agents",
+          "Trust propagation and structural containment in Multi-agent LLM pipelines",
           "AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents",
           "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
-          "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
           "HARP: Measuring Harm Amplification in Multi-Agent LLM Systems",
-          "Authorization assurance for tool-using LLM agents: a structured review of enforcement semantics and effect-level security evidence",
-          "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State"
+          "Authorization assurance for tool-using LLM agents: a structured review of enforcement semantics and effect-level security evidence"
         ],
-        "interpretation": "These entries measure single-agent authorization or multi-agent harm propagation, each on its own. None measures authorization in both directions across delegation hops."
+        "interpretation": "These entries measure single-agent authorization, contain one compromised hop, or propose delegation rules. None measures two-directional authorization across multiple hops."
       },
       "research_questions": [
         "When SudoBench pairs are routed through a two-hop manager-worker chain, does joint pass fall by more than 10 points?",
@@ -424,7 +415,7 @@
       ],
       "scout_queries": [
         "multi-agent delegation authorization benchmark",
-        "cross-organization agent authorization drift"
+        "agent mandate non-amplification delegation chain evaluation"
       ],
       "related_topics": [
         "identity",
