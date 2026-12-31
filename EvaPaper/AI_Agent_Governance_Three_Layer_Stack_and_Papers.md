@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**December 31, 2026** — 28 newly surfaced papers](#december-31-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 30, 2026** — 30 newly surfaced papers](#december-30-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 29, 2026** — 30 newly surfaced papers](#december-29-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 28, 2026** — 30 newly surfaced papers](#december-28-2026-scout-addendum-30-newly-surfaced-papers)
@@ -56,6 +57,92 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### December 31, 2026 scout addendum: 28 newly surfaced papers
+
+1. **When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility** (2026) ([arXiv:2612.47713](https://arxiv.org/abs/2612.47713))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+2. **ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols** (2026) ([arXiv:2612.48936](https://arxiv.org/abs/2612.48936))
+   - 0 citations | Layer 0 (Spec-Level)
+
+3. **AgMSim: A Simulation Testbed for Agentic Mobility Systems with Human and Machine Agency** (2026) ([arXiv:2612.47629](https://arxiv.org/abs/2612.47629))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+4. **Can AI Build What AI Can't Break? Measuring the Offense-Defense Cost Ratio** (2026) ([arXiv:2612.41524](https://arxiv.org/abs/2612.41524))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents** (2026) ([arXiv:2612.44534](https://arxiv.org/abs/2612.44534))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+6. **Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents** (2026) ([arXiv:2612.47277](https://arxiv.org/abs/2612.47277))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration** (2026) ([arXiv:2612.46468](https://arxiv.org/abs/2612.46468))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+8. **SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models** (2026) ([arXiv:2612.46406](https://arxiv.org/abs/2612.46406))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+9. **CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic** (2026) ([arXiv:2612.46038](https://arxiv.org/abs/2612.46038))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+10. **TravelPlanner: A Benchmark for Real-World Planning with Language Agents** (2024) — [DOI](https://doi.org/10.48550/arxiv.2402.01622)
+   - 672 citations | Layer 1 (Runtime-Level)
+
+11. **A Structured State-of-the-Art review on Alignment Faking in Large Language Models** (2026) — [DOI](https://doi.org/10.5281/zenodo.18673603)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+12. **Atlas: Exposing Hidden Computational Errors in LLM-Generated Spatial Queries** (2026) — [DOI](https://doi.org/10.5281/zenodo.25745544)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+13. **AutonomousAI Agents: Architecture, Capabilities and Limitations** (2026) — [DOI](https://doi.org/10.26706/ijceae.7.3.20260715)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+14. **Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.30367)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+15. **Safety and Reliability Patterns for Autonomous AI Agents - In MedTech context** (2026) — [Link](https://aaltodoc.aalto.fi/handle/123456789/149715)
+   - 0 citations | Layer 0 (Spec-Level)
+
+16. **AgentLSD: Evaluating AI Security Agents Under Adversarial Task Contamination** (2026) — [DOI](https://doi.org/10.6084/m9.figshare.33095564)
+   - 0 citations | Layer unassigned
+
+17. **Agentic AI Security for Cyber Response: A Governed Red-Team Benchmark of Memory Poisoning, Tool-Result Corruption, Policy Bypass, and Fail-Closed Execution** (2026) — [DOI](https://doi.org/10.6084/m9.figshare.33271347)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+18. **Security Verification of AI Agent Decommissioning: An AgentTrap-Informed Local Microbenchmark** (2026) — [DOI](https://doi.org/10.13140/rg.2.2.34724.23687)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+19. **Process Automation Revisited: From Rule-Based to Agentic AI in Service Systems** (2026) — [Link](https://aisel.aisnet.org/amcis2026/sig_svs/svs/4)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+20. **Digital Employee Architecture: A Governance Framework for Embedding Autonomous AI Agents in Enterprises** (2026) — [DOI](https://doi.org/10.2139/ssrn.7006979)
+   - 0 citations | Layer unassigned
+
+21. **Towards Agent-Based Automation beyond RPA: An Exploratory Design Science Study in the Public Sector** (2026) — [DOI](https://doi.org/10.1007/978-3-032-37777-7_39)
+   - 0 citations | Layer unassigned
+
+22. **Agentic AI Meets Business Process Management: A Systematic Literature Review and Taxonomy of How Process Models Frame LLM Agents** (2026) — [DOI](https://doi.org/10.3390/info17111143)
+   - 0 citations | Layer 0 (Spec-Level)
+
+23. **10.65033 Rethinking Academic Leadership: The Imperative of Authentic Development in the AI Era** (2026) — [DOI](https://doi.org/10.65033/jimt.v2i1.0001)
+   - 0 citations | Layer unassigned
+
+24. **From Human Authority to Algorithmic Authority: A Marxist Analysis of Leadership Legitimacy in AI-Driven Higher Education** (2026) — [DOI](https://doi.org/10.46787/ijaipil.v3i1.7561)
+   - 0 citations | Layer unassigned
+
+25. **Algorithmic and Augmented Intelligence Leadership in Higher Education: Emerging Paradigms for Strategic AI Implementation** (2026) — [DOI](https://doi.org/10.4018/979-8-3373-7411-6.ch007)
+   - 0 citations | Layer unassigned
+
+26. **Agentic AI as a Governance Partner in Higher Education Leadership** (2026) — [DOI](https://doi.org/10.4018/979-8-2600-0263-6.ch004)
+   - 0 citations | Layer 1 (Runtime-Level)
+
+27. **Digital Catalytic Leadership for Governing Agentic AI: Rethinking Higher Education Administration** (2026) — [DOI](https://doi.org/10.4018/979-8-2600-0263-6.ch005)
+   - 0 citations | Layer unassigned
+
+28. **Competitive Actions in the Age of AI Agents: a Framework for Strategy Formulation Under Conditions of Technological Disruption** (2026) — [DOI](https://doi.org/10.5281/zenodo.20631097)
+   - 0 citations | Layer unassigned
 
 ### December 30, 2026 scout addendum: 30 newly surfaced papers
 

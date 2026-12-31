@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**December 31, 2026** — 6 newly surfaced papers](#december-31-2026-scout-addendum-6-newly-surfaced-papers)
 - [**December 30, 2026** — 23 newly surfaced papers](#december-30-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 29, 2026** — 20 newly surfaced papers](#december-29-2026-scout-addendum-20-newly-surfaced-papers)
 - [**December 28, 2026** — 13 newly surfaced papers](#december-28-2026-scout-addendum-13-newly-surfaced-papers)
@@ -37,6 +38,26 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 31, 2026 scout addendum: 6 newly surfaced papers
+
+1. **Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions** (2026) ([arXiv:2612.49042](https://arxiv.org/abs/2612.49042))
+   - 0 citations | Level unassigned
+
+2. **Executable guideline graphs improve large language model decision making in acute myeloid leukaemia** (2026) ([arXiv:2612.47207](https://arxiv.org/abs/2612.47207))
+   - 0 citations | Level unassigned
+
+3. **From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency** (2026) ([arXiv:2612.48404](https://arxiv.org/abs/2612.48404))
+   - 0 citations | Level unassigned
+
+4. **Can Large Language Models Learn to Infer Changing Latent States?** (2026) ([arXiv:2612.48188](https://arxiv.org/abs/2612.48188))
+   - 0 citations | Level unassigned
+
+5. **Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation** (2026) ([arXiv:2612.48268](https://arxiv.org/abs/2612.48268))
+   - 0 citations | Level unassigned
+
+6. **When Images Speak with Titles: Cooperative Diffusion and Autoregressive Models for Multimodal Advertisement Generation** (2026) ([arXiv:2612.44930](https://arxiv.org/abs/2612.44930))
+   - 0 citations | Level unassigned
 
 ### December 30, 2026 scout addendum: 23 newly surfaced papers
 

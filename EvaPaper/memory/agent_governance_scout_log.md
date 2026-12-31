@@ -40,6 +40,40 @@
 
 
 
+
+## 2026-12-31 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (28 papers)
+
+### New Papers (Found: 20261231)
+1. **When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility** (arXiv:2612.47713) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.47713v1 — **Layer 2 (Behavioral-Level)**
+2. **ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols** (arXiv:2612.48936) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48936v1 — **Layer 0 (Spec-Level)**
+3. **AgMSim: A Simulation Testbed for Agentic Mobility Systems with Human and Machine Agency** (arXiv:2612.47629) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.47629v1 — **Layer 2 (Behavioral-Level)**
+4. **Can AI Build What AI Can't Break? Measuring the Offense-Defense Cost Ratio** (arXiv:2612.41524) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.41524v1 — **Layer 2 (Behavioral-Level)**
+5. **Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents** (arXiv:2612.44534) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.44534v1 — **Layer 2 (Behavioral-Level)**
+6. **Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents** (arXiv:2612.47277) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.47277v1 — **Layer 2 (Behavioral-Level)**
+7. **Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration** (arXiv:2612.46468) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.46468v1 — **Layer 2 (Behavioral-Level)**
+8. **SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models** (arXiv:2612.46406) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.46406v1 — **Layer 2 (Behavioral-Level)**
+9. **CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic** (arXiv:2612.46038) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.46038v1 — **Layer 1 (Runtime-Level)**
+10. **TravelPlanner: A Benchmark for Real-World Planning with Language Agents** — 2024. Score=5.03, Citations=672. URL: https://doi.org/10.48550/arxiv.2402.01622 — **Layer 1 (Runtime-Level)**
+11. **A Structured State-of-the-Art review on Alignment Faking in Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.18673603 — **Layer 2 (Behavioral-Level)**
+12. **Atlas: Exposing Hidden Computational Errors in LLM-Generated Spatial Queries** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25745544 — **Layer 2 (Behavioral-Level)**
+13. **AutonomousAI Agents: Architecture, Capabilities and Limitations** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.26706/ijceae.7.3.20260715 — **Layer 2 (Behavioral-Level)**
+14. **Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.30367 — **Layer 2 (Behavioral-Level)**
+15. **Safety and Reliability Patterns for Autonomous AI Agents - In MedTech context** — 2026. Score=5.00, Citations=0. URL: https://aaltodoc.aalto.fi/handle/123456789/149715 — **Layer 0 (Spec-Level)**
+16. **AgentLSD: Evaluating AI Security Agents Under Adversarial Task Contamination** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.6084/m9.figshare.33095564 — **Layer unassigned**
+17. **Agentic AI Security for Cyber Response: A Governed Red-Team Benchmark of Memory Poisoning, Tool-Result Corruption, Policy Bypass, and Fail-Closed Execution** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.6084/m9.figshare.33271347 — **Layer 1 (Runtime-Level)**
+18. **Security Verification of AI Agent Decommissioning: An AgentTrap-Informed Local Microbenchmark** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.13140/rg.2.2.34724.23687 — **Layer 2 (Behavioral-Level)**
+19. **Process Automation Revisited: From Rule-Based to Agentic AI in Service Systems** — 2026. Score=5.00, Citations=0. URL: https://aisel.aisnet.org/amcis2026/sig_svs/svs/4 — **Layer 1 (Runtime-Level)**
+20. **Digital Employee Architecture: A Governance Framework for Embedding Autonomous AI Agents in Enterprises** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.2139/ssrn.7006979 — **Layer unassigned**
+21. **Towards Agent-Based Automation beyond RPA: An Exploratory Design Science Study in the Public Sector** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1007/978-3-032-37777-7_39 — **Layer unassigned**
+22. **Agentic AI Meets Business Process Management: A Systematic Literature Review and Taxonomy of How Process Models Frame LLM Agents** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.3390/info17111143 — **Layer 0 (Spec-Level)**
+23. **10.65033 Rethinking Academic Leadership: The Imperative of Authentic Development in the AI Era** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.65033/jimt.v2i1.0001 — **Layer unassigned**
+24. **From Human Authority to Algorithmic Authority: A Marxist Analysis of Leadership Legitimacy in AI-Driven Higher Education** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.46787/ijaipil.v3i1.7561 — **Layer unassigned**
+25. **Algorithmic and Augmented Intelligence Leadership in Higher Education: Emerging Paradigms for Strategic AI Implementation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.4018/979-8-3373-7411-6.ch007 — **Layer unassigned**
+26. **Agentic AI as a Governance Partner in Higher Education Leadership** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.4018/979-8-2600-0263-6.ch004 — **Layer 1 (Runtime-Level)**
+27. **Digital Catalytic Leadership for Governing Agentic AI: Rethinking Higher Education Administration** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.4018/979-8-2600-0263-6.ch005 — **Layer unassigned**
+28. **Competitive Actions in the Age of AI Agents: a Framework for Strategy Formulation Under Conditions of Technological Disruption** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.20631097 — **Layer unassigned**
+
 ## 2026-12-30 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (30 papers)
 

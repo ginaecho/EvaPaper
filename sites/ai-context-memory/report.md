@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**December 31, 2026** — 23 newly surfaced papers](#december-31-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 30, 2026** — 27 newly surfaced papers](#december-30-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 29, 2026** — 22 newly surfaced papers](#december-29-2026-scout-addendum-22-newly-surfaced-papers)
 - [**December 28, 2026** — 29 newly surfaced papers](#december-28-2026-scout-addendum-29-newly-surfaced-papers)
@@ -36,6 +37,77 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### December 31, 2026 scout addendum: 23 newly surfaced papers
+
+1. **Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory** (2026) ([arXiv:2612.48768](https://arxiv.org/abs/2612.48768))
+   - 0 citations | Level unassigned
+
+2. **MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark** (2026) ([arXiv:2612.48363](https://arxiv.org/abs/2612.48363))
+   - 0 citations | Level unassigned
+
+3. **Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems** (2026) ([arXiv:2612.47646](https://arxiv.org/abs/2612.47646))
+   - 0 citations | Level unassigned
+
+4. **SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding** (2026) ([arXiv:2612.44131](https://arxiv.org/abs/2612.44131))
+   - 0 citations | Level unassigned
+
+5. **Measuring Gradient Geometry in Language-Model RLVR With Sketched Gradients** (2026) ([arXiv:2612.47910](https://arxiv.org/abs/2612.47910))
+   - 0 citations | Level unassigned
+
+6. **LGMem: Lightweight Graph Memory for Long-Term Conversational Agents** (2026) ([arXiv:2612.48131](https://arxiv.org/abs/2612.48131))
+   - 0 citations | Level unassigned
+
+7. **AdaWrite: Adaptive Write Depth Routing for Test-Time Training** (2026) ([arXiv:2612.48634](https://arxiv.org/abs/2612.48634))
+   - 0 citations | Level unassigned
+
+8. **YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention** (2026) ([arXiv:2612.43935](https://arxiv.org/abs/2612.43935))
+   - 0 citations | Level unassigned
+
+9. **Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior** (2026) ([arXiv:2612.48125](https://arxiv.org/abs/2612.48125))
+   - 0 citations | Level unassigned
+
+10. **Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use** (2026) ([arXiv:2612.48633](https://arxiv.org/abs/2612.48633))
+   - 0 citations | Level unassigned
+
+11. **Learning When to Forget at Long Contexts** (2026) ([arXiv:2612.49109](https://arxiv.org/abs/2612.49109))
+   - 0 citations | Level unassigned
+
+12. **Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation** (2026) ([arXiv:2612.49083](https://arxiv.org/abs/2612.49083))
+   - 0 citations | Level unassigned
+
+13. **CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models** (2026) ([arXiv:2612.49068](https://arxiv.org/abs/2612.49068))
+   - 0 citations | Level unassigned
+
+14. **Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks** (2026) ([arXiv:2612.49141](https://arxiv.org/abs/2612.49141))
+   - 0 citations | Level unassigned
+
+15. **Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections** (2026) ([arXiv:2612.48986](https://arxiv.org/abs/2612.48986))
+   - 0 citations | Level unassigned
+
+16. **From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency** (2026) ([arXiv:2612.48404](https://arxiv.org/abs/2612.48404))
+   - 0 citations | Level unassigned
+
+17. **PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders** (2026) ([arXiv:2612.48374](https://arxiv.org/abs/2612.48374))
+   - 0 citations | Level unassigned
+
+18. **PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression** (2026) ([arXiv:2612.42842](https://arxiv.org/abs/2612.42842))
+   - 0 citations | Level unassigned
+
+19. **Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement** (2026) ([arXiv:2612.42782](https://arxiv.org/abs/2612.42782))
+   - 0 citations | Level unassigned
+
+20. **ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation** (2026) ([arXiv:2612.48955](https://arxiv.org/abs/2612.48955))
+   - 0 citations | Level unassigned
+
+21. **InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains** (2026) ([arXiv:2612.48839](https://arxiv.org/abs/2612.48839))
+   - 0 citations | Level unassigned
+
+22. **LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing** (2026) ([arXiv:2612.48787](https://arxiv.org/abs/2612.48787))
+   - 0 citations | Level unassigned
+
+23. **PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting** (2026) ([arXiv:2612.48432](https://arxiv.org/abs/2612.48432))
+   - 0 citations | Level unassigned
 
 ### December 30, 2026 scout addendum: 27 newly surfaced papers
 

@@ -32,6 +32,35 @@
 
 
 
+
+## 2026-12-31 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (23 papers)
+
+### New Papers (Found: 20261231)
+1. **Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory** (arXiv:2612.48768) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48768v1 — **Level unassigned**
+2. **MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark** (arXiv:2612.48363) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48363v1 — **Level unassigned**
+3. **Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems** (arXiv:2612.47646) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.47646v1 — **Level unassigned**
+4. **SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding** (arXiv:2612.44131) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.44131v1 — **Level unassigned**
+5. **Measuring Gradient Geometry in Language-Model RLVR With Sketched Gradients** (arXiv:2612.47910) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.47910v1 — **Level unassigned**
+6. **LGMem: Lightweight Graph Memory for Long-Term Conversational Agents** (arXiv:2612.48131) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48131v1 — **Level unassigned**
+7. **AdaWrite: Adaptive Write Depth Routing for Test-Time Training** (arXiv:2612.48634) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48634v1 — **Level unassigned**
+8. **YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention** (arXiv:2612.43935) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.43935v1 — **Level unassigned**
+9. **Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior** (arXiv:2612.48125) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48125v1 — **Level unassigned**
+10. **Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use** (arXiv:2612.48633) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48633v1 — **Level unassigned**
+11. **Learning When to Forget at Long Contexts** (arXiv:2612.49109) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49109v1 — **Level unassigned**
+12. **Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation** (arXiv:2612.49083) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49083v1 — **Level unassigned**
+13. **CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models** (arXiv:2612.49068) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49068v1 — **Level unassigned**
+14. **Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks** (arXiv:2612.49141) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49141v1 — **Level unassigned**
+15. **Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections** (arXiv:2612.48986) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48986v1 — **Level unassigned**
+16. **From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency** (arXiv:2612.48404) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48404v1 — **Level unassigned**
+17. **PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders** (arXiv:2612.48374) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48374v1 — **Level unassigned**
+18. **PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression** (arXiv:2612.42842) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.42842v2 — **Level unassigned**
+19. **Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement** (arXiv:2612.42782) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.42782v1 — **Level unassigned**
+20. **ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation** (arXiv:2612.48955) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48955v1 — **Level unassigned**
+21. **InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains** (arXiv:2612.48839) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48839v1 — **Level unassigned**
+22. **LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing** (arXiv:2612.48787) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48787v1 — **Level unassigned**
+23. **PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting** (arXiv:2612.48432) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48432v1 — **Level unassigned**
+
 ## 2026-12-30 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (27 papers)
 

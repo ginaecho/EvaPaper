@@ -34,6 +34,18 @@
 
 
 
+
+## 2026-12-31 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (6 papers)
+
+### New Papers (Found: 20261231)
+1. **Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions** (arXiv:2612.49042) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49042v1 — **Level unassigned**
+2. **Executable guideline graphs improve large language model decision making in acute myeloid leukaemia** (arXiv:2612.47207) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.47207v1 — **Level unassigned**
+3. **From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency** (arXiv:2612.48404) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48404v1 — **Level unassigned**
+4. **Can Large Language Models Learn to Infer Changing Latent States?** (arXiv:2612.48188) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48188v1 — **Level unassigned**
+5. **Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation** (arXiv:2612.48268) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48268v1 — **Level unassigned**
+6. **When Images Speak with Titles: Cooperative Diffusion and Autoregressive Models for Multimodal Advertisement Generation** (arXiv:2612.44930) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.44930v1 — **Level unassigned**
+
 ## 2026-12-30 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (23 papers)
 
