@@ -33,6 +33,37 @@
 
 
 
+
+## 2027-01-01 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (25 papers)
+
+### New Papers (Found: 20270101)
+1. **A Lightweight, Entity-Aware Context Compression Method for Reducing Inference Cost in Large Language Models** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.46578/humder.2039351 — **Level unassigned**
+2. **Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs** (arXiv:2612.50393) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50393v1 — **Level unassigned**
+3. **Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer** (arXiv:2612.51096) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.51096v1 — **Level unassigned**
+4. **SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.48550/arxiv.2612.47959 — **Level unassigned**
+5. **Long-Term Memory for AI Agents: A Systematic Survey of Episodic, Semantic, and Procedural Memory, Retrieval, and Forgetting** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25776130 — **Level unassigned**
+6. **SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents** (arXiv:2612.51000) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.51000v1 — **Level unassigned**
+7. **LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently** (arXiv:2612.50938) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50938v1 — **Level unassigned**
+8. **From Conversation to Record: A Case Study of Evidence and Interpretation in an LLM-Assisted Child Language Diary** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25774224 — **Level unassigned**
+9. **Understanding the Principles and Techniques of Efficient LLM Inference** (arXiv:2612.51084) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.51084v1 — **Level unassigned**
+10. **Fenjue & Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving** (arXiv:2612.50314) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50314v1 — **Level unassigned**
+11. **MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems** — 2026. Score=8.16, Citations=90. URL: https://doi.org/10.48550/arxiv.2510.17281 — **Level unassigned**
+12. **Synapse: Empowering LLM Agents with Episodic-Semantic Memory via Spreading Activation** — 2026. Score=7.71, Citations=31. URL: https://doi.org/10.18653/v1/2026.findings-acl.1108 — **Level unassigned**
+13. **MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation** — 2026. Score=7.63, Citations=426. URL: https://doi.org/10.48550/arxiv.2508.19236 — **Level unassigned**
+14. **Addressable Recall Compaction for Long Context-Window Control in AI Agents** — 2026. Score=7.28, Citations=11. URL: https://doi.org/10.48550/arxiv.2607.25066 — **Level unassigned**
+15. **Prompt Compression in the Wild: Measuring Latency, Rate Adherence, and Quality for Faster LLM Inference** — 2026. Score=7.20, Citations=9. URL: https://doi.org/10.48550/arxiv.2604.02985 — **Level unassigned**
+16. **Beyond A Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs** — 2026. Score=7.16, Citations=143. URL: https://doi.org/10.48550/arxiv.2510.27246 — **Level unassigned**
+17. **ATANT: An Evaluation Framework for AI Continuity** — 2026. Score=7.10, Citations=7. URL: https://doi.org/10.48550/arxiv.2604.06710 — **Level unassigned**
+18. **A-Mem: Agentic Memory for LLM Agents** — 2025. Score=7.04, Citations=2178. URL: https://doi.org/10.52202/085713-0593 — **Level unassigned**
+19. **Large Language Diffusion Models** — 2025. Score=6.95, Citations=1755. URL: https://doi.org/10.52202/085713-1689 — **Level unassigned**
+20. **Not All Disagreement Is Learnable: Token Teachability in On-Policy Distillation** — 2026. Score=6.92, Citations=82. URL: https://doi.org/10.48550/arxiv.2605.26844 — **Level unassigned**
+21. **LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues** — 2026. Score=6.91, Citations=80. URL: https://doi.org/10.48550/arxiv.2605.12493 — **Level unassigned**
+22. **LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory** — 2025. Score=6.90, Citations=1572. URL: https://doi.org/10.48550/arxiv.2410.10813 — **Level unassigned**
+23. **ReMem-VLA: Empowering Vision-Language-Action Model with Memory via Dual-Level Recurrent Queries** — 2026. Score=6.81, Citations=63. URL: https://doi.org/10.48550/arxiv.2603.12942 — **Level unassigned**
+24. **Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents** — 2026. Score=6.75, Citations=55. URL: https://doi.org/10.18653/v1/2026.acl-long.1150 — **Level unassigned**
+25. **Position Paper: Large Language Models need Episodic Memory** — 2025. Score=6.70, Citations=3. URL: https://doi.org/10.1109/ijcnn64981.2025.11229266 — **Level unassigned**
+
 ## 2026-12-31 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (23 papers)
 

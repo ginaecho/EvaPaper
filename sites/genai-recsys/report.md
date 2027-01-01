@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**January 01, 2027** — 20 newly surfaced papers](#january-01-2027-scout-addendum-20-newly-surfaced-papers)
 - [**December 31, 2026** — 6 newly surfaced papers](#december-31-2026-scout-addendum-6-newly-surfaced-papers)
 - [**December 30, 2026** — 23 newly surfaced papers](#december-30-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 29, 2026** — 20 newly surfaced papers](#december-29-2026-scout-addendum-20-newly-surfaced-papers)
@@ -38,6 +39,68 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### January 01, 2027 scout addendum: 20 newly surfaced papers
+
+1. **Evaluating LLM-Based Recommender Systems: A Critical Survey of Experimental Validity, Comparability, and Reproducibility** (2026) — [DOI](https://doi.org/10.21203/rs.3.rs-11836955/v1)
+   - 0 citations | Level unassigned
+
+2. **LaMR: Latent Memory for Long-Horizon Recommendation Agents** (2026) ([arXiv:2612.50101](https://arxiv.org/abs/2612.50101))
+   - 0 citations | Level unassigned
+
+3. **Review on LLM Based Personalized Travel Planning Assistant Article type: Review Keywords: Large Language Models, Personalized Travel Planning, Artificial Intelligence, Natural Language** (2026) — [DOI](https://doi.org/10.66883/fejpr.v2.i4.000015)
+   - 0 citations | Level unassigned
+
+4. **From One Request to a Planning Report: A Multi-Agent LLM Workflow for Large-Load Interconnection Studies across Steady-State, Phasor and EMT Tools** (2026) ([arXiv:2612.49457](https://arxiv.org/abs/2612.49457))
+   - 0 citations | Level unassigned
+
+5. **KnowU-Bench: Towards Interactive, Proactive, and Personalized Mobile Agent Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.08455)
+   - 42 citations | Level unassigned
+
+6. **VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27141)
+   - 27 citations | Level unassigned
+
+7. **Extracting Implicit User Preferences in Conversational Recommender Systems Using Large Language Models** (2025) — [DOI](https://doi.org/10.3390/math13020221)
+   - 18 citations | Level unassigned
+
+8. **APeB: Benchmarking Personalization Ability of Large Language Model Agents** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.315)
+   - 5 citations | Level unassigned
+
+9. **Gryphon-v2: One Model in Place of a Cascade - Generate-and-Rank Recommender with Rollout Distillation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.06213)
+   - 4 citations | Level unassigned
+
+10. **MMGRec: Multimodal Generative Recommendation with Transformer Model** (2026) — [DOI](https://doi.org/10.1145/3838594)
+   - 77 citations | Level unassigned
+
+11. **ChatCRS: Incorporating External Knowledge and Goal Guidance for LLM-based Conversational Recommender Systems** (2025) — [DOI](https://doi.org/10.18653/v1/2025.findings-naacl.17)
+   - 67 citations | Level unassigned
+
+12. **FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2507.21071)
+   - 44 citations | Level unassigned
+
+13. **PersoBench: Benchmarking Personalized Response Generation in Large Language Models** (2026) — [DOI](https://doi.org/10.1109/tai.2026.3689823)
+   - 40 citations | Level unassigned
+
+14. **How Can Recommender Systems Benefit from Large Language Models: A Survey** (2025) — [DOI](https://doi.org/10.1145/3678004)
+   - 714 citations | Level unassigned
+
+15. **Enabling User Agency in Scalable Content Recommendations with Large Language Models** (2026) — [DOI](https://doi.org/10.65109/cbuq6936)
+   - 1 citations | Level unassigned
+
+16. **LaMP: When Large Language Models Meet Personalization** (2024) — [DOI](https://doi.org/10.18653/v1/2024.acl-long.399)
+   - 860 citations | Level unassigned
+
+17. **Personalization Increases Affective Alignment but Has Role-Dependent Effects on Epistemic Independence in LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.00024)
+   - 15 citations | Level unassigned
+
+18. **A Survey on Large Language Models for Recommendation Systems** (2026) — [DOI](https://doi.org/10.54097/rparmz14)
+   - 0 citations | Level unassigned
+
+19. **GRACE: A Knowledge Graph–Enhanced Conversational Recommendation System via Retrieval-Augmented Generation** (2026) — [DOI](https://doi.org/10.1007/978-981-92-2587-3_30)
+   - 0 citations | Level unassigned
+
+20. **Learning What to Remember: Generative Memory Alignment via Downstream Verifiable Rewards** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.21862)
+   - 0 citations | Level unassigned
 
 ### December 31, 2026 scout addendum: 6 newly surfaced papers
 

@@ -1,0 +1,579 @@
+{
+  "date": "2027-01-01T13:53:02.986338",
+  "topics_searched": 9,
+  "total_seeds": 45,
+  "total_candidates_raw": 493,
+  "total_candidates_unique": 479,
+  "errors": [],
+  "fresh_papers": 10,
+  "top_papers": [
+    {
+      "paper_id": "W7255225511",
+      "title": "A Lightweight, Entity-Aware Context Compression Method for Reducing Inference Cost in Large Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.46578/humder.2039351",
+      "abstract": "The increasing reliance on large language models (LLMs) for financial text processing has raised growing concern over inference cost, as pricing and latency in commercial LLM APIs scale directly with the number of input tokens. While prior prompt-compression methods such as LLMLingua rely on auxiliary neural language models to score token importance, such approaches require substantial computational resources and external model downloads, limiting their applicability in resource-constrained or offline settings. This study proposes a lightweight, model-free, entity-aware context compression method that explicitly preserves financially critical numerical expressions (percentages, monetary values, and dates) during extractive compression, with Pointwise Mutual Information (PMI) as an optional secondary sentence ranking. The proposed method, PMI+Entity, is evaluated on 60 real financial news documents sampled from the Reuters-21578 corpus, using an automatic entity-retention metric alongside two baseline compression strategies: Lead-N truncation and random sentence selection. Experimental results show that, at comparable achieved token reductions, PMI+Entity retains more critical numerical entities than both baselines. At an achieved reduction of about 30%, PMI+Entity retains 92.5% of the entities, compared with 69.1% for Lead-N and 73.7% for random selection (32.5% reduction); at an achieved reduction of about 49%, it retains 74.0%, compared with 47.2% for Lead-N (50.0% reduction) and 58.1% for random selection (48.3% reduction). In a supplementary analysis on 2,685 documents, an entity-only baseline without any PMI term retained as many or more entities than PMI+Entity (92.8% versus 90.7% at about 30% reduction), so most of the gain comes from the entity rule rather than from PMI. Base PMI alone was not distinguishable from random selection; as the secondary ranking inside the entity rule it outperformed position- and length-based orderings by 0.7 to 3.6 points at about 30% and 49% reduction and was the strongest of the content-based rankers combined with a soft entity bonus, but it did not beat a random ordering of the entity-bearing sentences (−1.1 and −1.9 points). Because the retention metric uses the same regular expressions as the entity bonus, it is a proxy for, not a measurement of, information preservation; no LLM inference was performed, and token counts are estimated from word counts. The findings suggest that lightweight, document-level-statistic-based compression, when augmented with simple domain-aware heuristics, may offer an option that needs no GPU or model download for financial and other numerically sensitive text.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.50393v1",
+      "title": "Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.50393v1",
+      "abstract": "Hybrid linear-attention models replace most full-attention layers with linear attention to cut decoding KV-cache memory, yet long-context prefill still propagates every prompt token through all layers. Cross-layer cache sharing enables early-exit prefill at an intermediate layer, but existing designs target only full-attention or sparse-attention models. On hybrid linear-attention backbones, directly sharing their recurrent states degrades quality. Full attention has a bilinear readout whose query and output projections can absorb cross-layer KV differences, whereas a linear-attention state is a lossy compression whose discarded information cannot be recovered at readout. We therefore introduce HyBridge, where full-attention layers share the KV cache and linear-attention layers independently rewrite their states. This allows prefill to exit early at the split point while cutting the KV cache in half. We implement this early-exit prefill engine in SGLang, achieving a 1.95x prefill speedup at 1M context and a 1.83x gain in online serving throughput. Across four model scales from 1B to 9B, HyBridge consistently achieves lower language modeling loss than iso-compute baselines, while matching or outperforming them on general and long-context benchmarks, and further scales to a 32B model with consistent loss and downstream gains.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CL"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.51096v1",
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.51096v1",
+      "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}). Comparing unconstrained L=3 (R0), budget-squeezed L=1 (R1), and identically squeezed L=3 (R2), R2 uses 30-37% fewer tokens than R1 across depths (93.9 vs. 148.5 at d=12; 129.8 vs. 185.5 at unseen d=16) while holding 95.8-100% accuracy under a 320-token cap where R0 truncates (12.5% at d=12, 0% at d=16). Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0% (93.9 to 153.1 tokens at d=12), while extrapolating to L in {5,7} holds d=12 steady and lifts unseen d=16 from 95.8% to 100.0%. Yet transcripts and dual-layer per-loop factored linear probes (400 unseen d=6 prompts; Layers 11 and 17) rule out latent multi-hop composition: squeezing boosts prompt-end decodability of start node s0 by +21 pp letter and +16 pp digit in Loop 2 vs. R0, while future hops s1...s6 stay at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop). Because R2 cuts a constant share of scaffolding while paying ~2.45x per-token decode cost (71.7 vs. 29.3 ms/tok on an A100-40GB), it runs 3.14x faster than R0 (21.12 s to 6.73 s at d=12) and leads on KV-cache footprint, yet still trails squeezed R1 in wall-clock latency (4.35 s vs. 6.73 s).",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7255280838",
+      "title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2612.47959",
+      "abstract": "Long-term memory for conversational agents can be formulated as retrieval under a budget, which selects evidence for a question from an extensive history. However, evidence is not always semantically similar to the question, so retrieval requires both semantic and structural information, including long-range relations between topically related turns and local relations between neighboring turns. Existing methods generally extract high-quality structural information with large language models (LLMs) at high cost, whereas efficient alternatives based on dense similarity or keywords miss much indirect evidence. To address this problem, we propose SparseMem, which builds semantic and structural memory from shared learned sparse representations without LLM calls. It encodes each turn as sparsely weighted semantic units that support semantic matching and expose structure: shared units capture long-range relations, while complementary units in neighboring turns capture local relations. Associative retrieval and local contextual matching exploit these relations to recover indirect evidence, which is organized within the budget. Experiments demonstrate that SparseMem outperforms state-of-the-art memory methods on LoCoMo and BEAM 100K, with average relative gains of 9.4\\% in evidence recall and 5.3\\% in answer quality. It also performs comparably to them on LongMemEval. Meanwhile, it builds memory 150 to 3,600 times faster than LLM-based methods.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Speech and dialogue systems"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7255273951",
+      "title": "Long-Term Memory for AI Agents: A Systematic Survey of Episodic, Semantic, and Procedural Memory, Retrieval, and Forgetting",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.25776130",
+      "abstract": "Large language model (LLM) agents can plan, call tools, and act over many steps, yet most remain effectively amnesic between sessions: whatever falls outside the context window is lost unless an external memory system preserves it. This survey examines long-term memory for AI agents as an architectural and policy problem rather than a storage problem alone. Drawing on cognitive distinctions between episodic, semantic, and procedural memory, we organize agent memory systems by what they store, how they write and consolidate new experience, how they retrieve it under relevance, recency, and importance criteria, and how they forget, correct, or delete it. We review the lineage from memory networks and differentiable external memory through retrieval-augmented generation to contemporary agent frameworks such as generative agents, Reflexion, Voyager, MemGPT, and MemoryBank. We then analyze failure modes that storage-centric designs overlook: stale and contradictory memories, retrieval that is similar but not useful, memory poisoning, privacy leakage across users and tasks, and the tension between remembering enough to personalize and forgetting enough to remain correct and safe. Finally, we survey evaluation approaches, including very-long-term conversational memory and long-context benchmarks, and identify open problems in consolidation, provenance, selective forgetting, and memory governance. The central argument is that durable agent competence requires memory to be treated as a managed lifecycle — write, consolidate, retrieve, revise, and forget — with explicit policies at each stage, rather than as an ever-growing transcript appended to a prompt.",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.51000v1",
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.51000v1",
+      "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.50938v1",
+      "title": "LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.50938v1",
+      "abstract": "Rotary position embedding (RoPE) rotates bands of query and key embeddings at frequencies spanning several orders of magnitude. In this work, we ask whether all bands in RoPE are always necessary. For each band and context distance, we analyze whether a model uses it to keep track of position or content, or does not use it at all. We find that for distant tokens, high- and mid-frequency bands can be omitted, and for near tokens, they mainly provide a static distance bias in attention. Building on these findings, we propose LoFaR (Low-Frequency Far-field RoPE), a position encoding that removes the disposable bands for distant tokens, calibrates attention with the sink tokens as a reference, and assumes a fixed distance for distant tokens. LoFaR can extend the context window of RoPE-based LLMs without any training, while reducing memory and compute. We evaluate our approach on six models with different training context lengths and architectures, including full-attention and hybrid models. Against seven training-free context-extension methods, LoFaR achieves the best average rank over seven long-context benchmarks for five of the six models. It achieves the highest multi-needle pass rate at the longest lengths for four models, and extends Llama-3-8B to 4M tokens on passkey retrieval, 512x its training window.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W7255275243",
+      "title": "From Conversation to Record: A Case Study of Evidence and Interpretation in an LLM-Assisted Child Language Diary",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.25774224",
+      "abstract": "An accurate quotation can still be weak evidence. A child’s words mean one thing when they answer an open question and another when they repeat an adult. If a diary keeps the words but loses the question, its conclusions are hard to check. For 159 days, I used Claude, a large language model, to keep a Russian-language diary of a child’s speech. I then studied what had happened to 306 reported uses of words and phrases in three surviving copies. I matched my reports to diary passages and judged their meaning. In all, 242 uses were found. The diary kept the words better than the questions behind them. Depending on the copy, it kept my full wording for 86–95% of the uses found, but the adult’s question for only 58–79% of the answers checked. I had asked for exact wording, which may explain part of this gap. Even when the evidence is there, a conclusion can go too far. In five selected cases, Claude set a criterion for future observations and later judged it met or provisionally met. My reports fully supported only three of these judgements, and in one of those the commentary still claimed more than the examples showed. AI systems that remember a learner over time may face the same problem. I propose two checks before such a memory guides a decision: is the original evidence still there, and how much of the conclusion does it support?",
+      "citation_count": 0,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "Language Development and Disorders",
+        "Language, Discourse, Communication Strategies",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.51084v1",
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.51084v1",
+      "abstract": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 model--device configurations, we find that 19 have a positive handoff threshold under nominal conditions, with 16 retaining a positive threshold under hypothetical throughput variations of $\\pm 5\\%$. We connect these analytical insights to inference techniques including weight representation, compute kernels, memory management, speculative decoding, and scheduling. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "arXiv:2612.50314v1",
+      "title": "Fenjue & Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving",
+      "year": 2026,
+      "url": "http://arxiv.org/abs/2612.50314v1",
+      "abstract": "Interactive reasoning and agentic tool chains make single-stream decoding latency as decisive as cluster throughput, yet production deployments still split bare-metal single-stream runtimes from general-purpose serving engines. We close this divide directly atop vanilla upstream SGLang for sparse Mixture-of-Experts (MoE) DeepSeek-V4.1-Flash serving across two frozen checkpoints (1017 and 1214) without modifying any of the 40 base layers (Delta NLL = 0.0). Our unified zero-intrusion engine combines hardware Programmatic Dependent Launch (PDL) relays, five-branch Device Burst Graphs with frozen-backbone dual-round cyclic drafting (DLoop), exact pigeonhole BlockAmax-Skip pruning (87% fewer sparse-indexer KV-score reads), and batch-gated energy-first dispatch under a fixed power limit. Humans specified the physical models, architectures, and verification contracts. Agents synthesized all CUDA, SASS, and engine optimization code. We introduce Fenjue & Sharinga, an automated Dual-Loop Verifiable Recursive Self-Improvement (RSI) factory pairing offline X-Ray diagnostics with a resident virtual-memory crucible (approximately 16 ms flag-only resets without graph recapture, sub-minute bit-exact screens, and default-off binary equivalence). Across more than 1,500 GPU-tested candidates, it compressed short-to-medium-context BS=1 bring-up across six model families to 1.5-3 days (with full context-length and multi-BS matrix coverage taking 3-7 days) and ruled out six approaches. On vanilla TP8+EP1 SGLang, checkpoint 1017 preserves accuracy on public benchmarks. At T=1.0, a single lossless 1214 engine delivers 1.4k-2.1k tok/s on open chat/code (BS=1), 3.25k tok/s on Fixed8k, and 1.83k tok/s with a 950K-token context. Aggregate pure-decode throughput reaches 14.3k-21.2k tok/s at BS=64. In a separate TP4 test, energy per token falls by a factor of 9.2 from BS=1 to BS=64.",
+      "citation_count": 0,
+      "source": "arxiv",
+      "seed_distance": 1,
+      "matched_edges": [
+        "recent_search"
+      ],
+      "topics": [
+        "cs.DC"
+      ],
+      "score": 5.0
+    },
+    {
+      "paper_id": "W4415963275",
+      "title": "MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2510.17281",
+      "abstract": "Scaling up data, parameters, and test-time computation has been the mainstream methods to improve LLM systems (LLMsys), but their upper bounds are almost reached due to the gradual depletion of high-quality data and marginal gains obtained from larger computational resource consumption. Inspired by the abilities of human and traditional AI systems in learning from practice, constructing memory and continual learning frameworks for LLMsys has become an important and popular research direction in recent literature. Yet, existing benchmarks for LLM memory often focus on evaluating the system on homogeneous reading comprehension tasks with long-form inputs rather than testing their abilities to learn from accumulated user feedback in service time. Therefore, we propose a user feedback simulation framework and a comprehensive benchmark covering multiple domains, languages, and types of tasks to evaluate the continual learning abilities of LLMsys. Experiments show that the effectiveness and efficiency of state-of-the-art baselines are far from satisfying, and we hope this benchmark could pave the way for future studies on LLM memory and optimization algorithms. Website: https://memorybench.thuir.cn Code: https://github.com/THUIR/MemoryBench Data: https://huggingface.co/datasets/THUIR/MemoryBench Data-Full: https://huggingface.co/datasets/THUIR/MemoryBench-Full",
+      "citation_count": 90,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7154320646",
+        "related:W7154320646"
+      ],
+      "topics": [
+        "Domain Adaptation and Few-Shot Learning",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 8.159
+    },
+    {
+      "paper_id": "W7166862442",
+      "title": "Synapse: Empowering LLM Agents with Episodic-Semantic Memory via Spreading Activation",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.1108",
+      "abstract": "While Large Language Models (LLMs) excel at generalized reasoning, standard retrieval-augmented approaches fail to address the disconnected nature of long-term agentic memory. To bridge this gap, we introduce Synapse (Synergistic Associative Processing Semantic Encoding), a unified memory architecture that transcends static vector similarity. Drawing from cognitive science, Synapse models memory as a dynamic graph where relevance emerges from spreading activation rather than pre-computed links. By integrating lateral inhibition and temporal decay, the system dynamically highlights relevant sub-graphs while filtering interference. We implement a Triple Hybrid Retrieval strategy that fuses geometric embeddings with activation-based graph traversal. Extensive evaluations on the LoCoMo benchmark show that Synapse significantly outperforms state-of-the-art methods in complex temporal and multi-hop reasoning tasks, offering a robust solution to the \"Contextual Tunneling\" problem.",
+      "citation_count": 31,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7138363530",
+        "related:W7128725159"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 7.705
+    },
+    {
+      "paper_id": "W7077865453",
+      "title": "MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2508.19236",
+      "abstract": "Temporal context is essential for robotic manipulation because such tasks are inherently non-Markovian, yet mainstream VLA models typically overlook it and struggle with long-horizon, temporally dependent tasks. Cognitive science suggests that humans rely on working memory to buffer short-lived representations for immediate control, while the hippocampal system preserves verbatim episodic details and semantic gist of past experience for long-term memory. Inspired by these mechanisms, we propose MemoryVLA, a Cognition-Memory-Action framework for long-horizon robotic manipulation. A pretrained VLM encodes the observation into perceptual and cognitive tokens that form working memory, while a Perceptual-Cognitive Memory Bank stores low-level details and high-level semantics consolidated from it. Working memory retrieves decision-relevant entries from the bank, adaptively fuses them with current tokens, and updates the bank by merging redundancies. Using these tokens, a memory-conditioned diffusion action expert yields temporally aware action sequences. We evaluate MemoryVLA on 150+ simulation and real-world tasks across three robots. On SimplerEnv-Bridge, Fractal, LIBERO-5 suites and Mikasa-Robo, it achieves 71.9%, 72.7%, 96.5%, and 41.2% success rates, respectively, all outperforming state-of-the-art baselines CogACT and pi-0, with a notable +14.6 gain on Bridge and +11.8 gain on Mikasa-Robo. On 12 real-world tasks spanning general skills and long-horizon temporal dependencies, MemoryVLA achieves 84.0% success rate, with long-horizon tasks showing a +26 improvement over state-of-the-art baseline. Project Page: https://shihao1895.github.io/MemoryVLA",
+      "citation_count": 426,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7250141998"
+      ],
+      "topics": [
+        "Robot Manipulation and Learning",
+        "Reinforcement Learning in Robotics",
+        "AI-based Problem Solving and Planning"
+      ],
+      "score": 7.63
+    },
+    {
+      "paper_id": "W4399695759",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2406.09246",
+      "abstract": "Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior work fails to explore methods for efficiently fine-tuning VLAs for new tasks, a key component for adoption. Addressing these challenges, we introduce OpenVLA, a 7B-parameter open-source VLA trained on a diverse collection of 970k real-world robot demonstrations. OpenVLA builds on a Llama 2 language model combined with a visual encoder that fuses pretrained features from DINOv2 and SigLIP. As a product of the added data diversity and new model components, OpenVLA demonstrates strong results for generalist manipulation, outperforming closed models such as RT-2-X (55B) by 16.5% in absolute task success rate across 29 tasks and multiple robot embodiments, with 7x fewer parameters. We further show that we can effectively fine-tune OpenVLA for new settings, with especially strong generalization results in multi-task environments involving multiple objects and strong language grounding abilities, and outperform expressive from-scratch imitation learning methods such as Diffusion Policy by 20.4%. We also explore compute efficiency; as a separate contribution, we show that OpenVLA can be fine-tuned on consumer GPUs via modern low-rank adaptation methods and served efficiently via quantization without a hit to downstream success rate. Finally, we release model checkpoints, fine-tuning notebooks, and our PyTorch codebase with built-in support for training VLAs at scale on Open X-Embodiment datasets.",
+      "citation_count": 6423,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7250141998"
+      ],
+      "topics": [
+        "Robot Manipulation and Learning",
+        "Reinforcement Learning in Robotics",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 7.508
+    },
+    {
+      "paper_id": "W4414079054",
+      "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+      "year": 2025,
+      "url": "https://doi.org/10.15607/rss.2025.xxi.010",
+      "abstract": "Robot learning holds tremendous promise to unlock the full potential of flexible, general, and dexterous robot systems, as well as to address some of the deepest questions in artificial intelligence. However, bringing robot learning to the level of generality required for effective real-world systems faces major obstacles in terms of data, generalization, and robustness. In this paper, we discuss how generalist robot policies (i.e., robot foundation models) can address these challenges, and how we can design effective generalist robot policies for complex and highly dexterous tasks. We propose a novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to inherit Internet-scale semantic knowledge. We then discuss how this model can be trained on a large and diverse dataset from multiple dexterous robot platforms, including single-arm robots, dual-arm robots, and mobile manipulators. We evaluate our model in terms of its ability to perform tasks in zero shot after pre-training, follow language instructions from people and from a high-level VLM policy, and its ability to acquire new skills via fine-tuning. Our results cover a wide variety of tasks, such as laundry folding, table cleaning, and assembling boxes.",
+      "citation_count": 5081,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7250141998"
+      ],
+      "topics": [
+        "Robot Manipulation and Learning",
+        "Reinforcement Learning in Robotics",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "score": 7.406
+    },
+    {
+      "paper_id": "W7171714353",
+      "title": "Addressable Recall Compaction for Long Context-Window Control in AI Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2607.25066",
+      "abstract": "Long-horizon LLM agents accumulate reasoning traces, actions, and tool observations that can eventually exceed a model's fixed context window. Existing compaction methods address this limitation by discarding, summarizing, or retrieving earlier information, but they may remove task-critical details or fail to recover them reliably. We propose ARC (Addressable Recall Compaction), a context-management framework that separates archival storage from active-context presentation. ARC stores tool observations in an append-only, ID-addressable log and replaces older observations with compact citations when compaction is required. The agent can subsequently use these identifiers to request stored content without re-executing the corresponding tools or depending solely on similarity-based retrieval. We evaluate ARC using Qwen3-8B with a 16k context window and Qwen3-32B with a 32k context window. On the Needle-in-a-Haystack evaluation, ARC achieves an average exact-answer accuracy of 99.40%, compared with 88.12% for the best-performing baseline in our evaluation. ARC also reduces estimated serving time and HBM traffic under our hardware-cost model. On the LongBench-v2 Hard subset, ARC obtains an average accuracy of 29.97%, compared with 28.25% for the best-performing baseline. These results indicate that explicit, address-based recall can improve information retention and serving efficiency relative to the evaluated context-management baselines under the tested settings.",
+      "citation_count": 11,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7248880291",
+        "cites_seed:W7163065568"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "AI-based Problem Solving and Planning",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 7.279
+    },
+    {
+      "paper_id": "W4414674749",
+      "title": "$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2504.16054",
+      "abstract": "In order for robots to be useful, they must perform practically relevant tasks in the real world, outside of the lab. While vision-language-action (VLA) models have demonstrated impressive results for end-to-end robot control, it remains an open question how far such models can generalize in the wild. We describe $π_{0.5}$, a new model based on $π_{0}$ that uses co-training on heterogeneous tasks to enable broad generalization. $π_{0.5}$\\ uses data from multiple robots, high-level semantic prediction, web data, and other sources to enable broadly generalizable real-world robotic manipulation. Our system uses a combination of co-training and hybrid multi-modal examples that combine image observations, language commands, object detections, semantic subtask prediction, and low-level actions. Our experiments show that this kind of knowledge transfer is essential for effective generalization, and we demonstrate for the first time that an end-to-end learning-enabled robotic system can perform long-horizon and dexterous manipulation skills, such as cleaning a kitchen or bedroom, in entirely new homes.",
+      "citation_count": 3420,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7250141998"
+      ],
+      "topics": [
+        "Robot Manipulation and Learning",
+        "Reinforcement Learning in Robotics",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 7.234
+    },
+    {
+      "paper_id": "W7150984881",
+      "title": "Prompt Compression in the Wild: Measuring Latency, Rate Adherence, and Quality for Faster LLM Inference",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.02985",
+      "abstract": "With the wide adoption of language models for IR -- and specifically RAG systems -- the latency of the underlying LLM becomes a crucial bottleneck, since the long contexts of retrieved passages lead large prompts and therefore, compute increase. Prompt compression, which reduces the size of input prompts while aiming to preserve performance on downstream tasks, has established itself as a cost-effective and low-latency method for accelerating inference in large language models. However, its usefulness depends on whether the additional preprocessing time during generation is offset by faster decoding. We present the first systematic, large-scale study of this trade-off, with thousands of runs and 30,000 queries across several open-source LLMs and three GPU classes. Our evaluation separates compression overhead from decoding latency while tracking output quality and memory usage. LLMLingua achieves up to 18% end-to-end speed-ups, when prompt length, compression ratio, and hardware capacity are well matched, with response quality remaining statistically unchanged across summarization, code generation, and question answering tasks. Outside this operating window, however, the compression step dominates and cancels out the gains. We also show that effective compression can reduce memory usage enough to offload workloads from data center GPUs to commodity cards, with only a 0.3s increase in latency. Our open-source profiler predicts the latency break-even point for each model-hardware setup, providing practical guidance on when prompt compression delivers real-world benefits.",
+      "citation_count": 9,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7129758627",
+        "related:W7234333732"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 7.2
+    },
+    {
+      "paper_id": "W4415917284",
+      "title": "Beyond A Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2510.27246",
+      "abstract": "Evaluating the abilities of large language models (LLMs) for tasks that require long-term memory and long-context reasoning, for example in conversational settings, is hampered by the existing benchmarks, which often lack narrative coherence, cover narrow domains, and only test simple recall-oriented tasks. We introduce a comprehensive solution to these challenges. First, we present a novel framework for automatically generating long (up to 10 million (10M) tokens), narratively coherent, and topically diverse conversations, accompanied by probing questions targeting a wide range of memory abilities. From this, we construct BEAM, a new benchmark comprising 100 conversations and 2,000 validated questions. Second, to enhance model performance, we propose LIGHT–a framework inspired by human cognition that equips LLMs with three complementary memory systems: a long-term episodic memory, a short-term working memory, and a scratchpad for accumulating salient facts. Our experiments on BEAM reveal that even LLMs with 1M token context windows (with and without retrieval-augmentation) exhibit substantial performance degradation as dialogues lengthen. In contrast, LIGHT consistently improves performance across various models, achieving an average improvement of 3.5%–12.69% over the strongest baselines, depending on the backbone LLM. An ablation study further confirms the contribution of each memory component.",
+      "citation_count": 143,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7154320646"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Speech and dialogue systems",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 7.158
+    },
+    {
+      "paper_id": "W4414901575",
+      "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2503.14734",
+      "abstract": "General-purpose robots need a versatile body and an intelligent mind. Recent advancements in humanoid robots have shown great promise as a hardware platform for building generalist autonomy in the human world. A robot foundation model, trained on massive and diverse data sources, is essential for enabling the robots to reason about novel situations, robustly handle real-world variability, and rapidly learn new tasks. To this end, we introduce GR00T N1, an open foundation model for humanoid robots. GR00T N1 is a Vision-Language-Action (VLA) model with a dual-system architecture. The vision-language module (System 2) interprets the environment through vision and language instructions. The subsequent diffusion transformer module (System 1) generates fluid motor actions in real time. Both modules are tightly coupled and jointly trained end-to-end. We train GR00T N1 with a heterogeneous mixture of real-robot trajectories, human videos, and synthetically generated datasets. We show that our generalist robot model GR00T N1 outperforms the state-of-the-art imitation learning baselines on standard simulation benchmarks across multiple robot embodiments. Furthermore, we deploy our model on the Fourier GR-1 humanoid robot for language-conditioned bimanual manipulation tasks, achieving strong performance with high data efficiency.",
+      "citation_count": 2629,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7250141998"
+      ],
+      "topics": [
+        "Robot Manipulation and Learning",
+        "Reinforcement Learning in Robotics",
+        "Social Robot Interaction and HRI"
+      ],
+      "score": 7.12
+    },
+    {
+      "paper_id": "W7152682541",
+      "title": "ATANT: An Evaluation Framework for AI Continuity",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2604.06710",
+      "abstract": "We present ATANT (Automated Test for Acceptance of Narrative Truth), an open evaluation framework for measuring continuity in AI systems: the ability to persist, update, disambiguate, and reconstruct meaningful context across time. While the AI industry has produced memory components (RAG pipelines, vector databases, long context windows, profile layers), no published framework formally defines or measures whether these components produce genuine continuity. We define continuity as a system property with 7 required properties, introduce a 10-checkpoint evaluation methodology that operates without an LLM in the evaluation loop, and present a narrative test corpus of 250 stories comprising 1,835 verification questions across 6 life domains. We evaluate a reference implementation across 5 test suite iterations, progressing from 58% (legacy architecture) to 100% in isolated mode (250 stories) and 100% in 50-story cumulative mode, with 96% at 250-story cumulative scale. The cumulative result is the primary measure: when 250 distinct life narratives coexist in the same database, the system must retrieve the correct fact for the correct context without cross-contamination. ATANT is system-agnostic, model-independent, and designed as a sequenced methodology for building and validating continuity systems. The framework specification, example stories, and evaluation protocol are available at https://github.com/Kenotic-Labs/ATANT. The full 250-story corpus will be released incrementally.",
+      "citation_count": 7,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7154320646",
+        "related:W7154320646"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 7.103
+    },
+    {
+      "paper_id": "W4407759090",
+      "title": "A-Mem: Agentic Memory for LLM Agents",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-0593",
+      "abstract": "While large language model (LLM) agents can effectively use external tools for complex real-world tasks, they require memory systems to leverage historical experiences. Current memory systems enable basic storage and retrieval but lack sophisticated memory organization, despite recent attempts to incorporate graph databases. Moreover, these systems' fixed operations and structures limit their adaptability across diverse tasks. To address this limitation, this paper proposes a novel agentic memory system for LLM agents that can dynamically organize memories in an agentic way. Following the basic principles of the Zettelkasten method, we designed our memory system to create interconnected knowledge networks through dynamic indexing and linking. When a new memory is added, we generate a comprehensive note containing multiple structured attributes, including contextual descriptions, keywords, and tags. The system then analyzes historical memories to identify relevant connections, establishing links where meaningful similarities exist. Additionally, this process enables memory evolution - as new memories are integrated, they can trigger updates to the contextual representations and attributes of existing historical memories, allowing the memory network to continuously refine its understanding. Our approach combines the structured organization principles of Zettelkasten with the flexibility of agent-driven decision making, allowing for more adaptive and context-aware memory management. Empirical experiments on six foundation models show superior improvement against existing SOTA baselines. The source code for evaluating performance is available at https://github.com/WujiangXu/A-mem, while the source code of the agentic memory system is available at https://github.com/WujiangXu/A-mem-sys.",
+      "citation_count": 2178,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7204896465"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 7.038
+    },
+    {
+      "paper_id": "W4407679583",
+      "title": "Large Language Diffusion Models",
+      "year": 2025,
+      "url": "https://doi.org/10.52202/085713-1689",
+      "abstract": "The capabilities of large language models (LLMs) are widely regarded as relying on autoregressive models (ARMs). We challenge this notion by introducing LLaDA, a diffusion model trained from scratch under the pre-training and supervised fine-tuning (SFT) paradigm. LLaDA employs a forward data masking process and a reverse generation process, parameterized by a Transformer to predict masked tokens. It provides a principled generative approach for probabilistic inference by optimizing a likelihood lower bound. Across extensive benchmarks on general tasks, math, code, and so on, LLaDA demonstrates strong scalability and performs comparably to our self-constructed ARM baselines. Remarkably, LLaDA 8B is competitive with strong LLMs like LLaMA3 8B in in-context learning and, after SFT, exhibits impressive instruction-following abilities in case studies such as multi-turn dialogue. Moreover, LLaDA addresses the reversal curse, surpassing GPT-4o in a reversal poem completion task. Our findings show the promise of diffusion models for language modeling at scale and challenge the common assumption that core LLM capabilities discussed above inherently depend on ARMs. Project page and codes: https://ml-gsai.github.io/LLaDA-demo/.",
+      "citation_count": 1755,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7164838763"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 6.945
+    },
+    {
+      "paper_id": "W7162574072",
+      "title": "Not All Disagreement Is Learnable: Token Teachability in On-Policy Distillation",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.26844",
+      "abstract": "On-policy distillation (OPD) trains a student on its own rollouts with token-level teacher supervision. Recent selective OPD methods exploit the non-uniformity of OPD signals by prioritizing high-entropy or high-disagreement tokens. We revisit this principle and ask: which token-level teacher signals are actually learnable? Using a fixed-context diagnostic that measures same-context teacher-student KL reduction, we show that raw KL disagreement is a coarse proxy for learning value. It conflates learnable disagreement, where the teacher assigns corrective mass to the student's top-K candidates, with incompatible disagreement, where the teacher places mass mostly off the student's current support. We formalize this local compatibility as token teachability and show that it better predicts fixed-context improvement than raw KL alone. Motivated by this finding, we propose Teachability-Aware OPD (TA-OPD), a lightweight token-position selection method that applies OPD loss to high-teachability positions without reward models or verifiers. Across Qwen2.5 and Qwen 3 teacher-student settings, TA-OPD often surpasses full-token OPD with only 5% retained tokens and improves over entropy- and divergence-based baselines. Our results reframe selective OPD as selecting learnable teacher signals rather than merely salient tokens.",
+      "citation_count": 82,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7155051642"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Reinforcement Learning in Robotics"
+      ],
+      "score": 6.919
+    },
+    {
+      "paper_id": "W7161017814",
+      "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2605.12493",
+      "abstract": "Long-term memory is crucial for agents in specialized web environments, where success depends on recalling interface affordances, state dynamics, workflows, and recurring failure modes. However, existing memory benchmarks for agents mostly focus on user histories, short traces, or downstream task success, leaving open how to directly evaluate whether memory systems effectively internalize environment-specific experience. To address this gap, we introduce LongMemEval-V2 (LME-V2), a benchmark for evaluating whether memory systems can help agents acquire the experience needed to become knowledgeable colleagues in customized environments. LME-V2 contains 451 manually curated questions covering five core memory abilities for web agents: static state recall, dynamic state tracking, workflow knowledge, environment gotchas, and premise awareness. Questions are paired with history trajectories containing up to 500 trajectories and 115M tokens. We use a context gathering formulation: memory systems consume history trajectories and return compact evidence for downstream question answering. We propose a suite of two memory methods: AgentRunbook-R, an efficient RAG-based memory with knowledge pools for raw state observations, events, and strategy notes, and AgentRunbook-C, which stores trajectories as files and invokes a coding agent to gather evidence in an augmented sandbox. Experiments show that AgentRunbook-C achieves the best performance with 72.5% average accuracy, outperforming the strongest RAG baseline (48.5%) and the off-the-shelf coding agent baseline (69.3%). Despite the strong performance gains, coding agent based methods have high latency costs. While AgentRunbook-C advances the accuracy-latency Pareto frontier, substantial room for improvement remains. Together, these results establish LME-V2 as a challenging testbed for developing long-term memory systems for environment experience.",
+      "citation_count": 80,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7202048664"
+      ],
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "score": 6.908
+    },
+    {
+      "paper_id": "W4403571340",
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2410.10813",
+      "abstract": "Recent large language model (LLM)-driven chat assistant systems have integrated memory components to track user-assistant chat histories, enabling more accurate and personalized responses. However, their long-term memory capabilities in sustained interactions remain underexplored. We introduce LongMemEval, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention. With 500 meticulously curated questions embedded within freely scalable user-assistant chat histories, LongMemEval presents a significant challenge to existing long-term memory systems, with commercial chat assistants and long-context LLMs showing a 30% accuracy drop on memorizing information across sustained interactions. We then present a unified framework that breaks down the long-term memory design into three stages: indexing, retrieval, and reading. Built upon key experimental insights, we propose several memory design optimizations including session decomposition for value granularity, fact-augmented key expansion for indexing, and time-aware query expansion for refining the search scope. Extensive experiments show that these optimizations greatly improve both memory recall and downstream question answering on LongMemEval. Overall, our study provides valuable resources and guidance for advancing the long-term memory capabilities of LLM-based chat assistants, paving the way toward more personalized and reliable conversational AI. Our benchmark and code are publicly available at https://github.com/xiaowu0162/LongMemEval.",
+      "citation_count": 1572,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "references:W7204896465"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "score": 6.897
+    },
+    {
+      "paper_id": "W7136866070",
+      "title": "ReMem-VLA: Empowering Vision-Language-Action Model with Memory via Dual-Level Recurrent Queries",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2603.12942",
+      "abstract": "Vision-language-action (VLA) models for closed-loop robot control are typically cast under the Markov assumption, making them prone to errors on tasks requiring historical context. To incorporate memory, existing VLAs either retrieve from a memory bank, which can be misled by distractors, or extend the frame window, whose fixed horizon still limits long-term retention. In this paper, we introduce ReMem-VLA, a Recurrent Memory VLA model equipped with two sets of learnable queries: frame-level recurrent memory queries for propagating information across consecutive frames to support short-term memory, and chunk-level recurrent memory queries for carrying context across temporal chunks for long-term memory. These queries are trained end-to-end to aggregate and maintain relevant context over time, implicitly guiding the model's decisions without additional training or inference cost. Furthermore, to enhance visual memory, we introduce Past Observation Prediction as an auxiliary training objective. Through extensive memory-centric simulation and real-world robot experiments, we demonstrate that ReMem-VLA exhibits strong memory capabilities across multiple dimensions, including spatial, sequential, episodic, temporal, and visual memory. ReMem-VLA significantly outperforms memory-free VLA baselines $π$0.5 and OpenVLA-OFT and surpasses MemoryVLA on memory-dependent tasks by a large margin.",
+      "citation_count": 63,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7250141998"
+      ],
+      "topics": [
+        "Robot Manipulation and Learning",
+        "Reinforcement Learning in Robotics",
+        "Multimodal Machine Learning Applications"
+      ],
+      "score": 6.806
+    },
+    {
+      "paper_id": "W7166864798",
+      "title": "Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/v1/2026.acl-long.1150",
+      "abstract": "Long-term conversational memory is a core capability for LLM-baseddialogue systems, yet existing benchmarks and evaluation protocolsprimarily focus on surface-level factual recall. In realistic interactions, appropriate responses often depend onimplicit constraints such as user state, goals, or values that are notexplicitly queried later. To evaluate this setting, we introduce LoCoMo-Plus , a benchmarkfor assessing cognitive memory under cue–trigger semantic disconnect,where models must retain and apply latent constraints across longconversational contexts. We further show that conventional string-matching metrics and explicittask-type prompting are misaligned with such scenarios, and propose aunified evaluation framework based on constraint consistency. Experiments across diverse backbone models, retrieval-based methods, andmemory systems demonstrate that cognitive memory remains challenging andreveals failures not captured by existing benchmarks. Our code and evaluation framework are publicly available at https://github.com/xjtuleeyf/Locomo-Plus.",
+      "citation_count": 55,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7154320646"
+      ],
+      "topics": [
+        "Speech and dialogue systems",
+        "AI in Service Interactions",
+        "Topic Modeling"
+      ],
+      "score": 6.748
+    },
+    {
+      "paper_id": "W7160627520",
+      "title": "Asymmetric On-Policy Distillation: Bridging Exploitation and Imitation at the Token Level",
+      "year": 2026,
+      "url": "https://doi.org/10.18653/2026.findings-emnlp.238",
+      "abstract": "On-policy distillation (OPD) trains a student on its own trajectories with token-level teacher feedback and often outperforms off-policy distillation and reinforcement learning with verifiable rewards. However, we find that its standard advantage-weighted policy gradient suffers from three structural weaknesses, including high-variance updates, vanishing gradients in zero-advantage regions, and exploration bottlenecks for models with limited capability. We therefore propose asymmetric on-policy distillation (AOPD), which replaces ineffective policy gradient with localized divergence minimization in non-positive advantage regions while preserving positive reinforcement learning. Experiments on mathematical reasoning benchmarks show that AOPD consistently outperforms standard OPD, with average gains of 4.09 / 8.34 under strong / weak initialization, respectively. AOPD also maintains higher policy entropy during training and better capability retention during sequential tool-use adaptation. Our source code is available at [repository](https://github.com/stargazer319/AOPD).",
+      "citation_count": 52,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "cites_seed:W7155051642"
+      ],
+      "topics": [
+        "Reinforcement Learning in Robotics",
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "score": 6.724
+    },
+    {
+      "paper_id": "W4416251297",
+      "title": "Position Paper: Large Language Models need Episodic Memory",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/ijcnn64981.2025.11229266",
+      "abstract": "Large Language Models (LLMs) have made significant strides in natural language processing, yet they still struggle with maintaining consistent personas, tracking long-term dependencies, and adapting to new information during conversations. This paper argues that integrating episodic memory, a crucial component of human cognition, into LLMs is essential for addressing these limitations and advancing towards more human-like artificial intelligence. We first review the current progress and limitations of LLMs in memory retention and processing. Then, we explore recent insights from cognitive neuroscience regarding episodic memory, highlighting its role in human cognition. The paper demonstrates why LLMs need episodic memory, focusing on potential improvements in temporal cognition, autobiographical continuity, reality monitoring, and adaptive learning. We propose theoretical approaches for implementing episodic memory in LLMs, discussing challenges such as efficient storage and retrieval of episodic information, and suggest potential architectures inspired by the hippocampal-cortical memory system. This research aims to bridge the gap between LLMs and human-like cognitive abilities, potentially revolutionizing both LLMs development and our understanding of human memory processes.",
+      "citation_count": 3,
+      "source": "openalex",
+      "seed_distance": 1,
+      "matched_edges": [
+        "related:W7204441115",
+        "related:W7138363530",
+        "related:W7128725159"
+      ],
+      "topics": [
+        "Topic Modeling",
+        "Memory Processes and Influences",
+        "Natural Language Processing Techniques"
+      ],
+      "score": 6.702
+    }
+  ]
+}

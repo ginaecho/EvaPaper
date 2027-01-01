@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**January 01, 2027** — 25 newly surfaced papers](#january-01-2027-scout-addendum-25-newly-surfaced-papers)
 - [**December 31, 2026** — 23 newly surfaced papers](#december-31-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 30, 2026** — 27 newly surfaced papers](#december-30-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 29, 2026** — 22 newly surfaced papers](#december-29-2026-scout-addendum-22-newly-surfaced-papers)
@@ -37,6 +38,83 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### January 01, 2027 scout addendum: 25 newly surfaced papers
+
+1. **A Lightweight, Entity-Aware Context Compression Method for Reducing Inference Cost in Large Language Models** (2026) — [DOI](https://doi.org/10.46578/humder.2039351)
+   - 0 citations | Level unassigned
+
+2. **Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs** (2026) ([arXiv:2612.50393](https://arxiv.org/abs/2612.50393))
+   - 0 citations | Level unassigned
+
+3. **Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer** (2026) ([arXiv:2612.51096](https://arxiv.org/abs/2612.51096))
+   - 0 citations | Level unassigned
+
+4. **SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2612.47959)
+   - 0 citations | Level unassigned
+
+5. **Long-Term Memory for AI Agents: A Systematic Survey of Episodic, Semantic, and Procedural Memory, Retrieval, and Forgetting** (2026) — [DOI](https://doi.org/10.5281/zenodo.25776130)
+   - 0 citations | Level unassigned
+
+6. **SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents** (2026) ([arXiv:2612.51000](https://arxiv.org/abs/2612.51000))
+   - 0 citations | Level unassigned
+
+7. **LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently** (2026) ([arXiv:2612.50938](https://arxiv.org/abs/2612.50938))
+   - 0 citations | Level unassigned
+
+8. **From Conversation to Record: A Case Study of Evidence and Interpretation in an LLM-Assisted Child Language Diary** (2026) — [DOI](https://doi.org/10.5281/zenodo.25774224)
+   - 0 citations | Level unassigned
+
+9. **Understanding the Principles and Techniques of Efficient LLM Inference** (2026) ([arXiv:2612.51084](https://arxiv.org/abs/2612.51084))
+   - 0 citations | Level unassigned
+
+10. **Fenjue & Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving** (2026) ([arXiv:2612.50314](https://arxiv.org/abs/2612.50314))
+   - 0 citations | Level unassigned
+
+11. **MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.17281)
+   - 90 citations | Level unassigned
+
+12. **Synapse: Empowering LLM Agents with Episodic-Semantic Memory via Spreading Activation** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1108)
+   - 31 citations | Level unassigned
+
+13. **MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2508.19236)
+   - 426 citations | Level unassigned
+
+14. **Addressable Recall Compaction for Long Context-Window Control in AI Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.25066)
+   - 11 citations | Level unassigned
+
+15. **Prompt Compression in the Wild: Measuring Latency, Rate Adherence, and Quality for Faster LLM Inference** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.02985)
+   - 9 citations | Level unassigned
+
+16. **Beyond A Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs** (2026) — [DOI](https://doi.org/10.48550/arxiv.2510.27246)
+   - 143 citations | Level unassigned
+
+17. **ATANT: An Evaluation Framework for AI Continuity** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.06710)
+   - 7 citations | Level unassigned
+
+18. **A-Mem: Agentic Memory for LLM Agents** (2025) — [DOI](https://doi.org/10.52202/085713-0593)
+   - 2178 citations | Level unassigned
+
+19. **Large Language Diffusion Models** (2025) — [DOI](https://doi.org/10.52202/085713-1689)
+   - 1755 citations | Level unassigned
+
+20. **Not All Disagreement Is Learnable: Token Teachability in On-Policy Distillation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.26844)
+   - 82 citations | Level unassigned
+
+21. **LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.12493)
+   - 80 citations | Level unassigned
+
+22. **LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.10813)
+   - 1572 citations | Level unassigned
+
+23. **ReMem-VLA: Empowering Vision-Language-Action Model with Memory via Dual-Level Recurrent Queries** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.12942)
+   - 63 citations | Level unassigned
+
+24. **Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.1150)
+   - 55 citations | Level unassigned
+
+25. **Position Paper: Large Language Models need Episodic Memory** (2025) — [DOI](https://doi.org/10.1109/ijcnn64981.2025.11229266)
+   - 3 citations | Level unassigned
 
 ### December 31, 2026 scout addendum: 23 newly surfaced papers
 

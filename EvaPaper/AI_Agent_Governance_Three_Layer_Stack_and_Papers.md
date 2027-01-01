@@ -11,6 +11,7 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 
 #### Scout History (newest first)
 
+- [**January 01, 2027** — 29 newly surfaced papers](#january-01-2027-scout-addendum-29-newly-surfaced-papers)
 - [**December 31, 2026** — 28 newly surfaced papers](#december-31-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 30, 2026** — 30 newly surfaced papers](#december-30-2026-scout-addendum-30-newly-surfaced-papers)
 - [**December 29, 2026** — 30 newly surfaced papers](#december-29-2026-scout-addendum-30-newly-surfaced-papers)
@@ -57,6 +58,95 @@ This report consolidates research on **AI Agent Governance**, **Skill Markdown V
 - [**June 14, 2026** — 8 papers, frameworks, and products](#june-14-2026-scout-addendum-eight-newly-surfaced-papers-frameworks-and-products)
 - [**June 12, 2026** — 2 papers on skill governance](#june-12-2026-scout-addendum-two-newly-surfaced-papers)
 - [**June 7, 2026** — 6 papers (initial scout)](#june-7-2026-scout-addendum-six-newly-surfaced-papers)
+
+### January 01, 2027 scout addendum: 29 newly surfaced papers
+
+1. **AI Readiness and Entrustment (AIRE) for Generative and Agentic AI in Health Professions Education** (2026) — [DOI](https://doi.org/10.17605/osf.io/bjfcy)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+2. **Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach** (2026) ([arXiv:2612.51150](https://arxiv.org/abs/2612.51150))
+   - 0 citations | Layer 0 (Spec-Level)
+
+3. **Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents** (2026) ([arXiv:2612.50913](https://arxiv.org/abs/2612.50913))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+4. **GainRank: Marginal-Gain Reranking for Deep-Research Agents** (2026) ([arXiv:2612.49492](https://arxiv.org/abs/2612.49492))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+5. **SFE-Q: code, judge, and results for "Noise-Tolerant LLM Judging for Reliable, Label-Efficient Evaluation of Agent Upgrades"** (2026) — [DOI](https://doi.org/10.5281/zenodo.25775645)
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+6. **WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery** (2026) ([arXiv:2612.50184](https://arxiv.org/abs/2612.50184))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+7. **EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences** (2026) ([arXiv:2612.45258](https://arxiv.org/abs/2612.45258))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+8. **What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure** (2026) ([arXiv:2612.50644](https://arxiv.org/abs/2612.50644))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+9. **Ontology World Models** (2026) ([arXiv:2612.50332](https://arxiv.org/abs/2612.50332))
+   - 0 citations | Layer 1 (Runtime-Level)
+
+10. **The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery** (2026) ([arXiv:2612.50434](https://arxiv.org/abs/2612.50434))
+   - 0 citations | Layer 2 (Behavioral-Level)
+
+11. **FeatureBench: Benchmarking Agentic Coding for Complex Feature Development** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.10975)
+   - 83 citations | Layer 2 (Behavioral-Level)
+
+12. **GroundEval: A Deterministic Replacement for LLM-as-Judge in Stateful Agent Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.22737)
+   - 12 citations | Layer 2 (Behavioral-Level)
+
+13. **NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2512.12730)
+   - 134 citations | Layer 2 (Behavioral-Level)
+
+14. **OpenHands: An Open Platform for AI Software Developers as Generalist Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2407.16741)
+   - 2240 citations | Layer 1 (Runtime-Level)
+
+15. **CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.888)
+   - 85 citations | Layer 2 (Behavioral-Level)
+
+16. **AI scientists produce results without reasoning scientifically** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.18805)
+   - 68 citations | Layer 2 (Behavioral-Level)
+
+17. **SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.03823)
+   - 67 citations | Layer 2 (Behavioral-Level)
+
+18. **Benchmarking Mobile Device Control Agents across Diverse Configurations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2404.16660)
+   - 56 citations | Layer 2 (Behavioral-Level)
+
+19. **Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.29095)
+   - 48 citations | Layer 1 (Runtime-Level)
+
+20. **Beyond Resolution Rates: Behavioral Drivers of Coding Agent Success and Failure** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.02547)
+   - 45 citations | Layer 2 (Behavioral-Level)
+
+21. **AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2405.14573)
+   - 849 citations | Layer 0 (Spec-Level)
+
+22. **Emotional attachment to AI chatbots: Evidence from Germany, China, South Africa, and the United States** (2026) — [DOI](https://doi.org/10.1016/j.techsoc.2026.103379)
+   - 40 citations | Layer unassigned
+
+23. **Inside the Scaffold: A Source-Code Taxonomy of Coding Agent Architectures** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.03515)
+   - 37 citations | Layer 1 (Runtime-Level)
+
+24. **Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.29231)
+   - 36 citations | Layer 2 (Behavioral-Level)
+
+25. **Log analysis is necessary for credible evaluation of AI agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.08545)
+   - 31 citations | Layer 2 (Behavioral-Level)
+
+26. **JudgeLM: Fine-tuned Large Language Models are Scalable Judges** (2025) — [DOI](https://doi.org/10.48550/arxiv.2310.17631)
+   - 563 citations | Layer 2 (Behavioral-Level)
+
+27. **VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27141)
+   - 27 citations | Layer 2 (Behavioral-Level)
+
+28. **JudgeBench: A Benchmark for Evaluating LLM-based Judges** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.12784)
+   - 534 citations | Layer 2 (Behavioral-Level)
+
+29. **SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.02786)
+   - 25 citations | Layer 1 (Runtime-Level)
 
 ### December 31, 2026 scout addendum: 28 newly surfaced papers
 

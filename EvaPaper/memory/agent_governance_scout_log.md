@@ -41,6 +41,41 @@
 
 
 
+
+## 2027-01-01 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (29 papers)
+
+### New Papers (Found: 20270101)
+1. **AI Readiness and Entrustment (AIRE) for Generative and Agentic AI in Health Professions Education** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.17605/osf.io/bjfcy — **Layer 2 (Behavioral-Level)**
+2. **Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach** (arXiv:2612.51150) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.51150v1 — **Layer 0 (Spec-Level)**
+3. **Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents** (arXiv:2612.50913) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50913v1 — **Layer 2 (Behavioral-Level)**
+4. **GainRank: Marginal-Gain Reranking for Deep-Research Agents** (arXiv:2612.49492) — 2026. Score=5.00, Citations=0. URL: https://arxiv.org/abs/2612.49492 — **Layer 2 (Behavioral-Level)**
+5. **SFE-Q: code, judge, and results for "Noise-Tolerant LLM Judging for Reliable, Label-Efficient Evaluation of Agent Upgrades"** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5281/zenodo.25775645 — **Layer 2 (Behavioral-Level)**
+6. **WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery** (arXiv:2612.50184) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50184v1 — **Layer 2 (Behavioral-Level)**
+7. **EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences** (arXiv:2612.45258) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.45258v1 — **Layer 1 (Runtime-Level)**
+8. **What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure** (arXiv:2612.50644) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50644v1 — **Layer 2 (Behavioral-Level)**
+9. **Ontology World Models** (arXiv:2612.50332) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50332v1 — **Layer 1 (Runtime-Level)**
+10. **The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery** (arXiv:2612.50434) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50434v1 — **Layer 2 (Behavioral-Level)**
+11. **FeatureBench: Benchmarking Agentic Coding for Complex Feature Development** — 2026. Score=9.32, Citations=83. URL: https://doi.org/10.48550/arxiv.2602.10975 — **Layer 2 (Behavioral-Level)**
+12. **GroundEval: A Deterministic Replacement for LLM-as-Judge in Stateful Agent Evaluation** — 2026. Score=7.31, Citations=12. URL: https://doi.org/10.48550/arxiv.2606.22737 — **Layer 2 (Behavioral-Level)**
+13. **NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents** — 2026. Score=7.13, Citations=134. URL: https://doi.org/10.48550/arxiv.2512.12730 — **Layer 2 (Behavioral-Level)**
+14. **OpenHands: An Open Platform for AI Software Developers as Generalist Agents** — 2025. Score=7.05, Citations=2240. URL: https://doi.org/10.48550/arxiv.2407.16741 — **Layer 1 (Runtime-Level)**
+15. **CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks** — 2026. Score=6.93, Citations=85. URL: https://doi.org/10.18653/v1/2026.acl-long.888 — **Layer 2 (Behavioral-Level)**
+16. **AI scientists produce results without reasoning scientifically** — 2026. Score=6.84, Citations=68. URL: https://doi.org/10.48550/arxiv.2604.18805 — **Layer 2 (Behavioral-Level)**
+17. **SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration** — 2026. Score=6.83, Citations=67. URL: https://doi.org/10.48550/arxiv.2603.03823 — **Layer 2 (Behavioral-Level)**
+18. **Benchmarking Mobile Device Control Agents across Diverse Configurations** — 2026. Score=6.76, Citations=56. URL: https://doi.org/10.48550/arxiv.2404.16660 — **Layer 2 (Behavioral-Level)**
+19. **Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents** — 2026. Score=6.69, Citations=48. URL: https://doi.org/10.48550/arxiv.2609.29095 — **Layer 1 (Runtime-Level)**
+20. **Beyond Resolution Rates: Behavioral Drivers of Coding Agent Success and Failure** — 2026. Score=6.66, Citations=45. URL: https://doi.org/10.48550/arxiv.2604.02547 — **Layer 2 (Behavioral-Level)**
+21. **AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents** — 2025. Score=6.63, Citations=849. URL: https://doi.org/10.48550/arxiv.2405.14573 — **Layer 0 (Spec-Level)**
+22. **Emotional attachment to AI chatbots: Evidence from Germany, China, South Africa, and the United States** — 2026. Score=6.61, Citations=40. URL: https://doi.org/10.1016/j.techsoc.2026.103379 — **Layer unassigned**
+23. **Inside the Scaffold: A Source-Code Taxonomy of Coding Agent Architectures** — 2026. Score=6.58, Citations=37. URL: https://doi.org/10.48550/arxiv.2604.03515 — **Layer 1 (Runtime-Level)**
+24. **Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents** — 2026. Score=6.57, Citations=36. URL: https://doi.org/10.48550/arxiv.2603.29231 — **Layer 2 (Behavioral-Level)**
+25. **Log analysis is necessary for credible evaluation of AI agents** — 2026. Score=6.50, Citations=31. URL: https://doi.org/10.48550/arxiv.2605.08545 — **Layer 2 (Behavioral-Level)**
+26. **JudgeLM: Fine-tuned Large Language Models are Scalable Judges** — 2025. Score=6.45, Citations=563. URL: https://doi.org/10.48550/arxiv.2310.17631 — **Layer 2 (Behavioral-Level)**
+27. **VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions** — 2026. Score=6.45, Citations=27. URL: https://doi.org/10.48550/arxiv.2605.27141 — **Layer 2 (Behavioral-Level)**
+28. **JudgeBench: A Benchmark for Evaluating LLM-based Judges** — 2025. Score=6.43, Citations=534. URL: https://doi.org/10.48550/arxiv.2410.12784 — **Layer 2 (Behavioral-Level)**
+29. **SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.48550/arxiv.2609.02786 — **Layer 1 (Runtime-Level)**
+
 ## 2026-12-31 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (28 papers)
 

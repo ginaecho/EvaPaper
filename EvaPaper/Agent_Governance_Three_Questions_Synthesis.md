@@ -7,6 +7,7 @@
 
 #### Table of Contents
 
+- [**January 01, 2027** — Scout Update: 29 papers](#january-01-2027-scout-update)
 - [**December 31, 2026** — Scout Update: 28 papers](#december-31-2026-scout-update)
 - [**December 30, 2026** — Scout Update: 30 papers](#december-30-2026-scout-update)
 - [**December 29, 2026** — Scout Update: 30 papers](#december-29-2026-scout-update)
@@ -167,6 +168,56 @@
 
 
 ---
+
+
+---
+
+## January 01, 2027 Scout Update
+
+New papers discovered: **29** across governance layers.
+
+### Layer 0 (Spec-Level) (2 papers)
+
+- **Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach** (2026) — [arXiv:2612.51150](https://arxiv.org/abs/2612.51150)
+- **AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2405.14573)
+
+### Layer 1 (Runtime-Level) (6 papers)
+
+- **EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences** (2026) — [arXiv:2612.45258](https://arxiv.org/abs/2612.45258)
+- **Ontology World Models** (2026) — [arXiv:2612.50332](https://arxiv.org/abs/2612.50332)
+- **OpenHands: An Open Platform for AI Software Developers as Generalist Agents** (2025) — [DOI](https://doi.org/10.48550/arxiv.2407.16741)
+- **Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.29095)
+- **Inside the Scaffold: A Source-Code Taxonomy of Coding Agent Architectures** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.03515)
+- **SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment** (2026) — [DOI](https://doi.org/10.48550/arxiv.2609.02786)
+
+### Layer 2 (Behavioral-Level) (20 papers)
+
+- **AI Readiness and Entrustment (AIRE) for Generative and Agentic AI in Health Professions Education** (2026) — [DOI](https://doi.org/10.17605/osf.io/bjfcy)
+- **Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents** (2026) — [arXiv:2612.50913](https://arxiv.org/abs/2612.50913)
+- **GainRank: Marginal-Gain Reranking for Deep-Research Agents** (2026) — [arXiv:2612.49492](https://arxiv.org/abs/2612.49492)
+- **SFE-Q: code, judge, and results for "Noise-Tolerant LLM Judging for Reliable, Label-Efficient Evaluation of Agent Upgrades"** (2026) — [DOI](https://doi.org/10.5281/zenodo.25775645)
+- **WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery** (2026) — [arXiv:2612.50184](https://arxiv.org/abs/2612.50184)
+- **What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure** (2026) — [arXiv:2612.50644](https://arxiv.org/abs/2612.50644)
+- **The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery** (2026) — [arXiv:2612.50434](https://arxiv.org/abs/2612.50434)
+- **FeatureBench: Benchmarking Agentic Coding for Complex Feature Development** (2026) — [DOI](https://doi.org/10.48550/arxiv.2602.10975)
+- **GroundEval: A Deterministic Replacement for LLM-as-Judge in Stateful Agent Evaluation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.22737)
+- **NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2512.12730)
+- **CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.888)
+- **AI scientists produce results without reasoning scientifically** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.18805)
+- **SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.03823)
+- **Benchmarking Mobile Device Control Agents across Diverse Configurations** (2026) — [DOI](https://doi.org/10.48550/arxiv.2404.16660)
+- **Beyond Resolution Rates: Behavioral Drivers of Coding Agent Success and Failure** (2026) — [DOI](https://doi.org/10.48550/arxiv.2604.02547)
+- **Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.29231)
+- **Log analysis is necessary for credible evaluation of AI agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.08545)
+- **JudgeLM: Fine-tuned Large Language Models are Scalable Judges** (2025) — [DOI](https://doi.org/10.48550/arxiv.2310.17631)
+- **VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.27141)
+- **JudgeBench: A Benchmark for Evaluating LLM-based Judges** (2025) — [DOI](https://doi.org/10.48550/arxiv.2410.12784)
+
+### Layer unassigned (1 papers)
+
+- **Emotional attachment to AI chatbots: Evidence from Germany, China, South Africa, and the United States** (2026) — [DOI](https://doi.org/10.1016/j.techsoc.2026.103379)
+
+*These papers were auto-discovered by the daily scout and classified by keyword-based layer inference. Manual review recommended for governance question mapping.*
 
 ## December 31, 2026 Scout Update
 
