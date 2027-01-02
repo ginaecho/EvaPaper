@@ -36,6 +36,28 @@
 
 
 
+
+## 2027-01-02 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (16 papers)
+
+### New Papers (Found: 20270102)
+1. **Reading Emotional Preferences in Adolescents: Emotion-Aware and Scalable Personalization for Book Recommendation** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.1145/3858623 — **Level unassigned**
+2. **LangPTune: Optimizing Language-based User Profiles for Recommendation** — 2025. Score=6.18, Citations=18. URL: https://doi.org/10.1145/3746252.3761369 — **Level unassigned**
+3. **RPM: Reasoning-Level Personalization for Black-Box Large Language Models** — 2026. Score=6.04, Citations=10. URL: https://doi.org/10.48550/arxiv.2505.21082 — **Level unassigned**
+4. **EvoRec: Self Evolving Agentic Recommender Systems** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.48550/arxiv.2606.28368 — **Level unassigned**
+5. **Cloud‐Native and Distributed Systems for Efficient and Scalable Large Language Models—A Research Agenda** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.1002/spe.70121 — **Level unassigned**
+6. **MTA:A Merge-then-Adapt Framework for Personalized Large Language Models** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.18653/v1/2026.acl-long.2040 — **Level unassigned**
+7. **Trustworthy Recommendation in the Era of Large Language Models: Opportunities and Challenges** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.2139/ssrn.6832362 — **Level unassigned**
+8. **Agentic Recommender Systems: A Systematic Literature Review** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.1109/tse.2026.3657900 — **Level unassigned**
+9. **RecHarness: A Bandit-Routed Agentic Harness for Self-Evolving Recommender Systems** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.48550/arxiv.2607.29241 — **Level unassigned**
+10. **Beyond Retrieval: Learning Compact User Representations for Scalable LLM Personalization** — 2026. Score=5.90, Citations=7. URL: https://doi.org/10.18653/2026.findings-emnlp.2100 — **Level unassigned**
+11. **Bridging the Structural Gap: Adapting Autoregressive Generation for Recommendation** — 2026. Score=5.84, Citations=6. URL: https://doi.org/10.48550/arxiv.2607.21028 — **Level unassigned**
+12. **NoteLLM-2: Multimodal Large Representation Models for Recommendation** — 2025. Score=5.79, Citations=122. URL: https://doi.org/10.1145/3690624.3709440 — **Level unassigned**
+13. **Enriching Semantic Profiles into Knowledge Graph for Recommender Systems Using Large Language Models** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3770854.3780324 — **Level unassigned**
+14. **SIGMA: A Semantic-Grounded Instruction-Driven Generative Multi-Task Recommender at AliExpress** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.1145/3805712.3808421 — **Level unassigned**
+15. **TopoGR: Revealing and Preserving Latent Structure of Semantic ID in Generative Recommendation** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2607.25216 — **Level unassigned**
+16. **Personal Visual Context Learning in Large Multimodal Models** — 2026. Score=5.78, Citations=5. URL: https://doi.org/10.48550/arxiv.2605.10936 — **Level unassigned**
+
 ## 2027-01-01 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (20 papers)
 

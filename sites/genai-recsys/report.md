@@ -6,6 +6,7 @@ Scope: generative AI and large language models in recommender systems and person
 
 #### Scout History (newest first)
 
+- [**January 02, 2027** — 16 newly surfaced papers](#january-02-2027-scout-addendum-16-newly-surfaced-papers)
 - [**January 01, 2027** — 20 newly surfaced papers](#january-01-2027-scout-addendum-20-newly-surfaced-papers)
 - [**December 31, 2026** — 6 newly surfaced papers](#december-31-2026-scout-addendum-6-newly-surfaced-papers)
 - [**December 30, 2026** — 23 newly surfaced papers](#december-30-2026-scout-addendum-23-newly-surfaced-papers)
@@ -39,6 +40,56 @@ Scope: generative AI and large language models in recommender systems and person
 - [**December 02, 2026** — 28 newly surfaced papers](#december-02-2026-scout-addendum-28-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers-run-2)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### January 02, 2027 scout addendum: 16 newly surfaced papers
+
+1. **Reading Emotional Preferences in Adolescents: Emotion-Aware and Scalable Personalization for Book Recommendation** (2026) — [DOI](https://doi.org/10.1145/3858623)
+   - 0 citations | Level unassigned
+
+2. **LangPTune: Optimizing Language-based User Profiles for Recommendation** (2025) — [DOI](https://doi.org/10.1145/3746252.3761369)
+   - 18 citations | Level unassigned
+
+3. **RPM: Reasoning-Level Personalization for Black-Box Large Language Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2505.21082)
+   - 10 citations | Level unassigned
+
+4. **EvoRec: Self Evolving Agentic Recommender Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.28368)
+   - 9 citations | Level unassigned
+
+5. **Cloud‐Native and Distributed Systems for Efficient and Scalable Large Language Models—A Research Agenda** (2026) — [DOI](https://doi.org/10.1002/spe.70121)
+   - 9 citations | Level unassigned
+
+6. **MTA:A Merge-then-Adapt Framework for Personalized Large Language Models** (2026) — [DOI](https://doi.org/10.18653/v1/2026.acl-long.2040)
+   - 8 citations | Level unassigned
+
+7. **Trustworthy Recommendation in the Era of Large Language Models: Opportunities and Challenges** (2026) — [DOI](https://doi.org/10.2139/ssrn.6832362)
+   - 7 citations | Level unassigned
+
+8. **Agentic Recommender Systems: A Systematic Literature Review** (2026) — [DOI](https://doi.org/10.1109/tse.2026.3657900)
+   - 7 citations | Level unassigned
+
+9. **RecHarness: A Bandit-Routed Agentic Harness for Self-Evolving Recommender Systems** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.29241)
+   - 7 citations | Level unassigned
+
+10. **Beyond Retrieval: Learning Compact User Representations for Scalable LLM Personalization** (2026) — [DOI](https://doi.org/10.18653/2026.findings-emnlp.2100)
+   - 7 citations | Level unassigned
+
+11. **Bridging the Structural Gap: Adapting Autoregressive Generation for Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.21028)
+   - 6 citations | Level unassigned
+
+12. **NoteLLM-2: Multimodal Large Representation Models for Recommendation** (2025) — [DOI](https://doi.org/10.1145/3690624.3709440)
+   - 122 citations | Level unassigned
+
+13. **Enriching Semantic Profiles into Knowledge Graph for Recommender Systems Using Large Language Models** (2026) — [DOI](https://doi.org/10.1145/3770854.3780324)
+   - 5 citations | Level unassigned
+
+14. **SIGMA: A Semantic-Grounded Instruction-Driven Generative Multi-Task Recommender at AliExpress** (2026) — [DOI](https://doi.org/10.1145/3805712.3808421)
+   - 5 citations | Level unassigned
+
+15. **TopoGR: Revealing and Preserving Latent Structure of Semantic ID in Generative Recommendation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.25216)
+   - 5 citations | Level unassigned
+
+16. **Personal Visual Context Learning in Large Multimodal Models** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.10936)
+   - 5 citations | Level unassigned
 
 ### January 01, 2027 scout addendum: 20 newly surfaced papers
 

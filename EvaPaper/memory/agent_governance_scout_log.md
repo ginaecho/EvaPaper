@@ -42,6 +42,42 @@
 
 
 
+
+## 2027-01-02 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (30 papers)
+
+### New Papers (Found: 20270102)
+1. **FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control** (arXiv:2612.49909) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49909v1 — **Layer 2 (Behavioral-Level)**
+2. **Compute-Enhanced AI Worms: Modeling, Bistability, and Active Cyber Defense** (arXiv:2612.49886) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49886v1 — **Layer 2 (Behavioral-Level)**
+3. **FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?** (arXiv:2612.50532) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50532v1 — **Layer 2 (Behavioral-Level)**
+4. **Sensitive Benchmark, Inert Patches: A Positive-Controlled Replay of Budgeted LLM Agents for Repository Performance Optimization** (arXiv:2612.49863) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49863v1 — **Layer 2 (Behavioral-Level)**
+5. **MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark** (arXiv:2612.48363) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48363v1 — **Layer 2 (Behavioral-Level)**
+6. **Timetable: Serving LLM Agents with Efficiency Contexts** (arXiv:2612.49771) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49771v1 — **Layer 2 (Behavioral-Level)**
+7. **Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents** (arXiv:2612.50281) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50281v1 — **Layer 2 (Behavioral-Level)**
+8. **Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench** (arXiv:2612.49047) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49047v1 — **Layer 2 (Behavioral-Level)**
+9. **Uncertainty-Aware Risk Control for AI Agents** (arXiv:2612.48205) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.48205v1 — **Layer 2 (Behavioral-Level)**
+10. **How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks** (arXiv:2612.49496) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49496v1 — **Layer 2 (Behavioral-Level)**
+11. **From tool to collaborator: rethinking GIScience as GIS becomes agentic and autonomous** — 2026. Score=7.10, Citations=7. URL: https://doi.org/10.1080/17538947.2026.2687228 — **Layer 1 (Runtime-Level)**
+12. **Agent Evaluation Reliability: More Tasks Won't (Always) Fix An Agent Leaderboard** — 2026. Score=6.38, Citations=23. URL: https://doi.org/10.48550/arxiv.2610.00651 — **Layer 2 (Behavioral-Level)**
+13. **Open-World Evaluations for Measuring Frontier AI Capabilities** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2605.20520 — **Layer 2 (Behavioral-Level)**
+14. **Agentic AI in the Software Development Lifecycle: Architecture, Empirical Evidence, and the Reshaping of Software Engineering** — 2026. Score=6.34, Citations=21. URL: https://doi.org/10.48550/arxiv.2604.26275 — **Layer 1 (Runtime-Level)**
+15. **What Resolve Rate Hides: Trajectory Structure Diagnostics for Coding Agents** — 2026. Score=6.32, Citations=20. URL: https://doi.org/10.48550/arxiv.2607.06184 — **Layer 0 (Spec-Level)**
+16. **Automatically Benchmarking LLM Code Agents through Agent-driven Annotation and Evaluation** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.65109/hjfb4234 — **Layer 2 (Behavioral-Level)**
+17. **ICAE-Bench: Evaluating Coding Agents as Interactive Project Builders** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.48550/arxiv.2607.21217 — **Layer 2 (Behavioral-Level)**
+18. **Advances and Frontiers of LLM-based Issue Resolution in Software Engineering A Comprehensive Survey** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.36227/techrxiv.176779734.47868328/v2 — **Layer 2 (Behavioral-Level)**
+19. **Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving** — 2025. Score=6.29, Citations=387. URL: https://doi.org/10.52202/085713-2111 — **Layer 2 (Behavioral-Level)**
+20. **SWE-QA-Pro: A Representative Benchmark and Scalable Training Recipe for Repository-Level Code Understanding** — 2026. Score=6.28, Citations=18. URL: https://doi.org/10.18653/v1/2026.findings-acl.837 — **Layer 2 (Behavioral-Level)**
+21. **ProjDevBench: Benchmarking AI Coding Agents on End-to-End Project Development** — 2026. Score=6.25, Citations=17. URL: https://doi.org/10.48550/arxiv.2602.01655 — **Layer 2 (Behavioral-Level)**
+22. **GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents** — 2026. Score=6.23, Citations=16. URL: https://doi.org/10.18653/2026.emnlp-industry.190 — **Layer 2 (Behavioral-Level)**
+23. **A Second Model Is Not a Second Opinion: Peer Verification, Correlated Failure, and the Independence Variable Nobody Reports** — 2026. Score=6.23, Citations=16. URL: https://doi.org/10.5281/zenodo.22044409 — **Layer 2 (Behavioral-Level)**
+24. **AgentForge: Execution-Grounded Multi-Agent LLM Framework for Autonomous Software Engineering** — 2026. Score=6.20, Citations=15. URL: https://doi.org/10.48550/arxiv.2604.13120 — **Layer 1 (Runtime-Level)**
+25. **Skill0.5: Joint Skill Internalization and Utilization for Out-of-Distribution Generalization in Agentic Reinforcement Learning** — 2026. Score=6.18, Citations=14. URL: https://doi.org/10.18653/2026.findings-emnlp.917 — **Layer 1 (Runtime-Level)**
+26. **HarnessEval-W: Agentifying the Evaluation of Visual Worlds** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2608.16859 — **Layer 2 (Behavioral-Level)**
+27. **EvoConfig: Self-Evolving Multi-Agent Systems for Efficient Autonomous Environment Configuration** — 2026. Score=6.15, Citations=13. URL: https://doi.org/10.48550/arxiv.2601.16489 — **Layer 1 (Runtime-Level)**
+28. **AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems** — 2026. Score=6.00, Citations=9. URL: https://doi.org/10.20944/preprints202608.2108.v1 — **Layer 2 (Behavioral-Level)**
+29. **Trust or Escalate: LLM Judges with Provable Guarantees for Human Agreement** — 2025. Score=5.98, Citations=190. URL: https://doi.org/10.48550/arxiv.2407.18370 — **Layer 2 (Behavioral-Level)**
+30. **Correct Code, Broken Contributions? SWE-CC: Benchmarking Repository Policy Compliance for Coding Agents** — 2026. Score=5.95, Citations=8. URL: https://doi.org/10.48550/arxiv.2610.06193 — **Layer 1 (Runtime-Level)**
+
 ## 2027-01-01 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (29 papers)
 

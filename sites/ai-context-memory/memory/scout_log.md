@@ -34,6 +34,39 @@
 
 
 
+
+## 2027-01-02 Daily Scout Run
+Status: **NEW FINDINGS FOUND** (27 papers)
+
+### New Papers (Found: 20270102)
+1. **TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings** (arXiv:2612.49230) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49230v1 — **Level unassigned**
+2. **From Adjacency to Similarity: Mitigating Periodic Weak Spots in Compressed Sparse Attention Indexers** (arXiv:2612.50290) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50290v1 — **Level unassigned**
+3. **Smaller Classifiers, Same Decisions: When Does Compression Save Work?** (arXiv:2612.50670) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50670v1 — **Level unassigned**
+4. **Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting** (arXiv:2612.44150) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.44150v1 — **Level unassigned**
+5. **The Weight of Intelligence: How Many Experts Does a Robot Need?** (arXiv:2612.51082) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.51082v1 — **Level unassigned**
+6. **Cut without warning: long inputs erase safety rules in local language model programs** (arXiv:2612.50961) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50961v1 — **Level unassigned**
+7. **RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning** (arXiv:2612.49873) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.49873v1 — **Level unassigned**
+8. **Cultural memory, close reading and automation. Experiments with literary summarization through LLMs** — 2026. Score=5.00, Citations=0. URL: https://doi.org/10.5617/dhnbpub.14126 — **Level unassigned**
+9. **MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs** (arXiv:2612.50342) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.50342v1 — **Level unassigned**
+10. **PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments** (arXiv:2612.51073) — 2026. Score=5.00, Citations=0. URL: http://arxiv.org/abs/2612.51073v1 — **Level unassigned**
+11. **Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories** — 2026. Score=6.72, Citations=51. URL: https://doi.org/10.48550/arxiv.2606.03979 — **Level unassigned**
+12. **Zep: A Temporal Knowledge Graph Architecture for Agent Memory** — 2025. Score=6.70, Citations=990. URL: https://doi.org/10.48550/arxiv.2501.13956 — **Level unassigned**
+13. **SWE-Explore: Benchmarking How Coding Agents Explore Repositories** — 2026. Score=6.67, Citations=46. URL: https://doi.org/10.48550/arxiv.2606.07297 — **Level unassigned**
+14. **LongReward: Improving Long-context Large Language Models with AI Feedback** — 2025. Score=6.66, Citations=56. URL: https://doi.org/10.18653/v1/2025.acl-long.187 — **Level unassigned**
+15. **EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective** — 2026. Score=6.64, Citations=43. URL: https://doi.org/10.48550/arxiv.2605.18421 — **Level unassigned**
+16. **Episodic Memories Generation and Evaluation Benchmark for Large Language Models** — 2025. Score=6.51, Citations=40. URL: https://doi.org/10.48550/arxiv.2501.13121 — **Level unassigned**
+17. **Visual-OPSD: Cross-Modal On-Policy Self-Distillation for Efficient Unified Multimodal Reasoning** — 2026. Score=6.50, Citations=31. URL: https://doi.org/10.48550/arxiv.2606.18974 — **Level unassigned**
+18. **Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability** — 2026. Score=6.46, Citations=28. URL: https://doi.org/10.48550/arxiv.2608.06503 — **Level unassigned**
+19. **Memex(RL): Scaling Long-Horizon LLM Agents via Indexed Experience Memory** — 2026. Score=6.42, Citations=25. URL: https://doi.org/10.48550/arxiv.2603.04257 — **Level unassigned**
+20. **LongPO: Long Context Self-Evolution of Large Language Models through Short-to-Long Preference Optimization** — 2025. Score=6.39, Citations=30. URL: https://doi.org/10.48550/arxiv.2502.13922 — **Level unassigned**
+21. **Infini Memory: Maintainable Topic Documents for Long-Term LLM Agent Memory** — 2026. Score=6.36, Citations=22. URL: https://doi.org/10.48550/arxiv.2606.10677 — **Level unassigned**
+22. **Qwen2.5-1M Technical Report** — 2025. Score=6.35, Citations=450. URL: https://doi.org/10.48550/arxiv.2501.15383 — **Level unassigned**
+23. **HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents** — 2026. Score=6.34, Citations=21. URL: https://doi.org/10.18653/v1/2026.findings-acl.1690 — **Level unassigned**
+24. **Self-GC: Self-Governing Context for Long-Horizon LLM Agents** — 2026. Score=6.32, Citations=20. URL: https://doi.org/10.48550/arxiv.2607.00692 — **Level unassigned**
+25. **Is Complex Agentic Memory Always Needed? Naive RAG Is Stronger Than We Thought** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.48550/arxiv.2610.30755 — **Level unassigned**
+26. **Latent On-Policy Self-Distillation** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.48550/arxiv.2608.13040 — **Level unassigned**
+27. **MemGym: a Long-Horizon Memory Environment for LLM Agents** — 2026. Score=6.30, Citations=19. URL: https://doi.org/10.48550/arxiv.2605.20833 — **Level unassigned**
+
 ## 2027-01-01 Daily Scout Run
 Status: **NEW FINDINGS FOUND** (25 papers)
 

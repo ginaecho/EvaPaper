@@ -6,6 +6,7 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 
 #### Scout History (newest first)
 
+- [**January 02, 2027** — 27 newly surfaced papers](#january-02-2027-scout-addendum-27-newly-surfaced-papers)
 - [**January 01, 2027** — 25 newly surfaced papers](#january-01-2027-scout-addendum-25-newly-surfaced-papers)
 - [**December 31, 2026** — 23 newly surfaced papers](#december-31-2026-scout-addendum-23-newly-surfaced-papers)
 - [**December 30, 2026** — 27 newly surfaced papers](#december-30-2026-scout-addendum-27-newly-surfaced-papers)
@@ -38,6 +39,89 @@ Scope: the AI context window: compressing what goes into it, the economics of co
 - [**December 03, 2026** — 27 newly surfaced papers](#december-03-2026-scout-addendum-27-newly-surfaced-papers)
 - [**December 02, 2026** — 26 newly surfaced papers](#december-02-2026-scout-addendum-26-newly-surfaced-papers)
 - [**December 01, 2026** — 30 newly surfaced papers](#december-01-2026-scout-addendum-30-newly-surfaced-papers)
+
+### January 02, 2027 scout addendum: 27 newly surfaced papers
+
+1. **TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings** (2026) ([arXiv:2612.49230](https://arxiv.org/abs/2612.49230))
+   - 0 citations | Level unassigned
+
+2. **From Adjacency to Similarity: Mitigating Periodic Weak Spots in Compressed Sparse Attention Indexers** (2026) ([arXiv:2612.50290](https://arxiv.org/abs/2612.50290))
+   - 0 citations | Level unassigned
+
+3. **Smaller Classifiers, Same Decisions: When Does Compression Save Work?** (2026) ([arXiv:2612.50670](https://arxiv.org/abs/2612.50670))
+   - 0 citations | Level unassigned
+
+4. **Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting** (2026) ([arXiv:2612.44150](https://arxiv.org/abs/2612.44150))
+   - 0 citations | Level unassigned
+
+5. **The Weight of Intelligence: How Many Experts Does a Robot Need?** (2026) ([arXiv:2612.51082](https://arxiv.org/abs/2612.51082))
+   - 0 citations | Level unassigned
+
+6. **Cut without warning: long inputs erase safety rules in local language model programs** (2026) ([arXiv:2612.50961](https://arxiv.org/abs/2612.50961))
+   - 0 citations | Level unassigned
+
+7. **RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning** (2026) ([arXiv:2612.49873](https://arxiv.org/abs/2612.49873))
+   - 0 citations | Level unassigned
+
+8. **Cultural memory, close reading and automation. Experiments with literary summarization through LLMs** (2026) — [DOI](https://doi.org/10.5617/dhnbpub.14126)
+   - 0 citations | Level unassigned
+
+9. **MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs** (2026) ([arXiv:2612.50342](https://arxiv.org/abs/2612.50342))
+   - 0 citations | Level unassigned
+
+10. **PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments** (2026) ([arXiv:2612.51073](https://arxiv.org/abs/2612.51073))
+   - 0 citations | Level unassigned
+
+11. **Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.03979)
+   - 51 citations | Level unassigned
+
+12. **Zep: A Temporal Knowledge Graph Architecture for Agent Memory** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.13956)
+   - 990 citations | Level unassigned
+
+13. **SWE-Explore: Benchmarking How Coding Agents Explore Repositories** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.07297)
+   - 46 citations | Level unassigned
+
+14. **LongReward: Improving Long-context Large Language Models with AI Feedback** (2025) — [DOI](https://doi.org/10.18653/v1/2025.acl-long.187)
+   - 56 citations | Level unassigned
+
+15. **EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.18421)
+   - 43 citations | Level unassigned
+
+16. **Episodic Memories Generation and Evaluation Benchmark for Large Language Models** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.13121)
+   - 40 citations | Level unassigned
+
+17. **Visual-OPSD: Cross-Modal On-Policy Self-Distillation for Efficient Unified Multimodal Reasoning** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.18974)
+   - 31 citations | Level unassigned
+
+18. **Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.06503)
+   - 28 citations | Level unassigned
+
+19. **Memex(RL): Scaling Long-Horizon LLM Agents via Indexed Experience Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2603.04257)
+   - 25 citations | Level unassigned
+
+20. **LongPO: Long Context Self-Evolution of Large Language Models through Short-to-Long Preference Optimization** (2025) — [DOI](https://doi.org/10.48550/arxiv.2502.13922)
+   - 30 citations | Level unassigned
+
+21. **Infini Memory: Maintainable Topic Documents for Long-Term LLM Agent Memory** (2026) — [DOI](https://doi.org/10.48550/arxiv.2606.10677)
+   - 22 citations | Level unassigned
+
+22. **Qwen2.5-1M Technical Report** (2025) — [DOI](https://doi.org/10.48550/arxiv.2501.15383)
+   - 450 citations | Level unassigned
+
+23. **HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents** (2026) — [DOI](https://doi.org/10.18653/v1/2026.findings-acl.1690)
+   - 21 citations | Level unassigned
+
+24. **Self-GC: Self-Governing Context for Long-Horizon LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2607.00692)
+   - 20 citations | Level unassigned
+
+25. **Is Complex Agentic Memory Always Needed? Naive RAG Is Stronger Than We Thought** (2026) — [DOI](https://doi.org/10.48550/arxiv.2610.30755)
+   - 19 citations | Level unassigned
+
+26. **Latent On-Policy Self-Distillation** (2026) — [DOI](https://doi.org/10.48550/arxiv.2608.13040)
+   - 19 citations | Level unassigned
+
+27. **MemGym: a Long-Horizon Memory Environment for LLM Agents** (2026) — [DOI](https://doi.org/10.48550/arxiv.2605.20833)
+   - 19 citations | Level unassigned
 
 ### January 01, 2027 scout addendum: 25 newly surfaced papers
 
